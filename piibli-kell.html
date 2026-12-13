@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piibli kell v3</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;color:#f3ead8;background:#171410;background-image:radial-gradient(circle at 20% 10%,#4a3b28 0,transparent 35%),radial-gradient(circle at 85% 90%,#26343a 0,transparent 40%),linear-gradient(160deg,#241c13,#12100d 60%,#1b2226)}
+header{padding:18px 16px 8px;text-align:center}h1{margin:0;font-size:30px;letter-spacing:2px;font-weight:normal}.sub{opacity:.75;font-size:14px;margin-top:4px}
+nav{text-align:center;padding:10px}nav button{background:rgba(255,255,255,.08);color:#f3ead8;border:1px solid rgba(243,234,216,.35);border-radius:20px;padding:9px 16px;margin:3px;font-family:inherit;font-size:16px;cursor:pointer;transition:all .35s}nav button.on{background:#c9a45c;color:#1c160d;border-color:#c9a45c}
+main{max-width:860px;margin:0 auto;padding:8px 14px 40px}.tab{display:none;animation:fade .45s ease}.tab.on{display:block}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{border:1px solid rgba(243,234,216,.28);border-radius:18px;padding:18px;margin:12px 0;background:linear-gradient(145deg,rgba(255,255,255,.10),rgba(0,0,0,.25));box-shadow:0 10px 30px rgba(0,0,0,.35);transition:transform .35s,background .6s}
+.card:hover{transform:translateY(-2px)}.near{opacity:.92}.near .t{font-size:34px}.label{font-size:12px;letter-spacing:3px;text-transform:uppercase;opacity:.7}
+#clock{font-size:76px;line-height:1;text-align:center;letter-spacing:3px;margin:6px 0}#date{text-align:center;opacity:.8}
+#cur{text-align:center;padding:26px 18px}#cur .ref{font-size:30px;color:#e8c87e}#cur .theme{font-size:21px;line-height:1.45;margin-top:8px}#cur .rot{font-size:14px;opacity:.75;margin-top:10px;line-height:1.5}
+.t{font-size:44px;color:#e8c87e}.ref2{font-size:20px}.theme2{opacity:.9;line-height:1.45}
+.controls{text-align:center;margin:14px 0}.controls button{background:#c9a45c;border:0;border-radius:14px;padding:10px 15px;margin:3px;font-family:inherit;font-size:16px;cursor:pointer}
+input[type=range]{width:100%;accent-color:#c9a45c}table{width:100%;border-collapse:collapse}td,th{padding:9px 6px;border-bottom:1px solid rgba(243,234,216,.18);text-align:left;vertical-align:top}tr.nowrow td{background:rgba(201,164,92,.22)}
+pre{background:rgba(0,0,0,.45);border-radius:14px;padding:14px;overflow:auto;font-size:13px;line-height:1.5}code{color:#e8c87e}a{color:#e8c87e}
+@media(max-width:560px){#clock{font-size:54px}.near .t{font-size:28px}}
+</style></head><body>
+<header><h1>PIIBLI KELL</h1><div class="sub">v3 · peatükk:salm = tund:minut, täpselt · kerge leht, vana brauser sobib</div></header>
+<nav>
+<button class="on" onclick="showTab('kell',this)">Kell</button>
+<button onclick="showTab('viimased',this)">Viimased</button>
+<button onclick="showTab('koik',this)">Kõik ajad</button>
+<button onclick="showTab('api',this)">API</button>
+</nav>
+<main>
+<section id="kell" class="tab on">
+<div id="date"></div><div id="clock">--:--:--</div>
+<div class="card near" id="prev"></div>
+<div class="card" id="cur"></div>
+<div class="card near" id="next"></div>
+<div class="controls">
+<button onclick="step(-60)">-1 tund</button><button onclick="step(-1)">-1 min</button>
+<button onclick="goNow()">Nüüd</button>
+<button onclick="step(1)">+1 min</button><button onclick="step(60)">+1 tund</button>
+</div>
+<input type="range" id="scrub" min="0" max="1439" value="0" oninput="scrubTo(this.value)">
+<div class="sub" style="text-align:center">Libista nagu filmilinti läbi päeva minutite. Kell käib ise edasi, kui vajutad Nüüd.</div>
+</section>
+<section id="viimased" class="tab"><div id="latest"></div></section>
+<section id="koik" class="tab"><div class="card"><table id="all"><tr><th>Aeg</th><th>Viide</th><th>Mõte</th></tr></table></div></section>
+<section id="api" class="tab">
+<div class="card"><div class="label">Piibli kella API, eraldi</div>
+<p>Samad andmed masinale. Lehe sees: <code>window.BibleClock</code></p>
+<pre>BibleClock.now()          // praegune minut + lähim enne/pärast
+BibleClock.at("12:12")    // täpne minut või null
+BibleClock.nearest("12:37")
+BibleClock.list()         // kõik kirjed
+// Aadressis: ?time=12:12  avab selle minuti
+// ?tab=api  avab API tabi</pre>
+<button onclick="downloadJson()" style="background:#c9a45c;border:0;border-radius:14px;padding:10px 15px;font-family:inherit;cursor:pointer">Laadi JSON alla</button>
+<pre id="apiout"></pre></div>
+</section>
+</main>
+<script>
+var DATA=[{"time": "01:01", "ref": "1. Moosese 1:1", "theme": "Alguses lõi Jumal taeva ja maa.", "kind": "index", "rotation": ""}, {"time": "01:03", "ref": "1. Moosese 1:3", "theme": "Saagu valgus, ja valgus sai.", "kind": "index", "rotation": ""}, {"time": "01:27", "ref": "1. Moosese 1:27", "theme": "Inimene loodud Jumala näo järgi.", "kind": "index", "rotation": ""}, {"time": "01:31", "ref": "1. Moosese 1:31", "theme": "Jumal vaatas kõike ja see oli väga hea.", "kind": "index", "rotation": ""}, {"time": "02:03", "ref": "1. Moosese 2:3", "theme": "Seitsmes päev õnnistatud, puhkus on püha.", "kind": "index", "rotation": ""}, {"time": "02:07", "ref": "1. Moosese 2:7", "theme": "Inimene mullast ja eluhingusest.", "kind": "index", "rotation": ""}, {"time": "02:09", "ref": "1. Moosese 2:9", "theme": "Elupuu ja hea ja kurja tundmise puu aias.", "kind": "index", "rotation": ""}, {"time": "02:17", "ref": "1. Moosese 2:17", "theme": "Vabadusel on piir, teo tagajärg on päris.", "kind": "index", "rotation": ""}, {"time": "02:24", "ref": "1. Moosese 2:24", "theme": "Mees hoiab naise poole, üks liha.", "kind": "index", "rotation": ""}, {"time": "02:25", "ref": "1. Moosese 2:25", "theme": "Alasti ega häbenenud, häbita lähedus.", "kind": "index", "rotation": ""}, {"time": "03:15", "ref": "1. Moosese 3:15", "theme": "Kurjuse pea saab löögi, esimene lubadus.", "kind": "index", "rotation": ""}, {"time": "03:19", "ref": "1. Moosese 3:19", "theme": "Näo higis leib, põrmust oled võetud.", "kind": "index", "rotation": ""}, {"time": "03:20", "ref": "1. Moosese 3:20", "theme": "Eeva, kõigi elavate ema, elu nimi.", "kind": "index", "rotation": ""}, {"time": "03:24", "ref": "1. Moosese 3:24", "theme": "Keerubid valvavad elupuu teed.", "kind": "index", "rotation": ""}, {"time": "04:07", "ref": "1. Moosese 4:7", "theme": "Patt luurab ukse ees, sina valitse tema üle.", "kind": "index", "rotation": ""}, {"time": "06:08", "ref": "Miika 6:8", "theme": "Tee õigust, armasta heldust, käi alandlikult.", "kind": "starter", "rotation": "1. Moosese 6:8 Noa leiab armu; 5. Moosese 6:8 sõna märgiks; Jesaja 6:8 siin ma olen, saada mind; Õpetussõnad 6:8 sipelgas kogub suvel"}, {"time": "07:07", "ref": "Matteuse 7:7", "theme": "Paluge, otsige, koputage, püsivalt.", "kind": "starter", "rotation": "1. Moosese 7:7 Noa laeva; Kohtumõistjate 7:7 Gideon ja 300; 5. Moosese 7:7 valitud mitte arvu pärast; Koguja 7:7 altkäemaks rikub südame; Jeremija 7:7 elamine maal õigluse tingimusel"}, {"time": "08:32", "ref": "Johannese 8:32", "theme": "Tõde teeb teid vabaks.", "kind": "starter", "rotation": "2. Moosese 8:32 vaarao süda kõveneb; Apostlite teod 8:32 Jesaja lammas"}, {"time": "10:10", "ref": "Johannese 10:10", "theme": "Elu ülirohkesti, mitte vargus ja hävitus.", "kind": "starter", "rotation": "Jeremija 10:10 elav Jumal; 5. Moosese 10:10 Mooses mäel 40 päeva; Taanieli 10:10 käsi puudutab; 1. Moosese 10:10 Nimrodi kuningriik"}, {"time": "11:28", "ref": "Matteuse 11:28", "theme": "Vaevatud ja koormatud, mina annan hingamise.", "kind": "starter", "rotation": "Õpetussõnad 11:28 rikkusele lootja langeb; 5. Moosese 11:28 needus; Heebrealastele 11:28 usu paasapüha"}, {"time": "12:12", "ref": "Roomlaste 12:12", "theme": "Rõõmsad lootuses, vastupidavad, püsivad palves.", "kind": "starter", "rotation": "2. Moosese 12:12 paasaöö; Koguja 12:12 palju õppimist väsitab; Taanieli 12:12 õnnis, kes ootab"}, {"time": "13:13", "ref": "1. Korintlaste 13:13", "theme": "Usk, lootus, armastus, suurim on armastus.", "kind": "starter", "rotation": "Õpetussõnad 13:13 sõna põlgaja; Jesaja 13:13 taevas väriseb; Hoosea 13:13 sünnivalud"}, {"time": "15:12", "ref": "Johannese 15:12", "theme": "Armastage üksteist, nagu mina teid armastasin.", "kind": "starter", "rotation": "1. Moosese 15:12 Aabrami uni ja pimedus; 5. Moosese 15:12 sulane vabaks; Õpetussõnad 15:12 pilkaja"}, {"time": "17:17", "ref": "Õpetussõnad 17:17", "theme": "Sõber armastab igal ajal.", "kind": "starter", "rotation": "1. Moosese 17:17 Aabraham naerab; 5. Moosese 17:17 kuningas ei kogu kulda; Jeremija 17:17 ära ole hirmuks"}, {"time": "19:14", "ref": "Psalm 19:14", "theme": "Mu suu sõnad ja südame mõtted olgu meelepärased.", "kind": "starter", "rotation": "3. Moosese 19:14 ära pane komistust pimeda ette; 5. Moosese 19:14 ära nihuta piirimärki; Õpetussõnad 19:14 mõistlik naine Issandalt"}, {"time": "21:04", "ref": "Ilmutuse 21:4", "theme": "Jumal pühib ära iga pisara.", "kind": "starter", "rotation": "5. Moosese 21:4 mullikas orus; Laul 21:4 elu ja päevad; Õpetussõnad 21:4 kõrgid silmad; Jesaja 21:4 süda väriseb"}, {"time": "23:01", "ref": "Psalm 23:1", "theme": "Issand on mu karjane, mul pole puudust.", "kind": "starter", "rotation": "2. Moosese 23:1 ära levita valet; Jeremija 23:1 häda karjastele; Õpetussõnad 23:1 valitseja laud; 1. Moosese 23:1 Saara 127 aastat"}];
+var offsetMin=null;
+function mins(t){var p=t.split(":");return (+p[0])*60+(+p[1]);}
+function pad(n){return (n<10?"0":"")+n;}
+function fmt(m){m=((m%1440)+1440)%1440;return pad(Math.floor(m/60))+":"+pad(m%60);}
+function hue(t){return (mins(t)*7)%360;}
+function bg(t){var h=hue(t);return "linear-gradient(145deg,hsla("+h+",45%,32%,.85),rgba(0,0,0,.35))";}
+function nearest(m){var prev=null,next=null,i,e;for(i=0;i<DATA.length;i++){e=DATA[i];if(mins(e.time)<=m)prev=e;if(mins(e.time)>m&&!next)next=e;}if(!prev)prev=DATA[DATA.length-1];if(!next)next=DATA[0];return{prev:prev,next:next};}
+function at(t){for(var i=0;i<DATA.length;i++)if(DATA[i].time===t)return DATA[i];return null;}
+window.BibleClock={list:function(){return DATA;},at:at,nearest:function(t){return nearest(mins(t));},
+now:function(){var d=new Date(),m=d.getHours()*60+d.getMinutes(),n=nearest(m);return{time:fmt(m),exact:at(fmt(m)),prev:n.prev,next:n.next};}};
+function card(e,label){return '<div class="label">'+label+'</div><span class="t">'+e.time+'</span> <span class="ref2">'+e.ref+'</span><div class="theme2">'+e.theme+'</div>';}
+function render(m,sec){
+ var t=fmt(m),e=at(t),n=nearest(m);
+ document.getElementById("clock").innerHTML=t+":"+(sec===null?"00":pad(sec));
+ document.getElementById("scrub").value=m;
+ var pv=document.getElementById("prev"),nx=document.getElementById("next"),cu=document.getElementById("cur");
+ pv.innerHTML=card(n.prev,"Lähim enne, üleval");pv.style.background=bg(n.prev.time);
+ nx.innerHTML=card(n.next,"Lähim pärast, all");nx.style.background=bg(n.next.time);
+ if(e){cu.style.background=bg(e.time);cu.innerHTML='<div class="label">Täpne minut, salm on olemas</div><div class="ref">'+e.time+" · "+e.ref+'</div><div class="theme">'+e.theme+'</div>'+(e.rotation?'<div class="rot">Rotatsioon samal numbril: '+e.rotation+'</div>':"");}
+ else{cu.style.background=bg(t);cu.innerHTML='<div class="label">Täpne minut</div><div class="ref">'+t+'</div><div class="theme">Sellel minutil veel kirjet ei ole. Index kasvab järjest, ainult päris pointiga salmid.</div>';}
+ document.getElementById("apiout").textContent=JSON.stringify(window.BibleClock.now(),null,1);
+ var rows=document.querySelectorAll("#all tr[data-t]");for(var i=0;i<rows.length;i++)rows[i].className=(rows[i].getAttribute("data-t")===t?"nowrow":"");
+}
+function tick(){var d=new Date();document.getElementById("date").innerHTML=d.toLocaleDateString("et-EE",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+ if(offsetMin===null)render(d.getHours()*60+d.getMinutes(),d.getSeconds());}
+function step(d){var cur=offsetMin===null?(new Date().getHours()*60+new Date().getMinutes()):offsetMin;offsetMin=((cur+d)%1440+1440)%1440;render(offsetMin,null);}
+function scrubTo(v){offsetMin=+v;render(offsetMin,null);}
+function goNow(){offsetMin=null;tick();}
+function showTab(id,btn){var s=document.querySelectorAll(".tab"),b=document.querySelectorAll("nav button"),i;for(i=0;i<s.length;i++)s[i].className="tab"+(s[i].id===id?" on":"");for(i=0;i<b.length;i++)b[i].className="";if(btn)btn.className="on";}
+function downloadJson(){var blob=new Blob([JSON.stringify({name:"Piibli kell API",version:"v3",entries:DATA},null,1)],{type:"application/json"});var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="bible-clock-api.json";a.click();}
+var latest=["12:12","11:28","10:10","08:32","07:07"],lh="",i,e;
+for(i=0;i<latest.length;i++){e=at(latest[i]);lh+='<div class="card" style="background:'+bg(e.time)+'">'+card(e,"Viimane tulek, 13. dets 2026")+(e.rotation?'<div class="theme2" style="opacity:.75;margin-top:8px">Rotatsioon: '+e.rotation+'</div>':"")+"</div>";}
+document.getElementById("latest").innerHTML=lh;
+var ah=document.getElementById("all").innerHTML;
+for(i=0;i<DATA.length;i++){e=DATA[i];ah+='<tr data-t="'+e.time+'"><td><b>'+e.time+'</b></td><td>'+e.ref+'</td><td>'+e.theme+'</td></tr>";}
+document.getElementById("all").innerHTML=ah;
+var q=location.search;
+if(q.indexOf("tab=api")>-1)showTab("api",document.querySelectorAll("nav button")[3]);
+var tm=q.match(/time=([0-9]{2}:[0-9]{2})/);if(tm){offsetMin=mins(tm[1]);render(offsetMin,null);}
+tick();setInterval(tick,1000);
+</script></body></html>

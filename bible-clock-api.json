@@ -1,0 +1,198 @@
+{
+ "name": "Piibli kell API",
+ "version": "v3",
+ "built": "2026-12-13 12:37 EET",
+ "rule": "chapter:verse = hour:minute exactly, never approximate",
+ "timezone": "Europe/Tallinn (page uses device clock)",
+ "entries": [
+  {
+   "time": "01:01",
+   "ref": "1. Moosese 1:1",
+   "theme": "Alguses lõi Jumal taeva ja maa.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "01:03",
+   "ref": "1. Moosese 1:3",
+   "theme": "Saagu valgus, ja valgus sai.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "01:27",
+   "ref": "1. Moosese 1:27",
+   "theme": "Inimene loodud Jumala näo järgi.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "01:31",
+   "ref": "1. Moosese 1:31",
+   "theme": "Jumal vaatas kõike ja see oli väga hea.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:03",
+   "ref": "1. Moosese 2:3",
+   "theme": "Seitsmes päev õnnistatud, puhkus on püha.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:07",
+   "ref": "1. Moosese 2:7",
+   "theme": "Inimene mullast ja eluhingusest.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:09",
+   "ref": "1. Moosese 2:9",
+   "theme": "Elupuu ja hea ja kurja tundmise puu aias.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:17",
+   "ref": "1. Moosese 2:17",
+   "theme": "Vabadusel on piir, teo tagajärg on päris.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:24",
+   "ref": "1. Moosese 2:24",
+   "theme": "Mees hoiab naise poole, üks liha.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "02:25",
+   "ref": "1. Moosese 2:25",
+   "theme": "Alasti ega häbenenud, häbita lähedus.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "03:15",
+   "ref": "1. Moosese 3:15",
+   "theme": "Kurjuse pea saab löögi, esimene lubadus.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "03:19",
+   "ref": "1. Moosese 3:19",
+   "theme": "Näo higis leib, põrmust oled võetud.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "03:20",
+   "ref": "1. Moosese 3:20",
+   "theme": "Eeva, kõigi elavate ema, elu nimi.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "03:24",
+   "ref": "1. Moosese 3:24",
+   "theme": "Keerubid valvavad elupuu teed.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "04:07",
+   "ref": "1. Moosese 4:7",
+   "theme": "Patt luurab ukse ees, sina valitse tema üle.",
+   "kind": "index",
+   "rotation": ""
+  },
+  {
+   "time": "06:08",
+   "ref": "Miika 6:8",
+   "theme": "Tee õigust, armasta heldust, käi alandlikult.",
+   "kind": "starter",
+   "rotation": "1. Moosese 6:8 Noa leiab armu; 5. Moosese 6:8 sõna märgiks; Jesaja 6:8 siin ma olen, saada mind; Õpetussõnad 6:8 sipelgas kogub suvel"
+  },
+  {
+   "time": "07:07",
+   "ref": "Matteuse 7:7",
+   "theme": "Paluge, otsige, koputage, püsivalt.",
+   "kind": "starter",
+   "rotation": "1. Moosese 7:7 Noa laeva; Kohtumõistjate 7:7 Gideon ja 300; 5. Moosese 7:7 valitud mitte arvu pärast; Koguja 7:7 altkäemaks rikub südame; Jeremija 7:7 elamine maal õigluse tingimusel"
+  },
+  {
+   "time": "08:32",
+   "ref": "Johannese 8:32",
+   "theme": "Tõde teeb teid vabaks.",
+   "kind": "starter",
+   "rotation": "2. Moosese 8:32 vaarao süda kõveneb; Apostlite teod 8:32 Jesaja lammas"
+  },
+  {
+   "time": "10:10",
+   "ref": "Johannese 10:10",
+   "theme": "Elu ülirohkesti, mitte vargus ja hävitus.",
+   "kind": "starter",
+   "rotation": "Jeremija 10:10 elav Jumal; 5. Moosese 10:10 Mooses mäel 40 päeva; Taanieli 10:10 käsi puudutab; 1. Moosese 10:10 Nimrodi kuningriik"
+  },
+  {
+   "time": "11:28",
+   "ref": "Matteuse 11:28",
+   "theme": "Vaevatud ja koormatud, mina annan hingamise.",
+   "kind": "starter",
+   "rotation": "Õpetussõnad 11:28 rikkusele lootja langeb; 5. Moosese 11:28 needus; Heebrealastele 11:28 usu paasapüha"
+  },
+  {
+   "time": "12:12",
+   "ref": "Roomlaste 12:12",
+   "theme": "Rõõmsad lootuses, vastupidavad, püsivad palves.",
+   "kind": "starter",
+   "rotation": "2. Moosese 12:12 paasaöö; Koguja 12:12 palju õppimist väsitab; Taanieli 12:12 õnnis, kes ootab"
+  },
+  {
+   "time": "13:13",
+   "ref": "1. Korintlaste 13:13",
+   "theme": "Usk, lootus, armastus, suurim on armastus.",
+   "kind": "starter",
+   "rotation": "Õpetussõnad 13:13 sõna põlgaja; Jesaja 13:13 taevas väriseb; Hoosea 13:13 sünnivalud"
+  },
+  {
+   "time": "15:12",
+   "ref": "Johannese 15:12",
+   "theme": "Armastage üksteist, nagu mina teid armastasin.",
+   "kind": "starter",
+   "rotation": "1. Moosese 15:12 Aabrami uni ja pimedus; 5. Moosese 15:12 sulane vabaks; Õpetussõnad 15:12 pilkaja"
+  },
+  {
+   "time": "17:17",
+   "ref": "Õpetussõnad 17:17",
+   "theme": "Sõber armastab igal ajal.",
+   "kind": "starter",
+   "rotation": "1. Moosese 17:17 Aabraham naerab; 5. Moosese 17:17 kuningas ei kogu kulda; Jeremija 17:17 ära ole hirmuks"
+  },
+  {
+   "time": "19:14",
+   "ref": "Psalm 19:14",
+   "theme": "Mu suu sõnad ja südame mõtted olgu meelepärased.",
+   "kind": "starter",
+   "rotation": "3. Moosese 19:14 ära pane komistust pimeda ette; 5. Moosese 19:14 ära nihuta piirimärki; Õpetussõnad 19:14 mõistlik naine Issandalt"
+  },
+  {
+   "time": "21:04",
+   "ref": "Ilmutuse 21:4",
+   "theme": "Jumal pühib ära iga pisara.",
+   "kind": "starter",
+   "rotation": "5. Moosese 21:4 mullikas orus; Laul 21:4 elu ja päevad; Õpetussõnad 21:4 kõrgid silmad; Jesaja 21:4 süda väriseb"
+  },
+  {
+   "time": "23:01",
+   "ref": "Psalm 23:1",
+   "theme": "Issand on mu karjane, mul pole puudust.",
+   "kind": "starter",
+   "rotation": "2. Moosese 23:1 ära levita valet; Jeremija 23:1 häda karjastele; Õpetussõnad 23:1 valitseja laud; 1. Moosese 23:1 Saara 127 aastat"
+  }
+ ]
+}
