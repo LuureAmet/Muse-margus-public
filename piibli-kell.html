@@ -105,4 +105,4 @@ if(q.indexOf("tab=api")>-1)showTab("api",document.querySelectorAll("nav button")
 var tm=q.match(/time=([0-9]{2}:[0-9]{2})/);if(tm){offsetMin=mins(tm[1]);render(offsetMin,null);}
 var mm=q.match(/mode=([a-z]+)/);if(mm)setMode(mm[1]);else{try{var sm=localStorage.getItem("piiblikell-mode");if(sm)setMode(sm);}catch(e){}}
 tick();setInterval(tick,1000);
-</script></body></html>
+</script><p style="text-align:center"><a href="piibli-feed.html" style="color:#e8c476">Päeva logi ja leiud (feed)</a></p></body></html>
