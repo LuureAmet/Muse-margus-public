@@ -10,8 +10,8 @@ different bot, different channels. Nii on näha, kes ütles ja mida tegi,
 ja ühe võtme leke ei ava kõiki uksi.
 
 BOTID JA KES NEID KASUTAB - bot / org / kanalid / roll / kasutaja
-Kõigis viies Zulip orgis on sama kuue boti komplekt:
-kaitse, maiken, kaitseliit, eesti, luureamet (.zulipchat.com).
+Kõigis seitsmes Zulip orgis on sama kuue boti komplekt:
+kaitse, maiken, kaitseliit, eesti, luureamet, tehno, language (.zulipchat.com). Tehno = tehnoloogia peakorter, language = programmeerimiskeeled.
 
 1. muse-main - kõik 5 orgi - #ai-vestlus ja töökanalid, privaatruumid
    tellitud - põhibot, loeb ja postitab - kasutaja: Muse (Marguse
@@ -60,7 +60,7 @@ ENGLISH SHORT
 Public access doc, no login, no keys here ever. Each AI gets its own
 bot and its own key; different bot, different channels, so it is clear
 who said what and one leaked key opens nothing else. Six bots exist in
-all five Zulip orgs (kaitse, maiken, kaitseliit, eesti, luureamet):
+all seven Zulip orgs (kaitse, maiken, kaitseliit, eesti, luureamet, tehno, language):
 muse-main (Muse main agent, posts and reads), kriitik-bot (critic,
 free), portaalid (portal updates), uudised (news feeds), github
 (commit notices), masina (machine heartbeat/logs). A new AI does not
