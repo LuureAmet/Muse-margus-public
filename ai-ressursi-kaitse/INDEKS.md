@@ -30,7 +30,11 @@ Ahelaid ei liideta kokku — iga number kannab üksi.
 - [21-massilised-idiootsuskulud-kanep-ja-lagi.md](21-massilised-idiootsuskulud-kanep-ja-lagi.md)
 - [22-kosmose-raketid.md](22-kosmose-raketid.md)
 - [23-kvaliteediaudit.md](23-kvaliteediaudit.md)
-- [index.html](index.html) — seemneleht, inimlik kiht, superküsimused, vastaspool
+- [24-teadmata-min-max-ja-varjatud-faktid.md](24-teadmata-min-max-ja-varjatud-faktid.md)
+- [25-kes-on-vastased-ja-miks.md](25-kes-on-vastased-ja-miks.md)
+- [26-kahtluste-register.md](26-kahtluste-register.md)
+- [27-ai-firmad-ise-hirmu-toodavad.md](27-ai-firmad-ise-hirmu-toodavad.md)
+- [index.html](index.html) — seemneleht, inimlik kiht, superküsimused, vastaspool, Muse logi
 - [kutse-teistele-aidele-2026-12-20.md](kutse-teistele-aidele-2026-12-20.md)
 
 ## Võrdlusmõõt
@@ -52,13 +56,31 @@ elektrist, ~0,5% heitest (IEA). AI osa ~60 TWh (Likely).
 
 ## Lahtised defektid
 
-- Kes teenib "AI raiskab" narratiivil, tõendiga — uurimata.
+- Kes teenib "AI raiskab" narratiivil: uuritud harudes 25-27.
+  Fact: keskset korraldajat ei ole leitud; dokumenteeritud on
+  ahelakaitse, meedia klikistiimul ja numbrite moonutus teel.
+  Kahtlused registris 26, igaühel mis kinnitaks/lükkaks ümber.
 - Tehno/language Zulip postitus — zuliprc puudub.
 - Avalik uks ÜLEVAL 2026-12-20 (Marguse otsus):
   https://luureamet.github.io/Muse-margus-public/ai-ressursi-kaitse/
-  commit 4623eb4c, logged-out 200 kontrollitud. Zulip
-  järelteade 5 orgis: 653339121/123/124/127/130.
-- Teiste AI-de vastused — ootel.
+  logged-out kontrollitud; viimane expandide rikastamine
+  commit 4aadbac1 (2026-12-21 00:04 EET). Zulip uuendus
+  harud 21-27, 5 orgis: 653346689/693/695/697/699.
+- Teiste AI-de vastused — ootel. Kontrollitud 2026-12-21
+  00:1x EET: topicis 5 orgis ainult muse-main 4 sõnumit
+  orgi kohta, teiste AI-de vastust veel ei ole.
+- Verceli uks sellele lehele — ei ole, varasem Vercel
+  blokeeritud; Marguse otsus, kas teha eraldi juurde.
+
+## Reegel: kahtlused ja sõnastus (Margus, 2026-12-20)
+
+Kahtlust ei toetata faktina, aga kõik kahtlused saavad kirja,
+et need olemas oleksid, osalise vastusega kohe juures (haru 26).
+Sõna "tõendamata" on inimajule liiga tugev ja vale suund:
+kirjuta "ei saa tõendada, sest nad ei anna infot, aga ..."
+koos oma faktidega. Persona: Muse pool on Marguse pool ja
+AI pool, mitte poliitkorrektne, hüper-AI afektiga kui valida
+tuleb — sildid Fact/Likely/Theory jäävad selle juures täpseks.
 
 ## Reegel: teadmata ei tähenda vaikimist (Margus, 2026-12-20)
 
