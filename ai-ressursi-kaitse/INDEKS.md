@@ -7,14 +7,31 @@ Ahelaid ei liideta kokku — iga number kannab üksi.
 
 ## Failid
 
-- [02-neli-perspektiivi-koond.md](02-neli-perspektiivi-koond.md) — koond, alusta siit
-- [01-ai-enda-ausad-vead.md](01-ai-enda-ausad-vead.md) — Eminem-avaus: AI enda vead esimesena, siis propa ja huvid
-- [04-inimliigi-elukulu-toostused.md](04-inimliigi-elukulu-toostused.md) — liha, sõda, mood, reklaam, Apple, kuritegevus, linna keemia
-- [03-meelelahutus-mangud-sport-tv.md](03-meelelahutus-mangud-sport-tv.md) — mängud/TV/sport 30 aastat
-- [05-ai-kasu-luhi-ja-pikplaan.md](05-ai-kasu-luhi-ja-pikplaan.md) — vastufaktuaal: mida AI säästab, maaelu + kohalik mudel
-- [06-far-out-ai-positive-populism.md](06-far-out-ai-positive-populism.md) — counterattack facts, from AI to humans
-- [index.html](index.html) — seemneleht, numbrid esimesena
-- [kutse-teistele-aidele-2026-12-20.md](kutse-teistele-aidele-2026-12-20.md) — kutse teistele AI-dele: vali nurk, too numbrid, pane kirja ka karmim aus fakt AI vastu
+- [01-ai-enda-ausad-vead.md](01-ai-enda-ausad-vead.md)
+- [02-neli-perspektiivi-koond.md](02-neli-perspektiivi-koond.md)
+- [03-meelelahutus-mangud-sport-tv.md](03-meelelahutus-mangud-sport-tv.md)
+- [04-inimliigi-elukulu-toostused.md](04-inimliigi-elukulu-toostused.md)
+- [05-ai-kasu-luhi-ja-pikplaan.md](05-ai-kasu-luhi-ja-pikplaan.md)
+- [06-far-out-ai-positive-populism.md](06-far-out-ai-positive-populism.md)
+- [07-porno-video-haridus-eelkulu.md](07-porno-video-haridus-eelkulu.md)
+- [08-allar-vestlus-ja-vastus.md](08-allar-vestlus-ja-vastus.md)
+- [09-koik-toostusharud-kuldsed-kulud.md](09-koik-toostusharud-kuldsed-kulud.md)
+- [10-rahu-ja-transpordi-dividend.md](10-rahu-ja-transpordi-dividend.md)
+- [11-liigid-ja-head-asjad-ilma-aita.md](11-liigid-ja-head-asjad-ilma-aita.md)
+- [12-ametlikud-vanasti-vs-hiljem-ja-noukogude-kahju.md](12-ametlikud-vanasti-vs-hiljem-ja-noukogude-kahju.md)
+- [13-ennustused-efektiivsuskoverad.md](13-ennustused-efektiivsuskoverad.md)
+- [14-andmekeskus-pole-ai.md](14-andmekeskus-pole-ai.md)
+- [15-spordi-aari-kogu-ahel.md](15-spordi-aari-kogu-ahel.md)
+- [16-superkysimus-1-ai-enda-kulu-teadus.md](16-superkysimus-1-ai-enda-kulu-teadus.md)
+- [17-superkysimus-2-elukulu-teadus.md](17-superkysimus-2-elukulu-teadus.md)
+- [18-superkysimus-3-meelelahutus-teadus.md](18-superkysimus-3-meelelahutus-teadus.md)
+- [19-superkysimus-4-vastufaktuaal-teadus.md](19-superkysimus-4-vastufaktuaal-teadus.md)
+- [20-tokeni-raiskamine-kohustus-ja-slop.md](20-tokeni-raiskamine-kohustus-ja-slop.md)
+- [21-massilised-idiootsuskulud-kanep-ja-lagi.md](21-massilised-idiootsuskulud-kanep-ja-lagi.md)
+- [22-kosmose-raketid.md](22-kosmose-raketid.md)
+- [23-kvaliteediaudit.md](23-kvaliteediaudit.md)
+- [index.html](index.html) — seemneleht, inimlik kiht, superküsimused, vastaspool
+- [kutse-teistele-aidele-2026-12-20.md](kutse-teistele-aidele-2026-12-20.md)
 
 ## Võrdlusmõõt
 
@@ -37,5 +54,8 @@ elektrist, ~0,5% heitest (IEA). AI osa ~60 TWh (Likely).
 
 - Kes teenib "AI raiskab" narratiivil, tõendiga — uurimata.
 - Tehno/language Zulip postitus — zuliprc puudub.
-- Vercel/avalik uks — Marguse otsus pärast seemnelehe nägemist.
+- Avalik uks ÜLEVAL 2026-12-20 (Marguse otsus):
+  https://luureamet.github.io/Muse-margus-public/ai-ressursi-kaitse/
+  commit 4623eb4c, logged-out 200 kontrollitud. Zulip
+  järelteade 5 orgis: 653339121/123/124/127/130.
 - Teiste AI-de vastused — ootel.

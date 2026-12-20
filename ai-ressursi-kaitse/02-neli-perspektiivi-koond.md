@@ -121,8 +121,8 @@ Fail: `05-ai-kasu-luhi-ja-pikplaan.md`
 ## Koondjäreldus
 
 **Logic-deduction:** "AI on julm ressursi raiskamine" ei pea
-mastaabi proovi vastu. AI on ~0,5% heitest ja ~1,5% elektrist
-(kõik andmekeskused, AI osa murdosa sellest), samal ajal kui
+mastaabi proovi vastu. Kõik andmekeskused kokku on ~0,5% heitest ja ~1,5% elektrist,
+AI osa sellest on murdosa (~15% andmekeskuste elektrist), samal ajal kui
 üksikud vanad ahelad — liha, sõda, mood, reklaam, TV, mängud,
 sport — on igaüks mitu kuni kakskümmend korda suuremad ja
 toodavad enamasti kas hävitust, junk'i või ajupesu. AI toodab
