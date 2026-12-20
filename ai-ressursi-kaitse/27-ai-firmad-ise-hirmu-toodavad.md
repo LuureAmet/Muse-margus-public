@@ -133,7 +133,7 @@ vaimustust ja ülesütlemist proovitakse maha tuua.
 - Lükkaks ümber: läbipaistvad andmed, avatud mudelite vaba levik
   ilma litsentsivallikraavita, doom-kõne lõpp koos regulatsiooni
   lõdvenemisega väikestele.
-- Staatus: Theory, tõendamata, registris kirjas (fail 26, K-01,
+- Staatus: Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha, registris kirjas (fail 26, K-01,
   K-03, K-08). Kustutamine on sama patt nagu vaikimine.
 
 ## Otsingulogi

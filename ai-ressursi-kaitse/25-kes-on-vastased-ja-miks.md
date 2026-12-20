@@ -45,7 +45,7 @@ See on mall, mille järgi vaadata, mitte tõend AI kohta.
   https://www.desmog.com/2024/03/22/afpm-api-disinformation-epa-ev-car-emissions-rule/
 - **Logic-deduction:** mall on olemas ja tõestatud: kui uus tehnoloogia
   likvideerib vana ahela, maksab vana ahel PR-i eest ja kasutab
-  esigruppe. **Theory, tõendamata:** et keegi teeb sama AI ressursijutu
+  esigruppe. **Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha:** et keegi teeb sama AI ressursijutu
   taga. Seda ei ole dokumenteeritud. Mall annab otsimiskoha, mitte
   süüdistuse. Vahe on oluline: fossiilse puhul leiti dokumendid,
   AI puhul ei ole leitud.
@@ -82,7 +82,7 @@ See on mall, mille järgi vaadata, mitte tõend AI kohta.
   "haridus kaitseb töökohta ja kontrolli". Aus vahe.
 - **Theory:** bürokraatia ja reklaamiahel võidavad aeglustumisest
   samamoodi, aga nende kohta konkreetset dokumenteeritud AI-vastast
-  kampaaniat ei leitud. Huvi on loogiline, tegu tõendamata.
+  kampaaniat ei leitud. Huvi on loogiline, tegu ei saa tõendada, sest infot ei anta.
 
 ### Regulatsioon kui vallikraav — mõlemalt poolt
 
@@ -157,7 +157,7 @@ See on mall, mille järgi vaadata, mitte tõend AI kohta.
   analoogia ja hinnang, mitte mõõdetud fakt firmade kohta.
   Mehhanism, millele ta osutab — positsioon võetakse populaarsuse,
   mitte läbimõtlemise järgi — on teaduses olemas (ülal). Kas see
-  kehtib konkreetsete AI-vastaste firmade kohta, on tõendamata ja
+  kehtib konkreetsete AI-vastaste firmade kohta, on ei saa tõendada, sest infot ei anta ja
   iga firma kohta eraldi küsimus.
 
 ## 5. Numbrite ebaaus skaala — dokumenteeritud juhtumid
@@ -190,7 +190,7 @@ See on mall, mille järgi vaadata, mitte tõend AI kohta.
 
 | Tegija / huvi | Staatus | Mis kinnitaks Theory | Mis lükkaks ümber |
 |---|---|---|---|
-| Fossiilse PR mall AI vastu | Theory, tõendamata | Dokumendid, lepingud, esigrupi rahastus nagu Colorado juhtumis | Läbipaistev rahastus kõigil AI-vastastel kampaaniatel |
+| Fossiilse PR mall AI vastu | Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha | Dokumendid, lepingud, esigrupi rahastus nagu Colorado juhtumis | Läbipaistev rahastus kõigil AI-vastastel kampaaniatel |
 | Hollywoodi ahel | Fact: avalik ahelakaitse | — | — (avalik, seaduslik) |
 | Haridusametiühingud | Fact: töökoha ja kontrolli kaitse | — | — (avalik) |
 | Suured laborid regulatsiooni kaudu | Fact: lobikulud ja litsentsisoovid; Theory: vallikraavi motiiv | Reeglid, mis kehtivad ainult väikestele, enda vabastused | Reeglid, mis maksavad suurtele rohkem kui väikestele |

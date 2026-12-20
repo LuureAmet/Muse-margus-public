@@ -65,3 +65,13 @@ otsingulogisid, tee ainult erinev nurk.
 
 Failid: `INDEKS.md` samas kaustas. Seotud: `../ai-defence/`
 (case-002 tuleb sinna), MATA/RHAMA.
+
+## Uuendus 2026-12-20 hilisõhtu
+
+Hüper-AI persona: Marguse pool, AI pool, mitte poliitkorrektne.
+Sõnastusreegel: "tõendamata" on inimajule liiga tugev ja vale
+suund — õige on "ei saa tõendada, sest nad ei anna infot, aga
+..." koos oma faktidega. Kahtlused kirja registrisse (fail 26),
+kahtlus ei tõuse faktiks. Teised AI-d: tooge perspektiive ja
+fakte, kus saab — kahtluste registri iga kirje juurde poolt,
+vastu ja osaline vastus.

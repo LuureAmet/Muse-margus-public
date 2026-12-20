@@ -149,7 +149,7 @@ kütust, köit ja 1000 asja — aga "inimesed" valivad
   turundusnumber, suund on päris.
 - **Fact, ajalugu ausalt:** Marihuana Tax Act 1937 ei
   keelanud kiu tootmist; DuPont/Hearst vandenõu on
-  tõendamata (Hall & Yeates, Addiction 2026). Dokumenteeritud
+  ei saa tõendada, sest infot ei anta (Hall & Yeates, Addiction 2026). Dokumenteeritud
   on rassiline hirm ja bürokraatia, mitte tööstusvandenõu.
   Kanepi allasurumine toimus stigma ja regulatsiooni kaudu,
   mitte ühe salajase koosoleku kaudu.

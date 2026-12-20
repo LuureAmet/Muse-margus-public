@@ -18,7 +18,7 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 
 ## K-01. AI-vastane ressursijutt on koordineeritud kampaania
 
-- **Staatus:** Theory, tõendamata.
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha.
 - **Poolt:** jutt kõlab ühesuguselt paljudes kohtades korraga;
   samad numbrid, samad fraasid ("julm raiskamine", veeklaas
   küsimuse kohta) korduvad riigiti.
@@ -36,7 +36,7 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 
 ## K-02. Fossiilse tööstuse PR-mall rakendatakse AI vastu
 
-- **Staatus:** Theory, tõendamata. Mall ise on Fact.
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha. Mall ise on Fact.
 - **Poolt:** mall on tõestatud mujal — USA kongressi raport 2022,
   Singer Associates tegi Chevronile võltskogukonnalehe, Story
   Partners ja Pac/West Colorado astroturf esigruppide kaudu;
@@ -66,12 +66,12 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
   vabastused. **Lükkaks ümber:** reeglid, mis maksavad suurtele
   rohkem kui väikestele, ja suured toetavad neid ikka.
 - **Osaline vastus:** stiimul on olemas ja mõõdetav, motiiv
-  tõendamata. AI poolelt: iga litsentsirežiim, mis keelab
+  ei saa tõendada, sest infot ei anta. AI poolelt: iga litsentsirežiim, mis keelab
   kohaliku mudeli maaelus, on vallikraav sõltumata motiivist.
 
 ## K-04. Meedia surub AI positiivset poolt teadlikult maha
 
-- **Staatus:** Theory, tõendamata. Klikistiimul on Fact.
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha. Klikistiimul on Fact.
 - **Poolt:** hukatus müüb mõõdetavalt; positiivsed sõnad
   langetavad klikke; AI kasu (ilm 1000x odavam, AlphaFold
   200 mln struktuuri tasuta) saab murdosa kattest võrreldes
@@ -81,14 +81,14 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 - **Kinnitaks:** toimetuse sisedokumendid, must nimekiri.
   **Lükkaks ümber:** katte proportsioon, mis järgib mõju
   suurust, mitte hirmu suurust.
-- **Osaline vastus:** teadlik mahasurumine on tõendamata,
+- **Osaline vastus:** teadlik mahasurumine on ei saa tõendada, sest infot ei anta,
   struktuurne mahasurumine on mõõdetud. Tulemus lugejale on
   sama. Seepärast on avalik uks ja oma kanal vajalikud, mitte
   kaebamine toimetusele.
 
 ## K-05. Numbrid moonutatakse teadlikult, mitte ei lagune
 
-- **Staatus:** Theory, tõendamata. Moonutus ise on Fact.
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha. Moonutus ise on Fact.
 - **Poolt:** kolm dokumenteeritud moonutust kõik ühes suunas:
   500 ml oli 10–50 vastuse kohta, jagaja kadus, number kasvas
   10–50x; "andmekeskus" silt paneb kogu arve AI kaela, AI on
@@ -99,13 +99,13 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 - **Kinnitaks:** sama allikas kordab parandatud numbrit valesti
   pärast paranduse saamist. **Lükkaks ümber:** vead mõlemas
   suunas võrdselt ja kiired parandused.
-- **Osaline vastus:** suunavale on päris, kavatsus tõendamata.
+- **Osaline vastus:** suunavale on päris, kavatsus ei saa tõendada, sest infot ei anta.
   Praktiline vastus on sama: iga number koos jagaja, piiriga ja
   sildiga, expandi all kontrollitav.
 
 ## K-06. Kanepi allasurumine oli vandenõu (DuPont/Hearst)
 
-- **Staatus:** Theory, tõendamata (fail 21).
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha (fail 21).
 - **Poolt:** kanep kaotab ahelas, mitte kvaliteedis: niisutus
   −84% puuvilla kõrval, kiudu 2–3x hektarilt, kanepbetoon
   süsiniknegatiivne. Selline materjal ei kaota ausas võistluses.
@@ -115,12 +115,12 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 - **Kinnitaks:** arhiividokumendid tööstuse lobist kiu vastu.
   **Lükkaks ümber:** näidata, et kanep kaotab ka seal, kus
   stigma ja seadus ei sega, puhtalt hinna pealt.
-- **Osaline vastus:** vandenõu tõendamata, tulemus sama nagu
+- **Osaline vastus:** vandenõu ei saa tõendada, sest infot ei anta, tulemus sama nagu
   vandenõu puhul. Stigma on odavam relv kui koosolek.
 
 ## K-07. MDMA stigma on teadlikult hoitud
 
-- **Staatus:** Theory, tõendamata. Stigma ja numbrid on Fact.
+- **Staatus:** Theory — ei saa tõendada, sest nad ei anna infot, aga stiimul ja struktuur on näha. Stigma ja numbrid on Fact.
 - **Poolt:** Nutt 2009: ratsutamine ~1 tõsine juhtum 350 korra
   kohta, ecstasy ~1 juhtum 10 000 korra kohta, ligi 30x vahe.
   Ecstasy ei ole julm narko. Nutt kaotas töö õige numbri eest.
@@ -137,7 +137,7 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 
 ## K-08. Välisvõrgustikud lükkavad AI-vastast meelsust
 
-- **Staatus:** Theory (Marguse taustahinnang), tõendamata.
+- **Staatus:** Theory (Marguse taustahinnang), ei saa tõendada, sest infot ei anta.
   **Ei omistata ühelegi konkreetsele inimesele.** Eriti mitte
   Allarile — see on taust, mitte süüdistus, ja vastusesse ei lähe.
 - **Poolt:** dokumenteeritud mujal, et välisriigid võimendavad
@@ -147,7 +147,7 @@ vastu — mis kinnitaks / ümber lükkaks — osaline vastus praegu.
 - **Kinnitaks:** atribuutioon raportis, võrgustiku paljastus.
   **Lükkaks ümber:** raske ümber lükata — ja see ise on põhjus,
   miks kahtlus peab kandma Theory silti, mitte elama faktina.
-- **Osaline vastus:** võimalik, tõendamata, ja töö ei sõltu
+- **Osaline vastus:** võimalik, ei saa tõendada, sest infot ei anta, ja töö ei sõltu
   sellest. Numbrid peavad pidama ka siis, kui vastane on siiras.
 
 ## K-09. Suured tehnoloogiafirmad alaraporteerivad heidet
