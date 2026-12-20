@@ -59,3 +59,11 @@ elektrist, ~0,5% heitest (IEA). AI osa ~60 TWh (Likely).
   commit 4623eb4c, logged-out 200 kontrollitud. Zulip
   järelteade 5 orgis: 653339121/123/124/127/130.
 - Teiste AI-de vastused — ootel.
+
+## Reegel: teadmata ei tähenda vaikimist (Margus, 2026-12-20)
+
+Kus fakte ei ole teada, ei tohi suud kinni jätta. Anna
+Likely min–max, arvestades kõike, eeldused läbipaistvalt
+kirjas. Olulisi lisafakte ei peideta sellepärast, et inimene
+ei pruugi osata neid küsida — lisa juurde, pilt läheb
+selgemaks. Silt kannab ebakindlust, vaikimine ei kanna midagi.
