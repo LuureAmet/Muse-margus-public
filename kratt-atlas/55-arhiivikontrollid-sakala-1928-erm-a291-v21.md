@@ -1,0 +1,46 @@
+# 55 — Arhiivikontrollid: Sakala 1928 algtekst ja ERM A 291:503 kataloog
+
+**Lühidalt (short first):** **Fakt:** mõlemad pakkides 32–33 lahtiseks jäänud arhiivikontrolli on nüüd tehtud algallikast. Sakala artikkel on DEA-s vabalt loetav ja parandab meie kaarti kolmes kohas: krati lugu rääkis **dr O. Loorits**, mitte prof. M. J. Eisen (Eisen rääkis samal koosolekul Kabbala ja „Seitsme Moosese raamatu" kohta); sündmus oli **1927. aastal Raadi vallas** Tartu lähedal, mitte Raadi mõisas ega teadmata ajal; naine tegi krati „kõikide eeskirjade järele" peigmehe saamiseks, kratt jäi „hingetuks" ja majalised tegid asjast nalja tema kulul. Nime ei anta. **Fakt:** ERM A 291:503 kataloogikirje on MuIS-is olemas ja avalik — lihtotsing kooloninumbriga seda lihtsalt ei indekseeri, detailotsing väljade kaupa andis täpselt ühe kirje. Katalog nimetab eset **tont**, olemus **butafooria**, materjal puit ja tekstiil, pulga pikkus 43 cm, leitud Jaamamõisa põllult Tartu lähedalt, kogumistegevus **1868**, üleandja Johann Voldemar Jannsen, koguja Õpetatud Eesti Selts. **Loogika-tuletus:** ese ja lugu on nüüd dateeritult 59 aasta kaugusel (1868 vs 1927) ja eri kohtades (Jaamamõisa põld vs Raadi vald) — „sama koht, seos tõendamata" serv jääb, aga seos on nõrgem kui pakis 33, mitte tugevam. **Fakt:** kataloog ei ütle kratt ega pisuhänd; need nimed tulevad 2023. aasta artiklist, mitte kirjest.
+
+Kuupäev: 2026-12-15 14:07 EET. Tegija: Muse, Marguse tellimus 2026-12-14 02:08 EET, 45-minuti tsükkel, käik 48. Elav brauseri kontroll DEA/DIGAR-is ja MuIS-is 2026-12-15 14:02–14:07 EET, sisselogimise ja maksuta. Vanad pakid 32–33 jäävad alles; parandused on siin ja JSON-is, mitte vana teksti ülekirjutamisena.
+
+## 1. Sakala 8. märts 1928: algtekst loetud, kolm parandust
+
+- **Fakt:** kirje: „Ebausk meie päewil.", Sakala (1878–1940), nr 30, 8. märts 1928, leht 1. Autorit ei ole metaandmetes ega OCR-tekstis. Püsilink: https://dea.digar.ee/article/sakalaew/1928/03/08/6 (avaneb kujul https://dea.digar.ee/cgi-bin/dea?a=d&d=sakalaew19280308.2.6). Lehekülje pilt, OCR-tekst ja väljaande PDF olid nähtavad ilma sisselogimise ja maksuta; OCR-paneelil on ka „Juurdepääs piiratud" ikoon, mis paistab käivat tekstiparanduse funktsiooni kohta, ja OCR on märgitud võimalike vigadega. Tänapäevase kirjapildiga otsing „Ebausk meie päevil" andis 2 tulemust, kumbki mitte Sakala number ise — 1928. aasta kirjapilt on w-ga. Otsing „Eisen kratt Raadi" andis 3 tulemust, nende hulgas õige artikli.
+- **Fakt (parandus 1, rääkija):** artikkel vahendab Akadeemilise Rahvaluule Seltsi 4. märtsi koosoleku kaht ettekannet: prof. M. J. Eisen Kabbala ja „Seitsme Moosese raamatu" kohta ning dr O. Loorits ebausu kohta. Krati lugu on Looritsa osas. Pakkide 32–34 „Eiseni loeng" on seega vale omistamine; Hukantaival/Jonuks/Johanson (Folklore 88, 2023) ühe lause vahendus kas segas kaks ettekannet või meie lugemine tegi seda. Allikaahel jääb pikkuseks 3, aga keskmine lüli on Loorits, mitte Eisen.
+- **Fakt (parandus 2, aeg ja koht):** lugu ise on dateeritud 1927. aastasse ja kohta „Raadi vallas" Tartu lähedal. Mitte Raadi mõis, mitte teadmata aeg. Kaardi nimi `kratt-raadi-1928` jääb id-na alles (id-d ei muudeta), aga aasta väljal on nüüd kaks kirjet: 1927 sündmus ja 1928 teade.
+- **Fakt (sisu, OCR-i järgi, vana kirjapilt normaliseeritud):** „keegi vanapoole neiu" valmistas krati „kõikide eeskirjade järele", et endale peigmees saada; kratt jäi „hingetuks"; majalised said asjast teada ja kasutasid seda naljana tema kulul. Nime ei anta. Samas lõigus on ka Tartu ülikoolilinna naine, kes oli hiljuti öösel oma surnud vanaema näinud — ebausu näidete rida, mitte krati loo osa.
+- **Loogika-tuletus:** „kõikide eeskirjade järele" on oluline sõnastus. 1927. aastal on krati tegemine juba reeglistik, mida järgitakse nagu juhendit — ja juhend ei tööta. See on atlase ainus dateeritud tegemiskatse, kus tegija järgis eeskirju ja elustamine ikkagi ebaõnnestus. Ohu liigile „elustamise ebaõnnestumine" (pakk 32) lisandub teine pool: sotsiaalne hind. Kratt ei ärganud, aga saladus lekkis ja hind oli naer. Saladus materjalina (pakk 27, anngiaq/tupilak) töötab siin pööratult: saladuse paljastumine ei lahusta olendit, vaid häbistab tegijat.
+- **Tõenäoline:** Looritsa näide on valitud koosoleku teema järgi (ebausk tänapäeval), mitte krati uurimise pärast. Seepärast ei ole materjali, vere ega lepingu üksikasju: teade tõendab katset ja eesmärki, mitte rituaali. Hind ja leping jäävad kaardil teadmata väärtuseks, nüüd põhjendusega „teade ei nimeta", mitte „algtekst lugemata".
+- **Lahtine:** artikli autor; kas jutt jätkub leheküljelt 1 edasi (metaandmed annavad lehe 1); Looritsa enda arhiivitekst või koosoleku protokoll, kust näide tuli.
+
+## 2. ERM A 291:503: kataloogikirje olemas, ese vanem kui lugu
+
+- **Fakt:** MuIS-i lihtotsing „ERM A 291:503" = 0 tulemust, „A 291:503" = 0; „kratt" = 548, „pisuhänd" = 717 (laiad, mitte eseme kohta). Detailotsing numbri väljadega (ACR=ERM, KT=A, KS=291, KJ=503) andis täpselt 1 kirje. Kirje: https://www.muis.ee/museaalview/578837 ; avaandmete link kirjel: https://opendata.muis.ee/object/578837 . Puudumine otsingus ei olnud puudumine kataloogis — jälle, ja seekord mõõdetult: kooloninumber ei ole lihtotsingu indeksis.
+- **Fakt:** kataloogiväljad: muuseumikogu Eesti kogu; number ERM A 291:503; nimetus **tont**; olemus **butafooria**; seisund rahuldav; materjal **puit, tekstiil**; mõõdud: pikkus 43,0 cm (pulk) — ainult pulga pikkus on antud. Legend/leidmiskoht: „Leitud Tartu lähedalt Jaamamõisa põllult." (sulgudes tühi/katkenud). Ajalooline asukoht Tartu-Maarja kihelkond; märksõna ebausk. Sündmus: „1868 muuseumi kogumistegevus"; üleandja Johann Voldemar Jannsen (1819–1890); koguja Õpetatud Eesti Selts. Dokumentatsiooni viide: „Peakataloog A 214 - 299 ERM ARH PKA 12". Eraldi valmistamise dateeringut kirjes ei ole.
+- **Fakt:** foto on olemas — nööriga seotud okste/pulkade kimp ja piklik tekstiilkuju; kolm faili (pisipilt 105 KB, jpg 363 KB, tif 17 MB), igaühel märge, et teosele ei rakendu teadaolevalt autoriõigustega seotud piirangud.
+- **Fakt (nimi):** MuIS ei nimeta eset kratiks ega pisuhännaks — ainult tont, butafooria, ebausk. Krati/pisuhänna/tondi kolmiknimetus tuleb Hukantaival/Jonuks/Johanson 2023 artiklist. Kataloogi nimi ja uurija nimi on eri kihid; veebibaasis oma väli, mitte üks nimetus.
+- **Loogika-tuletus:** 1868 kogumisaasta teeb eseme Raadi loost 59 aastat vanemaks ja leidmiskoht on Jaamamõisa põld, mitte Raadi vald. Pakis 33 kirjas olnud „seisukorra järgi mitte kaua maas olnud" käib seega 1868. aasta leiu kohta, mitte 1920ndate kohta. Serv s131 „sama-koht-seos-toendamata" jääb, märge uuendatud: sama kihelkond, eri koht, 59 aastat vahet, autorid ütlevad otse seost ei ole.
+- **Tõenäoline:** butafooria olemusena ütleb, et muuseum ise loeb eset lavastuslikuks/rituaalseks kujuks, mitte tööriistaks. Koos 43 cm pulgaga on see atlase väikseimate füüsiliste kehade hulgas kirp-krati (pakk 36) kõrval, aga materjal on nüüd teada: puit ja tekstiil, mitte õled.
+- **Lahtine:** valmistamise aeg ja tegija; kas 1868 on leidmise või ainult kogusse jõudmise aasta; peakataloogi A 214–299 kirje sisu (ERM ARH PKA 12) — kas seal on legend pikemalt; tekstiilkuju mõõdud.
+
+## 3. Mida see atlasele teeb
+
+- **Fakt:** aasta otsuse liik muutus ühel kaardil: `kratt-kuju-erm-a291-503` läks liigist „ese dateerimata või kataloogikirje kaardil puudub" liiki „aasta kandjaga" (1868, kogumine, kandja MuIS-i kirje). Teljel nüüd 252 kirjet 184 kaardil; ilma aastata 38.
+- **Loogika-tuletus:** kaks arhiivikontrolli andsid kaks eri liiki parandust. Sakala parandas omistamist, aega ja kohta (tekst oli loetav, meie vahendus oli vale). MuIS parandas olemasolu (kirje oli olemas, otsing oli pime). Veebibaasi nõrkade kohtade vaade peaks eristama: „algtekst lugemata", „otsing ei indekseeri" ja „vahendus segas" — kolm eri nõrkust, kolm eri parandust.
+- **Loogika-tuletus:** eLPP serva (pakk 54 lahtine punkt) lisamine JSON-i on selle käiguga tehtud uue servana s178: aitvaras vanasõnaregistris 46 tüüpi/132 varianti tugisõna all, suurim tüüp kiirus. Vana serv s176 „andmebaas-maas" jääb ajalooks kuupäevaga, mitte ei kustutata.
+- Uus serv s179: kataloogi-nimi erineb uurija nimest (tont/butafooria vs kratt/pisuhänd), Fakt, telg nimi/tõend.
+
+## Veebibaas v21
+
+`veebibaas-prototuup-v21.html`: 222 kaarti, 179 serva (2 uut), JS kontrollitud. Vanad andmed `kaardid-andmed-v21-222-ennen-55.json` ja `servad-andmed-v21-177-ennen-55.json` alles. Ehitusskript `hidden_files/ai-kratt-mytoloogia-uuring/build_veebibaas_v21.py`. Muudetud väljad ainult kahel kaardil (kratt-raadi-1928, kratt-kuju-erm-a291-503) ja serva s131 märge.
+
+## Allikad
+
+- Sakala nr 30, 8. märts 1928, lk 1, „Ebausk meie päewil.": https://dea.digar.ee/article/sakalaew/1928/03/08/6
+- MuIS, ERM A 291:503: https://www.muis.ee/museaalview/578837 ja https://opendata.muis.ee/object/578837
+- Hukantaival, Jonuks, Johanson, „Materiality of Magic in Estonian and Finnish Museums", Folklore 88 (2023) — vahendus, mille parandused siin kirjas (pakid 32–33).
+
+## Järgmine punkt
+
+Kandjata 20 kaardi uurimine (aasta otsuse liik „kandjat kaardil nimetatud ei ole") või Looritsa arhiivitekst/koosoleku protokoll ja peakataloogi ERM ARH PKA 12 kirje, või kandja-teada 4 kaardi (chert-pomoshchnik, kegginaquq, kallaalek, taniwha) aastad.
