@@ -1,0 +1,34 @@
+# 152 — Pisuhänd 1971: retsept on 76 aastat vanem kui salvestus, materjal on uus kiht
+
+**Lühidalt:** Kontrollimata kirje pisuhänd 1971 (Viljandi õpetus, kogujad sekundaarse kokkuvõtte järgi Ottilie Kõiva ja Aare Väljaots, arhiiviviide puudub) uue nurga alt: mitte arhiiviviidet uuesti otsida, vaid retsepti enda ajalugu. Kolm verdikti. (1) **Fakt kandja enda tekstist:** kolme neljapäeva risttee-retsept ei sündinud 1971 — Jannsenilt pärit „The Treasure-Bringer" Kirby *The Hero of Esthonia* (1895) III osas ütleb sõna-sõnalt: olend pannakse ristteele kolmel neljapäevaõhtul, kolmandal tuleb ta ellu, kolm tilka verd sõrmest ja sõnad peale. Sama raamatu Kreutzwaldi loos läheb peremees ristteele kolmel neljapäeval enne keskööd musta jänesega kotis, asendab selle musta kassiga ja annab kolm tilka verd nimetissõrmest. 1971 Viljandi teade on seega retsepti hiline salvestus, mitte retsepti algus. (2) **Loogika-tuletus:** 1971 teate materjal — koera- ja kassikarvad, lambavill, nahk — on retsepti noorem kiht. 1895 keha on luuavars, katkine kruus, klaasikild ja saja-aastase eide poolid; karvad ja vill kuuluvad pehme keha perekonda (para, tilberi, aitvaras), mitte tööriistakehasse. Üks retsept, kaks keha. (3) **Fakt antoloogia lehelt:** Eesti Kirjandusmuuseumi loodusfolkloori antoloogia „Üleloomulikud abilised: nõid, kratt" avatud kirje on endiselt Karksi 1939 (ERA II 234, 365/7 (17), Leena Kosenkranius, koguja Julius Kosenkranius), kus pisuhänd moonutab end tuulispasaks ja kannab naabri külviseemne Tindi talu õuele; kommentaar ütleb, et pisuhänna kuju ja nimi on tõenäoliselt komeetidest inspireeritud. Viljandi 1971 kirjet antoloogia veebis sel käigul ei leitud. Kontrollimata 10 ei lange: 1971 arhiiviviide on ikka puudu.
+
+Kuupäev: 2026-12-18, kell u 16:16 EET. Tegija: Muse, 45-minuti käik 152. Veebibaas v118.
+
+## 1. Retsept 1895: kolm neljapäeva, risttee, kolm tilka
+
+- **Fakt:** Jannsen/Kirby 1895: keha luuavarrest, peast katkine kruus, ninast klaasikild, käteks poolid, millega saja-aastane eit on ketranud; olend pannakse ristteele kolmel neljapäevaõhtul ja elustatakse sõnadega, kolmandal neljapäeval tuleb ta ellu. Peremees laseb kolm tilka verd sõrmest olendi peale ja kordab õpetatud sõnu. Hind on hing kuradile, väljapääs võimatu ülesanne — sõelaga vaadi täitmine, mis loos peaaegu õnnestub tilkade kaupa (sama ebaõnnestumine nagu pakis 10). Toit on kohustuslik: sulane sööb leemekausi tühjaks ja paneb liiva asemele, olend peksab peremeest igal ööl, kuni värske kauss tagasi pannakse — sama solvumismehhanism nagu Karksi 1894 loos roojaga (pakk 81).
+- **Fakt:** sama köite Kreutzwaldi lugu: must jänes kotis, kolm neljapäeva enne keskööd ristteel, vilet kuradile; peremees võtab jänese asemel musta kassi ja saab mees- ja naisteenija kaheks seitsmeks aastaks, hind kolm tilka verd nimetissõrmest. Teenijate nimed Puuläne ja Tohtläne ütlevad materjali ette: lõpus jääb järele mädanenud känd ja kasetohuhunnik.
+- **Loogika-tuletus:** retsepti tuum on ajakava ja koht, mitte materjal: kolm neljapäeva + risttee + enne keskööd + kolm tilka. Materjal vahetub (tööriistad, jänes/kass, karvad/vill/nahk), ajakava ei vahetu. Veebibaasi väli: elustamise ajakava eraldi materjalist — krati kaartidel on see seni ühe välja sees.
+
+## 2. Materjali kiht: tööriistakeha vs karvakeha
+
+- **Tõenäoline:** 1971 materjal (koera- ja kassikarvad, lambavill, nahk) kuulub Läänemere pehme keha perekonda: para on villakera, tilberi roie villas, aitvaras lõng. Eesti tööriistakeha (õled, luud, vanad tööriistad) ja karvakeha on kaks ehitusviisi ühe retsepti all. Kumb on vanem, sel käigul ei otsustata — 1895 trükk näitab tööriistakeha, 1971 salvestus karvakeha, aga salvestuse aasta ei ole kihi aasta.
+- **Loogika-tuletus:** neljas sõrm (1971, tõenäoliselt vasak käsi) vs nimetissõrm (Kreutzwald 1895) vs sõrm täpsustamata (Jannsen 1895): vere koht täpsustub hiljem. Täpsustus on retsepti elava edasiandmise märk, mitte tingimata vanuse märk — sama muster nagu babi ngepeti sirep (pakk 151: mehhanism täpsustub, nimi jääb).
+
+## 3. 1971 salvestuse koht: kogumisretk, mitte üksik teade
+
+- **Fakt teise käe teatest:** 1971 toimus Viljandi rajoonis folkloristide kogumisretk, mille ülevaates Ellen Liiv (1974) märgib arhiivile saadud rahvaarst Serva Ellu nõiasõnade kogu. Ottilie Kõiva oli sel ajal Kirjandusmuuseumi rahvaluuleosakonna juhtiv koguja ja *Rahvapärimuste koguja* 7 (1970) toimetaja koos Liiviga. Viljandi 1971 pisuhänna teade sobib selle retke materjali, aga otsest seost sel käigul ei tõendatud — **Teooria**, mitte Fakt.
+- **Loogika-tuletus:** 1971 materjal kuuluks arhiivis RKM kogusse (1947–1994), mitte ERA kogusse (1927–1944) — arhiiviviite otsing vale kogu alt annab tühja tulemuse ka siis, kui kirje olemas on. See on sama viga nagu vale kaust gitist otsimisel: puudumine otsingus ei ole puudumine arhiivis, kui otsitakse valest kohast. Järgmine marsruut: RKM kartoteek koguja nime järgi (Kõiva/Väljaots 1971), mitte veebiotsing.
+
+## 4. Verdiktid krati kõrval
+
+- **Loogika-tuletus:** pisuhänd jääb tuumakaardiks, aga tema 1971 kirje tähendus muutub: see ei tõenda retsepti püsimist 1971. aastani üksi, vaid näitab, milline kiht püsis — ajakava ja veri püsisid, keha muutus pehmeks. Krati kõrval: krati kaart ütleb „õlgedest ja vanadest tööriistadest", pisuhänna kaart näitab nüüd, et sama perekonna sees on keha vahetatav osa ja leping püsiv osa.
+- **Veebivaade:** materjalide vaatesse kaks keha ühel kaardil kihina (tööriistakeha 1895 / karvakeha 1971); tõendivaatesse eristus „salvestuse aasta" vs „retsepti vanim kandja"; ohtude tabelisse rida „toidu asendamine" kolme kandjaga (liiv 1895, roe 1894, — solvumine on lepingu rikkumine, mitte jõudeolek).
+
+## 5. Otsingulogi (absence-aware)
+
+Kontrollitud enne otsingut: state.md viimane rida (pakk 151, järgmine kontrollimata 10 uue nurga alt), pisuhand-ee kaart ja 1894/1971 kirjed (pakid 81, 86). Loetud sel käigul: Kirby 1895 III osa (9) täistekst esoteria.site kaudu (Jannsen ja Kreutzwald), antoloogia leht folklore.ee (Karksi 1939 kirje), sekundaarne kokkuvõte 1971 teatest (mystery.dongriarchive.com, sama allikas mis pakis 86), Liivi 1974 teade 1971 Viljandi kogumisretkest tsiteeringu kaudu. Mitte loetud: 1971 kirje ise (arhiiviviide puudu), antoloogia teised kirjed peale Karksi, Setumaa 1981 teade (sekundaarses kokkuvõttes olemas, kandja lugemata — uus juhtlõng, mitte selle käigu tulemus). Seepärast kontrollimata 10 ei lange ausalt.
+
+Nõrk koht: 1971 teade ainult sekundaarse kokkuvõtte kaudu, kogumisretke seos Teooria. Tugev osa: 1895 retsept kandja enda tekstist ja antoloogia kirje arhiiviviitega.
+
+Allikad: https://esoteria.site/read/hero-of-esthonia-1895/section-iii-9 ; https://www.folklore.ee/loodus/kodu/uleloomulikud-abilised-noid-kratt?z=Muu-rahvajutt ; https://mystery.dongriarchive.com/2026/08/estonian-kratt-archive-narratives-and.html

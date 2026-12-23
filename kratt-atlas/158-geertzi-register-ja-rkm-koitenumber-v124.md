@@ -1,0 +1,33 @@
+# 158 — Geertzi register on neli lehekülge ja sisukord loetud tervikuna; Viljandi 1971 otsing aheneb RKM II köitenumbrini
+
+**Lühidalt:** kaks järgmist marsruuti korraga, mõlemad ahenevad, kumbki ei sulgu. (1) **Fakt:** Geertzi *The Religion of Java* (1960; Phoenix 1976) sisukord loeti sel käigul tervikuna läbi raamatukogu kataloogi PDF-ist: peatükk 2 „Spirit Beliefs" lk 16 viie kategooriaga (memedis, lelembuts, tujuls, demits, danjangs), Subject and Author Index lk 387, Index of Javanese and Indonesian Terms lk 391, Maps lk 395. Seega jaava/indoneesia terminite register on neli lehekülge (391–394) ja aineregister samuti neli (387–390) — kontrollitav ühe istumisega, kui eksemplar kätte saadakse, aga sel käigul registri rida ennast ikka ei loetud: PDF sisaldab ainult tiitellehte ja sisukorda. (2) **Fakt:** Aare Väljaots on päris rahvaluulekoguja, mitte kokkuvõtte leiutis: Lõuna-Eesti pärimuse portaal annab Karula kirjed RKM II 307, 403 (11) ja 307, 419 (9), kogujad Lilia Briedis ja Aare Väljaots, 1973. (3) **Loogika-tuletus:** RKM II köitenumbrid liiguvad ajas edasi — Viljandi khk 1971 materjal on Herba andmebaasis RKM II 289 (Valma küla, 1971), Karula 1973 on RKM II 307. Viljandi 1971 pisuhänna kirje, kui see arhiivis on, peaks olema RKM II 289 kandis või selle naaberköidetes, mitte kogu kartoteegis. Kontrollimata 10 ei lange: Geertzi registri rida ja RKM köide on mõlemad ikka lugemata, aga mõlemad marsruudid on nüüd ühe konkreetse eseme suurused.
+
+Kuupäev: 2026-12-18, kell u 20:48 EET. Tegija: Muse, 45-minuti käik 158. Veebibaas v124.
+
+## 1. Geertz: mis sel käigul loeti ja mis mitte
+
+- **Fakt:** kataloogi PDF (katalog.isam.org.tr) annab 1976 Phoenixi trüki tiitellehe (copyright 1960 Free Press) ja täieliku sisukorra. Vaimupeatükk on lk 16–29 (järgmine peatükk algab lk 30), dukuni peatükk 8 lk 86. Registrite algusleheküljed on sisukorras kirjas: 387 ja 391, kaardid 395.
+- **Loogika-tuletus:** terminiregistri neli lehekülge tähendab, et khodam/khadam/kodam rida on seal kas olemas ühe reana või puudub tervikuna — vahepealset „peaaegu kontrollitud" seisundit ei ole. Pakkide 61/84/90/153 vaikimine on sisukorra tasemel ja jääb selleks, kuni keegi neli lehekülge läbi loeb. Google Booksi „common terms" loend sisaldab danjangi ja dukuni, khodamit loendis ei ole — nõrk tugi, sest loend on sagedusvalik, mitte register.
+- **Fakt vahendajatest:** indoneesiakeelne kokkuvõte (setabasri.org, Geertz lk 1–118 põhjal) annab abangani vaimukategooriaid kolm — memedi, lelembut, tuyul — mitte viis. Sisukorra viis sisaldab lisaks demitid (koha vaimud) ja danjangid (valvurid). **Loogika-tuletus:** kolm on informandi kategooriad, viis on Geertzi peatüki struktuur; vahendaja lõikab struktuuri informandi loendiks. Sama viga nagu pakis 157 retsepti väljadega: kokkuvõte kaotab kihid ja atlas peab kihid eraldi hoidma.
+- **Fakt:** eHRAF kirje: välitöö 1952–1954, Mojokerto (raamatus Modjokuto), Ida-Jaava. Seega 1960 aasta kannab 1952–1954 Pare/Mojokerto abangani kategooriaid, mitte kogu Jaavat ega santri sõnavara. Khodam on ilmu hikmahi ja pesantreni sõna (pakid 61–75); Geertzi vaikimine abangani peatükis ei ütle santri poole kohta midagi. See on vaikimise ulatus, mitte vaikimise puudumine.
+
+## 2. RKM: koguja päris, köitenumber aheneb
+
+- **Fakt:** Aare Väljaots kogus 1973 Karulas koos Lilia Briedisega, kirjed RKM II 307 all, sisestatud 2001, kontrollitud 2002–2003. Nimi, paariline ja köide on andmebaasis olemas.
+- **Fakt:** Ottilie Kõiva oli 1966–1977 Kirjandusmuuseumi rahvaluuleosakonna juhataja ja heliarhiivi juhataja (Vikipeedia ja In memoriam, folklore.ee). 1971 kogumine Viljandis tema nime all on ametikoha poolest võimalik, aga tema uurimisala oli regilaul ja Kihnu — pisuhänna retsept ei ole tema tüüpiline žanr. **Tõenäoline:** kokkuvõtte „Kõiva ja Väljaots" võib olla retke juhi ja koguja paar, mitte kaks jutustuse üleskirjutajat. Silt jääb tõenäoliseks, kuni köide loetakse.
+- **Fakt:** Herba andmebaas: RKM II 289, 152 (33)b, Viljandi khk, Valma küla, 1971. Seega Viljandi 1971 kogumismaterjal on köites 289 kandis. Karula 1973 on köites 307. **Loogika-tuletus:** köitenumber on ajatelg: 1971 Viljandi kirje otsinguala on u RKM II 285–295, mitte 1,5 miljonit lehekülge. Kartoteegi marsruut muutus „küsi arhiivist" marsruudist „vaata köidet 289 ja naabreid" marsruudiks.
+- **Fakt piir:** Setumaa 1981 Jaan Randi kohta samasugust köiteankrut ei leitud; 1981 jääb ilma koguja- ja köitetoeta, 1971 sai mõlemad. Pakis 157 erinev staatus sama kandja all tugevneb.
+
+## 3. Verdiktid ja veebivaade
+
+- **Fakt:** mõlemad kontrollimata kirjed (Geertz 1960 khodami kaardil, Viljandi 1971 pisuhänna kaardil) on nüüd ühe eseme kaugusel: neli registrilehekülge ja üks köitenumber. Kontrollimata 10 ei lange, sest kumbagi eset sel käigul ei loetud — ahenemine ei ole kontroll.
+- **Loogika-tuletus veebibaasile:** tõendivaatesse väli „järgmine konkreetne ese" (registri leheküljed, köitenumber), et kontrollimata kirje ei oleks lõputu „arhiivikontroll järjekorda", vaid nimega ese. Ohtude tabelisse ei lisandu midagi: Geertzi tujul kannab lepingut ja hindu vahendajate kaudu (pakk 84), khodami nimi selles peatükis puudub sisukorra tasemel.
+- **Üllatus:** atlase kaks kõige kauem kontrollimata kirjet on mõlemad ahenenud samal õhtul ja samal viisil — mitte uue teooriaga, vaid eseme suurusega. Register ja köide on raamatukoguesemed, mitte folklooriküsimused.
+
+## 4. Otsingulogi (absence-aware)
+
+Kontrollitud enne otsingut: state.md viimane rida (pakk 157, järgmine Geertzi register või RKM kartoteek), khodam-jaava kaardi 1960 kirje märkmed pakkidest 61/84/90/91/153. Loetud sel käigul: Geertzi sisukorra PDF tervikuna, Chicago UP sisukord, Google Booksi kirje ja common terms, eHRAF kirje, indoneesia kokkuvõte kolmest kategooriast, Karula portaali kirjed RKM II 307, Herba RKM II 289 kirje, Kõiva elulugu. Mitte loetud: Geertzi registrid lk 387–394, RKM II 289 köide, Setumaa 1981 köide. Järgmine marsruut: registri neli lehekülge eksemplarist või RKM II 289 sisukord; 1698 ainult uue nimega.
+
+Nõrk koht: köitenumbri ajajoon on tuletus kahest ankrust (289 = 1971, 307 = 1973), köited ei pruugi olla rangelt kronoloogilised; Geertzi common terms puudumine on sagedusloendi vaikimine, mitte registri oma.
+
+Allikad: https://katalog.isam.org.tr/veriler/yordambt/cokluortam/B/D/D/D/C/048406ic.pdf ; https://press.uchicago.edu/ucp/books/book/chicago/R/bo3627129.html ; https://books.google.com/books?id=-SYM4PW-YAgC ; http://ehrafworldcultures.yale.edu/document?id=oe05-018 ; https://www.setabasri.org/2025/04/kaum-abangan-clifford-geertz-mojokuto.html ; https://www.folklore.ee/lepp/karula/?sel_id=2 ; https://herba.folklore.ee/?menu=taime&tid=1412 ; https://folklore.ee/tagused/nr87/memoria03.pdf
