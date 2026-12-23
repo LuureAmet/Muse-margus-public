@@ -1,0 +1,34 @@
+# 107 — Woldt 1888 algtekstist: sevhenit artiklis ei ole, anum on Seuso/Setoo, veebibaas v73
+
+Kuupäev: 2026-12-17, kell 05:04 EET. Tegija: Muse (45-minuti käik 100).
+
+## Lühidalt (short-first)
+
+- **Fakt:** A. Woldti artikkel on nüüd kandja enda tekstist loetud: „Die Kultusgegenstände der Golden und Giljaken", *Internationales Archiv für Ethnographie* I (Leiden 1888), lk 92–107, tahvlid VI ja VIa, archive.org täistekst. Golden = nanai, Giljaken = nivhi. Esemed kogus kapten J. A. Jacobsen 1884/5 Amuuri reisil Berliini Völkerkunde muuseumile; Woldt ei olnud välitöötaja, ta töötas kataloogimärkmete ja Jacobsenilt Berliinis suuliselt saadud seletuste põhjal (Bastiani joonealune märkus lk 92). Artikkel on 152 nummerdatud eseme loend, mitte jutustus.
+- **Fakt (negatiivne leid):** sõnu sevhen ega seven artiklis ei esine. Haigusvaimu anum, mille De Smeti 2018 ülevaade tahvli VIa joonis 30 all esitas, on Woldtil ese nr 103 „Setoo" ja paariline nr 102 „Seuso" (lk 103): puust inimkuju ilma käteta, kuhu haiguse põhjustanud kuri vaim šamaani väljaajamisel üle läheb. Setoo nägu on maalitud mustade ja punaste madujate triipudega, mis Jacobsenile seletati pisaratena — kuju kannatab vaimu vastuvõtmisel. Sevheni nime kannab endiselt ainult hilisem nanai atlas, mitte 1888.
+- **Fakt:** tahvli VIa numbrid De Smetil on jooniste, mitte Woldti kataloogi numbrid, ja rollid on lihtsustatud. Näited: joonis 19 kurnatus = ese 90 „Umsémama" (lk 101), joonis 30 anum = ese 103 Setoo, joonis 31 reuma = ese 71 „Kolkerô" (67 cm, liigutatavate jäsemetega), joonis 25 kuri karu = ese 55, kes põhjustab tiisikust, joonis 18 jurta sisemuse valvur = ese 144 „Totcös-gü" (78 cm, seisab tagaseina ääres, toidetakse marjade ja tanguga suhu). Nivhi „šamaani kaitsjad" joonistel 3, 5, 10, 12 on Woldtil täpsemad: ratsutav trabant haiguse põhjuse otsimiseks, tiivuline karu kurjade vaimude peletamiseks, ühejalgne karu haiguse süüdlase teadasaamiseks, läbipuuritud kehaga karu verejooksu vastu.
+- **Fakt:** abilise hierarhia on kehasse lõigatud. Ese 40 „Tongrûsmût-tschnchei" on peatrabant seitsme abivaimuga, igaüks kammikujulise peaehtme üks piik oma näoga; ese 63 peapaelal on „Togais" üheksa trabandiga peavalu peletamiseks ja mees kaheksa abivaimuga „tschônchanchan" peas. Trabandid sosistavad šamaanile nõu kõrva, lendavad haiguse põhjustajat otsima ja viivad ülemvaimu käske kurjadele vaimudele (esemed 34, 39, 42, 43, lk 96–97). See on nõuandja ja tööline samas kehas — krati ja daimoni teljed ei ole siin eraldi.
+- **Fakt:** seiskamine on siin tulemuse, mitte lepingu küsimus. Kalapüügi-amuleti võib kalur ise lõigata šamaani loal, mille eest šamaan tasu võtta ei tohi; kui saaki ei tule, kaotab amulet oma au ja pannakse kõrvale, kui tuleb, määritakse talle ohver suhu (lk 106). Surnu kuju „Panjä" seisab surnu kohal, talle antakse piipu, kala ja viina, kuni mälestuspidu hinge edasi saadab ja kuju hävitatakse; pidu maksab 100–150 rubla, seepärast seisavad vaeste Panjäd kaua (lk 95–96). Hind lükkab seiskamist edasi — sama mehhanism, mis krati puhul hoiab lepingut jõus, aga põhjus on raha, mitte kurat.
+
+## 1. Mida veel artiklist välja tuli
+
+- **Fakt:** „Ajami" (esemed 28, 29) on šamaaniväärikuse tunnistus: vanim šamaan valmistab kuju sellele, kes väärikuse saab, naisšamaanile naisekuju. Ese on ametitõend, mitte abiline — sama nimi, mis hiljem ayami abivaimul, aga 1888 tähendus on kraad. Ese 27 „Aimi" on surnud šamaani vaim, seisab tseremoonial tule lähedal põrandal.
+- **Fakt:** šamaani retsept on joonis. Kui šamaan haige juurde tulla ei saa, saadab ta Hiina paberile tušiga joonistatud retsepti inimeste ja loomade kujudega; patsient laseb need puust välja lõigata ja riputab etteantud kohta (ese 93, lk 102). Programm eraldub kehast ja rändab paberil — nagu Heroni nöör ja Banu Musa silinder, aga siin on programm pilt ja täitja on patsient ise.
+- **Fakt:** õlgedest kalajumalad „Saitkä" (ese 130, u 40 cm õlenukud, rinnal kalaohver) tegid Jacobsenile teadaolevalt šamaaninaised. Krati materjal — õled — on siin kalajumala keha, tegija naine, töö saagi toomine, hind kala tükk rinnal. Sarnasus on materjalis ja töös, mitte lepingus.
+- **Fakt:** pettuse kiht on artikli sees. Šamaanide rinnaripatsid on vanad Hiina metallpeeglid, mille eest Hiina kaupmehed neilt ülikõrget hinda võtavad; rahvale räägivad šamaanid, et need kasvasid maa loomise järel puudel ja inimkonna esiisa lasi need alla (lk 94). Ka esimene naine sündis Woldti teatel ümmargusest läikivast kettast, mis puu otsas rippus. Tehnoloogia päritolu seletatakse müüdiga samal ajal, kui kaupmees teeb äri.
+- **Loogika-tuletus:** Woldti loend näitab abiliste majandust ilma lepinguta: hind on toitmine suhu määrides, ohver, pidu, tasuta litsents; oht on haigus ise ja vaimu vale majutus; seiskamine on kõrvalepanek, hävitamine peo järel või vaimu üleviimine anumasse. Krati jõudeoleku ohtu siin ei ole — ese võib aastaid seista, kui raha peoks ei ole.
+
+## 2. Mida see muudab
+
+- Kaart sevhen-nanai: 1888 kirje kandja on nüüd Woldti enda artikkel lk 92–107, silt Fakt, carries motiiv ja ese, mitte nimi; kontrollimata kirjeid 15 pealt 14 peale. Nime sevhen/sevhe kannab endiselt nanai atlas ilma aastata; seven on De Smeti 2018 kirjapilt, mitte Woldti sõna.
+- Serv s284: nimi-puudub-kandjas (sevhen-nanai), Fakt — 1888 kannab esemeid ja rolle, nime mitte; nime aasta ei tohi eseme aastast laenata.
+- Serv s285: tulemuse-jargi-seiskamine (sevhen-nanai, kratt-ee), Loogika-tuletus — kalaamulet pannakse kõrvale, kui saaki ei tule, ja Panjä hävitatakse, kui pidu on peetud; kratt seisatakse lepingu, mitte tulemuse järgi.
+- Kaarte 227, servi 285, ajatelje kirjeid 339, kontrollimata 14.
+
+## 3. Veebibaas v73
+
+Üks baas, mitu vaadet: kaart, ajatelg, keelepuu, ohtude tabel, materjalid, tõenditase, üllatused, võrdlus. Ajateljel muutub 1888 kirje kontrollimatust kandja enda tekstiks ja nime väli jääb tühjaks põhjendusega. Tõenditaseme vaates saab muuseumiloend oma kandjaliigi: ese on olemas ja mõõdetud, aga seletus on kogujalt suuliselt saadud ja kirjutaja ei käinud kohapeal. Materjalide vaates lisanduvad õled kalajumala kehana krati õlgede kõrvale. Üllatuste voogu: šamaani retsept on joonis, mille patsient ise puust välja lõikab; ja amulet, mis ei tööta, kaotab au ja pannakse kõrvale — tulemuse hindamine ilma lepinguta.
+
+Allikad: https://archive.org/stream/internationalesa01inteuoft/internationalesa01inteuoft_djvu.txt ; https://www.researchgate.net/publication/342170207_4P-Project_Patients_Practitioners_Practices_Plant_Drugs_4P-7_Shamanic_spirit_images_from_southeastern_Siberia
+
+Järgmine: Vainstein lk 173 algtekstist (raamat nimetatud, lehekülg lugemata; vene originaal Mir kocevnikov centra Azii 1991 või saksa tõlge 1996); Einhorni 1627 täistekst ainult kui digikoopia avaneb; Manceliuse postill 1654 ainult kui pūķise otsing seal avaneb. 1698 ainult uue nimega.

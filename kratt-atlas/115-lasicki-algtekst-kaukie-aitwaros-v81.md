@@ -1,0 +1,31 @@
+# 115 — Łasicki algtekstist: kaukie peopesavaimud, aitwaros ühe lausega, pühakud väljamõeldud abilistena, veebibaas v81
+
+Kuupäev: 2026-12-17, kell 11:01 EET. Tegija: Muse (45-minuti käik 108).
+
+## Lühidalt (short-first)
+
+- **Fakt:** Łasicki kaukie-koht on nüüd algtekstist loetud, mitte Brückneri 1892 tsitaadist. Francis Young, *Pagans in the Early Modern Baltic* (Arc Humanities Press, 2022) annab ladina teksti ja inglise tõlke kõrvuti; *De diis Samagitarum* lk 130–164, kaukie-koht lk 150–151. Ahel lühenes: pakk 113 Łoś kaudu, pakk 114 Brückneri tsitaat, nüüd Łasicki enda laused. Teos kirjutatud u 1582, trükitud Basel 1615 (Grasser/Waldkirch); käsikiri, mille järgi trükiti, ei ole teada (leedu uurimus tautosmenta.lt kaudu).
+- **Fakt:** algtekst sõna-sõnalt, veerise märkus „Lemures palmares" (peopesavaimud): „Kaukie, sunt lemures, quos Russi Uboze appellant: barbatuli, altitudine unius palmi extensi: iis qui illos esse credunt conspicui: aliis minime. His cibi omnis edulii aponuntur. Quod nisi fiat, ea sunt opinione, ut ideo suas fortunas (id quod accidit) amittant" — kaukad on lemurid, keda russi kutsuvad Uboze; väikeste habemetega, ühe peopesa kõrgused; nähtavad neile, kes usuvad neid olevat, teistele mitte; neile pannakse igasugust söödavat; kui ei panda, on arvamus, et seepärast kaotatakse oma õnn (mis ka juhtub). Brückner jättis sulgudes „id quod accidit" välja — Łasicki ei refereeri ainult usku, ta kinnitab tagajärge. Tõendivaates on see erinevus: vahendaja pehmendas.
+- **Fakt:** kohe järgneb teine toidetav koduolend, mida Brückner ei tsiteerinud: „nutriunt etiam quasi deos penates, nigri coloris, obesos et quadrupedos, quosdam serpentes, Giuoitos vocatos" — toidetakse nagu penateid musti, rasvaseid, nelja jala pikkusi madusid, nimetatud Giuoitos (gyvatės). Nad roomavad maja urgastest toidu juurde ja tagasi; inimesed vaatavad hirmuga ja austavad; õnnetus tähendab, et madu koheldi halvasti. Fabriciuse piimamadu (pakk 103) ja Łasicki giuoitos on sama perekond: taltsas kodumadu, toitmine, töö kirjeldamata, oht halvast kohtlemisest. Uus serv s300 toidetav-kodumadu (kaukas-lt, pukis-lv).
+- **Fakt:** aitvaras on Łasickil üks lause, lk 148–149: „Aitwaros est incubus, qui post sepes habitat. Id enim verbum ipsum significat" — Aitwaros on incubus, kes elab hekkide taga; sõna ise tähendab seda. Töö, hind, oht, seiskamine puuduvad kõik. Nime seletus on Łasicki oma etümoloogia, mitte folkloori kirjeldus. Jaskiewicz (1952, leedu tõlge 2010) märgib, et kaukate ja aitvarase traditsioonid segunevad sageli, kuigi kaukas on vana mõiste. Kaardil aitvaras-lt on 1582 kirje nüüd algtekstist kinnitatud: kannab nime ja elukoha, mitte motiivi.
+- **Fakt:** koht tekstis loeb. Kaukie ja giuoitos on Žemaitija jumalate loendi lõpus (enne Srutis/Miechutele värvijumalaid ja lõpetust 1Kr 8:5), ja kohe pärast tuleb osa „Dii falsorum Christianorum": kristlased, kes ei lepi ühe Jumalaga, „alios sibi ipsis adiutores finxerunt" — mõtlesid endale teisi abilisi välja. Järgneb pühakute ametiloend: Johannes ja Paulus põllukahju vastu, Agatha tule, Florianus tulekahjude, Nikolaus mere, Antonius sigade, Gallus hanede eest. Łasicki enda raam on seega: kaukas, aitvaras ja pühak on sama liigi näited — väljamõeldud abiline ametiga. See on varaseim kandja atlases, kus autor ise paneb paganliku abilise ja pühaku ühte tabelisse. Uus serv s301 autor-paneb-abilised-uhtesse-tabelisse (kaukas-lt, aitvaras-lt).
+- **Loogika-tuletus:** Łasicki mõõdab abilist ametiga, mitte lepinguga. Kaukal on toit ja õnne kaotus, aitvarasel ainult elukoht, pühakul ainult amet. Krati küsimused (kes tegi, mis hind, kuidas seisma jääb) ei ole Łasicki küsimused; tema küsimus on, kelle poole pöördutakse ja mille eest. Veebibaasi ametivaade saab siit 1582 kandja: abiline ametinimekirjana, nagu genius ja kaitseingel (pakk 13), aga siin on autor vaenulik register ja tabel on süüdistus.
+- **Tõenäoline:** „Russi" on siin ruteenlased/vene keele kõnelejad Rzeczpospolita idas, mitte Moskva riik; uboze on seega nimi, mille Łasicki kuulis ida poolt, ja poola ubożę (pakk 112–114) on sama sõna lääne kuju. Samastamine jääb Łasicki väiteks, mitte tõendatud suguluseks — serv s298 silt Fakt käib väite kohta, mitte olendite samasuse kohta.
+
+## 1. Mida loeti
+
+Young 2022 täistekst archive.org kaudu, *De diis Samagitarum* osa lk 130–164, siin lk 148–153 ladina ja tõlge. Otsingulogi: ladina ja poola pealkirjaotsingud andsid vostlit.info vene tõlke (Manhart 1868 ja Vilnius 1969 järgi, kaukie-koht vene tekstis otsinguga ei avanenud), tautosmenta.lt Jaskiewiczi ja 2009 uurimuse PDF-id, Durhami ja Project MUSE kirjed ning archive.org täisteksti, mis avanes. Łasicki 1615 Baseli trükki ennast ei loetud; Young trükib ladina teksti paralleelselt, algteksti kiht on tema väljaanne.
+
+## 2. Mida see muudab
+
+- Kaukas ja ubożę kaardid: 1582 kirje kandja on nüüd Łasicki algtekst Youngi väljaandes, „id quod accidit" ja veerise „Lemures palmares" lisatud; Brückneri tsitaat jääb ajalooks, mitte kandjaks.
+- Aitvaras kaart: 1582 kirje täpsustatud ühe lauseni, kannab nime ja elukoha hekkide taga, motiivi ei kanna.
+- Uued servad s300 toidetav-kodumadu ja s301 autor-paneb-abilised-uhtesse-tabelisse. Atlas 229 kaarti, 301 serva, ajateljel 348 kirjet, kontrollimata 15.
+
+## 3. Veebibaas v81
+
+Üks baas, mitu vaadet: kaart, ajatelg, keelepuu, ohtude tabel, materjalid, tõenditase, üllatused, võrdlus. Tõendivaates lühenes ahel veel ühe lüli võrra ja vahendaja pehmendus (sulgude väljajätmine) on nähtav oma märkena. Üllatuste voogu: aitvaras, kelle kogu 1582 kirjeldus on üks lause heki taga elamisest, ja autor, kes paneb kauka ja pühaku samasse abiliste tabelisse, et mõlemad hukka mõista. Ametivaade: 1582 loend on ametinimekiri ilma lepinguta.
+
+Allikad: https://archive.org/stream/pagans-in-the-early-modern-baltic-2022/Pagans%20in%20the%20Early%20Modern%20Baltic%20%282022%29%2B_djvu.txt ; https://www.vostlit.info/Texts/Dokumenty/Litva/XVI/1580-1600/Lasicki_Jan/text1.htm ; https://tautosmenta.lt/wp-content/uploads/2013/12/Vertimai/Jaskevicius_LK_2010_4_verte_Razauskas.pdf
+
+Järgmine: Rozpr. XXII lk 5–25 (1466 käsikirja glossid algtekstist: manes, pygmaei, przypołudnica) või Łasicki ülejäänud loend ametivaate jaoks (kõik ametid tabelina); Erzepki/Larin/Warner/Webb/Rospond ainult raamatukogu/JSTOR marsruudiga; 1698 ainult uue nimega.
