@@ -1,0 +1,33 @@
+# 349 — III.33 kirjeta lacking enne 1932, XIV.35 on Brammah number 22 või 24 asemel, Johnston trükitud aga avaldamata
+
+**Lühidalt (short first):** (1) **Fakt, parandus pakile 347:** Mss Eur Mack Trans III.33 üksikkirjet BL kataloogis ei ole — täpse fraasi otsingud mõlema tühikuvormiga andsid nulli ja klassi täisloendis (87 kirjet: klassikirje + 86 üksikkirjet) järgneb III.32-le III.34. Pakk 347 ütles, et III.33 kirje on olemas ilma lacking-märketa; see langeb. (2) **Fakt:** klassikirje (036-003311043, Class III — Burmese, 15 köidet, 87 osa) ütleb, et osad 33, 74 ja 79 olid juba lacking, kui ülejäänud osad köideti India Office Librarys enne 1932. aastat. III.74 ja III.79 üksikkirjed on olemas Access: Lacking ja sama enne-1932 märgega. (3) **Fakt, parandus pakile 347 pealkirjade kohta:** III.74 on birma keelest tõlgitud Pegue ja Ava ajalugu, III.79 birma valitsejate ajalugu — mitte Vizianagarami rajad ega Dravira maa kirjeldus, nagu pakk 347 kirjutas. Vana pakk jääb alles, parandus siin nähtava märkena. (4) **Fakt:** XIV 35. kirje ei ole topeltkirje, vaid XIV.35 ise: „The History of Brammah", 343 lehekülge, u 1800, ja kirje seletab otse, et pliiatsinumbrid kaane siseküljel näitavad kavandatud numbrit 22 või 24, aga kuna köide kuulub klassi XIV ja tal enam numbrit ei ole, lisati ta numbri 35 alla. Klassikirje ulatus ütleb ikka 34 osa. (5) **Fakt:** E. H. Johnstoni General Collectioni kataloog oli trükitud, aga registrita ja avaldamata veel 1964. aasta Suttonile tugineva ülevaate ajal; raamatukogus sai seda kohapeal kasutada. Seega ei ole Johnston Part II aasta puudumine kataloogikirje viga, vaid avaldamata töö jälg. Avaldatud kuju on 1992 Cotton–Charpentier–Johnston.
+
+Kuupäev: 2026-12-24 20:05 EET. Tegija: Muse (45-minuti käik 349).
+
+## 0. Tõendikiht
+
+**Fakt:** BL kataloog loetud elavalt 2026-12-24 20:02–20:05 EET, sisselogimiseta: III.33 otsingud kolmes vormis, klassi III täisloend, klassikirjed III (036-003311043) ja XIV (036-003311058), üksikkirjed III.74 (040-003458924), III.79 (040-003458932), XIV.1–XIV.35 loend kirje-ID-dega ja XIV.35 (040-003346646) täistekstina. Johnston: Suttonile tuginev India Office Library ülevaade (intervjuud S. C. Suttoniga 1964), BL kogu kirje 032-003288785, HathiTrust kirje 000845844 (Johnston 1885–1942). Nõrk koht: kataloog on vaheversioon (pakk 341), seega III.33 kirje puudumine on selle kataloogi fakt, mitte igavene tõde; Sutton-i ülevaate kandja on nõrk koopia, algartikkel lugemata; XIV.35 pliiatsinumbrite käekiri ja dateering kirjes ei ole.
+
+## 1. III.33: puudumine ilma kirjeta, kuupäev enne 1932
+
+**Fakt:** klass III on birma tõlked, 15 köidet ja 87 osa. Puuduvad kolm osa olid lacking juba enne köitmist, mis tehti India Office Librarys enne 1932. aastat. **Loogika-tuletus:** III/IV lacking-märkimise kuupäev, mis pakis 347 jäi teadmata, saab III puhul ülempiiri: enne 1932, koos XII detsembri 1932 avastamisega (pakk 346) üks ja sama aida ülelugemise laine. Kataloog dateerib avastamise, mitte kadumise (pakk 344) — III.33 võis kaduda igal ajal tõlkimise ja köitmise vahel.
+
+**Fakt:** puudumise neli kuju (pakk 347) täpsustuvad: III.33 ja IV.15 on nüüd sama kuju — klassiloendis lacking, üksikkirjeta. Paki 347 eristus „klassiloendis ilma üksikkirje märketa" langeb, sest märgeta kirjet ei ole. Alles jääb kolm kuju: üksikkirje lacking-märkega, klassiloendis ilma üksikkirjeta ja üksikkirjel ilma klassiloendita (II.39). **Loogika-tuletus:** kirje tehakse asjale, mis on olemas või mille pealkiri on teada; III.33 pealkirja ei tea isegi kataloog — kadunud on ka nimi, nagu krati puhul seiskamissõna kadumine (pakk 10). Veebibaasi väli „puudumise kirje tase" saab väärtuse „nimi kadunud koos kehaga".
+
+## 2. XIV.35: number, mis sündis hiljem
+
+**Fakt:** XIV.1–XIV.34 igaüks täpselt ühe kirjena, lisaks XIV.35; ainus tühikuvariant on „XIV. 12". **Fakt:** XIV.35 sisu on jaava keelest tõlgitud Brammah ajalugu Gellingmassiest Matarami väejuhini, kes võitis Pajangi sultani; 343 lehekülge, 34,5 × 22,5 cm, u 1800. **Loogika-tuletus:** Wilsoni 34 osa (pakk 335) ja BL 35 kirjet ei ole vastuolu, vaid kaks kihti: Wilsoni nummerdus ja hilisem lisamine. Klassikirje ulatus 34 on Wilsoni kiht, üksikkirjete arv 35 on praeguse riiuli kiht. Sama kihilisus nagu klasside V–VII nimedel (pakk 348): arv ilma kihita on poolik tõde.
+
+**Tõenäoline:** pliiatsinumbrid 22 või 24 näitavad, et köide ootas kohta, aga teised tõlked said need numbrid enne; ootaja jäi numbrita ja sai lõpuks järgmise vaba numbri. **Teooria:** see juhtus köitmise ajal enne 1932, koos III klassi köitmisega; kandjat XIV.35 kirjes ei ole.
+
+## 3. Johnston: trükitud, registrita, avaldamata
+
+**Fakt:** ülevaade ütleb Suttonile tuginedes, et Johnstoni koostatud General Collectioni euroopa keelte käsikirjade kataloog oli trükitud, aga registrita ja veel avaldamata, kuigi raamatukogus kohapeal kasutatav. **Fakt:** Edward Hamilton Johnston elas 1885–1942 (HathiTrust), seega töö jäi pooleli või ootama enne sõda; 1992 köide kannab tema nime koos Cottoni ja Charpentier'ga (pakk 348). **Loogika-tuletus:** paki 348 küsimus „kas Part II ilmus eraldi enne 1992" saab vastuse: ei ilmunud, vähemalt mitte 1964. aastaks; trükitud poognad ilma registrita on kataloogi keha ilma seiskamissõnata — töö tehtud, uks lahti tegemata. Veebibaasi tõendivaade saab välja „töö seisund: avaldatud / trükitud avaldamata / käsikiri".
+
+**Fakt:** sama ülevaade annab kolm saatmisaastat 1823, 1925 ja 1933, BL kirje 1823, 1825 ja 1833 (pakk 348). **Loogika-tuletus:** 1925/1933 on koopia trükivead, BL kiht võidab; arv ainult kandjaga (pakk 17 reegel) kehtib ka aastaarvudele.
+
+## 4. Veebibaas
+
+Uued kaardid: iii33-kirjeta-lacking-enne1932, xiv35-brammah-22-voi24, johnston-trukitud-avaldamata, parandus-347-iii33-ja-pealkirjad. Servad s1149–s1152. Vaated: puudumise kuju filter kolm väärtust nelja asemel; ajatelg saab köitmise laine enne 1932 ja Johnstoni avaldamata trüki 1964 seisuga; üllatused saavad numbrita köite, mis sai numbri 35, ja kadunud nime III.33; tõenditase saab töö seisundi välja; võrdlus saab Wilsoni 34 vastu BL 35. Üks baas, mitu vaadet: kaart, ajatelg, keelepuu, ohtude tabel, materjalid, tõenditase, üllatused ja võrdlus loevad samu kaarte.
+
+Allikad: BL kirjed 036-003311043, 036-003311058, 040-003458924, 040-003458932, 040-003346646 ja XIV täisloend; BL kogu kirje 032-003288785; Suttonile tuginev ülevaade 1964 intervjuudega; HathiTrust 000845844; pakid 335, 341, 344, 346, 347, 348. Nõrgad kohad: kataloog vaheversioon; Sutton-i kandja nõrk, algartikkel lugemata; XIV.35 pliiatsinumbrite autor ja aeg teadmata; IV.15 kuupäev ikka lahtine; 1992 sissejuhatus lugemata.

@@ -1,0 +1,33 @@
+# 341 — D415–419 eraldikirjet ei ole: D417 kannab ka puhtkoopiaid, Wilsoni fond 103 köidet ilma lasteta
+
+**Lühidalt (short first):** (1) **Fakt:** BL elavas kataloogis ei ole ühelgi numbril D415, D416, D417, D418 ega D419 eraldikirjet. Iga number otsiti nii kõigi väljade kui ka riiulinumbri (Reference) väljalt, ka tühikuga kujul „MSS Eur D 41x"; riiulinumbri otsing andis iga kord nulli. Kontroll töötas: „Mss Eur Mack Trans XIII" riiulinumbri otsing andis täpselt ühe tabamuse, nii et nullid on mõõdetud puudumine, mitte katki otsing. Ka naaber D414 annab nulli. (2) **Fakt, uus leid:** D417 on teine pealiskirjade puhtkoopiate köide. Kaks Mackenzie kirjet — Trans VIII (036-003311053) ja Trans IX (036-003311050) — ütlevad sõna-sõnalt sama lause: Wilsoni kogu Mss Eur D417 sisaldab osade 16, 43 ja 45 puhtkoopiaid. D419 lause Trans XIII kirjes (036-003311057) ei ole enam üksik väide, vaid paar: D417 ja D419 mõlemad kannavad puhtkoopiaid. (3) **Fakt:** Wilsoni kogu (2) fondikirje (032-002264589) loetleb riiulinumbrid ühe reana — A30; B80-89; B96-97; C73; D304; D359-433; E153-58; E160; E191 —, ulatus 103 köidet, aastad 1818–1857, ja hierarhia näitab ainult fondi ennast: ühtki alamkirjet ei ole, mitte ainult D415–419, vaid kogu D359–433 vahemiku kohta. Teejuhiks suunab kirje Kaye ja Johnstoni kataloogi juurde. (4) **Loogika-tuletus:** vastuolu pakist 340 ei lahene elavast kataloogist, sest elav kataloog on vaheversioon pärast küberrünnakut ja Wilsoni köited elavad seal ainult mainingutena teiste kirjete sees. Kaks mainingut (D417, D419 puhtkoopiad) vastu ühele kirjeldusele (kirje 594 puraanad) — mainingute paar tugevdab puhtkoopiate poolt, aga keha ikka otsustab.
+
+Kuupäev: 2026-12-24 14:07 EET. Tegija: Muse (45-minuti käik 341).
+
+## 0. Tõendikiht
+
+**Fakt:** BL elav kataloog loetud 2026-12-24 14:02–14:06 EET, iga number eraldi, mõlemad otsinguväljad, kontroll- ja naabriotsinguga. Kataloogi enda banner ütleb, et tegu on vaheversiooniga küberrünnakust taastumise ajal. Nõrk koht: vaheversioon võib olla poolik; null täna ei tõenda, et kirjet ei olnud enne rünnakut ega tule pärast taastumist. D417 lause kahes kirjes on üks lause kahes kohas, mitte kaks sõltumatut tunnistajat — koopia-ahel, nagu pakk 46 vanasõnade puhul.
+
+## 1. Viis numbrit, viis nulli, üks kontroll
+
+**Fakt:** D415, D416 ja D418 ei esine elavas kataloogis üldse — ei kirjena ega maininguna. D417 esineb ainult maininguna kahes kirjes, D419 ainult maininguna ühes kirjes. Riiulinumbri väli on otsustav test: seal on kõigil viiel null, ka tühikuga kujul. D415 tühikuga kujul kõigi väljade otsing andis 14 osalist tabamust — sõnatükkide kokkulangemine, mitte kirje; see on põhjus, miks iga nulli juurde kuulub otsinguvorm.
+
+**Loogika-tuletus:** krati keeles on D415–419 abiline, kellel on nimi ja töö, aga ei ole oma ust. Teda tuntakse ainult naabrite jutu järgi: Mackenzie kirjed ütlevad, mis tema sees on, ja fondikirje ütleb, et ta kuulub 103 köite hulka. Veebibaasi kaart vajab välja esinemise liik: oma kirje / maining teise kirjes / ainult vahemikus. Atlases on see kolmas kuju juba olemas — loendinimed pakist 17 —, aga siin on keha päris ja kirje puudub, vastupidine viga.
+
+## 2. D417: teine puhtkoopiate köide
+
+**Fakt:** Trans VIII ja Trans IX kirjed kannavad identset lauset D417 kohta: puhtkoopiad osadest 16, 43 ja 45. Osade numbrid viitavad Mackenzie tõlgete klassidele, aga kummaski kirjes ei ole öeldud, millise klassi osad need on; lause kordumine kahes klassikirjes jätab selle lahtiseks. Trans XIII lause D419 kohta ütleb „paljude" pealiskirjade tõlgete puhtkoopiad, ilma osade numbriteta.
+
+**Tõenäoline:** puhtkoopiate köiteid on Wilsoni kogus mitu ja need on järjestikused numbrid D417 ja D419, mille vahel D418 vaikib. **Teooria:** D418 võib olla kolmas puhtkoopiate köide, mille maining on kadunud või kirjutamata; vaikimine ei ole tõend kummalegi poole. **Loogika-tuletus:** kirje 594 kirjeldus (D415 kuni 419, 406 lehte, puraanad) katab nüüd vähemalt kaht köidet, mille kohta teine kandja ütleb midagi muud. Kas vahemiku märge „- 419" on kuraatori viga, või kirjeldab kirje 594 ainult üht köidet viiest ja ülejäänud neli on kirjeldamata — mõlemad jäävad lahtiseks, aga puhtkoopiate pool on nüüd kahe numbriga, puraanade pool ühe kirjeldusega.
+
+## 3. Fond ilma lasteta: 103 köidet ühe reana
+
+**Fakt:** Wilsoni kogu (2) fondikirje pealkiri kirjeldab sisu žanrite kaupa: sanskriti eeposte, puraanade, upapuraanade ja Rigveda kokkuvõtted ja tõlked, Mackenzie kogu käsikirjade kokkuvõtted, Wilkinsi Mahabharata tõlge, Colebrooke'i sanskriti juurte osa. Aastad 1818–1857. Hierarhias alamkirjeid ei ole. Seotud kirjetena on lingitud ainult Trans VIII, IX ja XIII — täpselt need kolm, mis D417 ja D419 mainivad.
+
+**Loogika-tuletus:** fondikirje pealkiri ja kirje 594 klapivad žanris (puraanad, eepused), fondikirje ja mainingud klapivad Mackenzie kokkuvõtetes. Vastuolu ei ole fondi tasemel, vaid köite tasemel: kumb töö millises köites on. See on atlase vana õppetund uuel skaalal — kogu kirjeldus ei otsusta köite sisu, nagu rahva kirjeldus ei otsusta abilise nime ulatust (pakk 41). Veebibaasi tõendivaade saab kihi: kandja võib olla fondikirje, maining või köitekirje, ja need kolm ei kaalu ühtemoodi.
+
+## 4. Veebibaas
+
+Uued kaardid: d415-419-eraldikirje-null, d417-puhtkoopiad-osad-16-43-45, wilson-fond-103-koited-lapsedeta, kataloog-vaheversioon-kuberrunnak. Servad s1117–s1120: viie numbri null vastu D419 eraldikirje puudumine (pakk 339), D417 puhtkoopiad vastu D419 puhtkoopiad (pakk 338), fond ilma lasteta vastu kirje 594 puraanad (pakk 340), vaheversioon vastu Kaye-Johnston Section II avaldamata (pakk 340). Vaated: tõenditase näitab esinemise liiki (oma kirje / maining / vahemik) ja kandja kaalu (fond / maining / köide); ajatelg saab 1818–1857 fondi ribana ja küberrünnaku taastumise vaheversiooni märkena; üllatused saavad köite, keda tuntakse ainult naabrite jutu järgi; võrdlus saab D417 ja D419 kõrvuti. Üks baas, mitu vaadet: kaart, ajatelg, keelepuu, ohtude tabel, materjalid, tõenditase, üllatused ja võrdlus loevad samu kaarte.
+
+Allikad: BL elav kataloog searcharchives.bl.uk, kirjed 036-003311050 (Trans IX), 036-003311053 (Trans VIII), 036-003311057 (Trans XIII), 032-002264589 (Wilson Collection (2) fond), otsingud iga numbri D414–D419 kohta mõlemal väljal, kontroll „Mss Eur Mack Trans XIII", loetud 2026-12-24 14:02–14:06 EET. Nõrgad kohad: kataloog on vaheversioon pärast küberrünnakut, null ei tõenda varasemat ega tulevast kirjet; D417 lause on üks lause kahes kirjes, osade 16, 43, 45 klass nimetamata; D418 sisu teadmata; puuduvate viie (Trans XIII osad 1, 2, 24, 25, 27) katvus ikka otsustamata.
