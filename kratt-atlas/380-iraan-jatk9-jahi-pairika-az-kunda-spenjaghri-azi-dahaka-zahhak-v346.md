@@ -1,0 +1,68 @@
+# 380 — Iraan jätk 9: iha, ahnus ja lohe — Jahi/Jeh, Pairika, Az, Kunda, Spenjaghri, Azi Dahaka, Zahhak
+
+**Lühidalt (short first):** (1) **Fakt:** Jahi äratab Ahrimani 3000 aasta uinakust ühe lubadusega hävitada hea loodu, kui deemonite vägi seda ei suutnud, ja saab tasuks suudluse, millest algab menstruatsioon — abilise hind on siin märk tema enda kehal, mis läheb edasi kõigile naistele. (2) **Fakt:** Pairika on Avestas naissoost deemon ja nõid, tule, vee, maa, veise ja taime vastane, kes põgeneb Ahuna Vairya palve eest; hilisemas Pärsia keeles saab temast parī, ilus tiibadega haldjas — sama nimi, vastupidine olend. (3) **Fakt:** Az, ahnus, neelab kõik ja kui midagi ei ole, sööb iseennast; kogu maailma vara teda ei täida. Manihheismis teeb Az inimese keha ja vangistab sinna hinge — keha on siin tehtud vangla, mitte abiline. (4) **Fakt:** Kunda on nõidade ratsu ja põrgu väravas purjus ilma joomata hingede viskaja; Spenjaghri on Apaosha kaaslane vihma vastu, keda lööb välgutuli Vazishta — üks on sõiduvahend, teine abiline abilisele. (5) **Fakt:** Azi Dahaka on kolme suu, kolme pea ja kuue silmaga lohe, keda kangelane Thraetaona ei tapa, vaid seob mäe alla maailma lõpuni; Shahnameh's saab temast Zahhak, mees kahe maoga õlgadel, keda toidetakse tuhat aastat inimajudega. **Loogika-tuletus:** krati oht on jõudeolek ja peremehe tapmine; siin on oht vastupidine ja suurem: abiline, kes ei saa kunagi täis (Az), abiline, kes äratab peremehe (Jahi), ja abiline, keda ei tohi tappa, vaid ainult siduda (Azi Dahaka).
+
+Kuupäev: 2026-12-25 19:16 EET. Tegija: Muse (45-minuti käik 380).
+
+## 0. Tõendikiht
+
+**Fakt:** kandjad on Encyclopaedia Iranica artiklid Pairikā (Adhami), Āz (Asmussen) ja Aždahā, Encyclopedia.com Jeh artikkel (Choksy ja de Jongi põhjal), Dhalla History of Zoroastrianism (1938) kurjuse peatükk Wikisource'is, Bundahishn Westi ja Anklesaria tõlkes ning Vendidadi viited. Pakkides 369–379 tehtud Iraani kaarte siin ei korrata; Apaosha, Sraosha, Angra Mainyu ja Anahita on varasemates pakkides, nende vastased ja kaaslased tulevad siin. **Nõrk koht:** Jahi nime tõlge „hoor" on de Jongi järgi vähe põhjendatud — avesta jahika tähendab lihtsalt naist ja pejoratiivne tähendus kinnitub kindlatele naistele, mitte sõnale endale; kesk-pärsia jeh on õpetatud laen, mis tavakeelde ei jõudnud. Pairika etümoloogia on Iranica sõnul kõigis pakutud kujudes väga spekulatiivne. Kunda ja Spenjaghri on ühe-kahe salmi deemonid, nende töö on nime ja ühe lause pealt. Azi Dahaka ja Zahhaki suhe on kihtide küsimus: Avesta lohe, Pahlavi Dahag ja Ferdowsi inimtürann ei ole üks portree, vaid kolm. Elav traditsioon: menstruatsiooni puhtusreeglid on zoroastrismis nõrgenenud ja vaieldavad, parī elab edasi Pärsia, Kesk-Aasia ja Nuristani rahvausus, Zahhaki ja Kavehi lugu on Iraanis elav poliitiline sümbol.
+
+## 1. Jahi / Jeh: abiline, kes äratab peremehe
+
+**Fakt:** Jahi (avesta *jahī-*, *jahika-*, kesk-pärsia *jeh*) on Vendidadis naine, kelle pilk kuivatab kolmandiku jõgedest ja taimestikust ning puudutus närtsitab kolmandiku uskliku headest mõtetest, sõnadest ja tegudest (Vendidad 18.63–64); ta on halvem kui teised Ahrimani väärloodud (18.65). Manthra spenta, püha sõna, on tema vastu ravim. Bundahishnis on ta deemonitar, kes teise 3000 aasta lõpus äratab Ahrimani tema uinakust: teised deemonid olid teda asjatult õhutanud, Jahi lubab hävitada Ohrmazdi loodud, Ahriman suudleb teda pealaele ja sellest hetkest on ta esimene, keda menstruatsiooni veri reostab (Bundahishn 4.4 ja edasi). Ta määratakse naiste rüvetajaks ja tema kaudu saavad naised mensesed. Zadsprami valikutes on ta Jeh-dev, deemon-hoor, Ahrimani kuninganna, kes juhib deemonitaride väge kõigi naiste ja nende kaudu meeste rikkumiseks. De Jong: nimi ise tähendab naist, „hoor" on hilisem tõlgendus; khotani sugulane jsicā tähendab tüdrukut.
+
+**Loogika-tuletus:** kratt tehakse ja ta töötab peremehele; Jahi on ainus abiline atlases, kes äratab peremehe enda ja käivitab kogu sõja ühe lausega — peremees on jõude ja abiline on algataja. Hind pöördub ümber: mitte peremees ei maksa, vaid abiline maksab oma kehaga ja hind kandub edasi kõigile naistele igas kuus. Seiskamine on puhtusreeglid ja püha sõna, mitte nupp. Veebibaasi väljad: *abiline äratab peremehe*, *hind abilise kehal*, *tõlge kui kihistus*.
+
+## 2. Pairika: deemon, kellest saab haldjas
+
+**Fakt:** Pairika (avesta *pairikā-*, kesk-pärsia *parīg*, pärsia *parī*) on naissoost deemonite klass, tõlgitud nõid või võluritar. Avestas esinevad nad koos deemonite ja nõidadega (Yasht 10.34, 14.4) ja Vendidad 11.9 järgi tuleb nende vastu võidelda, sest nad on tule, vee, maa, veise ja taime vastased. Zarathustra Ahuna Vairya palve eest nad põgenevad (Yasht 11.6). Nimega pairikad: Duzyairya, „halb aasta", põud, keda kurja kõnega inimesed meelitavalt Huyairya, „hea aasta", kutsuvad ja kelle vastu Ahura Mazda tegi Tishtrya tähe; Xnathaiti, kes klammerdus kangelase Keresaspa külge ja andis ta magavana vaenlasele (Vendidad 1.10); mush-pairika, roti-nõid (Yasna 16.8, 68.8). Tishtrya hymnis lendavad pairikad „uss-tähtede" kujul maa ja taeva vahel Vourukasha mere kohal — langevad tähed on nende kehad. Hiljem lõheneb kuju: manihheismis ja osas kesk-pärsia tekstides jääb parīg kurjaks, islami perioodi Pärsia luules saab parī kõige ilusamaks tiibadega olendiks, kelle nägu on ilu mõõt, ja sõna seguneb džinniga. Nuristanis ja Kesk-Aasias süüdistatakse parisid siiani hulluses ja neid ravitakse pari-khani, pari-lugeja, abil.
+
+**Loogika-tuletus:** nimi rändab ja olend pöördub vastupidiseks — deemonist haldjas ilma nime vahetamata. Krati nimi jääb töö juurde, pairika nimi jääb alles ja moraal vahetub. Seiskamine on palve, hiljem ravi ja lepitamine: sama olendit aetakse ära ühes kihis ja kutsutakse appi teises. Veebibaasi väljad: *nimi jääb, moraal pöördub*, *langev täht kehana*, *meelitav hüüdnimi*.
+
+## 3. Az: ahnus, kes sööb iseennast, ja keha kui vangla
+
+**Fakt:** Az (avesta *āzi-*, kesk-pärsia *āz*) on ahnus, iha, õgardlus. Avestas on ta tule Atari vastane (Vendidad 18.19–22), keda võidavad ohvri piim ja rasv (Yasna 16.8) või khvarenah, hiilgus (Yasht 18.1), ja ta on seal väike. Kesk-pärsia tekstides kasvab ta suureks: ta on õgardlus rahulolu, hunsandih, vastandina ja kõige tõsisem oht pühale püüdlusele, sest ta hävitab inimese keha jõu ja takistab usu kohuseid. Bundahishn 28.27: Az neelab kõik ja kui midagi ei leidu, sööb omaenda keha; kogu maailma vara teda ei täida ega rahulda; ahne silm on aas, milles maailm on eimiski. Ta lastakse lahti juba Gayomardi, ürg-inimese, peale ja eshatoloogias on tema ja Ahriman viimased võidetud deemonid, vastased Srosh ja Ohrmazd. Zurvanismis on Az deemonite väe juht. Manihheismis on Az naissoost, aine ja kuri ise: ta tegi inimese keha ja vangistas sinna hinge, valguse osakese, et inimene unustaks oma jumaliku päritolu ja jääks pääsemisest ilma.
+
+**Loogika-tuletus:** kratt varastab peremehele ja hind on veri; Az on varastamine ilma peremeheta ja ilma küllastumiseta — töö, millel puudub seiskamistingimus. Manihheismi kiht on atlase jaoks eriline: siin tehakse keha mitte abiliseks, vaid vanglaks hingele, ja tegija on vaenlane. Tehtud keha võib olla tööriist, anum või vangla. Veebibaasi väljad: *küllastumatu töö*, *keha vanglana*, *viimane võidetud*.
+
+## 4. Kunda: nõidade ratsu
+
+**Fakt:** Kunda (avesta *kunda-*, naissoost *kundi*, kesk-pärsia *kundak*) on Dhalla järgi deemon põrgu väravas: Sraosha kutsutakse teda lööma, Ahura Mazda tuli ajab ta ära, ta on purjus ilma joomata ja viskab kurjade hinged põrgusse (Yasht 24.26 viide, Vendidad 19.41). Bundahishn 28.42 ütleb ühe lausega: Kundak on nõidade ratsu, baarak. Hilisem manihheismi vastane tekst segab ta Kuni deemoniga, kelle nahast tehti taevas, lihast maa, luudest mäed ja juustest puud — Westi märkus peab seda Kunda nime moonutuseks, mitte kindlaks samasuseks.
+
+**Loogika-tuletus:** abiline sõiduvahendina on atlases uus töö: kratt kannab vara, Kunda kannab nõida ennast. Peremees on siin inimene, kes ratsutab deemoni seljas — lepingut ei kirjeldata, hind ja seiskamine puuduvad, on ainult loitsud tema äraajamiseks. Ühe lause deemon näitab, kui õhuke võib kaart olla ja silt peab seda ütlema. Veebibaasi väljad: *abiline ratsuna*, *ühe lause kaart*, *purjus ilma joomata*.
+
+## 5. Spenjaghri: abilise abiline vihma vastu
+
+**Fakt:** Spenjaghri (avesta *spenjaghri-*, kesk-pärsia *aspenjargak*, *spengaghra*) esineb Avestas üks kord, Vendidad 19.40, kus Vazishta, välgutuli, on tema lööja. Bundahishn 7: Tishtrya ja Apaosha võitluses vihma pärast vaidlevad deemonid Aspenjargak ja Apaosh vihma vastu ja tuli Vazishta pöörab oma nuia; löögi all teeb Aspenjargak kohutavat häält, nagu nüüdki vihma toojaga võideldes kostab mürin ja välk. Bundahishn 28.39: Apaosh ja Aspenjargak on need, kes jäävad vihmaga vaidlema. Dhalla: ahnete valitsejate ja valede kohtunike kuri silm takistab vihma langemist ja Spenjagra ühineb selles Apaoshaga.
+
+**Loogika-tuletus:** siin on abiline abilisele: Apaosha peab põuda, Spenjaghri hoiab vihma kinni tema kõrval ja vastane on välk ise. Krati maailmas on üks abiline ja üks peremees; siin on paar ja vastaspaar, Tishtrya ja Vazishta. Hääl on keha osa: mürin on deemoni karje löögi all. Veebibaasi väljad: *abilise abiline*, *hääl kehana*, *paar vastaspaari vastu*.
+
+## 6. Azi Dahaka: lohe, keda ei tapeta, vaid seotakse
+
+**Fakt:** Azi Dahaka (avesta *aži dahāka*, kesk-pärsia *dahāg*) on kolme suu, kolme pea ja kuue silmaga, tuhande kavalusega, väga tugev deemonlik druj, keda Angra Mainyu tegi materiaalse maailma vastu. Yasna 9: Thraetaona, Athwya poeg, lõi Azi Dahakat. Yasht 5: lohe ohverdas Anahitale Bawri maal sada hobust, tuhat härga ja kümme tuhat lammast ja palus teha seitse maailma piirkonda inimestest tühjaks; Anahita keeldus. Yasht 19: Azi Dahaka ja tuli Atar võitlevad khvarenahi, kuningliku hiilguse, pärast, mis Yima juurest lahkus. Traditsioon ei tapa teda: Thraetaona seob ta Damavandi mäe alla ja ta jääb sinna maailma lõpuni, mil Keresaspa ta tapab. India sugulane ahi on Vritra, aga Iraanis võitlevad lohedega surelikud kangelased, mitte jumalad.
+
+**Loogika-tuletus:** seiskamine on sidumine, mitte hävitamine, ja põhjus on süsteemi oma: lohe peab jääma elama lõpuaja jaoks. Kratt peatatakse võimatu ülesande või põletamisega kohe; siin on peatumine tuhandeid aastaid kestev hoiustamine mäe sees. Ohverdamine näitab ka piiri: lohe palub jumalannalt abi ja jumalanna keeldub — abiline võib paluda ja vastus võib olla ei. Veebibaasi väljad: *sidumine hävitamise asemel*, *keeldutud ohver*, *lõpuaja hoiustamine*.
+
+## 7. Zahhak: lohe saab inimeseks ja maod õlgadele
+
+**Fakt:** Ferdowsi Shahnameh's (valmis u 1010) on Zahhak araabia valitseja Merdasi poeg, inimene, mitte lohe. Iblis suudleb tema õlgu ja õlgadest kasvavad kaks musta madu; maod lõigatakse ära ja kasvavad tagasi. Maod nõuavad iga öö kahe noormehe ajusid ja tuhat aastat toidetakse neid nii, et Zahhak ise ei saaks söödud. Kaks kokka, Armayel ja Garmayel, päästavad iga öö ühe noormehe, segades ühe aju lambaajuga. Zahhak võtab trooni Jamshidilt, sep Kaveh tõstab mässu oma nahkpõlle lipu all ja Fereydun, Thraetaona hilisem nimi, võidab Zahhaki ja seob ta Damavandi mäe alla. Khaleghi-Motlagh: maod õlgadel on mälestus tema kunagisest roomaja kehast.
+
+**Loogika-tuletus:** keha kahaneb lohest inimeseks ja maod kolivad peadest õlgadele, aga töö jääb samaks: söömine, mida ei saa lõpetada. Hind maksab kogu rahvas iga öö kahe noormehega — krati hind on peremehe hing, Zahhaki hind on alamate lapsed. Kokad on atlase ainus vastupanu töö sees: abilised, kes petavad toitmise reeglit poole võrra. Veebibaasi väljad: *keha kahaneb, töö jääb*, *hind rahva peal*, *petmine töö sees*.
+
+## Verdikt ja veebibaas
+
+**Loogika-tuletus:** Iraan jätk 9 näitab iha ja ahnuse ametkonda ning lohe, kes läbib kolm keha. Kolm hinna liiki: märk kehal (Jahi suudlus ja mensesed), küllastumatus (Az sööb ennast, Zahhaki maod nõuavad ajusid) ja rahva hind (kaks noormeest öösel). Kolm seiskamise liiki: palve ja puhtus (Ahuna Vairya pairikade vastu, manthra spenta Jahi vastu), rahulolu ja vastane (hunsandih Azi vastu, Vazishta välk Spenjaghri vastu, Sraosha Kunda vastu) ja sidumine (Damavand). Krati maailmaga võrreldes on siin peremees nõrk või puudub: Jahi äratab peremehe, Azil peremeest ei ole, Zahhak on maode peremees ja vang korraga. Uued väljad: abiline äratab peremehe, hind abilise kehal, tõlge kui kihistus, nimi jääb moraal pöördub, langev täht kehana, küllastumatu töö, keha vanglana, abiline ratsuna, abilise abiline, hääl kehana, sidumine hävitamise asemel, keeldutud ohver, keha kahaneb töö jääb, hind rahva peal, petmine töö sees.
+
+Kaardid: jahi-jeh-iran, pairika-iran, az-iran, kunda-iran, spenjaghri-iran, azi-dahaka-iran, zahhak-iran. Servad s1348–s1354.
+
+## Allikad
+
+- Jeh, Encyclopedia.com (Choksy, de Jong): https://www.encyclopedia.com/social-sciences/encyclopedias-almanacs-transcripts-and-maps/jeh
+- Jahi, Wikipedia ülevaade allikatega: https://en.wikipedia.org/wiki/Jahi
+- Pairikā, Encyclopaedia Iranica, Siamak Adhami: https://www.iranicaonline.org/articles/pairika/?generate_pdf=1
+- Āz, Encyclopaedia Iranica, J. P. Asmussen: https://www.iranicaonline.org/articles/az-iranian-demon/
+- Greater Bundahishn, Anklesaria tõlge, peatükk 27: https://www.avesta.org/mp/grb27.htm
+- Dhalla, History of Zoroastrianism (1938), peatükk 27: https://en.wikisource.org/wiki/History_of_Zoroastrianism/Chapter_27
+- Aždahā i. In Old and Middle Iranian, Encyclopaedia Iranica: https://www.iranicaonline.org/articles/azdaha/azdaha-i-in-old-and-middle-iranian/
+- Zahhak, Wikipedia ülevaade allikatega: https://en.wikipedia.org/wiki/Zahhak
