@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LISP oravapesa — uuringu kogumisleht</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:860px;margin:0 auto;padding:24px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.7em} h2{margin-top:1.6em;color:#d8b36a} a{color:#8fc7e8}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:16px 20px;margin:14px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8}
+.small{color:#9aa3ad;font-size:.9em}
+</style></head><body>
+<h1>( LISP oravapesa )</h1>
+<p>Kogumisleht. Alguses kogume varusid — <b>julgemalt</b> (hüpoteesid, lost potential, AI-keeled) ja <b>vaiksemalt</b> (kontrollitud faktid, versioonid, kasutus). Iga 45 minuti tagant lisandub uus suur pakk suure uuringukava järgi. Hiljem kujundame ümber ja otsustame, mida infoga teha.</p>
+<p class="small">Alustatud 2026-12-14 01:10 EET · Kava: <a href="00-suure-uuringu-kava.md">00-suure-uuringu-kava.md</a></p>
+
+<div class="card"><h2>Tuum ühe lausega</h2>
+<p><span class="tag">Logic-deduction</span> Lisp ei ole üks keel, vaid idee: <b>programm ja andmed on sama kujuga</b> — <code>(f a b)</code> — seega programm saab programme ehitada, lugeda ja muuta. Inimesele on sulud koormus, masinale kingitus.</p></div>
+
+<div class="card"><h2>Pakk 1 · 2026-12-14 — ajalugu, kasutus, murded, AI-keeled</h2>
+<ul>
+<li><b>Fact:</b> McCarthy 1958 MIT, sümbolid mitte numbrid; eval oli teooria, Russell tegi sellest interpretaatori; GC, REPL, if, funktsioonid väärtustena — kõik Lispist.</li>
+<li><b>Fact:</b> Lisp masinad 70–100k dollarit, Symbolics esimene .com; 1987 turg kukkus hinna ja AI talve tõttu, mitte idee tõttu.</li>
+<li><b>Theory:</b> Kaotati keskkond (elav image), mitte keel. Notebookid ja hot-reload on selle tagasitulek tükikaupa.</li>
+<li><b>Kasutus:</b> Google Flights/ITA, Grammarly, Nubank Clojure, Emacs Lisp, AutoLISP, Guix Scheme, Naughty Dog GOAL.</li>
+<li><b>Murded:</b> Common Lisp, Scheme, Racket, Clojure, Hy (Python), Fennel (Lua), Carp (C, borrow), Janet, Ferret, Clarity, uLisp — Clojure-laadseid ~90.</li>
+<li><b>AI-keeled:</b> AgentSlang, Lacuna Scheme, RTFS — uued agentkeeled ehitatakse teadlikult S-expressionidele.</li>
+</ul>
+<p><a href="01-pakk-2026-12-14-ajalugu-kasutus-ai-keeled.md">Pakk 1 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 2 · 2026-12-14 — lost potential süvitsi</h2>
+<ul>
+<li><b>Fact (kuum):</b> Genera elustub detsembris 2026 — tasuta mitteäriline litsents, Portable Genera beeta, uued XL1200 emulaatorid LLM-i abiga. Mitte avatud lähtekood, kuigi nii väideti.</li>
+<li><b>Fact:</b> Symbolics tipp 1986: müük 114M dollarit; 1987 kahjum 25,5M. LMI pankrot 1987, Symbolics Chapter 11 1993, varad müüdi ~535k eest.</li>
+<li><b>Fact:</b> Genera oli täielikult Lispis, lähtekood kaasas; Dynamic Windows presentations — ekraanil asi ise, mitte asja pilt.</li>
+<li><b>Logic-deduction:</b> Kolm tuge kukkusid korraga: odav riistvara, DARPA raha, ekspert-süsteemide haprus. Dylan eemaldas sulud ja kaotas ikka — süntaks ei olnud põhjus.</li>
+<li><b>Theory:</b> Image-mudel võib tagasi tulla agendi koduna, mitte tööjaamana. Medley Interlisp taastamine (avatud) vs Genera (suletud, tasuta) on elav pinge.</li>
+</ul>
+<p><a href="02-pakk-2026-12-14-lost-potential.md">Pakk 2 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 3 · 2026-12-14 — kombinatsioonid</h2>
+<ul>
+<li><b>Logic-deduction:</b> Kaks suunda: Lisp külalisena suure hosti sees (Hy Pythonis, Steel Rustis) vs Lisp nahana, mis kaob hosti sisse (Fennel → Lua, Carp → C).</li>
+<li><b>Fact:</b> Hy 1.3.1 kompileerub Pythoni AST-ks, makrod täisvõimsad, tootmine nišš. Fennel 1.6.1: runtime'i pole, väljund loetav Lua; mängud (TIC-80, LÖVE) ja Neovim.</li>
+<li><b>Fact (kuum):</b> Carp 0.6.0 pärast 4-aastast pausi + Metacarp self-hosting kompilaator; jank nimetatakse ümber ClojureNative'iks (11. dets 2026). Steel 0.8.3 Helix pluginite jaoks, ikka forkis.</li>
+<li><b>Fact:</b> Datomic tasuta, aga mitte avatud lähtekood; päringud on andmed (EDN), datomid muutumatud koos ajalooga. XTDB loobus Datalogist SQL kasuks.</li>
+<li><b>Fact:</b> WASM: Guile Hoot 0.10.0 on küpsem tee (Wasm GC + tail calls, Safari 26); Lisp võitis brauseris JS kaudu (Logseq), mitte WASM kaudu. Clarity: Lisp süntaks piirangute, mitte võimsuse pärast.</li>
+</ul>
+<p><a href="03-pakk-2026-12-14-kombinatsioonid.md">Pakk 3 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 4 · 2026-12-14 — AI keelte kataloog</h2>
+<ul>
+<li><b>Fact (kuum):</b> Väli on päris: agentlanguages.dev kataloogis 71 agentkeelt (13. dets 2026), septembris oli 42. Kolm laagrit: süntaktiline, verifitseerimine, orkestreerimine.</li>
+<li><b>Logic-deduction:</b> Lisp ei domineeri: 71 keelest ainult Lion ja Pel kannavad Lisp silti. Võitja ei ole süntaks, vaid kontrollija — mudel kirjutab, masin kontrollib enne käivitamist.</li>
+<li><b>Fact:</b> ASL väidab 98,3% vähem parandusi, aga on pre-release, binaare pole ja makro-ülesannete läbimine 13,5%. Lacuna Scheme: üks murre, kaks keskkonda, tier-gated efektid. Pel ainult paber, RTFS tõendid õhukesed.</li>
+<li><b>Theory:</b> LOOM on meie leid: S-expression + efektiread + provenance väärtuse küljes = meie sildid ja consent-zones keele kujul, juba tehtud.</li>
+<li><b>Fact (vastutõend):</b> Mudelid eksivad sulgudega (NeurIPS 2025) ja agendid redigeerivad Lisp teksti halvasti — S-expression võidab ainult koos struktuurse tööriistaga.</li>
+<li><b>Theory:</b> Meie viis keelekavandit: väidete keel, consent-zones, otsustusmudel, mälukeel, loo keel — üks väike tuum kannaks kõiki.</li>
+</ul>
+<p><a href="04-pakk-2026-12-14-ai-keelte-kataloog.md">Pakk 4 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 5 · 2026-12-14 — loome: muusika, mängud, Pollen, #lang</h2>
+<ul>
+<li><b>Logic-deduction:</b> Loome on koht, kus teos ise on andmed: partituur, mängumaailm, raamat ja keel on vormid, mida saab elavalt ümber kirjutada, ilma et töö peatuks.</li>
+<li><b>Fact:</b> Overtone (Clojure + SuperCollider) elustub pärast raskeid aastaid; Extempore paaritab Scheme juhtkihi xtlang DSP kihiga. Arvo Pärdi Fratres on Extempore õppematerjal.</li>
+<li><b>Fact (vastukaal):</b> Sonic Pi (Ruby) kasvas Overtone'ist välja ja võitis klassiruumi, sest JVM ei mahtunud Raspberry Pi peale. Idee võitis, sulud jäid maha. Alda kirjutati Go-sse ümber sama pakendipõhjuse pärast.</li>
+<li><b>Fact:</b> Kandria (2023) on peaaegu täielikult Common Lispis; GOAL/GOOL olid Naughty Dogi mängukeeled. "Esimene Lisp mäng" oleks vale — Abuse ja GOAL olid enne, erinevus on kogu mootor vs skriptikiht.</li>
+<li><b>Fact:</b> Pollen: raamat on programm. Scribble pöörab teksti ja koodi suhte ümber, märgendid on funktsioonid. Racket #lang: keel on moodul, keeled keelte peal.</li>
+<li><b>Theory:</b> Regilaulu kordus ja Pärdi struktuur on pattern-keele loomulik materjal — Eesti nurk, mida keegi pole veel teinud.</li>
+</ul>
+<p><a href="05-pakk-2026-12-14-loome-muusika-mangud-pollen-lang.md">Pakk 5 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 6 · 2026-12-14 — vastuväited ausalt, miks Python võitis</h2>
+<ul>
+<li><b>Logic-deduction:</b> Kaotus on korrutis: väike ökosüsteem × raske palkamine × killustatus × sulgude esmamulje × külmunud standard. Keele kvaliteet ja levik on eri asjad.</li>
+<li><b>Fact:</b> Python 57,9% (SO 2025, +7 punkti aastaga); Lisp umbes 2,6%, Clojure 1,3% — aga kasutajate rahulolu 55,4% ja 48,7%. Väike ja armastatud korraga.</li>
+<li><b>Fact (kuum):</b> Lisp Curse on tagasi teadusena — nov 2026 paber modelleerib curse'i majanduslikult; AI võib sama killustatuse tuua kõigile keeltele.</li>
+<li><b>Fact:</b> Python võitis liimina: koordineerimiskeel C/CUDA teekide peal, virn valmis enne süvaõpet, Jupyter võttis üle REPL-i tööviisi. Üks uks võitis kümme eelist.</li>
+<li><b>Fact:</b> "Lisp on aeglane" on legend — SBCL on C lähedal, aga kiirus on saadav, mitte automaatne. Tüübid on lahendatud saartena (Typed Racket, Coalton), õmblus paistab.</li>
+<li><b>Theory:</b> Võidutsoon: väike tiim, pikk elu, muudetav maailm. Agendid kaotavad palkamise seina — curse'i hind langeb.</li>
+</ul>
+<p><a href="06-pakk-2026-12-14-vastuvaided-miks-python-voitis.md">Pakk 6 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 7 · 2026-12-14 — hüpoteetilised tulevikud, future hoped</h2>
+<ul>
+<li><b>Fact (kuum):</b> The Register 8. dets 2026: vähemalt kuus Lisp OS-i aktiivses arenduses — Mezzano, ChrysaLisp 7.5, Lone ning LLM-ajastu Modus-Lisp, Clara OS, Schevana. Kernel on odav; küsimus on, kas keegi jääb sinna elama.</li>
+<li><b>Logic-deduction:</b> Neli tulevikku konkureerivad: elav image (Genera), agent-OS, deterministlik logi (Urbit), capability-võrk (Goblins). Kõik ütlevad: failid + eraldi programmid on vale mudel.</li>
+<li><b>Fact (müüja väide):</b> Symbolics väidab sajakordset tootlikkust LLM + Genera image'iga. Sõltumatut mõõtmist ei ole; ära upita faktiks.</li>
+<li><b>Logic-deduction:</b> Genera elavus + ambient authority + autonoomne agent on ohtlik. Future hoped: elav image + sündmuste logi + võimekused viidetena. Green/yellow/red tsoonid on selle algeline õige kuju.</li>
+<li><b>Fact:</b> 1000-aastane tarkvara vajab kolme kihti: väike külmutatud tuum, loetavad andmed, elus kultuur. Keel üksi ei päästa — Lisp masinad surid, keel elas.</li>
+<li><b>Theory:</b> AI käes evolutsioneeruv keel on tuum + agendi kirjutatud makrod kontrolli all, mitte uus keel. Ilma ühise tuumata saame curse'i masina kiirusel.</li>
+</ul>
+<p><a href="07-pakk-2026-12-14-hupoteetilised-tulevikud.md">Pakk 7 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 8 · 2026-12-14 — Marguse nurk: katsed, päriselt käivitatud</h2>
+<ul>
+<li><b>Fact:</b> Kuus katset Hy 1.3.1 peal, 150 rida, kõik töötavad: väidete keel, consent-tsoonid, datom-pood, makro-audit, agentide ruumi sõnum, regilaulu muster.</li>
+<li><b>Fact:</b> Väidete kontrollija leidis ise Genera vastuolu ja lükkas tagasi Fact sildi ilma allikata. Marguse reeglid on masinloetavad.</li>
+<li><b>Fact:</b> Consent-policy andmetena: tundmatu tegevus = punane; MCP annotatsioon ei ole tõend, router otsustab.</li>
+<li><b>Fact (vaikne lõks):</b> Hy Keyword ei võrdu stringi ega sümboliga — kontroll vaikis, ei karjunud. Iga reegel vajab halba näidet, mis peab läbi kukkuma.</li>
+<li><b>Logic-deduction:</b> Ehitada tasub vorm ja kontrollija, mitte uut keelt. JSON väljund hoiab ukse lahti.</li>
+</ul>
+<p><a href="08-pakk-2026-12-14-marguse-nurk-katsed.md">Pakk 8 täistekst tulemustega</a></p></div>
+
+<div class="card"><h2>Pakk 9 · 2026-12-14 — süntees: tõestatud / likely / theory, mida ehitada</h2>
+<ul>
+<li><b>Logic-deduction:</b> Lisp kaotas turu, mitte idee. Hind, ökosüsteem, palkamine ja killustatus — mitte sulud üksi. Dylan eemaldas sulud ja kaotas ikka.</li>
+<li><b>Fact (audit):</b> Pakid 1-8 + 2b: 13 170 sõna, 179 välislinki, sildid Fact 186 / Theory 76 / Logic-deduction 58 / Likely 24. Likely on alakasutatud — järgmises faasis julgemalt.</li>
+<li><b>Fact:</b> Tõestatud tuum: tootmiskasutus elus, Genera elustub dets 2026 (suletud, mitte avatud), agentkeelte kataloog 42 → 71, Lisp silti kannab 2/71, mudelid eksivad sulgudega, Python võitis liimina.</li>
+<li><b>Theory (tõestamata):</b> Agent-OS kui Genera järeltulija; Symbolics sajakordne väide; ASL 98,3%. Kõige valjemad väited on kõige nõrgemad.</li>
+<li><b>Logic-deduction (otsus):</b> Ehitada vorm ja kontrollija — väited, tsoonid, sõnumid ühe tuumana, JSON väljundiga. Mitte ehitada: oma keel, oma Lisp OS. Need on curse'i ja Lisp masinate vea kordamine.</li>
+<li><b>Logic-deduction:</b> Järgmine faas on mõõtmine, mitte kogumine: väidete vorm päris väidete peal, LLM sulgude täpsus, Hy vs Babashka vs Python+EDN.</li>
+</ul>
+<p><a href="09-pakk-2026-12-14-syntees-mida-ehitada.md">Pakk 9 täistekst otsustusmaatriksiga</a></p></div>
+
+<div class="card"><h2>Pakk 10 · 2026-12-14 — mõõtmine: väidete vorm, sulud, tootmisvalik</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Pakkidest eraldus 285 sildiga väidet: Fact 167, Theory 60, Logic-deduction 49, Likely ainult 9. Fact väidetest 44-l ei ole linki samal real — meie enda kontrollija kukutaks meie enda pakid läbi. Vormi auk: tõendi tüüp puudub.</li>
+<li><b>Fact (mõõdetud):</b> Lame väide on kõigis vormides ühe sulupaariga. EDN-map 185 märki ja 4,2 jutumärki, JSON 197 märki ja 14,2 jutumärki. Pesastamisel EDN eri sulutüübid ei kuhju jadaks, Hy ja JSON kuhjuvad.</li>
+<li><b>Fact (mõõdetud):</b> Vea süstimine: EDN 6/6 ja JSON 5/5 mutatsiooni püütud 40/40. Parseri turvalisus on võrdne; erinevus on veasõnumis. Hy sõnum caret-asukohaga on loetavaim, JSON sõnum eksitab inimest.</li>
+<li><b>Fact (mõõdetud):</b> Käivitus: Python 34 ms, Hy 362 ms. Babashkat masinas ei ole — paigaldus on kollane otsus Margusele. Otsus: EDN tekst + Python kontrollija + JSON väljund; Hy katseteks.</li>
+<li><b>Fact:</b> Hy failikäivituse vea põhjus leitud: Hy 1.3.1 eeldab Python 3.12.6 runpy käitumist, masina Python on 3.12.3. Stdin ja -c töötavad, fail mitte.</li>
+<li><b>Theory (tõestamata):</b> Mudelite sulgude täpsust otse ei mõõdetud — enda väljundi parseerimine ei ole sõltumatu mõõtmine. Lame vorm on kirjanduse ja meie mõõtmise järgi turvaline valik.</li>
+</ul>
+<p><a href="10-pakk-2026-12-14-mootmine-vaidete-vorm.md">Pakk 10 täistekst mõõtmistabelitega</a></p></div>
+
+<div class="card"><h2>Pakk 11 · 2026-12-14 — LOOM/Lion süvitsi: provenance trust gate päris andmetega</h2>
+<ul>
+<li><b>Fact:</b> LOOM on päris ja avatud (MIT, üks inimene Ukrainast): S-expression keel, efektiread, capability-õmblused, provenance väärtuse küljes ja trust gate, mis nõuab N sõltumatut mitte-AI ankrut. "AI proposes, the compiler disposes."</li>
+<li><b>Fact (mõõdetud):</b> Meie 357 väidet LOOM-i reeglite järgi: Fact 199-st läbib trust-1 värava 126, trust-2 ainult 40; rollivärav (kood + ülevaatus eri mitte-AI autoritelt) 0/357. Kirjutaja ja kontrollija on sama AI, ratifitseerimine ei ole vormis kirjas.</li>
+<li><b>Logic-deduction:</b> Meie silt Fact on praegu lubadus, mitte värav. Parandus on kolm välja EDN vormi: evidence tüüp, ankrud, ratified-by. Siis arvutab kontrollija trust taseme ise.</li>
+<li><b>Fact:</b> Lion on vastand: JSON-põhine Lisp, Datalog + Lean-laadsed tõestused + TLA+ ühes runtime'is. LOOM paneb värava keelde, Lion paneb kõik ühte runtime'i, meie vorm istub vahel.</li>
+<li><b>Theory:</b> Võitja ei ole keel, vaid värav seal, kus efekt juhtub. Meie eelis: päris andmed ja päris kasutaja. LOOM-i eelis: värav on kood.</li>
+</ul>
+<p><a href="11-pakk-2026-12-14-loom-lion-trust-gate.md">Pakk 11 täistekst mõõtmisega</a></p></div>
+
+<div class="card"><h2>Pakk 12 · 2026-12-14 — evidence + ratified-by vorm ja kontrollija ehitatud</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Vorm on kood, mitte kavand: lame EDN-map iga väite kohta (evidence tüüp, ankrud, ratified-by, tsoon), Python kontrollija arvutab trust taseme T0/T1/T2/TR. Theory ankrute abil ei tõuse kunagi.</li>
+<li><b>Fact (mõõdetud):</b> 385 väidet pakkidest 1-11: Fact 215-st T2 40, T1 134, T0 41. Evidence tüüp päästis 39 Fact väidet valest T0-st (28 run, 11 pack-ref). Ratified-by on kõigil tühi — ausalt.</li>
+<li><b>Fact (käivitatud):</b> 9 vastase testi läbis, sh ise-ratifitseerimine ja punane tsoon ilma Marguseta. Kontrollijast leiti ja parandati 2 enda viga (github.io ankrute sulatamine, run-viited).</li>
+<li><b>Logic-deduction:</b> Laenud ilma standardit importimata: SLSA subject/predicate, C2PA created vs gathered, Rekor append-only ratifitseerimislogi. Krüptoallkiri lahendaks vale probleemi.</li>
+<li><b>Theory:</b> Margus ratifitseerib reegleid ja erandeid, mitte iga väidet — approval fatigue on mõõdetud mehhanism (93% heakskiite mujal), massklikk tapab tähelepanu.</li>
+</ul>
+<p><a href="12-pakk-2026-12-14-evidence-ratified-vorm-kontrollija.md">Pakk 12 täistekst mõõtmise ja testidega</a></p></div>
+
+<div class="card"><h2>Pakk 13 · 2026-12-14 — avatud küsimused pakkidest 2-8: esmaallikad ja vaikused</h2>
+<ul>
+<li><b>Fact:</b> Portable Genera ärilist hinda ei ole avaldatud: beeta, äriline pakkumine "within the next few months", praegu kutsepõhine tasuta mitteäriline Friends of Symbolics. Vaba kasutada ei ole avatud lähtekood.</li>
+<li><b>Fact (esmaallikas):</b> Naughty Dog DC ehitati Racketis (Liebgold, RacketCon 2013): The Last of Us 6000 DC faili, 120 MB lähtekoodi; S-expression oli disaineritele raske müüa, eriti Emacsiga.</li>
+<li><b>Fact:</b> Coalton tootmises: quilc kvantkompilaatori discrete compilation Coaltonis (esmaallikas, uuendatud 2025); kaitseväide on nõrgem. Tüübid väravas, ülejäänu dünaamiline.</li>
+<li><b>Fact (dokumenteeritud vaikus):</b> Hy ja Open Dylan nimelisi tootmiskasutajaid ei leidu; sulgude loetavuse kontrollitud HCI uuringut ei leidu. Dylan eemaldas sulud ja ei võitnud — takistus on ökosüsteem.</li>
+<li><b>Fact:</b> SO Survey 2026: Lisp admired 55.4% (üle Pythoni 50.6%), desired ainult 3.5%. Kes proovib, jääb; rahulolu ei muutu levikuks.</li>
+<li><b>Fact (vastuolu):</b> Extempore litsentsil on kolm vastust: BSD-3 README tekstis, MIT vanades slaidides, "litsents puudub" automaatse kontrolli järgi. Masinloetav koht loeb.</li>
+</ul>
+<p><a href="13-pakk-2026-12-14-avatud-kusimused-pakkidest-2-8.md">Pakk 13 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 14 · 2026-12-14 — värav enne avaldamist, T0 audit, ratifitseerimislogi</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> 417 väidet pakkidest 1-13, Fact 232-st T0 42. Audit: 31 on mõõtmisartefakt (tõend naaberreal), 11 on päris auk nimekirjana. Parandusnimekiri on 11 rida, mitte 42.</li>
+<li><b>Fact (käivitatud):</b> Avaldamiseelne värav ehitatud. Esimene versioon lekkis (naaberrea link kattis toetuseta väite, halb sünteetiline pakk läbis), parandatud; nüüd halb pakk BLOCK, pakid 03 ja 13 PASS, see pakk WARN (värav kirjeldab ise nõrka allikat).</li>
+<li><b>Fact (käivitatud):</b> Ratifitseerimislogi räsi-ahel: muutmine ja kustutamine mõlemad tuvastatud. Viis reeglit katavad 44/42/159/8 väidet; ratified-by on ausalt tühi simulatsioon, Marguse otsus ootab.</li>
+<li><b>Fact (vastuolu):</b> ASL autor tunnistab blogis, et salvestatud võrdlusmõõtmist ei ole ja vanad benchmarki arvud on tagasi võetud — samal ajal levib HN-is 98,3 protsendi väide. RTFS esmaallikas puudub ikka (ainult skill-peeglid).</li>
+<li><b>Fact:</b> AGATE esmaallikas leitud (arXiv 2609.30830): värav küsib tegevuse kohta kes volitas ja kust andmed tulid; paber raporteerib ise ümberkirjutamise möödapääsu. Sama idee mis meie vorm, tegevuse poolel.</li>
+</ul>
+<p><a href="14-pakk-2026-12-14-vaarav-t0-audit-ratifitseerimislogi.md">Pakk 14 täistekst auditi ja testidega</a></p></div>
+
+<div class="card"><h2>Pakk 15 · 2026-12-14 — Lisp OS-id esmaallikast: Modus, Clara, Schevana, Urbit, Goblins</h2>
+<ul>
+<li><b>Fact (kuum):</b> Modus on palju suurem kui Register näitas: MIT, bare-metal + hosted, ANSI test 21681/21681, 72 repot, 799 commiti nädalas, väljalasked SEV-SNP attesteeritud masinas, agent keeldub attesteerimata marsruudist. Värav: PASS, 44 väidet.</li>
+<li><b>Fact:</b> ClaraOS GPL-3.0, C kernel UEFI-na + Common Lisp peal, ANSI 15600+/21953 CI-s. Schevana 345 koodirida Chez Scheme'is, litsents esmaallikast leidmata, järeltulija Lean Machine juba olemas. Uus 10. dets: lisp-over-linux, SBCL on PID 1.</li>
+<li><b>Fact:</b> Urbit elus: Directed Messaging live juuli 2026, Tlon avalik registreerumine + AI agent igale kontole. Aga kasutajate arv on 2022 hinnang (mõni tuhat) ja vahepeal juhtimiskriis. Logi ei päästa omanikuta.</li>
+<li><b>Fact (vaikus):</b> Goblins päriskasutus on game jam mäng Polydraw (handoff üle krüpteeritud relay töötab), tootmiskasutajat väljaspool Spritelyt ei leidu. Agent-OS paber ei maini Lisp masinat üldse.</li>
+<li><b>Logic-deduction:</b> Sajakordne tootlikkus on ilma ülevaatuseta tõene ja kasutu; ülevaatusega 1,12-1,39 korda. Meie värav on ülevaatuse hind, mis sajakordsest arvust puudu on.</li>
+</ul>
+<p><a href="15-pakk-2026-12-14-lisp-os-id-esmaallikad-urbit-goblins.md">Pakk 15 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 16 · 2026-12-14 — 11 T0 augu parandus kattekihina, XL1200, Genera versioon</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Kattekiht (overlay) koodina: 11 T0 auku kaardistatud, triivikontroll puhas, 10 kaetud (2 esmaallikas, 1 parandus, 2 pack-ref, 3 run-artefakt, 2 eneseviide), 1 jääb ausalt T0 (pakk 01 Hy provenance artefakt puudub). Vanu pakke ei muudetud. Värav: PASS, 29 väidet.</li>
+<li><b>Fact (esmaallikas):</b> Masterscope ja Programmer's Assistant nüüd 1983 Interlispi käsiraamatust (Xerox PARC arhiiv): Masinter, WHO CALLS, nummerdatud sündmused, UNDO pööras SETQ ja REMPROP tagasi.</li>
+<li><b>Fact (parandus):</b> Symbolicsi tulud MIT juhtumiuuringust täpselt (101,6 / 82,1 / 55,6M), aga 7000 on Newquisti tsitaat paigaldatud baasist, mitte müüdud arv. Järeldus seisab tulude peal.</li>
+<li><b>Fact:</b> XL1200 emulaator MIT (unya/xl1200-emu, puhta ruumi Boot PROM, Genera 8.3 meedia kasutajalt), MiSTer core GPL-2.0 ametlik. Uks avatud, tuba ikka Symbolicsi oma. Genera 2.0.6 (2024) vs 2.0.8 (2026, ainult Wikipedia) ei ole vastuolu, vaid kaks kuupäeva.</li>
+<li><b>Fact (vaikus):</b> Schevana litsents ikka leidmata: avalik repo ilma litsentsita on õppematerjal, mitte ehitusmaterjal. Üks foorumikasutaja on seda päriselt proovinud.</li>
+<li><b>Logic-deduction:</b> Run-markeri kitsendamine üksi vahetab vale-run vea vale-T0 veaks (48 vs 13 rida). Õige parandus on värava reegel: run-väide kannab artefaktiviidet samal real.</li>
+</ul>
+<p><a href="16-pakk-2026-12-14-t0-parandus-xl1200-genera-versioon.md">Pakk 16 täistekst kattekihi ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 17 · 2026-12-14 — värav v3, SO 2026, DC, sulgude mõõtmine, artefakt leitud</h2>
+<ul>
+<li><b>Fact (mõõdetud, kuum):</b> Värav v3 ehitatud: run-väide kannab artefaktiviidet samal real ja artefakti olemasolu kontrollitakse failisüsteemis. 6 vastase testi õigesti, pakk 17 PASS 36 väidet. Vanad pakid: 8 PASS, 9 BLOCK (54 toetamata rida, sama T0 pilt).</li>
+<li><b>Fact:</b> Paki 01 kadunud artefakt leitud teisest kaustast (d2-lisp/provenance.hy, 18 testi PASS logis). Kõik 11 T0 auku nüüd kaetud. Samas kaustas derive/sealed/signed/checker kihid — sama usaldusmasin teist teed.</li>
+<li><b>Fact:</b> SO 2026 esmaallikast: Lisp kasutus 2,6%, Clojure 1,3%; admired 55,4% ja 48,7%. Väike ja rahulolev keel, probleem on värbamine, mitte rahulolu.</li>
+<li><b>Fact (vastuolu):</b> Nov 2026 mõõtmine: 6/12 Common Lisp lahtrit ei laadinud LLM käes sulgude pärast, JS 12/12. Sulud on kingitus kontrollijale, koormus kirjutajale. NeurIPS 2025: mehhanismi viga, steering parandab.</li>
+<li><b>Fact (vaikus):</b> DC praegune kasutus esmaallikast ikka kinnitamata; nõrk allikas ütleb ligi 8000 faili Remasteredis. OpenGOAL triloogia pordid 2026 valmis.</li>
+<li><b>Logic-deduction:</b> lisp-over-linux (MIT, SBCL PID 1, agent image-is) vs Lean Machine (üks muutmata väärtus, üks undo). Marguse ära-kirjuta-üle reegel on Lean pool, agentide elus töö on teine pool.</li>
+</ul>
+<p><a href="17-pakk-2026-12-14-vaarav-v3-so2026-dc-sulgude-mootmine.md">Pakk 17 täistekst värava ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 18 · 2026-12-14 — d2-lisp kihid, väravaga ühendamine, sulgude korpus</h2>
+<ul>
+<li><b>Fact (mõõdetud, kuum):</b> d2-lisp neli kihti (provenance, derive, sealed, signed+checker) loetud süvitsi ja kõik 82 testi uuesti käivitatud: 18+22+18+24, 0 FAIL, logid klapivad. Iga kiht nimetab oma augu testina.</li>
+<li><b>Fact (mõõdetud):</b> Pakkidest 01-17 kokku 576 sildiga väidet (Fact 333, Logic 118, Theory 96, Likely 29). Tuletuse simulatsioon: üks Logic sisend piirab sünteesi, Fact silt oleks pesemine.</li>
+<li><b>Logic-deduction:</b> Värav kontrollib rea tõendit, d2 derive kontrollib tuletuse silti. Süntees saab väravast läbi, aga peab kandma nõrgimat silti. Mõlemad kontrollid vaja.</li>
+<li><b>Fact:</b> W3C PROV kirjeldab provenance, aga ei arvuta nõrgimat silti ega takista pesemist; d2 arvutab ja pitseerib, aga ei räägi PROV keelt. Võimekus-mudel: õigus kitseneb ainult allapoole, nagu silt ja consent tsoonid.</li>
+<li><b>Fact (mõõdetud, hoiatus):</b> Oma Hy korpus 16 faili, 15 tasakaalus — aga see on ellujäänud failide puhtus, mitte esimese katse mõõtmine. Paki 17 6/12 laadimiskukkumist ei lükka see ümber.</li>
+<li><b>Theory:</b> Ühendatud masin: pakk on ümbrik, väide on ahela kirje, süntees on derive, kontrollija eraldi protsess, Marguse ratifitseerimine väljastaja allkiri reeglitele. Otsus Margusel: ühendada või hoida kaks auditeerivat ehitust.</li>
+</ul>
+<p><a href="18-pakk-2026-12-14-d2-lisp-kihid-vaarav-sulgude-korpus.md">Pakk 18 täistekst kihtide ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 19 · 2026-12-14 — L5 konteksti sidumine, caveatid</h2>
+<ul>
+<li><b>Fact (kuum):</b> DSSE allkirjastab tüübi ja pikkused koos kehaga; JWT kontekstiväljad on valikulised ja see on auk. L5 teeb ruumi, küsimuse, eesmärgi, aegumise ja nonce kohustuslikuks allkirja sees.</li>
+<li><b>Fact:</b> Macaroonid (2014) ja Biscuit: iga hoidja saab caveatiga kitsendada ilma väljastajata, eemaldada ei saa. Tühistamine nõuab ikka välist seisundit.</li>
+<li><b>Fact (mõõdetud):</b> Prototüüp 16/16 vastase testi: ruumi/küsimuse/eesmärgi replay tagasi lükatud terve allkirjaga, konteksti võltsimine lõhub allkirja, caveat kitsendab aegumist ja sildi ülempiiri, eemaldamine lõhub ahela, laiendav caveat ei laienda.</li>
+<li><b>Logic-deduction:</b> Neli sõltumatut ehitust sama kujuga: nõrgim silt, võimekus, caveat, consent tsoonid — õigus liigub ainult kitsamaks.</li>
+<li><b>Logic-deduction (piirid):</b> Valetav väljastaja, vale kell ja tühistusnimekirja usaldus jäävad alles. L5 tõestab päritolu ja konteksti, mitte tõde. HMAC prototüübis on ajutine materjal, päris vajab avalikku võtit.</li>
+</ul>
+<p><a href="19-pakk-2026-12-14-l5-konteksti-sidumine-caveatid.md">Pakk 19 täistekst prototüübi ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 20 · 2026-12-14 — L5 Ed25519 päris pakkidel, tühistus ja kell</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Pakid 01-19 said Ed25519 ümbrikud (räsi, ruum, küsimus, eesmärk, aegumine, nonce, keyid), kõik 19 kehtisid ainult avaliku võtmega; ühe baidi muutus ja eesmärgi võltsimine lõhkusid kontrolli; avalik võti ei saa müntida. Ümbrik 560 baiti, allkiri 64 baiti, deterministlik.</li>
+<li><b>Fact (auk, ise leitud):</b> Caveat ei seo hoidjat, kes originaali käes hoiab: originaali esitamine tühistab kitsenduse. Paki 19 sõnastuse parandus — caveat seo ainult saajat, kellele originaali ei antud.</li>
+<li><b>Fact (mõõdetud):</b> Tühistus epoch 2 lükkas pack-07 tagasi, aga vana epoch 1 nimekiri aktsepteeris tühistatu, kuni kontrollija ei nõudnud minimaalset epochit. Aegunud nimekiri fail-closed. Kell 300s taga aktsepteeris 100s aegunud ümbriku.</li>
+<li><b>Logic-deduction:</b> Kolm võtmerolli lahus: agendi run-võti, Marguse ratifitseerimisvõti, tühistusvõti. Agendi allkiri ei ole Marguse nõusolek. Prototüüpvõti hävitati, ümbrikud tõestavad kuju, mitte päritolu.</li>
+<li><b>Theory:</b> Sigstore kuju meie mahus: lühike allkirjastamisaken pluss append-only logi kui kell, mida üks osapool tagasi keerata ei saa.</li>
+</ul>
+<p><a href="20-pakk-2026-12-14-l5-ed25519-paris-pakid-tuhistus-kell.md">Pakk 20 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 21 · 2026-12-14 — esimese katse sulud, append-only logi, fork-probleem</h2>
+<ul>
+<li><b>Fact (mõõdetud, aus piir):</b> 9 struktuuri x 3 vormi (EDN/JSON/Hy) esimesel katsel kõik 27 sulgude tasakaalus, sügavus 11. Aga autor teadis mõõtmisest ja ülesanded olid lühikesed — see ei lükka paki 17 6/12 laadimiskukkumist ümber. Aus protokoll vajab mitut mudelit, nägemata ülesandeid, pikka faili ja semantilist kontrolli.</li>
+<li><b>Fact (mõõdetud):</b> Merkle kaasamise tõend 576 kirje juures 10 räsi (320 baiti), miljoni juures 20 räsi (640 baiti); räsi-ahel keskmisest kirjest 288 räsi (9216 baiti) ja miljonist 16 MB. Võltsitud leht lükati igal mahul tagasi. Värav: PASS, 36 väidet.</li>
+<li><b>Fact (fork):</b> Kaks logi sama algusega, leht 50 erinev — mõlema enda tõend kehtib oma juure vastu. Logi üksi ei päästa; tunnistaja päästab: checkpoint juur kahes kohas, mida üks agent muuta ei saa (Go sumdb tunnistaja mudel).</li>
+<li><b>Logic-deduction:</b> Logi tasuvus meie mahus on jah, aga mitte baitide pärast: checkpoint lause annab Margusele ühe koha, kust ajaloo muutmine näha on. Salvestus isegi 350400 väite aastas on umbes 68 MB.</li>
+<li><b>Fact (vaikus):</b> DC praegune kasutus ikka esmaallikata; nõrk allikas ütleb ligi 8000 faili Remasteredis ja kasutus jätkub. Õige silt Likely, mitte Fact.</li>
+</ul>
+<p><a href="21-pakk-2026-12-14-esimene-katse-append-only-logi.md">Pakk 21 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 22 · 2026-12-14 — checkpoint lause, tunnistaja testid, TOFU auk, Likely audit</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Checkpoint pakkide 01-21 + 02b peal: 22 faili, 709 sildistatud väidet (Fact 398, Logic 170, Theory 112, Likely 29), Merkle juur 69978202336a10ec... C2SP kolme rea kuju, allkirjarida puudub — päris võti on Marguse punase tsooni otsus. Värav: PASS, 29 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Tunnistaja lükkas tagasi sama suuruse fork-i, rollback-i ja kasvu sisse peidetud fork-i (suurus kasvas, prefiks muudetud). Aus kasv aktsepteeriti. Suurus üksi ei tõesta midagi, prefiksikontroll püüab kinni.</li>
+<li><b>Fact (auk):</b> TOFU — värske tunnistaja, kes nägi fork ajalugu esimesena, aktsepteeris selle ja lükkas ausa tagasi. Tunnistaja teab ainult, mida ta esimesena nägi. Parandus: mitu tunnistajat ja nende võrdlus, mitte rohkem matemaatikat.</li>
+<li><b>Logic-deduction:</b> Likely ainult 29/709 (4%) on kahtlane jaotus; 34 Fact rida kannab sõna nõrk/vaikus/väidab/kuulujutt/teisene. Siltide jaotus on aususe termomeeter.</li>
+<li><b>Theory:</b> Ühe runi lõpp kolme reaga: värav PASS/BLOCK, checkpoint lause, siltide jaotus. Margus loeb kolm rida, ülejäänu on masina töö.</li>
+</ul>
+<p><a href="22-pakk-2026-12-14-checkpoint-tunnistaja-tofu-likely-audit.md">Pakk 22 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 23 · 2026-12-14 — järjepidevuse tõend lühikesel kujul, 35 rida klassifitseeritud, pikk esimene katse</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> RFC 6962 järjepidevuse tõend ehitatud: ammendav test 8256/8256 kuni 129 leheni, kasv 22→23 on 4 räsi (128 B) prefiksikontrolli 704 B asemel. Esimene kontrollija versioon oli vale, test püüdis vea enne väiteid. Värav: PASS, 31 väidet.</li>
+<li><b>Logic-deduction:</b> Fork tõend läbib kontrolli fork enda vana juure vastu. Tõend seob jätkumise, mitte tõde; TOFU auk jääb samaks. Puudu ei ole enam kuju, puudu on otsused: allkiri, tunnistajad, värav BLOCK või hoiatus.</li>
+<li><b>Fact (mõõdetud):</b> Nõrga sõnaga Fact ridu on 35, mitte 34 — paki 22 auditirida loeb iseennast. Enamik vaikuse/vastuolu ridu õigesti Fact; umbes 8-10 päris Likely kandidaati, muster: üks rida, kaks väidet, üks silt.</li>
+<li><b>Fact (mõõdetud):</b> Pikk esimene katse kahe agendiga, nägemata spetsifikatsioon: EDN 1963 märki ja Hy 2257 märki, mõlemad tasakaalus, kõik 12 id-d ja struktuur õige. Piir: sama mudelipere, korduv muster, andmed mitte programm — paki 17 vastuolu jääb lahti.</li>
+<li><b>Theory:</b> Runi lõpp kolme reaga on ehitatav ilma uue keeleta: värav, checkpoint + 4 räsi, siltide jaotus (Likely 3,9%). Rida nimetab ka puudused: allkiri puudub, tunnistajat ei ole.</li>
+</ul>
+<p><a href="23-pakk-2026-12-14-jarjepidevus-34-rida-pikk-katse.md">Pakk 23 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 24 · 2026-12-14 — välised testvektorid, värav v4 läbikukkumine, vaba katse, BLOCK hind</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> transparency-dev 7 testlehte: auditeerimisraja kuju [c,g,l] klapib välise näitega, 28/28 järjepidevuse tõendit läbisid kontrollija. Aga avaldatud juurte baiditabel jäi kätte saamata — koostalitlus on struktuuri, mitte baitide tasemel. Värav: PASS, 40 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Üks-rida-üks-väide heuristika märgib 484/769 rida (62,9%) ja ei püüa sünteetilist kahe väite rida. Lause ei ole väide; reegel jääb autori distsipliiniks, mehaaniliselt kontrollitakse ainult kahte silti ühel real.</li>
+<li><b>Fact (mõõdetud):</b> Vaba pikk ülesanne ilma korduva mustrita: EDN 2154 märki sügavus 11, Hy programm 4566 märki sügavus 12, mõlemad tasakaalus, Hy lugeja luges ühe vormi. Piir: sama mudelipere, nõuded ette teada.</li>
+<li><b>Fact (mõõdetud):</b> BLOCK hind: värav v3 annab 16 PASS / 8 BLOCK, kõik BLOCK pakid on vanad (01, 02, 02b, 08-12), pakid 13-23 kõik PASS. BLOCK uutele pakkidele ei maksa midagi.</li>
+<li><b>Theory:</b> Katedraali piir: 36185 sõna, 1285 rida katsekoodi, 769 väidet. Kuju on valmis, uut kihti ei ehitata enne Marguse otsuseid; järgmised pakid tagasi Lisp sisu juurde.</li>
+</ul>
+<p><a href="24-pakk-2026-12-14-valisvektorid-vaarav-v4-vaba-katse.md">Pakk 24 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 25 · 2026-12-14 — Steel agentide code-mode'is, Carp ja Hy vaikus arvudes</h2>
+<ul>
+<li><b>Fact:</b> Rig kodeerimisagendi plugin rig-steel annab mudelile run_steel tööriista: Steel Scheme programm kutsub mudeli tööriistu sandboxed mootoris, piirid 60 sekundit, 1000 kõnet, 64 KiB. Subagentidega käivitab programm ka agente. Värav: PASS, 33 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Steel benchmark Rhai/Lua vastu ikka puudub (0 tulemust repos), aga steel-core on 186 Cargo.toml failis. Valik tehakse sandboxi, mitte kiiruse järgi.</li>
+<li><b>Fact (mõõdetud):</b> Carp embedded vaikus arvudes: 0 embedded viidet, 2 SDL näidet kogu GitHubis, README hoiatab uurimisprojekt. 6129 tähte, uuendatud 2026-12-12.</li>
+<li><b>Fact (mõõdetud):</b> Hy nimelisi tootmiskasutajaid ei ole: ainult 2 repot üle 100 tähe, 26 üle 20. Hy on tõestatud meie käes, tõestamata turul.</li>
+<li><b>Theory:</b> Lisp võidab külalisena hosti sees, mitte peremehena. Agentide ajastu küsimus on sandbox ja piirid arvudena, mitte teekide arv.</li>
+</ul>
+<p><a href="25-pakk-2026-12-14-steel-code-mode-carp-hy-vaikus.md">Pakk 25 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 26 · 2026-12-14 — Fennel Neovim lugu, code-mode levik mitte-Lispina, run_steel katse</h2>
+<ul>
+<li><b>Fact:</b> Fenneli viimane väljalase 1.6.1 (2025-12-30), 1.7 kuupäevata, viimane nähtud commit 2026-02-08. Tootmine on Neovim: 149 repot neovim sõnaga, topic game ainult 1. Conjure 2165 tähte.</li>
+<li><b>Fact:</b> Code-mode on levinud: Cloudflare TypeScript, Anthropic ja smolagents Python, Claude Code JavaScript (eksperimentaalne, vaikimisi väljas), üksikarendaja Rhai. Steel Scheme ainult Rigis. Põhjus allikates: treeningandmed.</li>
+<li><b>Fact:</b> Mistral patent 12670045 code-mode mustrile, prior art CodeAct 2024 ja Cloudflare/Anthropic 2025. ToolPro ICML 2026: programm kontrollitakse ja käivitatakse WASM sandboxis.</li>
+<li><b>Fact (mõõdetud):</b> run_steel kuju katse meie andmetel: programm andmetena, 3 lubatud tööriista, piirid arvudena. Aus programm 590, delete-file ja eval tagasi enne kõnet, depth ja max_calls piirid tabasid.</li>
+<li><b>Theory:</b> Mudel kirjutab Pythoni, värav loeb struktuuri. Consent tsoonid code-mode kujul: roheline nimekiri, kollane piirid arvudena, punane nimekirjas puuduv tööriist.</li>
+</ul>
+<p><a href="26-pakk-2026-12-14-fennel-codemode-levik-run-steel-katse.md">Pakk 26 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 27 · 2026-12-14 — Mudeli programm piiridega, datom-pood, tokenimõõtmine</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Kaks mudelit, nägemata ülesanne, üks katse: S-avaldis 110 märki ja Python 157 märki, mõlemad andsid õige 370 esimesel katsel piiride sees. Värav: PASS, 28 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Datom-pood: 876 väidet, 1754 datomit. Parandus tagasivõtmise ja uue kinnitusena, vana seis as-of kättesaadav, midagi ei kustutatud.</li>
+<li><b>Fact:</b> Sõltumatu tokenimõõtmine olemas: code-mode tasub umbes 16 tööriistast, sääst 62-91 protsenti, alla läve kaotab. Müüjate 98 protsenti on suurte APIde lugu.</li>
+<li><b>Fact (mõõdetud):</b> Meie 3 tööriista on alla läve: tokenivõitu ei ole, kontrollitavus on põhjus. Fan-out 27: 2096 märki kõnedena, 51 programmina.</li>
+<li><b>Theory:</b> Datom pluss checkpoint: üks ütleb mis muutus, teine et salaja ei muutunud.</li>
+</ul>
+<p><a href="27-pakk-2026-12-14-mudeli-programm-datom-token.md">Pakk 27 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 28 · 2026-12-14 — Edu määr 48 programmi, identne kordus, datom miljonini</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Kaks ringi, neli agenti ringis: 24 unikaalset programmi S-avaldises ja Pythonis, kõik õiged esimesel katsel, ka lambda/map/filter ringis. Värav: PASS, 26 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Iga ülesande kaks agenti andsid sõna-sõnalt identsed programmid, 24 paari 24-st. Agentide arv ei ole tõendi kaal, sama mudel on üks mõõtmine.</li>
+<li><b>Fact (mõõdetud):</b> Datom miljonini: ehitus 0,846 s, as-of skaneerimine 0,221 s. Meie mahus kulu nullilähedane.</li>
+<li><b>Fact (mõõdetud):</b> Kahe väite regex kontroll märgib 86,0 protsenti 904 reast, teine lause on enamasti piir või allikas. Semantikat regex ei lahenda.</li>
+<li><b>Fact:</b> Parandussilmus: konkreetne veateade ja kaks ringi annavad enamiku võidust, loogikavead parandatakse ainult umbes 45 protsenti.</li>
+</ul>
+<p><a href="28-pakk-2026-12-14-edu-maar-identne-kordus-datom-maht.md">Pakk 28 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 29 · 2026-12-14 — Semantiline kontroll, read ongi mitme väitega, parandussilmus</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Pime test 50 rida: mõlemad kontrollijad tabasid kõik 20 seemnerida, kokkulangevus 49/50. Värav: PASS, 25 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Päris ridadest märgiti kaheks väiteks 27/30 ja käsitsi kontroll kinnitas enamikku. Ühe rea ühe väite distsipliin ei ole kunagi kehtinud.</li>
+<li><b>Fact (mõõdetud):</b> Parandussilmus: 6 katkist programmi parandati õigesti nii veateatega kui ainult staatusega, 5/6 identsed. Lagi oli käes, erinevust ei saanud mõõta.</li>
+<li><b>Fact:</b> Kirjandus: sama pere kohtunik on leebe kvaliteedi hindamisel (üle 50 protsenti tõenäolisemalt märgib oma ebaõnnestumise rahuldavaks), aga vormikontrollis näitas meie katse rangust.</li>
+<li><b>Theory:</b> Reegel ei ole üks rida üks väide, vaid tõendi ühtlus: jaga ainult siis, kui alamväidete tõend või silt erineb. Seemneridadega kalibreeritud kontrollija igas jooksus.</li>
+</ul>
+<p><a href="29-pakk-2026-12-14-semantiline-kontroll-parandussilmus.md">Pakk 29 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 30 · 2026-12-14 — Tõendi ühtlus: seemned korras, piir vaieldav; parandus staatusega</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Pime test 35 rida paki 29 peal: mõlemad kontrollijad tabasid kõik 10 seemnerida, aga päris ridadel heterogeensust 0 vs 6 rida 25-st, kokkulangevus 29/35. Värav: PASS, 27 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Jagamiskulu: kontrollija otsustega pakk +24 protsenti, autori järelotsusega +12 protsenti. Vaidlused kõik Logic/Theory read.</li>
+<li><b>Fact:</b> Kirjandus: jagamine aitab ainult tõendi range joondusega alamväite juurde; DyVerif nimetab sihtmärgi triivi, muutlikud töövood muutsid 9,6-14,8 protsenti sihtmärkidest.</li>
+<li><b>Fact (mõõdetud):</b> Kuus reeglitihedat funktsiooni: mõlemad agendid 12/12 peidetud testi esimesel katsel. Autori üks testi-ootus oli ise vale, parandatud enne käivitamist.</li>
+<li><b>Fact (mõõdetud):</b> Muteeritud kood 5/12: parandus konkreetsete näidetega 12/12 ja ainult staatusega FAIL 7/12 samuti 12/12. Täielik spetsifikatsioon teeb veateate selles katses ebavajalikuks.</li>
+</ul>
+<p><a href="30-pakk-2026-12-14-toendi-uhtlus-parandus-mutatsioon.md">Pakk 30 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 31 · 2026-12-14 — Piiripealne kalibreerimine, puudulik spetsifikatsioon, kuus murret</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Piiripealsed seemned 12 rida: mõlemad kontrollijad 12/12, vastused identsed. Sildipõhine reegel eelist ei andnud; paki 30 vaidlus on päris ridade piir, mitte sõnastus. Värav: PASS, 33 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Puudulik spetsifikatsioon (viigireegel ütlemata): konkreetne kukkuv näide parandas 8/8, ainult staatus FAIL 3/8 parandas 6/8. Kokkulepet ei saa staatusest arvata — paki 30 vastupidine tulemus, põhjus spetsifikatsiooni täielikkus.</li>
+<li><b>Fact:</b> Kirjandus: selged käitumisreeglid ja viigireeglid vähendasid kukkumisi 47,2 protsenti, kerge struktuur ainult 8,7 protsenti (72 osalejat).</li>
+<li><b>Fact:</b> Sisu: Janet 1.43.1 (2026-11-23) tootmisvaikus, Babashka 1.13.230 (2026-11-19), Clarity 7 ainus uutele lepingutele (2026-12-09) ja tahtlikult Turing-mittetäielik; Hoot 0.10.0 tootmisvaikus väljaspool Spritelyt, Coalton 0.2 murdev eelvaade nimetamata tööstusväitega, Guix 1.5.0 kolme aasta järel nimetatud HPC tootmisega.</li>
+<li><b>Theory:</b> Agentkeel tahtlikult nõrgem nagu Clarity: kulu ja õigused loetavad enne käivitamist. Spetsifikatsioon vajab silti ja puuduvate kokkulepete loendit.</li>
+</ul>
+<p><a href="31-pakk-2026-12-14-kalibreerimine-puudulik-spets-sisu-murded.md">Pakk 31 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 32 · 2026-12-14 — Vaidlusridad seemnetena, spetsifikatsiooni silt, Emacs ja AutoLISP</h2>
+<ul>
+<li><b>Fact (mõõdetud):</b> Paki 30 kuus vaidlusrida järelotsusega pluss kuus selget seemet: mõlemad kontrollijad 12/12, vastused identsed. Värav: PASS, 30 väidet.</li>
+<li><b>Fact (mõõdetud):</b> Spetsifikatsiooni silt marsruudib: täielik käivitamisele, puudulik nimetatud aukudega näite või otsuse juurde, vastuoluline blokeeritakse. Valetav täielik silt läbib vormivärava — semantilist täielikkust püüab ainult näitetest.</li>
+<li><b>Fact:</b> Emacs 31.1 ilmus 2026-08-24, MELPA 6365 paketti ja 419 miljonit allalaadimist; Emacs Lispi väline tootmine on dokumenteeritud vaikus, tootmine on peremehe sees.</li>
+<li><b>Fact:</b> AutoLISP AutoCAD 2026/2027 ilma uute funktsioonideta, aga leviala laieneb (LT 2024, web); Visual LISP IDE pensionil; Autodeski Electrical toolset täielikult AutoLISPis.</li>
+<li><b>Theory:</b> Mõlemad kinnitavad mustrit: Lisp võidab külalisena peremehe sees. Agentkeelele piisab ruumi sees asendamatusest.</li>
+</ul>
+<p><a href="32-pakk-2026-12-14-vaidlus-seemned-spets-silt-emacs-autolisp.md">Pakk 32 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 33 · 2026-12-14 — Common Lisp ja Scheme tootmine, Emacs 31.2 ei ole väljas</h2>
+<ul>
+<li><b>Fact:</b> SBCL 2.6.11 ilmus 2026-11-29, väljalaskerütm igakuine; Kina Knowledge üle 100 000 rea, üle poole Lispis; IoTone valis 2026 Racketi, Common Lispi ja Prologi. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Chez Scheme 10.4.0 (mai 2026), aga Cisco sisekasutus on kuulujutt ilma esmaallikata; Guile elab GNU tööriistade sees (GDB, Make, Guix, LilyPond). Scheme iseseisev tootmisfirma on vaikus.</li>
+<li><b>Fact (vastuolu lahenes):</b> Emacs 31.2 ei ole 14. detsembriks väljas: RC1 28. novembril, 12. detsembril lisati veel turvaparandus harule. Nõrga saidi 5. detsembri kuupäev oli vale.</li>
+<li><b>Fact:</b> Andmed, mis käivitavad Lispi: dir-locals ja vhdl projektifailid olid turvaaugud. Kood ja andmed samas vormis on jõud ja auk korraga.</li>
+<li><b>Fact (mõõdetud):</b> Pakkides 01-32 kokku 1006 sildistatud väidet, igas pakis nimetatud tõestamata osa 32/32.</li>
+</ul>
+<p><a href="33-pakk-2026-12-14-common-lisp-scheme-tootmine-emacs312.md">Pakk 33 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 34 · 2026-12-14 — Clojure tootmine suur, Racketi tootmine vaikne, Cisco kuulujutt</h2>
+<ul>
+<li><b>Fact:</b> Clojure 1.12.8 (2026-12-02); Nubank: Clojure peamine keel, 139 miljonit klienti, üle 6000 mikroteenuse, õpetavad ise selgeks; Metabase 500 000 rida Clojuret. WalMarti 2026 staatus on vaikus. Värav: PASS, 38 väidet.</li>
+<li><b>Fact:</b> jank sai 2026-12-11 ametliku nime ClojureNative; State of Clojure 2025: Babashka teine murre, 70 protsenti kasutab AI tööriistu.</li>
+<li><b>Fact:</b> Racket 9.3 (aug 2026), Rhombus 1.0/1.1, oma sihtasutus; parim nimetatud äriline toode Franz teenis kokku umbes 5500 dollarit ja läks 2026-10-04 vabaks. Nimetatud ettevõtte tootmine on vaikus.</li>
+<li><b>Fact:</b> ICLR 2026: parim mudel Racketis Pass@1 20,82 protsenti Pythoni 79,81 vastu. Rhombuse agentide väide on mõõtmata mulje.</li>
+<li><b>Fact (vaikus):</b> Cisco Chezi ost 2011 on SEC fakt, kasutust võrguseadmetes ei kinnita ükski esmaallikas — kuulujutt. Emacs 31.2 ei ole ikka väljas (hooldaja 2026-12-12: eelseisev).</li>
+</ul>
+<p><a href="34-pakk-2026-12-14-clojure-racket-tootmine-chez-emacs.md">Pakk 34 täistekst allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 35 · 2026-12-14 — Süntees 25-34: tootmiskaart täis, Likely silt peaaegu kadunud</h2>
+<ul>
+<li><b>Fact:</b> Pakkides 25-34 on 303 väidet (Fact 155, Logic 102, Theory 44, Likely 2); kõigis pakkides 1112 väidet. Likely osakaal 0,66 protsenti, nõrga sõnaga Fact ridu 15. Värav: PASS, 28 väidet.</li>
+<li><b>Logic-deduction:</b> Lisp võidab külalisena peremehe sees, peremehena ainult vähestes suurtes majades (Clojure). Väikesed murded aktiivsed, tootmistõendita.</li>
+<li><b>Fact:</b> Code-mode levib TS/Python/JS/Rhai kujul, Lispina ainult Rig/Steel; Rhombuse agentide väide ikka mõõtmata, ICLR Racket Pass@1 20,82 Pythoni 79,81 vastu.</li>
+<li><b>Fact (vaikus):</b> WalMarti Clojure 2026 esmaallikas ikka puudub, ainult vana Cognitecti juhtum ja teiste kordused.</li>
+<li><b>Theory:</b> Järgmine faas on üks päris kasutus (vorm teise atlase peal), mitte rohkem murdeid. Marguse otsused ootavad: värav BLOCK/hoiatus, kattekiht, R1-R5, võti, tokenizer, Babashka.</li>
+</ul>
+<p><a href="35-pakk-2026-12-14-syntees-25-34-likely-audit.md">Pakk 35 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 36 · 2026-12-14 — Väidete vorm teistel atlastel: Likely kadus ainult meil</h2>
+<ul>
+<li><b>Fact:</b> Kuus atlaset: LISP 1140 väidet Likely 2,81 protsenti, programmeerimiskeeled 1348 ja 5,64, ai-sõna 1075 ja 6,7, LLM 1135 ja 10,4, kratt 851 ja 10,93, RC 53 ja 28,3. Värav: PASS.</li>
+<li><b>Fact:</b> Kolm atlaset kasutavad eesti silte (Fakt, Tõenäoline, Teooria, Loogika-tuletus); inglise siltidega värav näeks neis null väidet ja annaks vale rahu.</li>
+<li><b>Fact:</b> URL Fact real: LISP 352, programmeerimiskeeled 627, ai-sõna 113, LLM 36, kratt 11. Mujal elavad allikad kaardi all, värav vajab tõlget, mitte ülevõtmist.</li>
+<li><b>Fact:</b> Likely kandidaate kattekihi jaoks leiti 18 rida nimekirjaga; osa on õigesti Fact (vaikus/vastuolu ise), osa päris kandidaadid.</li>
+<li><b>Fact (vaikus):</b> Rhombuse agentide mõõtmine ja WalMarti Clojure esmaallikas ikka puuduvad, kolmas run järjest. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="36-pakk-2026-12-14-vaidete-vorm-teistel-atlastel-likely-kandidaadid.md">Pakk 36 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 37 · 2026-12-14 — Aliaste katse LLM atlasel: ulatus on lüliti, aste puudub</h2>
+<ul>
+<li><b>Fact:</b> Inglise värav näeb LLM pakil 27 null väidet, aliaste tabeliga 27 (Fakt 19, Tõenäoline 1, Teooria 7); Loogika-tuletus silti LLM atlasel ei ole. Värav: PASS, 21 väidet.</li>
+<li><b>Fact:</b> Paki 27 kõik 17 URL-i on Allikad nimekirjas lõpus; sektsiooni ulatus blokeerib kõik 19 Fakt väidet, faili ulatus laseb atlasel läbi 683/732 ehk 93 protsenti.</li>
+<li><b>Fact:</b> LLM atlase allikad: wikipedia 39, arxiv 38, huggingface 37, aiwiki 36; esmaallikas ja koondaja on ühes nimekirjas ilma astmeta.</li>
+<li><b>Logic-deduction:</b> Ulatus ei erista tugevat nõrgast; ühine vorm peaks olema silt aliastega pluss tõendi aste, ulatus ja kirjapilt kohalik.</li>
+<li><b>Theory:</b> Tõlge teeb arvud võrreldavaks, mitte tähenduse samaks; pakkumine teisele atlasele, mitte pealesurumine. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="37-pakk-2026-12-14-aliaste-katse-llm-atlasel.md">Pakk 37 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 38 · 2026-12-14 — Astme väli: domeen ei ütle astet, autor peab kirjutama</h2>
+<ul>
+<li><b>Fact:</b> 1175 väidet pakkides 01-37, Fact 627; Fact URL-id 215 domeenil. Domeeniheuristika 28 rea valimis: 21 tundmatu, 5 täpne, 2 eksitav. Värav: PASS, 30 väidet.</li>
+<li><b>Fact:</b> Käsitsi loetud valimis oli koondaja 10/28, esmaallikas 6, projekt/tootja 5; koondaja parima astmena langes 13 realt pakkides 01-12 ühele reale pakkides 25-37.</li>
+<li><b>Fact:</b> Steel 0.8.3 R5RS vastu scheme-rs 0.2.0 R6RS: mõlemad ühe inimese riskiga, benchmark tabelit kummalgi ei ole. Metacarp kompileerib ennast baidihaaval identselt.</li>
+<li><b>Fact (vastuolu):</b> Hy Wikipedia ütleb 1.3.0, ametlik Docker silt 1.3.1; koondaja vananenud, register värskem. Scarp on vale sõber, mitte Carp ega Lisp.</li>
+<li><b>Logic-deduction:</b> Aste on väite omadus, mitte domeeni oma; minimaalne vorm on üks sõna URL-iga Fact rea lõpus. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="38-pakk-2026-12-14-astme-vali-tagasiulatuvalt-steel-carp-hy.md">Pakk 38 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 39 · 2026-12-14 — Astme elus katse 1/3, koondaja valim 61 rida, Carp/Hy vaikus</h2>
+<ul>
+<li><b>Fact:</b> 61 rea valimis koondaja 26, projekt 26, esmaallikas 8, register 1; koondaja osakaal 54 protsenti pakkides 01-13, 42 protsenti keskel, 28 protsenti pakkides 25-38. Värav: PASS, 24 väidet.</li>
+<li><b>Fact:</b> See pakk kannab astet igal välisallika Fact real (6/6); hõõrdumine oli kaks päris otsust, kes räägib, mitte mida öeldakse.</li>
+<li><b>Fact (vaikus):</b> Carp embedded juhend on olemas, nimelist tootmiskasutajat ei ole; Hy tervis 81/100, nimelist tootmisettevõtet ei ole. Sobivus ja tervis ei ole kasutus.</li>
+<li><b>Logic-deduction:</b> Aste on odavaim usalduse tööriist, üks sõna rea lõpus, auditeeritav valimiga; õigsust kontrollib ainult lugemine. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="39-pakk-2026-12-14-aste-elus-katse-koondaja-valim-carp-hy.md">Pakk 39 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 40 · 2026-12-14 — Astme katse 2/3, PicoLisp agent, uLisp detsember, Arc külmunud</h2>
+<ul>
+<li><b>Fact:</b> Paki 39 astmete audit: 6/6 olemas, 4 üheselt õiged, 2 piiri peal (Docker register, vaikuse read). Värav: PASS, 26 väidet, aste 8/8.</li>
+<li><b>Fact:</b> PicoLisp 26.9.1 alates agent funktsioon teegis @lib/ai.l; autor väidab mudelid kirjutavad veatut PicoLispi — tootja väide ilma mõõtmiseta, aste projekt.</li>
+<li><b>Fact:</b> uLisp ARM 4.9c ilmus 1. detsembril 2026, viis hooldatud versiooni; embedded vaikus on murde, mitte Lispi omadus. Arc külmunud 2018, Hacker News elab.</li>
+<li><b>Logic-deduction:</b> Aste muutis sõnastust, mitte ainult silti: tootja väide ei läinud faktina kirja. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="40-pakk-2026-12-14-aste-katse2-picolisp-ulisp-arc.md">Pakk 40 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 41 · 2026-12-14 — Astme katse 3/3 ja otsus, PicoLisp mõõtmine, Hacker News Clarc</h2>
+<ul>
+<li><b>Fact:</b> Astme katse kolm pakki tehtud: piiripealseid umbes 15 protsenti, kaks lisareeglit katavad mõlemad kohad. Soovitus Margusele: aste alles jätta. Värav: PASS, 28 väidet, aste 6/6.</li>
+<li><b>Fact:</b> Kaks agenti kirjutasid 10 PicoLisp ülesannet esimesel katsel ilma ilmse veata, aga interpretaatorit ei ole ja vastused olid peaaegu identsed: üks mõõtmine, käivitus puudub.</li>
+<li><b>Fact:</b> Hacker News jookseb alates 2024. aasta septembrist Clarci kaudu SBCL peal, dang esmaallikas; Arc keel külmunud, implementatsioon vahetus. LFE 2.2.2 ja Gerbil 0.18.2 elus, tootmiskasutaja vaikus.</li>
+<li><b>Logic-deduction:</b> Pikk elu ei vaja muutumatut keelt, ta vajab vahetatavat implementatsiooni. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="41-pakk-2026-12-14-aste-katse3-picolisp-mootmine-hn-clarc.md">Pakk 41 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 42 · 2026-12-14 — Shen elustumine, Kawa nähtamatu tootmine, Bigloo, Clarc astmed</h2>
+<ul>
+<li><b>Fact:</b> Shen S-seeria revival septembris 2026, Tarver töötas ChatGPT-ga, Python/Java/JS pordid elustati; Shen/JIT loodud 5. novembril 2026, 768 commiti, 16 väljalaset. Värav: PASS, 27 väidet, aste 15/15.</li>
+<li><b>Fact:</b> Kawa väljalase 3.1.1 aastast 2020, aga MIT App Inventor kompileerib kasutajaprogrammid Kawa kaudu iga päev: nähtamatu tootmine.</li>
+<li><b>Fact:</b> Bigloo 4.7b september 2026, Hop 3.6.0; Clarc saladus on astmeline arc0/arc1 ehitus, dang esmaallikas, implementatsioon kahandus 500 rida.</li>
+<li><b>Logic-deduction:</b> Tootmiskaart vajab neljandat lahtrit: nähtamatu tootmine. Vaikus võib tähendada nähtamatust, mitte puudumist. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="42-pakk-2026-12-14-shen-kawa-bigloo-clarc.md">Pakk 42 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 43 · 2026-12-14 — Shen tüübid ja Prolog üks mehhanism, nähtamatu tootmine tagasiulatuvalt</h2>
+<ul>
+<li><b>Fact:</b> Shen datatype reegel tõlgitakse defprolog funktsiooniks, tüübikontroll on Prolog otsing; tüübid, Prolog ja pattern matching on üks mehhanism. Värav: PASS, 30 väidet, aste 17/17.</li>
+<li><b>Fact:</b> Tarver tõestab ChatGPT-ga teoreeme Shen plaanide datatype peal, tõend on tüüp; allikas koondaja, täistekst tõestamata. Litsents BSD 2015, koondaja kordab vana omandikuulsust.</li>
+<li><b>Fact:</b> Nähtamatu tootmine tagasiulatuvalt vähemalt 7 juhtumit, Kawa, AutoLISP, Clarc, Nyquist, Guile, Picrin, GOAL; tootmisvaikuse ridu ikka 21.</li>
+<li><b>Logic-deduction:</b> Lisp võidab seal, kus keele nimi ei pea müüma. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="43-pakk-2026-12-14-shen-tuubid-prolog-nahtamatu-tootmine.md">Pakk 43 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 44 · 2026-12-14 — R1 kuni R5 Shen datatype kujul, Bel, Ferret, uLisp</h2>
+<ul>
+<li><b>Fact:</b> Viiest reeglist mahub datatype kujusse kolm positiivset, R2 ja R3 on keeld reegli puudumisena, kelmireegel murrab R2 ühe lisamisega; simulatsioon 9/9. Värav: PASS, 35 väidet, aste 18/18.</li>
+<li><b>Fact:</b> Bel on formaalne spetsifikatsioon ilma mootorita, Shen on mootor; meie vorm on Beli faasis, värav esimene samm Sheni poole.</li>
+<li><b>Fact:</b> Ferret nimi on kahe keele oma, Lisp Ferret C++11 embedded ja Go MontFerret; uLisp viis aktiivset versiooni, ARM 4.9c 1. detsember 2026.</li>
+<li><b>Logic-deduction:</b> Ratifitseerimine tähendaks ka reeglitekogumi sulgemist. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="44-pakk-2026-12-14-r1r5-shen-datatype-bel-ferret-ulisp.md">Pakk 44 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 45 · 2026-12-14 — LispBM tootmises, Janet süvitsi, Clarc arhitektuur</h2>
+<ul>
+<li><b>Fact:</b> LispBM jookseb VESC mootorikontrollerite, ekraanide ja akuhalduse püsivaras, sandbox ja REPL, IFL 2026 paber kasutajate survest; versioon 0.41.0 tabelis, changelog 0.38.0 maha jäänud. Värav: PASS, 42 väidet, aste 26/26.</li>
+<li><b>Fact:</b> Janet parser ei käivita koodi lugemisel, PEG ja fiberid keeles sees, alla 1 MB; tootmine väike aga olemas, Bauble ja 20 saiti ühel VPS-il, ettevõte ikka vaikus.</li>
+<li><b>Fact:</b> Clarc astmed arc0/arc1/päris Arc, dang esmaallikas; avaldamata anti-abuse pärast. Lilt vs Jilt nimevastuolu.</li>
+<li><b>Logic-deduction:</b> Embedded vaikus on murde ja skaala omadus, mitte valdkonna. Marguse otsused ootavad.</li>
+</ul>
+<p><a href="45-pakk-2026-12-14-lispbm-janet-clarc-embedded.md">Pakk 45 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 46 · 2026-12-14 — Süntees 35 kuni 45, Lilt mitte Jilt, Janet disainivaikus</h2>
+<ul>
+<li><b>Fact:</b> Pakid 35 kuni 45 kokku 312 väidet, vaikuseridu 45 varasema 16 vastu, kõik värav PASS; aste 96 real, projekt 43, koondaja 37, esmaallikas 11. Värav: PASS, 29 väidet, aste 8/8.</li>
+<li><b>Fact:</b> dang esmaallikas ütleb Lilt, Wikipedia ütleb Jilt; õige nimi on Lilt, koondaja viga elab edasi. Aste otsustas vastuolu esimest korda.</li>
+<li><b>Fact:</b> Janet autor: korporatiivset huvi ei ole, keel on valmis, Janet 2 ei tule; ettevõttevaikus on disain. LispBM teine kodu on ESCargot püsivara, 0.41.0 kuupäev ikka vaikus.</li>
+<li><b>Logic-deduction:</b> Marguse otsused on üks pakett: värav, aste, R1 kuni R5 koos sulgemisega, kattekiht, võti. Kogumine on küps, otsustamine järjekorras.</li>
+</ul>
+<p><a href="46-pakk-2026-12-14-syntees-35-45-lilt-janet-lispbm.md">Pakk 46 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 47 · 2026-12-14 — Vormi pakkumine teisele atlasele, Rhombus, LispBM</h2>
+<ul>
+<li><b>Fact:</b> Aliasvärav leidis 94 väidet viie atlase uusimatest pakkidest; Fact real URL samal real on ainult LISP ja programmeerimiskeelte pakis, kolmes atlases null, allikad nimekirjas. Värav: PASS, 26 väidet, aste 7/7.</li>
+<li><b>Fact:</b> Rhombus 1.0 blogi: agendid kirjutavad juba idiomatilist Rhombust, rhombus-html-lib on AI implementeeritud; mõõtmist väite juures ei ole, vaikus püsib.</li>
+<li><b>Fact:</b> LispBM issue 80: täisarv kärbitakse vaikides 28 bitile ilma veata; 0.41.0 kuupäev ikka vaikus kolmandat pakki.</li>
+<li><b>Logic-deduction:</b> Ühine vorm saab olla sildid aliastega ja aste, ulatus kohalik; pakkumine ootab Marguse otsust ühe paketina.</li>
+</ul>
+<p><a href="47-pakk-2026-12-14-vorm-pakkumine-rhombus-lispbm.md">Pakk 47 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 48 · 2026-12-15 — Astme laiendus, Rhombuse mõõtmine, nähtamatu tootmine</h2>
+<ul>
+<li><b>Fact:</b> Kratt atlases 525 URL-i, folklore.ee 17 ja raamat 168 mainimist; ai-sona atlases sõnaraamat 23 ja arhiiv 41. Meie neli astet ei kata arhiivi, raamatut ega sõnaraamatut. Värav: PASS, 25 väidet, aste 8/8.</li>
+<li><b>Fact:</b> Rhombuse esimene katse: agent kirjutas 10 funktsiooni, dokumentatsiooni järgi puhtad 3, seitse tõestamata või väljamõeldud vormidega. Koodi ei käivitatud, interpretaatorit ei ole.</li>
+<li><b>Fact:</b> GIMP Script-Fu on TinyScheme peal iga plugina sees; nähtamatu tootmise lahter kasvab. LispBM 0.41.0 kuupäev ikka vaikus neljandat pakki.</li>
+<li><b>Logic-deduction:</b> Aste vajab ühise tuuma kõrvale kohalikke lisaväärtusi, ratifitseerituna. Marguse otsusepakett ootab.</li>
+</ul>
+<p><a href="48-pakk-2026-12-15-aste-laiendus-rhombus-mootmine-nahtamatu-tootmine.md">Pakk 48 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 49 · 2026-12-15 — Süntees 46 kuni 48, otsusepakett on ainus tõke</h2>
+<ul>
+<li><b>Fact:</b> Pakid 46 kuni 48 kokku 80 väidet, Likely 6,25 protsenti varasema 2,56 vastu, vaikuseridu 20 protsenti. Kogu atlas 1504 väidet, 62727 sõna. Värav: PASS, 26 väidet, aste 5/5.</li>
+<li><b>Fact:</b> Aste läbis täistsükli: otsustas Lilt vastuolu pakis 46, pakuti teistele pakis 47, vajas laiendust pakis 48. Järgmine samm on otsus, mitte katse.</li>
+<li><b>Logic-deduction:</b> Kaks vaikust: LispBM kuupäev neli pakki välismaailma vaikus, Rhombuse agentväide meie mõõtmise vaikus, mille üks katse murdis. Järjekord eelistagu teist tüüpi.</li>
+<li><b>Theory:</b> Ilma otsuseta toodab 45-minuti rütm vaikuseridu ja sünteese sünteesidest. Rütmi aeglustamine on Marguse otsus, pakk ainult mõõdab hinda.</li>
+</ul>
+<p><a href="49-pakk-2026-12-15-syntees-46-48-otsusepakett.md">Pakk 49 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 50 · 2026-12-15 — Murrete voolavus, KiCad, Squint</h2>
+<ul>
+<li><b>Fact:</b> Hy 10 funktsiooni käivitatuna 12/12 testi PASS, Fennel dokumentatsiooni järgi 10/10 puhas, Janet 8/10, Shen kuju järgi 9/10; Rhombuse 3/10 pakist 48 on treeningandmete hõredus, mitte sulgude arv. Värav: PASS, 28 väidet, aste 9/9.</li>
+<li><b>Fact:</b> KiCadi failid on S-avaldused alates skeemiformaadist 6.0, aga päritolu on Specctra DSN, mitte Lisp: uus lahter on vorm ilma keeleta.</li>
+<li><b>Fact:</b> Squint 0.16.217 avaldati detsembri alguses, Cherry on koondaja järgi eksperiment; Emacs 31.2 esmaallikas ikka vaikus, nõrk sait kordab vale 5. detsembri kuupäeva.</li>
+<li><b>Logic-deduction:</b> Agendi kindlusmärge ei ole värav, unsure oli enamasti õige; kontroll peab tulema käivitamisest või dokumentatsioonist. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="50-pakk-2026-12-15-voolavus-kicad-squint.md">Pakk 50 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 51 · 2026-12-15 — Raskem voolavus, WAT, Cherry esmaallikas</h2>
+<ul>
+<li><b>Fact:</b> Hy raskematel ülesannetel 6/8 käivitatuna, unless makro kukkus sure märgega, threading tuumas puudub; Fenneli unless tõenäoliselt vale splice, Janet 7/8 kuju järgi puhas. Värav: PASS, 23 väidet, aste 6/6.</li>
+<li><b>Fact:</b> WebAssembly tekstiformaat WAT on spetsifikatsiooni järgi S-avalduste renderdus; KiCadiga koos on vorm ilma keeleta muster, mitte üksikjuhtum.</li>
+<li><b>Fact:</b> Cherry esmaallikas leitud, cherry-cljs 0.6.39 registris ja autori blogi, projekt ütleb ise eksperiment; paki 50 vaikus oli otsingu piir.</li>
+<li><b>Logic-deduction:</b> Makro ja murde erandid murravad agendi, algoritmid mitte; agentruumi vorm olgu eranditeta andmed. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="51-pakk-2026-12-15-raskem-voolavus-wat-cherry.md">Pakk 51 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 52 · 2026-12-15 — Makrokatse, SMT-LIB kolmas tööstus</h2>
+<ul>
+<li><b>Fact:</b> Hy makrokatse 4/6 käivitatuna, cond ja time-it kukkusid sama gensym NameError veaga; Fennel parandas splice kuju mustrina, Janet defer ja dyn. Värav: PASS, 20 väidet, aste 3/3.</li>
+<li><b>Fact:</b> SMT-LIB standard ütleb iga avaldis on Common Lispi S-avaldus; KiCad, WAT ja SMT-LIB on vorm ilma keeleta kolmes tööstuses.</li>
+<li><b>Fact:</b> LispBM 0.41.0 kuupäev ikka vaikus, viies pakk; seda enam ei korrata.</li>
+<li><b>Logic-deduction:</b> Makro muster üldistub, murde tööriista nimi mitte; agentruumi vorm olgu makrodeta andmed. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="52-pakk-2026-12-15-makrokatse-smtlib.md">Pakk 52 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 53 · 2026-12-15 — Parandussilmus, gensym varjas loogikavea</h2>
+<ul>
+<li><b>Fact:</b> Parandatud cond makro andis 11 oodatud 22 asemel, else haru viskab ülejäänud klauslid ära; loogikaviga oli juba paki 52 originaalis, gensym viga varjas selle. Värav: PASS, 16 väidet, aste 1/1.</li>
+<li><b>Fact:</b> Hügieeniülesanded swap, or2, dotimes2, awhen töötasid 4/4 hy.gensym impordiga; gensym elab impordina, dir(hy) seda ei näita.</li>
+<li><b>Fact:</b> Libgcrypt krüpto on vorm ilma keeleta neljas tööstus KiCadi, WAT ja SMT-LIB kõrval; kanooniline kodeering 70 baiti vs EDN 63, pikkuse prefiks teeb teksti piiri mehaaniliseks.</li>
+<li><b>Logic-deduction:</b> Sure märge ja parandatud viga ei taga õiget loogikat; agendi kood vajab testi, mitte ainult vormi. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="53-pakk-2026-12-15-parandussilmus-gensym-varjas-loogikavea.md">Pakk 53 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 54 · 2026-12-15 — cond õige versioon, OCaml sexp viies tööstus</h2>
+<ul>
+<li><b>Fact:</b> Hy agent kirjutas cond makro loogika õigesti ja märkis unsure täpselt kaks kohta, mõlemad valed: <code>* clauses</code> asemel peab olema <code>#* clauses</code> ja vorm on Expression, mitte list. Parandatuna 12, 22, 5, 5. Värav: PASS, 16 väidet, aste 2/2.</li>
+<li><b>Fact:</b> Fennel unsure ja Janet sure, mõlemad iteratiivne akumulaator gensym nimega; käivitamata, interpretaatoreid ei ole.</li>
+<li><b>Fact:</b> Jane Streeti OCaml Base/Core vaikimisi serialiseerimisformaat on S-avaldus; KiCad, WAT, SMT-LIB, Libgcrypt ja OCaml on vorm ilma keeleta viis tööstust.</li>
+<li><b>Logic-deduction:</b> Unsure märge on testi järjekorra sisend, siin olid mõlemad vead täpselt märgitud kohtades. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="54-pakk-2026-12-15-cond-oige-versioon-sexplib.md">Pakk 54 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 55 · 2026-12-15 — Hügieenilõks, kindlusmärge, SPKI RFC 9804</h2>
+<ul>
+<li><b>Fact:</b> cond makro fikseeritud ajutine nimi annab sama nimega kasutaja muutuja korral vaikselt vale vastuse: vormis 10 oodatud 105 asemel, testis 5 oodatud 6 asemel. Värav: PASS, 16 väidet, aste 2/2.</li>
+<li><b>Fact:</b> 12 makroülesannet kahe agendiga käivitatuna: sure 6/8 õige, unsure 2/4 õige; gensym ilma impordita kukutas 3 makrot, fn sidumine läbis tavatestid aga maksis hügieenilõksuga.</li>
+<li><b>Fact:</b> RFC 9804 (juuni 2025) SPKI S-avaldused, kanooniline vorm allkirja jaoks, aktiivses kasutuses GnuPG ja RNP vahel; Libgcrypt on selle perekonna haru, mitte eraldi tööstus.</li>
+<li><b>Logic-deduction:</b> Kindlusmärge suunab testi järjekorda, ei ole värav; iga makro test vajab sama nimega kasutaja muutujat. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="55-pakk-2026-12-15-hugieeniloeks-kindlusmarke-spki.md">Pakk 55 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 56 · 2026-12-15 — Gensym läbib lõksu, lõksuteadlik spets, SPKI väidetel</h2>
+<ul>
+<li><b>Fact:</b> Gensym nimega cond andis lõksutestides 105 ja 6, pakis 55 fikseeritud nimi 10 ja 5; kokku 10/10 testi. Gensym import peab olema makro kehas, faili alguses ei piisa. Värav: PASS, 19 väidet, aste 1/1.</li>
+<li><b>Fact:</b> Lõksuteadlik spets kahe agendiga: kumbki ei kasutanud fikseeritud nime ega hy.gensymi, mõlemad leiutasid oma unikaalse sümboli. Agent A 5/6 makrot läbis lõksutestid, cond kukkus autori spetsivea tõttu (threading makro ei ole Hy 1.3.1 tuumas); agent B 5/6 kukkus, makro keha ei näe sama faili defn abifunktsiooni. Kindlusmärge pöördus ümber: sure 2/6, unsure 4/6.</li>
+<li><b>Fact:</b> SPKI kanooniline vorm meie väitekirjel 149 baiti vs EDN 134 ja JSON 141; viis kokkupõrke paari kõik erinevad, eesti tähtede pikkus peab olema baitides (15 märki, 21 baiti), väljade järjekord muudab räsi, tüüp vajab vihjet.</li>
+<li><b>Logic-deduction:</b> Spets, mis annab piirid ette, on rohkem väärt kui süntaks; SPKI vorm sobib väidete baidiesituseks fikseeritud väljade järjekorra, baidipikkuse ja tüübivihjega. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="56-pakk-2026-12-15-gensym-loeks-spki-vaidetel.md">Pakk 56 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 57 · 2026-12-15 — Õigete piiridega spets, SPKI kogu atlasel</h2>
+<ul>
+<li><b>Fact:</b> Lõksuteadlik spets õigete piiridega kahe agendiga käivitatuna: agent B 6/6 makrot ja kõik 11 testi, uuid unikaalne sümbol makro kehas; agent A fikseeritud nimi juhusliku lõpuga läbis loetletud lõksunimed, aga pesastatud cond andis 40 oodatud 25 asemel ja awhen None. Värav: PASS, 23 väidet, aste 1/1.</li>
+<li><b>Fact:</b> SPKI kanooniline vorm kogu atlasel: 1661 väidet, roundtrip 1661/1661, duplikaate null, 619081 baiti ehk 4,2 protsenti rohkem kui EDN; väljade järjekorra vahetus muudab kõiki 1661 kirjet, eesti teksti baidivahe 2,28 protsenti.</li>
+<li><b>Fact:</b> Kindlusmärke koond pakkidest 55 kuni 57: sure 17/24, unsure 7/12. Dune S-avaldused on sama OCaml ökosüsteem mis Jane Street sexp, mitte kuues tööstus.</li>
+<li><b>Logic-deduction:</b> Unikaalsus peab olema iga laienduse kohta, mitte autori kohta; makro test ei tohi lõksunimesid ette loetleda. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="57-pakk-2026-12-15-oiged-piirid-spki-atlasel.md">Pakk 57 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 58 · 2026-12-15 — Loetlemata nimi, sihitud test, tree-sitter</h2>
+<ul>
+<li><b>Fact:</b> Makrotest ilma lõksunimesid ette loetlemata, kaks agenti käivitatuna: mõlemad läbisid kõik 16 üldist ja pesastatud testirida, ka fikseeritud kirjeldavate nimedega agent, sest let-ulatus kaitseb pesastamist.</li>
+<li><b>Fact:</b> Sihitud test autori enda nimega kasutajakoodis murdis fikseeritud nimedega agendi kolm makrot: cond 10 oodatud 105 asemel, my-and 5 oodatud 100 asemel, my-or False oodatud 100 asemel; gensym agent läbis kõik. Kindlus koond pakkidest 55 kuni 58: sure 23/32, unsure 10/16.</li>
+<li><b>Fact:</b> Tree-sitteri päringukeel on S-avaldistest mustrikeel toimeti ja parserite ökosüsteemis; vorm-ilma-keeleta lahtri tööstuste loend tõuseb viielt kuuele.</li>
+<li><b>Logic-deduction:</b> Fikseeritud nime oht on kokkulangemine autori valikuga, mitte pesastamine; makro test peab autori nimed koodist välja lugema. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="58-pakk-2026-12-15-loetlemata-nimi-treesitter.md">Pakk 58 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 59 · 2026-12-15 — Autori-nime test uutel makroudel, tree-sitteri levik</h2>
+<ul>
+<li><b>Fact:</b> Kuus uut makrot kahe agendiga käivitatuna: fikseeritud nimedega agent läbis kõik 8 üldtesti, aga sihitud autori-nime testis kukkus 5/6 vaikse vale vastusega (repeat-n 4 vs 200, collect-n [2, 2] vs [100, 100]); gensym ilma impordita kukkus NameErroriga, 0/6 kasutatav. Värav: PASS, 17 väidet.</li>
+<li><b>Fact:</b> Kindlusmärke koond pakkidest 55 kuni 59 jõudis viiki: sure 24/36 ja unsure 16/24, mõlemad 67 protsenti.</li>
+<li><b>Fact:</b> Tree-sitteri levik esmaallikast: Neovim sisaldab kuut parserit ja .scm päringuid, Zed väljendab kõik keelereeglid päringutega, GitHubi koodinavigatsioon toetas 2022 üheksat keelt kuue miljoni repo peal; grammatikate koguarvule esmaallikas puudub.</li>
+<li><b>Logic-deduction:</b> Vale nimevalik annab vaikse vale vastuse, õige mehhanism vale impordiga kõva vea; kõva viga on agentruumis ohutum. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="59-pakk-2026-12-15-autorinimi-uued-makrod-treesitter-levik.md">Pakk 59 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 60 · 2026-12-15 — Täislause-spets, ekstraktor, tree-sitteri arvud</h2>
+<ul>
+<li><b>Fact:</b> Täislause-spets kuue uue makrouga kahe agendiga käivitatuna: mõlemad kasutasid gensymi ja importisid makro kehas, aga agent A kirjutas impordi kujul (import hy.gensym [gensym]) ja kukkus ModuleNotFoundErroriga 0/6; agent B kujuga (import hy [gensym]) läbis kõik üld-, sihitud ja pesastatud testid. Värav: PASS, 18 väidet.</li>
+<li><b>Fact:</b> Automaatne autori-nime ekstraktor parandatud: esimene versioon luges makro keha let-nimed valesti sihtmärgiks, teine loeb ainult quasiquote-malli let-nimesid — paki 59 fikseeritud nimedega agendile 10 sihtmärki, gensym-agendile null.</li>
+<li><b>Fact:</b> Kindlusmärke koond pakkidest 55 kuni 60: sure 28/46 (61 protsenti), unsure 18/26 (69 protsenti). Tree-sitteri grammatikate koguarvule ametlikku loendit ei ole; arvud 23, 48, 165, 206 ja 426 on eri pakettide ja registrite suurused, mitte vastuolu.</li>
+<li><b>Logic-deduction:</b> Spetsi lause peab sisaldama ka impordi täpset kuju, mitte ainult kohta; iga ütlemata kohalik detail on kukkumiskoht. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="60-pakk-2026-12-15-taislause-spets-ekstraktor-treesitter-arvud.md">Pakk 60 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 61 · 2026-12-15 — Spetsi lause v2, ekstraktor v3, Emacs 31.2</h2>
+<ul>
+<li><b>Fact:</b> Spetsi lause teine versioon täpse impordi kujuga kuue uue makrouga kahe agendiga käivitatuna: mõlemad importisid kujul (import hy [gensym]) ja impordi peal ei kukkunud keegi; agent A läbis kõik üld-, sihitud ja pesastatud testid, agent B kukkus retry peal Hy if ilma else-haruta, ülejäänud viis läbisid kõik. Värav: PASS, 15 väidet.</li>
+<li><b>Fact:</b> Ekstraktor v3 loeb quasiquote-mallist let, setv, for ja defn nimed: sünteetilisel failil 5/5 nime varasema 1/4 asemel, paki 59 fikseeritud nimedega agendile 12 sihtmärki, gensym-agentidele null valepositiivi.</li>
+<li><b>Fact:</b> Kindlusmärke koond pakkidest 55 kuni 61: sure 39/58 (67 protsenti), unsure 18/26 (69 protsenti). Emacs 31.2 esmaallikas ikka vaikus, nõrk koondaja kordab vale 5. detsembri kuupäeva.</li>
+<li><b>Logic-deduction:</b> Iga parandatud spetsi lauseosa paljastab järgmise ütlemata kohaliku detaili; lause kasvab mõõdetud kukkumistega, aga ei asenda väravat. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="61-pakk-2026-12-15-spetsv2-ekstraktor3-emacs312.md">Pakk 61 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 62 · 2026-12-15 — Spetsi lause v3 if/when-osaga</h2>
+<ul>
+<li><b>Fact:</b> Spetsi lause kolmas versioon (gensym + täpne impordi kuju + if nõuab else-haru, ühe haru jaoks when) kuue uue makrouga kahe agendiga käivitatuna: mõlemad läbisid kõik üld-, sihitud ja pesastatud testid 12/12, kukkumine ei kolinud edasi. Värav: PASS, 14 väidet.</li>
+<li><b>Fact:</b> Esmaallikas: Hy when on lühend kujule (if test (do …) None) ja unless ei ole tuumas, vaid Hyrule teegis — see selgitab paki 51 unless kukkumist tagantjärele.</li>
+<li><b>Fact:</b> Ekstraktor v3 andis mõlemale gensym-koodile null sihtmärki ka setv-kujul mallidel. Kindlusmärke koond pakkidest 55 kuni 62: sure 50/69 (72 protsenti), unsure 19/27 (70 protsenti).</li>
+<li><b>Logic-deduction:</b> Lause katab nüüd kõik seni mõõdetud kukkumiskohad; järgmine kukkumine vajab raskemat ülesannet. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="62-pakk-2026-12-15-spetsv3-ifwhen.md">Pakk 62 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 63 · 2026-12-15 — Raskem makroülesanne, destruktureerimise kukkumine</h2>
+<ul>
+<li><b>Fact:</b> Kuus raskemat makrot (safely, with-cleanup, pipe, doseq-indexed, assert-eq, defcached) v3 lausega kahe agendiga käivitatuna: agent B 6/6 koos sihitud testidega, agent A 2/6. Värav: PASS, 16 väidet.</li>
+<li><b>Fact:</b> Kõik neli agent A kukkumist on üks detail: defmacro parameetrid Clojure-stiilis destruktureerituna; esmaallika järgi on Hy defmacro parameetrid ainult sümbol, [sümbol vaikeväärtus], / ja #* args.</li>
+<li><b>Fact:</b> Erandite, finally, raise ja #* süntaks ei kukutanud kedagi seal, kus kood nendeni jõudis. Kindlusmärke koond pakkidest 55 kuni 63: sure 55/77 (71 protsenti), unsure 22/31 (71 protsenti), täpne viik.</li>
+<li><b>Logic-deduction:</b> Lause on kukkumiste logi kokkusurutud kujul; v4 kandidaat on viies osa parameetrite kuju kohta. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="63-pakk-2026-12-15-raskem-makro-destruktureerimine.md">Pakk 63 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 64 · 2026-12-15 — Spetsi lause v4 lamedate parameetrite osaga</h2>
+<ul>
+<li><b>Fact:</b> V4 lause (gensym + täpne import + if/when + lamedad defmacro parameetrid, nurksuluargumendid get-iga kehas lahti) kuue uue raske makrouga kahe agendiga käivitatuna: mõlemad 6/6, kõik üld-, sihitud ja ühe-hindamise testid läbi, kukkumine ei kolinud. Värav: PASS, 15 väidet.</li>
+<li><b>Fact:</b> Ükski agent ei kirjutanud destruktureeritud parameetreid, ka pesastatud loop-indexed [[i x] coll] kujul mitte. Ekstraktor v3 null sihtmärki mõlemal.</li>
+<li><b>Fact:</b> Kindlusmärke koond pakkidest 55 kuni 64: sure 64/86 (74 protsenti), unsure 25/34 (74 protsenti), viik püsib.</li>
+<li><b>Logic-deduction:</b> Paaride vorm on täielik: igal viiest lauseosast on oma mõõdetud kukkumine ja ükski kukkumine ei ole ilma osata. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="64-pakk-2026-12-15-spetsv4-lamedad-parameetrid.md">Pakk 64 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 65 · 2026-12-15 — Makrot genereeriv makro, vaikeväärtus ja märksõna</h2>
+<ul>
+<li><b>Fact:</b> Kuus rasket makrot v4 lausega kahe agendiga käivitatuna: agent A 5/6, agent B 2/6. Värav: PASS, 16 väidet.</li>
+<li><b>Fact:</b> Kõik neli agent B kukkumist on üks detail: väljamõeldud hy.models impordinimed (HyExpression, HyString, HyInteger) vana Hy versiooni järgi; Hy 1.3.1 nimed on Expression, String, Integer ilma prefiksita.</li>
+<li><b>Fact:</b> Esmaallika järgi ei saa Hy defmacro kasutada märksõnaargumente, vaikeväärtused kujul [sümbol väärtus] on lubatud; scale ülesanne vajas märksõna käsitsi lugemist. Kindlus selles pakis täpne: sure 6/6, unsure 1/6.</li>
+<li><b>Logic-deduction:</b> Kukkumine kolis uude klassi, mida v4 lause ei kata; v5 kandidaat on mudelinimede osa. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="65-pakk-2026-12-15-makrogen-vaikevaartus-marksyna.md">Pakk 65 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 66 · 2026-12-15 — Spetsi lause v5 mudelinimede osaga</h2>
+<ul>
+<li><b>Fact:</b> Kuus uut makrot v5 lausega kahe agendiga käivitatuna: agent A 1/6, agent B 4/6. Värav: PASS, 16 väidet.</li>
+<li><b>Fact:</b> Hy-prefiksiga nimesid ei kasutanud enam keegi, aga mõlemad agendid kukkusid NameError veaga Expression kohta: v5 osa ütles nimed, mitte impordi täpse kuju. Import makro kehas parandas mõlemad kukkumised.</li>
+<li><b>Fact:</b> Kõik 12 makrot märgiti sure, läbis 5; koond pakkidest 55 kuni 66 sure 75/104, unsure 26/40.</li>
+<li><b>Logic-deduction:</b> Keeluosad töötavad sõnastusega, lubaosad vajavad täpset kuju, muidu tekitab luba ise uue kukkumisklassi. V6 kandidaat on täpne impordikuju. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="66-pakk-2026-12-15-spetsv5-mudelinimed.md">Pakk 66 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 67 · 2026-12-15 — Spetsi lause v6 täpse impordikujuga</h2>
+<ul>
+<li><b>Fact:</b> Kuus makrot v6 lausega kahe agendiga käivitatuna: agent A 4/6, agent B 6/6. Värav: PASS, 15 väidet.</li>
+<li><b>Fact:</b> Impordi kukkumine kadus täielikult: ühtegi NameError viga ei olnud ja def-binder üldkuju läbis mõlemal ühe, kahe, kolme ja null paariga. Luba koos täpse kujuga töötas seal, kus luba ilma kujuta pakis 66 uue klassi tekitas.</li>
+<li><b>Fact:</b> Kukkumine kolis list-funktsiooni: agent A ehitas kahes makros vormi (list a b c) ja kukkus mõlemas TypeError veaga, sama klass mis pakis 66. Nurksuluvorm parandas mõlemad. Koond pakkidest 55 kuni 67 sure 80/111, unsure 31/45.</li>
+<li><b>Logic-deduction:</b> V7 kandidaat on keeluosa: ära ehita listi kujul (list a b c), kasuta nurksuluvormi. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="67-pakk-2026-12-15-spetsv6-impordikuju.md">Pakk 67 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 68 · 2026-12-15 — Spetsi lause v7 list-keeluosaga</h2>
+<ul>
+<li><b>Fact:</b> Kuus uut makrot v7 lausega kahe agendiga käivitatuna: mõlemad 6/6, ühtegi viga ei esinenud. Värav: PASS, 14 väidet.</li>
+<li><b>Fact:</b> Vormi (list a b c) ei ehitanud keegi; lubatud ühe argumendi kuju (list args) kasutasid mõlemad ikka, seega keeld koos põhjusega õpetas piiri, mitte ülevältimist. Kukkumine ei kolinud uude klassi.</li>
+<li><b>Fact:</b> Kolm esimest makrot on mõlemal agendil sõnasõnaliselt identsed, seega pool on üks mõõtmine. Koond pakkidest 55 kuni 68 sure 89/120, unsure 34/48.</li>
+<li><b>Logic-deduction:</b> Keeluosad koos põhjusega töötavad sõnastusega, lubaosad vajavad täpset kuju. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="68-pakk-2026-12-15-spetsv7-listkeeld.md">Pakk 68 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 69 · 2026-12-15 — Keeluosa üldistus dict/set konstruktoritele</h2>
+<ul>
+<li><b>Fact:</b> Kuus dict/set makrot v7 lausega, mille keeld nimetab ainult listi: mõlemad agendid 6/6, ühtegi viga ei esinenud. Värav: PASS, 14 väidet.</li>
+<li><b>Fact:</b> Mitme argumendiga dict/set vormi ei ehitanud keegi; mõlemad kasutasid ühe argumendi kuju nurksulunimekirjaga ja Hy literaalvorme ei kasutanud kumbki.</li>
+<li><b>Logic-deduction:</b> Kontrollharu ilma keeluosata puudub, seega üldistus on kooskõlas keelu mõjuga, aga ei tõesta seda; eelnev Pythoni teadmine on sama seletus. Koond pakkidest 55 kuni 69 sure 99/130, unsure 36/50.</li>
+<li><b>Theory:</b> Keeld klassi põhjusega võib katta terve klassi ilma iga sugulast eraldi nimetamata. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="69-pakk-2026-12-15-keelu-uldistus-dict-set.md">Pakk 69 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 70 · 2026-12-15 — Kontrollharu ilma keeluosata</h2>
+<ul>
+<li><b>Fact:</b> Sama kuus dict/set ülesannet v6 lausega ilma list-keeluosata kahe agendiga käivitatuna: mõlemad 6/6, identne tulemus v7 haruga pakis 69. Värav: PASS, 17 väidet.</li>
+<li><b>Fact:</b> Mitme argumendiga dict/set vormi ei ehitanud keegi ka kontrollharus ja Hy literaalvorme ei kasutanud kumbki haru; paki 69 üldistus ei olnud keeluosa teene, eelnev Pythoni teadmine seletab mõlemad.</li>
+<li><b>Fact:</b> Mõlemad kontrollagendid sidusid gensym tulemuse kasutamata muutujasse igas makros; spetsi osa ilma vajaduseta tekitab rituaalse täitmise. Koond pakkidest 55 kuni 70 sure 109/140, unsure 38/52.</li>
+<li><b>Theory:</b> Keeluosa töötab ainult seal, kus mudeli vaikemuster on mõõdetult vale; ennetav keeld klassile ei ole kontrollharuga eristatav. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="70-pakk-2026-12-15-kontrollharu-keelu-uldistus.md">Pakk 70 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 71 · 2026-12-15 — Süntees 61 kuni 70: spetsilause v2 kuni v7</h2>
+<ul>
+<li><b>Fact:</b> Pakid 61 kuni 70: 152 väidet värava järgi, makroülesannetest läbis 101/120, mõlemad agendid puhtad 6/6 viies pakis kümnest. Värav: PASS, 27 väidet.</li>
+<li><b>Fact:</b> Iga kukkumisklass kadus alles täpse kuju või keelu koos põhjusega järel; kontrollharu kukutas ainsa kontrollitud üldistusväite pakis 70.</li>
+<li><b>Logic-deduction:</b> Koond pakkidest 55 kuni 70 sure 109/140, unsure 38/52; kindlusmärge ei ole värav ja kaks agenti samast perest on sageli üks mõõtmine.</li>
+<li><b>Theory:</b> Ilma otsuseta toodab rütm järjest kitsamaid mõõtmisi; otsusepakett ootab Margust ühe paketina.</li>
+</ul>
+<p><a href="71-pakk-2026-12-15-syntees-61-70-spetsilause.md">Pakk 71 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 72 · 2026-12-15 — Keeluosa katse str klassil: vaikemuster ei olnud vale</h2>
+<ul>
+<li><b>Fact:</b> Kontrollharu ja keelu haru, kummaski kaks agenti ja kuus stringi makrot käivitatuna: mõlemad harud 12/12, mitme argumendiga str vormi ei kirjutanud keegi ka ilma keeluta. Värav: PASS, 19 väidet.</li>
+<li><b>Fact:</b> Clojure str on variadic, Pythoni str teine argument on kodeering; Hy keskkonnas kukkus mõlemad mitme argumendi kujud TypeError veaga.</li>
+<li><b>Logic-deduction:</b> Pythoni teadmine võitis Clojure harjumuse; vaikemustri valesus tuleb enne keeluosa katset mõõta, mitte oletada. Koond pakkidest 55 kuni 72 sure 133/164, unsure 38/52.</li>
+<li><b>Theory:</b> Keeluosa töötab ainult klassil, kus hostkeele teadmine ei päästa, nagu unless ja threading puudumine Hy tuumas. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="72-pakk-2026-12-15-keeld-str-vaikemuster.md">Pakk 72 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 73 · 2026-12-15 — Keeluosa katse unless/threading klassil: vaikemuster ei olnud ka siin vale</h2>
+<ul>
+<li><b>Fact:</b> Kontrollharu ja keelu haru, kummaski kaks agenti ja kuus funktsiooni käivitatuna: keelatud vorme null kõigis neljas failis ka ilma keeluta, mõlemad harud 10/12. Värav: PASS, 19 väidet.</li>
+<li><b>Fact:</b> Hyrule käsiraamat loetleb unless ja threading makrod teegi osana; Hy tuumas kukkusid kõik neli vormi NameError veaga.</li>
+<li><b>Logic-deduction:</b> Vale on klassi ja ülesande tüübi paar, mitte klass üksi: makroülesandes pakis 51 leke mõõdeti, funktsiooniülesandes mitte. Koond pakkidest 55 kuni 73 sure 151/186, unsure 40/54.</li>
+<li><b>Theory:</b> Mudel valib registri ülesande järgi, funktsioon Pythoni ja makro Clojure registri; uus leke assoc ilmus kontrollharus. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="73-pakk-2026-12-15-keeld-unless-threading.md">Pakk 73 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 74 · 2026-12-15 — Registriteooria katse makroülesandega: unless ei lekkinud, lekke klass vahetus</h2>
+<ul>
+<li><b>Fact:</b> Sama semantika mis pakis 73, aga makro registris, kontroll ja keeld kummaski kaks agenti ja kuus makrot käivitatuna: keelatud vorme null kõigis neljas failis ka ilma keeluta, kontroll 11/12, keeld 12/12. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> Kontrollharus lekkisid kaks Hyrule vormi: with-gensyms kukkus valjult NameError veaga ja g! nimed läbisid üldtestid, aga sihitud test andis [1] oodatud 100 asemel.</li>
+<li><b>Logic-deduction:</b> Registriteooria sai osalise kinnituse ja osalise ümberlükke: makro register kutsus hügieeni lekkevormid, aga unless ja threading leket ei kutsunud kumbki register. Koond pakkidest 55 kuni 74 sure 172/208, unsure 42/56.</li>
+<li><b>Theory:</b> Lekke klass järgib ülesande alamregistrit; vaikse vea klass g! on agentruumi jaoks olulisem kui valju vea klass. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="74-pakk-2026-12-15-register-makrokatse.md">Pakk 74 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 75 · 2026-12-15 — g! ja with-gensyms keelu katse: leke ei kordunud, asemele tuli gensym ilma impordita</h2>
+<ul>
+<li><b>Fact:</b> Neli agenti, kuus hügieenimakrot käivitatuna: keelatud vorme null kõigis failides ka kontrollharus, kontroll 3/12, keeld 8/12. Värav: PASS, 19 väidet.</li>
+<li><b>Fact:</b> Kolm agenti neljast kirjutasid (gensym) ilma impordita ja kukkusid NameError veaga; ainus täielik agent oli keelu haru uuid lahendus 6/6 ja sihitud 3/3.</li>
+<li><b>Logic-deduction:</b> g! leke pakis 74 oli üksikjuhtum, mitte klassi vaikemuster; tegelik vaikemuster on gensym nimi ilma impordita. Koond sure 181/229, unsure 45/59.</li>
+<li><b>Theory:</b> Keeld üksi ei õpeta asendust; spetsilause vajab lubatud täpset kuju koos impordiga. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="75-pakk-2026-12-15-g-keeld-gensym-import.md">Pakk 75 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 76 · 2026-12-15 — keeld üksi versus keeld koos täpse asenduskujuga: hügieen lahenes mõlemas harus, asendus andis ühtluse</h2>
+<ul>
+<li><b>Fact:</b> Neli agenti, kuus hügieenimakrot käivitatuna: keeld nimetas seekord ka palja gensymi ja seda ei kirjutanud ükski agent; keeluharu 10/12, asendusharu 12/12. Värav: PASS, 21 väidet.</li>
+<li><b>Fact:</b> Keeluharu agendid leiutasid kaks erinevat teed (vältimine ja id(object) nimi; (import hy) koos (hy.gensym) kutsega), asendusharu mõlemad kasutasid antud täpset kuju identselt.</li>
+<li><b>Logic-deduction:</b> Asenduskuju ei olnud läbimise tingimus, selle mõõdetav kasu oli tee ühtlus; ainus kukkumine oli list klass sure märgega. Koond sure 197/247, unsure 51/65.</li>
+<li><b>Theory:</b> Reegel: keeld nimetab täpse vale kuju koos põhjusega, luba annab täpse asenduskuju. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="76-pakk-2026-12-15-keeld-asendus-hugieen.md">Pakk 76 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 77 · 2026-12-15 — keeld kontrollharuga samas katses ja raskem hügieen: kontroll 0/12, keeld 5/12, keeld koos asendusega 11/12</h2>
+<ul>
+<li><b>Fact:</b> Kolm haru, kuus agenti, kuus raskemat makrot mitme ajutise nimega käivitatuna: kontrollharu 0/12 palja gensym kutse tõttu, keelu haru 5/12, keeld koos täpse asenduskujuga 11/12. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> Faili alguse import ja abifunktsioon ei ole makro kehas nähtavad; import peab olema makro keha sees. Asendusharu ainus viga oli vaikne setv sidumine samas avaldises, let kuju läbis kõik.</li>
+<li><b>Logic-deduction:</b> Asenduse kasu muutus raskemas ülesandes ühtlusest läbimiseks. Koond sure 211/271, unsure 53/77.</li>
+<li><b>Theory:</b> Reegel: keeld koos põhjusega, täpne asenduskuju makro kehas, sidumine let kujul. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="77-pakk-2026-12-15-keeld-kontroll-raskem-hugieen.md">Pakk 77 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 78 · 2026-12-15 — setv ja let sidumise klass: kontroll valis fn-sidumise, let erineb return ja break käitumises</h2>
+<ul>
+<li><b>Fact:</b> Kaks haru, neli agenti, kuus nime siduvat makrot käivitatuna: kontroll 6/6 igas kategoorias fn-sidumisega, keeld koos let asenduskujuga 6/6 let kujul; autori setv kanari kukkus sama-avalduse, välise muutuja ja pesastatud testides 0/6. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> Fn ja let erinevad juhtimisvoos: kehas olev return andis fn korral 99 ja let korral 11, break fn korral SyntaxError ja let korral õige tulemuse.</li>
+<li><b>Logic-deduction:</b> Setv klass on nõude puudumise klass, mitte keelu puudumise klass: semantika nõue spetsis marsruutis kontrolli õigele teele. Koond sure 234/294, unsure 54/78.</li>
+<li><b>Theory:</b> Reegli järjekord: nõue spetsi, mõõda kontroll, keeld koos asendusega alles kukkumise korral. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="78-pakk-2026-12-15-setv-let-sidumine.md">Pakk 78 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 79 · 2026-12-15 — nõudeta spetsi kontroll ja return-nõude marsruutimine: üks nõue sulgeb ühe nurga</h2>
+<ul>
+<li><b>Fact:</b> Kaks haru, neli agenti, kuus nime siduvat makrot käivitatuna: nõudeta haru valis fn ja let tee, setv-d ei tekkinud; return-nõude haru valis setv ja let tee. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> Return-nõude setv agent läbis return, break ja continue 6/6, aga kukkus sama-avalduse, välise muutuja ja pesastatud testides 0/6; let agent läbis kõik seitse kategooriat 6/6.</li>
+<li><b>Logic-deduction:</b> Kolm teed, igaüks kukub ühes nurgas: fn juhtimisvoos, setv lekkes, let läbib mõlemad. Üksik nõue marsruudib ühe vale tee juurest teise juurde. Koond sure 249/314, unsure 57/82.</li>
+<li><b>Theory:</b> Semantika nõuded tuleb kirjutada paarina: juhtimisvoo nõue ja lekke nõue koos. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="79-pakk-2026-12-15-noudeta-spets-return-marsruut.md">Pakk 79 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 80 · 2026-12-16 — nõudepaar raskematel makroudel: paar sulgeb kaks teed, avab neljanda</h2>
+<ul>
+<li><b>Fact:</b> Kaks agenti, kuus raskemat makrot käivitatuna: nõudepaar (leke + juhtimisvoog) marsruutis mõlemad fn ja puhta setv teelt ära; üks valis let tee, teine salvestus-taastus tee setv ja try/finally abil. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> Salvestus-taastus läbis välise muutuja, pesastatud, break ja continue 6/6, aga kukkus sama-avalduse testides 0/6: abimuutujad result# ja saved# on fikseeritud nimed, esimene kutse kirjutatakse üle. Let tee läbis pärast gensym impordiparandust kõik 6/6.</li>
+<li><b>Logic-deduction:</b> Tee loend kasvab nõuete lisamisel; nõudepaar on vajalik, aga mitte piisav. Koond sure 257/326, unsure 57/82.</li>
+<li><b>Theory:</b> Spetsi tuleb lisada abimuutuja unikaalsuse nõue iga laienduse kohta. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="80-pakk-2026-12-16-noudepaar-raskemad-makrod.md">Pakk 80 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 81 · 2026-12-16 — nõudepaar koos unikaalsuse nõudega: kolmas nõue tegi neljanda tee õigeks</h2>
+<ul>
+<li><b>Fact:</b> Kaks agenti, kuus uut makrot käivitatuna: nõudepaar koos abimuutuja unikaalsuse nõudega andis let tee (80 rida, kõik 6/6 ja lisatestid 8/8) ja salvestus-taastus tee unikaalsete abinimedega (319 rida). Värav: PASS, 18 väidet.</li>
+<li><b>Fact:</b> Salvestus-taastus kukkus esmalt 0/6 gensym impordi puudumise tõttu ja pärast importi unless nime tõttu; kahe autori paranduse järel läbis kõik kategooriad 6/6, sealhulgas sama-avalduse, kus paki 80 fikseeritud abinimed kukkusid 0/6.</li>
+<li><b>Logic-deduction:</b> Unikaalsuse nõue sulges nimekokkupõrke, mitte tee; nõuded tagavad semantika, tee ühtluse annab ainult tee nimetamine koos täpse kujuga. Koond sure 263/332, unsure 57/88.</li>
+<li><b>Theory:</b> Kui ühtlus ei ole nõue, on nõudekomplekt piisav ja pikk tee lubatud, aga kallis. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="81-pakk-2026-12-16-unikaalsuse-noude-moju.md">Pakk 81 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 82 · 2026-12-16 — süntees 71–81: keeluosast nõudekomplektini</h2>
+<ul>
+<li><b>Fact:</b> Pakid 71–81 sisaldavad 225 sildiga väidet (Fact 103, Logic-deduction 72, Theory 37, Likely 13); kogu atlas 2069 väidet. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Keeluosa mõju tõestati ainult mõõdetult vale vaikemustri ja kontrollharuga (pakk 77: kontroll 0/12, keeld 5/12, keeld koos asenduskujuga 11/12); str ja unless eeldused kukkusid.</li>
+<li><b>Logic-deduction:</b> Nõudekomplekt marsruudib tee valikut ja tagab semantika, aga tee ühtlust annab ainult tee nimetamine koos täpse kujuga. Koond sure 263/332, unsure 57/88.</li>
+<li><b>Theory:</b> Spetsi järjekord kolmekihilisena: nõudekomplekt, keeld koos põhjusega, tee nimetamine ainult ühtluse eesmärgil. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="82-pakk-2026-12-16-syntees-71-81.md">Pakk 82 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 83 · 2026-12-16 — nõudekomplekt väljaspool Hy makrosid: vaikemuster oli juba õige</h2>
+<ul>
+<li><b>Fact:</b> Neli agenti, kuus Pythoni andmefunktsiooni käivitatuna: kontroll ilma nõueteta 6/6 ja 6/6, nõudeharu 6/6 ja 6/6; kontrolli failid identsed ja sisaldasid kõiki ütlemata nõudeid. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> Nõudeharu hind: 70 ja 81 rida kontrolli 53 vastu, pluss leiutatud käitumine — rekursiivne lamendamine, vigase segmendi vaikne neelamine, hashimatu id tugi.</li>
+<li><b>Logic-deduction:</b> Kolmas eelduse kukkumine pärast pakke 72 ja 73: nõude või keelu kasu on mõõdetav ainult mõõdetult vale vaikemustri ja kontrollharuga. Koond sure 282/351, unsure 62/93.</li>
+<li><b>Theory:</b> Enne reegli lisamist mõõda kontrollharu; kui kontroll läbib, on reegel kulu, mitte kaitse. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="83-pakk-2026-12-16-noudekomplekt-valjaspool-hy.md">Pakk 83 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 84 · 2026-12-16 — failitöö osaline kirjutus: vaikemuster oli mõõdetult vale</h2>
+<ul>
+<li><b>Fact:</b> Neli agenti, kuus Pythoni failifunktsiooni, 15 varjatud juhtumit vea süstimisega: kontroll 11/15 ja 9/15, nõudeharu 15/15 ja 15/15. Värav: PASS, 27 väidet.</li>
+<li><b>Fact:</b> Kontroll kaotas vea korral originaalfaili kolmes kohas mõlemal agendil; nõudeagendid kasutasid ajutist faili, fsync ja os.replace teed. Hind: 234 ja 222 rida kontrolli 72 ja 71 vastu.</li>
+<li><b>Logic-deduction:</b> Paki 83 reegel peab mõlemat pidi: nõue on kaitse ainult klassis, kus kontroll mõõdetult kukub; järjekord ja duplikaadid olid juba õiged. Koond sure 293/369, unsure 68/99.</li>
+<li><b>Theory:</b> Nõue lisatakse ainult kukkumisklassile ja nimetab klassi, mitte kogu registrit. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="84-pakk-2026-12-16-failitoo-osaline-kirjutus.md">Pakk 84 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 85 · 2026-12-16 — ajavööndid: vaikemuster kukub lünga peal</h2>
+<ul>
+<li><b>Fact:</b> Neli agenti, kuus Pythoni ajavööndifunktsiooni, 19 varjatud juhtumit Tallinna 2026 üleminekutel: kontroll 13/19 ja 15/19, nõudeharu 19/19 ja 19/19. Värav: PASS, 25 väidet.</li>
+<li><b>Fact:</b> Mõlemad kontrollagendid teisendasid olematu aja 03:30 vaikselt UTC ajaks 01:30Z ja andsid lüngatulemuseks olematu seinaaja; fold, next_occurrence ja daily_series olid kontrollis juba õiged. Hind: 123 ja 114 rida kontrolli 61 ja 59 vastu.</li>
+<li><b>Logic-deduction:</b> Kolme registri muster: nõue on kaitse ainult klassis, kus kontroll kukub mõlemal agendil; ühe agendi kukkumine on tee valik. Koond sure 307/391, unsure 70/101.</li>
+<li><b>Theory:</b> Olematu aeg on nagu Fact ilma allikata: konstruktor laseb vaikimisi läbi, ainult sõnaselge nõue tõstab vea. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="85-pakk-2026-12-16-ajavoondid-vaikemuster.md">Pakk 85 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 86 · 2026-12-16 — süntees 82–85: kolm registrit, üks reegel</h2>
+<ul>
+<li><b>Fact:</b> Pakid 82–85 sisaldavad 103 sildiga väidet (Fact 51, Logic-deduction 35, Theory 9, Likely 8); loendusmeetodi vahe paki 82 koondarvuga on 10 väidet ja näidatakse välja. Värav: PASS, 32 väidet.</li>
+<li><b>Fact:</b> Kolm registrit: andmetöötluses kontroll 6/6 ja 6/6 ilma nõueteta, failitöös kontroll 20/30 ja nõue 30/30, ajavööndites kontroll 28/38 ja nõue 38/38. Nõude hind 1,42 kuni 3,19 korda pikem kood.</li>
+<li><b>Logic-deduction:</b> Register ei ennusta tulemust, klass ennustab: nõue on kaitse ainult klassis, kus kontroll kukub mõlemal agendil. Koond sure 307/391, unsure 70/101.</li>
+<li><b>Theory:</b> Väidete vormi aste ja Likely kandidaadid on sama kujuga nõuded: kasu mõõta klassi kaupa kontrollharuga enne BLOCK väravat. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="86-pakk-2026-12-16-syntees-82-85-kolm-registrit.md">Pakk 86 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 87 · 2026-12-16 — klassi kaupa nõude hind</h2>
+<ul>
+<li><b>Fact:</b> Sama failitöö ülesanne nagu pakis 84, nõue ainult osalise kirjutuse klassile: mõlemad agendid 14/15, kõik kuus vea-süstimise juhtumit 12/12 läbitud. Värav: PASS, 21 väidet.</li>
+<li><b>Fact:</b> Ainus kukkumine mõlemal oli nimetamata klass, lõpureavahetuse säilimine. Hind 157 ja 145 rida: suhe kontrolli 2,11 kogu registri nõude 3,19 vastu, kolmandiku odavam.</li>
+<li><b>Logic-deduction:</b> Nõue ostab täpselt nimetatud klassi ega leki kõrvalklassi; hinna põhiosa on aatomilise kirjutuse tee, mitte nõude tekst. Koond sure 315/400, unsure 72/104.</li>
+<li><b>Theory:</b> Klassi kaupa BLOCK väravas ostab nimetatud klassi kaitse odavamalt, aga iga nimetamata klass jääb lahti, kuni kontrollharu selle paljastab. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="87-pakk-2026-12-16-klassi-noude-hind.md">Pakk 87 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 88 · 2026-12-16 — teise klassi hind: lõpureavahetus</h2>
+<ul>
+<li><b>Fact:</b> Sama failitöö ülesanne, nõue ainult lõpureavahetuse klassile: agent A 15/15, agent B 14/15, kõik kolm lõpureavahetuse juhtumit 6/6. Värav: PASS, 23 väidet.</li>
+<li><b>Fact:</b> Hind 159 ja 184 rida, suhe kontrolli 2,40 — kallim kui osalise kirjutuse klassi 2,11 pakis 87; koodiridades 2,14 vastu 1,85.</li>
+<li><b>Logic-deduction:</b> Leke asümmeetriline: lõpureavahetuse nõue kattis nimetamata osalise kirjutuse klassi peaaegu täielikult (11/12), sest selle tee ehitab kogu sisu mälus enne faili avamist; vastupidine leke pakis 87 puudus. Ühik on tee, mitte klassi nimi.</li>
+<li><b>Theory:</b> Õige esimene klass võib katta kaks klassi ühe hinnaga; klassi kaupa BLOCK ei ole automaatselt odavam. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="88-pakk-2026-12-16-reavahetuse-klassi-hind.md">Pakk 88 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 89 · 2026-12-16 — kahe klassi koos hind</h2>
+<ul>
+<li><b>Fact:</b> Sama failitöö ülesanne, mõlemad klassinõuded korraga: mõlemad agendid 15/15, kõik vea-süstimise ja lõpureavahetuse juhtumid läbitud. Värav: PASS, 24 väidet.</li>
+<li><b>Fact:</b> Koos hind 181 ja 186 rida, suhe kontrolli 2,57 — palju vähem kui üksikhindade liitmise ennustus 502 rida; teine klass lisas lõpureavahetuse klassi peale ainult 24 rida.</li>
+<li><b>Logic-deduction:</b> Klasside hinnad ei liitu, sest tee on ühine: kallim üksikklass sisaldas peaaegu kogu teise klassi tee. Koond sure 330/416, unsure 80/112.</li>
+<li><b>Theory:</b> Osta esimesena laia teega klass ja mõõda järgmiste lisahind eraldi; sama kehtib värava BLOCK klasside valikule. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="89-pakk-2026-12-16-kahe-klassi-koos-hind.md">Pakk 89 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 90 · 2026-12-16 — kolmas klass: samaaegne kirjutus</h2>
+<ul>
+<li><b>Fact:</b> Sama failitöö ülesanne, kolmas klass samaaegne kirjutus: samaaegsuse agendid 9/9 samaaegsuse juhtumit ja 14/15 paki 84 juhtumit, kolme klassi agendid 15/15 ja 9/9. Värav: PASS, 27 väidet.</li>
+<li><b>Fact:</b> Kolme klassi koos hind 402 ja 281 rida, suhe kontrolli 4,78 — rohkem kui liitmise ennustus 585 rida; kolmanda klassi lisahind 316 rida. Põhjus: lukk käib inode'i külge, aatomiline asendus vahetab inode'i, teed põrkuvad.</li>
+<li><b>Logic-deduction:</b> Klasside hinnad on alaliidetavad ainult ühise tee korral; põrkuv tee teeb koos hinna üliaditiivseks ja ühe klassi tee võib naaberklassi kaitse lõhkuda. Koond sure 354/440, unsure 80/112.</li>
+<li><b>Theory:</b> Enne BLOCK klasside koos valimist kontrolli teede ühilduvust ja mõõda lisahind. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="90-pakk-2026-12-16-kolmas-klass-samaaegne-kirjutus.md">Pakk 90 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 91 · 2026-12-16 — süntees 87–90: klassi hinna tsükkel suletud</h2>
+<ul>
+<li><b>Fact:</b> Pakid 87–90: 95 sildiga väidet (Fact 47, Logic-deduction 32, Likely 8, Theory 8); kogu atlas 2299 väidet, Likely 4,7 protsenti. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> Hinnad ühe ülesande peal: kontroll 143 rida, klassid üksi 2,11 / 2,40 / 2,52, kaks koos 2,57, kolm koos 4,78. Teise klassi lisahind 24 rida, kolmanda lisahind 316 rida.</li>
+<li><b>Logic-deduction:</b> Ühik on tee, mitte klassi nimi: tee võib naaberklassi katta tasuta, põrkuda ja maksta rohkem kui üksi, või naaberklassi kaitse vaikselt lõhkuda. Koond sure 354/440, unsure 80/112.</li>
+<li><b>Theory:</b> Enne BLOCK klasside koos valimist mõõda kontroll, leia kukkumisklassid, kontrolli teede ühilduvust ja mõõda lisahind. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="91-pakk-2026-12-16-syntees-87-90-klassi-hind.md">Pakk 91 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 92 · 2026-12-16 — uus register: andmebaas</h2>
+<ul>
+<li><b>Fact:</b> SQLite pearaamat, 2 kontroll- ja 2 nõudeagenti: kontroll B läbis kõik, kontroll A kukkus ainult ülekulus, mille ta dokumenteeris teadliku valikuna. Värav: PASS, 31 väidet.</li>
+<li><b>Fact:</b> Nõudeharu ei maksnud ridades midagi juurde (suhe 0,97); kontroll leiutas ise UNIQUE, BEGIN IMMEDIATE ja parameetriseeritud päringud, nõue lisas WAL, busy_timeout ja korduskatsesilmuse.</li>
+<li><b>Logic-deduction:</b> Klassi hind on tee hind ainult seal, kus tee tuleb ise ehitada; kus mootor annab tee valmis, on nimetamise hind null ja hajuvus on leiutatud semantikas (duplikaat eri andmetega, vaikne ebaõnnestumine, ujukoma kärpimine).</li>
+<li><b>Theory:</b> Mootorita register (võrgukõned) peaks taastama failitöö mustri. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="92-pakk-2026-12-16-andmebaasi-register.md">Pakk 92 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 93 · 2026-12-16 — võrguregister: mootorita ennustus pidas</h2>
+<ul>
+<li><b>Fact:</b> HTTP-klient sisestatud transpordiga, 2 kontroll- ja 2 nõudeagenti, 19 juhtumit: kontroll 9/19 mõlemal identselt, nõue 19/19 mõlemal. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Kontroll ei proovinud ühtegi korduskatset ega Idempotency-Key päist, aga leiutas ise tsüklikaitse, vigase JSON-i keeldumise ja 10 sekundi timeouti. Hind 1,63 (119 vs 72,5 rida).</li>
+<li><b>Logic-deduction:</b> Tee allikaid on kolm: mootor, idioom ja ise ehitamine. Nimetamine maksab ainult kolmanda puhul; hindade järjekord andmebaas 0,97, võrk 1,63, failitöö 2,11 kuni 4,78.</li>
+<li><b>Theory:</b> Register, kus teed põrkuvad (sõnumijärjekord), peaks maksma kõige rohkem. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="93-pakk-2026-12-16-vorguregister.md">Pakk 93 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 94 · 2026-12-16 — sõnumijärjekorra register: idioom kandis enamiku</h2>
+<ul>
+<li><b>Fact:</b> Sõnumijärjekorra töötleja, 2 kontroll- ja 2 nõudeagenti, 20 juhtumit: kontroll 13/20 mõlemal identselt, nõue toorelt 19/20 (ainus kukkumine autori testiviga, hinnanguliselt 20/20). Värav: PASS, 31 väidet.</li>
+<li><b>Fact:</b> Kontroll leiutas ise dedup-i, korduskatse backoffiga, võtmepõhise järjestuse ja dead-letteri; kukkus poliitikavalikutes: surnud pea tappis sama võtme järglased, teine võti ootas korduskatse järel, ValueError ei eristunud ajutisest veast. Hind 2,04 (200,5 vs 98,5 rida).</li>
+<li><b>Logic-deduction:</b> Liidese nimed id, key, seq ja dead_letter aktiveerivad idioomi; klassi nimetamise töö siin oli poliitika valimine kahe kaitstava tee vahel, mitte tee ehitamine.</li>
+<li><b>Theory:</b> Sama ülesanne neutraalsete väljanimedega mõõdaks, kui palju idioomist tuleb sõnavarast. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="94-pakk-2026-12-16-sonumijarjekorra-register.md">Pakk 94 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 95 · 2026-12-16 — neutraalsed nimed: idioom kadus koos sõnavaraga</h2>
+<ul>
+<li><b>Fact:</b> Sama järjekorraülesanne neutraalsete nimedega a/b/c/d, sink, x/y: neli agenti igaüks 7/20 identsete kukkumistega, paki 94 vihjavate nimedega kontroll oli 13/20. Värav: PASS, 32 väidet.</li>
+<li><b>Fact:</b> Dedup, korduskatse, järjestus ja dead-letter kadusid korraga; sink tõlgendati kõigil õnnestumise sihtkohaks, mitte surnud sõnumi teeks.</li>
+<li><b>Logic-deduction:</b> Nimi ei ole neutraalne: nimetamata klass täidetakse kõige lähema sõna vaikemustriga, vale nimi ostab vale käitumise.</li>
+<li><b>Theory:</b> Järgmine kontroll ühe sõna kaupa tagasi lisamine. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="95-pakk-2026-12-16-neutraalsed-nimed.md">Pakk 95 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 96 · 2026-12-16 — ühe sõna kaupa tagasi: üks sõna ei ole lüliti</h2>
+<ul>
+<li><b>Fact:</b> Kaks haru, kaks agenti kummaski: ainult dead_letter nimi andis 8/20 mõlemal identselt (neutraalne oli 7/20, täissõnavara 13/20), surnud kirje tee suund paranes, korduskatset ei leiutanud kumbki. Värav: PASS, 32 väidet.</li>
+<li><b>Fact:</b> Ainult väljanimed id/key/seq/payload jagunesid: üks agent 7/20 nagu neutraalselt, teine 11/20 dedup-i ja järjestusega; sink jäi mõlemal õnnestumise sihtkohaks.</li>
+<li><b>Logic-deduction:</b> Sõnavara mõju on kimbu ja agendi koosmõju, tõenäosuslik aktiveerumine, mitte ühe sõna deterministlik reegel; korduskatse on kimbu käitumine.</li>
+<li><b>Theory:</b> Järgmine kontroll täissõnavarast ühe sõna eemaldamine või süntees 92 kuni 96. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="96-pakk-2026-12-16-sona-kaupa-tagasi.md">Pakk 96 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 97 · 2026-12-16 — süntees 92 kuni 96: tee allikas ja sõnavarakimp</h2>
+<ul>
+<li><b>Fact:</b> Pakid 92 kuni 96: 155 väidet, Likely 9,0 protsenti; kogu atlas enne seda pakki 2515 väidet sama loendusega. Värav: PASS, 32 väidet.</li>
+<li><b>Fact:</b> Hinna järjestus andmebaas 0,97, võrk 1,63, järjekord 2,04, faili kolmik 4,78 on tee allikate järjestus: mootor, idioom koos poliitikaga, ise ehitamine.</li>
+<li><b>Logic-deduction:</b> Idioom tuleb sõnavarakimbust, mitte sõnast: täiskimp 13/20, neutraalne 7/20, üks sõna tagasi 8/20 või jagunev 7 ja 11; uuesti proovimine on kimbu käitumine.</li>
+<li><b>Theory:</b> Järgmine kontroll täissõnavarast ühe sõna eemaldamine või kimp võrguülesandel. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="97-pakk-2026-12-16-syntees-92-96.md">Pakk 97 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 98 · 2026-12-16 — eemaldamine täiskimbust: väljanimed kannavad</h2>
+<ul>
+<li><b>Fact:</b> Väljanimede id/key/seq/payload eemaldamine kukutas tulemuse 13/20 pealt 7/20 peale mõlemal agendil, kuigi dead_letter ja done/dead jäid alles; see on täpselt neutraalne tase pakist 95. Värav: PASS, 26 väidet.</li>
+<li><b>Fact:</b> Ainult dead_letter sõna asendamine sinkiga kukutas 11/20 peale mõlemal, eri kukkumistega; sink tõlgendati jälle õnnestumise sihtkohaks, aga dedup ja järjestus jäid alles.</li>
+<li><b>Logic-deduction:</b> Kimp on kihiline: väljanimed aktiveerivad mustri tuuma, callbacki nimi valib tee suuna, korduskatse järgib kimbu tugevust astmeliselt 2/2, 1/2, 0/2.</li>
+<li><b>Theory:</b> Järgmine kontroll sõnavarakimp võrguülesandel või ühe väljanime eemaldamine. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="98-pakk-2026-12-16-eemaldamine-taiskimbust.md">Pakk 98 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 99 · 2026-12-16 — sõnavarakimp võrguülesandel: kimp ei otsustanud</h2>
+<ul>
+<li><b>Fact:</b> Kõik neli agenti leiutasid GET korduskatse ka neutraalsete nimedega f/g ja väljadega a/b: rikkalik 16/19 ja 19/19, neutraalne 15/19 ja 14/19; pakis 93 oli kontroll 9/19 ilma ühegi korduskatsena. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Idempotency-Key päise leiutasid kolm agenti neljast, aga POST korduskatse ainult üks; võti ja korduskatse on kaks eri käitumist.</li>
+<li><b>Logic-deduction:</b> Nimede kimp ei otsustanud võrguregistris; kandidaadid aktiveerijaks on spetsi production-lause ja protokollikonstandid "GET"/"POST", konfound ausalt nimetatud.</li>
+<li><b>Theory:</b> Registri nimetamine ostab kogu registri koos hind ja leiutatud servadega; järgmine kontroll sama ülesanne ilma production-lauseta. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="99-pakk-2026-12-16-sonakimp-vorguulesandel.md">Pakk 99 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 100 · 2026-12-16 — production-lause oli päästik</h2>
+<ul>
+<li><b>Fact:</b> Ilma production-lauseta läbisid kõik neli agenti identselt 7/19, keegi ei leiutanud GET korduskatset ega Idempotency-Key päist, kuigi "GET"/"POST" ja erindite nimed olid spetsis olemas. Värav: PASS, 32 väidet.</li>
+<li><b>Fact:</b> Rikkalik ja neutraalne haru andsid täpselt sama tulemuse; nimede kimp ei otsusta võrguregistris kummaski suunas.</li>
+<li><b>Logic-deduction:</b> Pakis 99 lahtiseks jäänud aktiveerija oli production-lause, mitte protokollikonstandid; üks lause ostis 19-21 rea asemel 133-284 rida ja 14-19/19 tulemuse.</li>
+<li><b>Theory:</b> Registri nimetamine ostab kogu registri, nimetamata jätmine ostab minimaalse vaikemustri koos staatuse ignoreerimisega. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="100-pakk-2026-12-16-production-lause.md">Pakk 100 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 101 · 2026-12-16 — production-lause ei aktiveerinud järjekorda</h2>
+<ul>
+<li><b>Fact:</b> Production-lausega neutraalsete nimedega järjekorraülesandel läbisid mõlemad agendid 7/20 täpselt samade kukkumistega nagu pakis 95 ilma lauseta; korduskatset, dedup-i, järjestust ega dead-letterit ei leiutanud keegi, sink jäi õnnestumise sihtkohaks. Värav: PASS, 31 väidet.</li>
+<li><b>Fact:</b> Teaching-example lause andis samuti 7/20 samade kukkumistega, ainult lühema koodiga (55 ja 36 rida productioni 90 ja 73 vastu) ja eeldused docstringis lahti kirjutatuna.</li>
+<li><b>Logic-deduction:</b> Registri nimetamine üksi ei aktiveeri: register kinnitub äratuntava kuju külge. Võrgus andsid kuju "GET"/"POST", staatus ja erindid, siin ei andnud a/b/c/d ja sink ühtegi järjekorra kuju.</li>
+<li><b>Theory:</b> Kuju ja register on kaks eri lülitit; ohtlikem kombinatsioon on production-lause koos neutraalsete nimedega, sest see näeb välja nagu tugev spets, aga ostab ainult esituse. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="101-pakk-2026-12-16-production-jarjekord.md">Pakk 101 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 102 · 2026-12-16 — kuju pluss register: sama 13/20, teine kimp</h2>
+<ul>
+<li><b>Fact:</b> Production-lause koos rikkalike nimedega andis mõlemal agendil 13/20, sama summa nagu pakis 94 ilma lauseta, aga kimp vahetus nelja juhtumi ulatuses mõlemas suunas: korduskatse kadus täielikult, asemele tulid vigase sõnumi käsitlus, surnud pea järglaste avamine, surnud duplikaadi tõrjumine ja püsiva vea mittekordamine. Värav: PASS, 34 väidet.</li>
+<li><b>Fact:</b> Mõlemad production-agendid põhjendasid kirjalikult, et korduskatse võib kõrvalmõjusid korrata ja poliitika kuulub kutsujale või järjekorra uuesti tarnimisele; teaching koos rikkalike nimedega andis 8/20 ja 10/20 ilma dedup-ita.</li>
+<li><b>Logic-deduction:</b> Register ei ole idioomi võimendi, vaid teine poliitikakimp sama kuju küljes; faktorilaud on täis: rikkalik 13, rikkalik production 13, rikkalik teaching 8-10, neutraalne kõigis registrites 7.</li>
+<li><b>Theory:</b> Ohtlikem sõna on production ilma korduskatse omanikuta, sest see võib vaikimisi eemaldada korduskatse; järgmine kontroll omanikulausega või süntees 98 kuni 102. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="102-pakk-2026-12-16-production-rikkalik-jarjekord.md">Pakk 102 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 103 · 2026-12-16 — omanikulause tõi korduskatse tagasi</h2>
+<ul>
+<li><b>Fact:</b> Production-lause pluss omanikulause "this function is the only retry owner" andis 15/20 ja 13/20, neutraalse lisalausega kontroll 12/20 ja 12/20; korduskatse tuli mõlemal omanikuagendil tagasi, kontrollis ei proovinud keegi uuesti. Värav: PASS, 34 väidet.</li>
+<li><b>Fact:</b> Omanikulause ostis korduskatse ilma vealiikideta: mõlemad omanikuagendid kordasid ka püsivat viga 3 kuni 4 korda ja üks kaotas dedup-i täielikult; kontrollharu sulges surnud pea järel raja, erinevalt paki 102 avatud rajast.</li>
+<li><b>Logic-deduction:</b> Omanik on eraldi lüliti kuju ja registri kõrval: see määrab, milline kimbu osa elab funktsiooni sees, aga vealiigid ja kõrvalosad jäävad hajuvaks, kui neid eraldi ei nimeta.</li>
+<li><b>Theory:</b> Ohtlik paar on production ilma omanikuta ja omanik ilma vealiikideta; järgmine kontroll omanik pluss vealiikide lause või süntees 98 kuni 103. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="103-pakk-2026-12-16-omanikulause.md">Pakk 103 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 104 · 2026-12-16 — vealiikide lause parandas püsiva vea</h2>
+<ul>
+<li><b>Fact:</b> Omanikulause pluss vealiikide lause "ConnectionError is transient, ValueError is permanent" andis 16/20 ja 16/20, neutraalse lisalausega kontroll 13/20 ja 14/20; püsivat viga ei korratud kummalgi vealiikide agendil, kontrollis kordasid mõlemad. Värav: PASS, 28 väidet.</li>
+<li><b>Fact:</b> Mõlemad vealiikide agendid valisid 5 katset ja kukkusid ammendunud korduskatse piirides 3 kuni 4 ainult kutsete arvu tõttu; teise võtme ette laskmine kukkus kõigil neljal agendil.</li>
+<li><b>Logic-deduction:</b> Poliitikaosa täielik nimetus on nelik osa, omanik, vealiigid ja piir; iga puuduva elemendi täidab kimp vaikimisi.</li>
+<li><b>Theory:</b> Kolm mõõdetud ohtlikku paari: production ilma omanikuta, omanik ilma vealiikideta, vealiigid ilma piirita; järgmine kontroll piiriga nelik või süntees 98 kuni 104. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="104-pakk-2026-12-16-vealiigid.md">Pakk 104 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 105 · 2026-12-16 — piiriga nelik: piir ostis täpselt piiri</h2>
+<ul>
+<li><b>Fact:</b> Piirilause "at most 3 attempts in total" andis mõlemal agendil täpselt 3 katset; kontrollis 4 ja 5 katset, viimane kukkus ainult kutsete arvu tõttu. Värav: PASS, 28 väidet.</li>
+<li><b>Fact:</b> Koguskoor oli piiriharus 14/20 ja 13/20, kontrollis 16/20 ja 14/20; kaotused tulid nimetamata osadest: backoff puudus mõlemal piiriharu agendil, üks kaotas dedup-i, mõlemad tõstsid vigase sõnumi peale erindi.</li>
+<li><b>Logic-deduction:</b> Nelik osa, omanik, vealiigid ja piir on iga element eraldi mõõdetud; koguskoor on nimetamata osade hajuvuse summa, mitte ühe lause mõju mõõt.</li>
+<li><b>Theory:</b> Täielik järjekorra poliitika on vähemalt kuusik: nelik pluss raja ja rööbitus, mis kukkusid jälle kõigil neljal. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="105-pakk-2026-12-16-piiriga-nelik.md">Pakk 105 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 106 · 2026-12-16 — rajalause: rada avanes mõlemas harus</h2>
+<ul>
+<li><b>Fact:</b> Rajalausega mõlemad agendid avasid raja pärast surnud pead, aga neutraalse lisalausega kontroll avas raja samuti mõlemal agendil; pakis 105 jäi rada suletuks kolmel neljast ja pakis 94 mõlemal kontrollil. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Koguskoor rajaharus 14/20 ja 14/20 identse mustriga, kontrollis 17/20 ja 12/20; dedup kadus kolmel neljast, backoff puudus kõigil neljal, teise võtme ette laskmine kukkus kõigil neljal.</li>
+<li><b>Logic-deduction:</b> Nimetamata poliitikaosa vaikemuster ei ole stabiilne konstant: sama ülesande juures oli rada vaikimisi suletud pakkides 94 ja 105 ning avatud pakis 106; eelmise paki kontroll ei ole järgmise vaikemustri tõend.</li>
+<li><b>Theory:</b> Rajalause mõju on mõõtmata, mitte olematu; järgmine kontroll rööbituslause või süntees 98 kuni 106. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="106-pakk-2026-12-16-rajalause.md">Pakk 106 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 107 · 2026-12-16 — rööbituslause: lause ostis täpselt rööbituse</h2>
+<ul>
+<li><b>Fact:</b> Rööbituslausega mõlemad agendid lasid teise võtme korduskatse ootamise ajal ette, neutraalse lisalausega kontroll kukkus mõlemal nagu pakkides 94 kuni 106. Värav: PASS, 29 väidet.</li>
+<li><b>Fact:</b> Koguskoor rööbitusharus 14/20 ja 18/20, kontrollis 13/20 ja 19/20; backoff kukkus kõigil neljal, vigane sõnum tõstis erindi kolmel neljast, dedup kadus ühel.</li>
+<li><b>Logic-deduction:</b> Kuusiku iga element on nüüd eraldi mõõdetud; rööbituse vaikemuster on suletud ja stabiilne, raja oma pöördub runist runi.</li>
+<li><b>Theory:</b> Kindlus pöördus skoori vastu: sure mõlemal rööbitusagendil, unsure nii halvimal kui parimal kontrollil; kindlus võib mõõta spetsi täielikkuse tunnet. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="107-pakk-2026-12-16-roobituslause.md">Pakk 107 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 108 · 2026-12-16 — backoffilause: ajakava osteti, uni varjas selle</h2>
+<ul>
+<li><b>Fact:</b> Mõlemad backoffiagendid kirjutasid kasvava ajakava (0,1 ja 0,2; 0,15 kahekordistudes kuni 5), aga testi unevormi läbis ainult üks: teine magas polling-tsüklis 828 920 kahanevat mikround. Värav: PASS, 27 väidet.</li>
+<li><b>Fact:</b> Kontrollis leiutas üks agent backoffi ise (rööbituslause eeldab ootamist), teine magas null korda; koguskoor 15+14 vastu 14+14, kõik sure.</li>
+<li><b>Fact:</b> Dedup ja vigase sõnumi käsitlus kadusid kõigil neljal agendil, kuigi pakis 94 ja 106 need enamasti töötasid; nimetatud osad rööbitus ja rada läbisid kõikjal.</li>
+<li><b>Theory:</b> Tähelepanu-eelarve: iga nimetatud osa ostab oma klassi, aga nimetamata osa vaikemuster võib spetsi kasvades nõrgeneda. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="108-pakk-2026-12-16-backoffilause.md">Pakk 108 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 109 · 2026-12-16 — süntees 98 kuni 108: kuju, register ja iga osa oma lüliti</h2>
+<ul>
+<li><b>Fact:</b> Pakid 98 kuni 108: 327 väidet, Likely 7,3 protsenti; kogu atlas 2835 väidet 108 pakifailis. Värav: PASS, 25 väidet.</li>
+<li><b>Fact:</b> Kuju ja register on kaks lülitit: production-lause aktiveeris võrguülesande (ilma lauseta kõik 7/19), aga neutraalsete nimedega järjekorral ei aktiveerinud midagi (kõik 7/20).</li>
+<li><b>Fact:</b> Omanik, vealiigid, piir, rööbitus ja backoff ostsid igaüks ainult oma klassi; rajalause mõju ei eristunud, sest kontroll avas raja ise.</li>
+<li><b>Theory:</b> Tähelepanu-eelarve: dedup ja vigase sõnumi käsitlus kadusid pakis 108 kõigil, kuigi varem töötasid; nimetamata osa vaikemuster nõrgeneb spetsi kasvades. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="109-pakk-2026-12-16-syntees-98-108.md">Pakk 109 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 110 · 2026-12-17 — dedup-lause täieliku spetsi peal</h2>
+<ul>
+<li><b>Fact:</b> Dedup-lause taastas dedup-i mõlemal agendil (19/20 ja 18/20, kõik neli dedup-juhtumit läbi); kontroll ilma lauseta kordas paki 108 kadumist (14/20 ja 15/20, kõik dedup-juhtumid kukkusid). Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> Nimetamata vigase sõnumi käsitlus kukkus kõigil neljal mõlemas harus; dedup-lause ei parandanud ega tõrjunud seda.</li>
+<li><b>Fact:</b> Nimetatud rööbitus kukkus ikka kahel neljast, ühel kummaski harus: nimetamine tõstab tõenäosust, ei tee kindlaks.</li>
+<li><b>Theory:</b> Tähelepanu-eelarve puhtaim tugi seni: sama spets, sama test, üks lause vahe ja klass käitub lause järgi mõlemas suunas. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="110-pakk-2026-12-17-dedup-lause.md">Pakk 110 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 111 · 2026-12-17 — malformed-lause täieliku spetsi peal</h2>
+<ul>
+<li><b>Fact:</b> Malformed-lause taastas vigase sõnumi käsitluse mõlemal agendil (19/20 ja 20/20, esimene täisskoor); kontroll ilma lauseta kukkus mõlemal, ühel KeyError veaga, teisel vaikselt mahajätmisega (19/20 ja 18/20). Värav: PASS, 19 väidet.</li>
+<li><b>Fact:</b> Dedup, backoff, piir, vealiigid ja rada läbisid kõikjal; nimetatud rööbitus kukkus ikka kahel neljast, ühel kummaski harus, nagu pakis 110.</li>
+<li><b>Fact:</b> Täisskoor ei ole täielik õigsus: sondides neelati SystemExit kahel ja dead_letteri erind ühel agendil, nimetamata klassid väljaspool 20 juhtumit.</li>
+<li><b>Theory:</b> Spetsi iga välja täitmine ostis oma klassi, ükski ei parandanud ega lõhkunud teist; tühja välja kaks täitmist on vali kukkumine ja vaikne mahajätmine. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="111-pakk-2026-12-17-malformed-lause.md">Pakk 111 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 112 · 2026-12-17 — erindite levimise lause sondide peal</h2>
+<ul>
+<li><b>Fact:</b> Kõik neli agenti 20/20 ja mõlemad sondid (SystemExit, dead_letteri erind) levisid kõigil, ka kontrollharus ilma lauseta. Värav: PASS, 18 väidet.</li>
+<li><b>Fact:</b> Paki 111 neelamine ei kordunud: erindite levimise lause mõju on selles katses mõõtmata, mitte tõestatud.</li>
+<li><b>Fact:</b> Rööbitus läbis kõigil, kuigi kukkus pakkides 110 ja 111 kahel neljast: hajuvus on ka jooksudevaheline.</li>
+<li><b>Theory:</b> Mõni väli kaob nimetamata usaldusväärselt (dedup, malformed), mõni täitub vaikimisi (erindid, rada); välja tüüp tuleb kontrollharuga mõõta. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="112-pakk-2026-12-17-erindite-levimine.md">Pakk 112 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 113 · 2026-12-17 — lai püük ja erindipiir</h2>
+<ul>
+<li><b>Fact:</b> Kõik neli agenti 14/14 nimetatud juhtumil; save RuntimeError kontrollis neelati failed-ina 2/2, erindipiiri harus levis 2/2. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> SystemExit ja KeyboardInterrupt levisid 4/4 mõlemas harus, ka ahvatleva robustness ja best-effort audit lausega: BaseExceptioni piir on keele vaikemuster.</li>
+<li><b>Logic-deduction:</b> Erindipiiri lause ostis tundmatu tavalise Exceptioni, mitte BaseExceptioni; robustness-lause üksi valib tundmatu vea halva kirje lugemise.</li>
+<li><b>Theory:</b> Iga erindiväli jaguneb keele piiriks, mida ei pea nimetama, ja poliitikavalikuks, mis nimetamata kaob. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="113-pakk-2026-12-17-lai-pyuuk-erindipiir.md">Pakk 113 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 114 · 2026-12-18 — süntees 109 kuni 113: välja neli tüüpi</h2>
+<ul>
+<li><b>Fact:</b> Pakid 109 kuni 113: 102 väidet, Likely 8,82 protsenti; kogu atlas 2976 väidet 114 pakifailis. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> Neli tüüpi: kaduv väli (dedup, malformed: nimetamata 0/2, nimetatuna 2/2), keele vaikemuster (BaseException levis nimetamata 4/4 kaks korda), poliitikavalik (tundmatu Exception neelati nimetamata, levis nimetatuna), nimetatuna hajuv (rööbitus 2/4, 2/4, siis 4/4).</li>
+<li><b>Logic-deduction:</b> Välja tüüp ei ole spetsi tekstist loetav, selle määrab kontrollharu; ühtne reegel nimeta kõik on vale mõlemas suunas.</li>
+<li><b>Theory:</b> Iga nõudeväli vajab tüübivälja S-avaldisena ja värav saab tüübi järgi kontrollida. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="114-pakk-2026-12-18-syntees-109-113.md">Pakk 114 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 115 · 2026-12-18 — tundmatu erindi piir ilma robustness-lauseta</h2>
+<ul>
+<li><b>Fact:</b> Sama importer ilma robustness- ja best-effort sloganita: kõik neli agenti 14/14, save RuntimeError levis mõlemas harus 2/2 ja 2/2, vastupidi pakile 113, kus sloganiga kontroll neelas selle 2/2. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> except Exception igas failis täpselt 1 kord, pakis 113 kontrollis 4 ja 5 korda; piirilause mõju jäi ilma sloganita mõõtmata, sest kontroll tegi sama.</li>
+<li><b>Logic-deduction:</b> Välja tüüp kuulub välja ja ümbritseva teksti paarile: tundmatu Exception on poliitikaväli slogani juures ja keele vaikemuster ilma sloganita.</li>
+<li><b>Theory:</b> Sloganid on spetsi varjatud väljad ja vajavad vormis oma välja koos tüübiga. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="115-pakk-2026-12-18-ilma-robustness-lauseta.md">Pakk 115 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 116 · 2026-12-18 — välja tüübiväli koos sloganiväljaga väravas prototüübina</h2>
+<ul>
+<li><b>Fact:</b> Prototüüp seitsme reegliga: kaduv väli nimetamata BLOCK, keele vaikemuster vaikne, poliitikaväli sloganiga WARN, deklareerimata slogan WARN. Tagasiulatuvalt kümme juhtumit pakkidest 100 kuni 115 kõik oodatud tasemel. Värav: PASS, 17 väidet.</li>
+<li><b>Fact:</b> Vastase juhtumid: valetav tüübideklaratsioon ja slogani sünonüüm "bulletproof" lähevad läbi, eitus ja kommentaar annavad valepositiivse WARN.</li>
+<li><b>Logic-deduction:</b> Värav kontrollib vormi, mitte tõde; BLOCK tase on nüüd kitsas ja mõõdetud, ainult kaduv väli nimetamata.</li>
+<li><b>Theory:</b> Slogani leksikon on lõputu, sulgev kontroll on kontrollharu slogani eemaldamisega. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="116-pakk-2026-12-18-tyyp-slogan-vaarav.md">Pakk 116 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 117 · 2026-12-18 — värava prototüübi päris kasutus uuel spetsil</h2>
+<ul>
+<li><b>Fact:</b> Kuue välja tüüp ennustati enne agente merge_config kujul: mõlemad kaduvaks ennustatud väljad (None kustutab, tüübierinevus TypeError) kadusid kontrollis 0/2 ja nimetatuna läbisid 2/2. Värav: PASS, 19 väidet.</li>
+<li><b>Fact:</b> Mõlemad poliitikaks ennustatud väljad (sügav ühendamine, sisendite mittemuutmine) käitusid kontrollis soovitud viisil 2/2: selles kujus vaikemuster. Ennustuse täpsus 4/6, kaduvate leidmine 2/2.</li>
+<li><b>Logic-deduction:</b> BLOCK oleks peatunud täpselt need kaks vaikset viga, ühtegi valepositiivset BLOCKi ei olnud; aga evidence väli ei erista ennustust mõõtmisest.</li>
+<li><b>Theory:</b> Kaduv väli on ennustatav, sest otsust nõudev käitumine ei teki vaikemustrist; poliitikaväli ei ole, sest idioom võib selle täita. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="117-pakk-2026-12-18-vaarav-paris-kasutus.md">Pakk 117 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 118 · 2026-12-19 — evidence tüüp ja katse teisel kujul</h2>
+<ul>
+<li><b>Fact:</b> Prototüüp v2 eristab evidence liike prediction, control-arm ja run, 8/8 juhtumit oodatud tasemel. Värav: PASS, 21 väidet.</li>
+<li><b>Fact:</b> Allocate kujul läbisid kontrollagendid kõik 8 sondi, ka mõlemad kaduvaks ennustatud väljad (largest-remainder, negatiivne peegel) 2/2; vastupidi pakile 117.</li>
+<li><b>Logic-deduction:</b> Ennustuspõhine BLOCK oleks peatunud kaks õiget spetsi; kahe kuju peale tabavus 2/4. Mõõdetud ja ennustatud kadumine ei tohi anda sama taset.</li>
+<li><b>Theory:</b> BLOCK ainult mõõdetud kadumisele, WARN ennustatule koos kontrollharu nõudega. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="118-pakk-2026-12-19-evidence-tyyp-teine-kuju.md">Pakk 118 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 119 · 2026-12-19 — süntees 114 kuni 118</h2>
+<ul>
+<li><b>Fact:</b> Pakid 114 kuni 118: 101 väidet, Likely 8,91 protsenti; kogu atlas 118 pakki, 3038 väidet. Värav: PASS, 22 väidet.</li>
+<li><b>Fact:</b> Reegel BLOCK ainult mõõdetud kadumisele, WARN ennustatule: mõõdetud 2/2 õige, ennustatud tabavus 2/4; WARN nihutab riski hoiatuse lugejale.</li>
+<li><b>Logic-deduction:</b> Välja tüüp on välja, ümbritseva teksti ja tõendi liigi kolmiku omadus, mitte välja enda oma.</li>
+<li><b>Theory:</b> Ilma Marguse otsuseta toodab rütm sünteese sünteesidest; järgmine aus samm on kolmas kuju kanoonilisest erineva käitumisega või rütmi aeglustamine. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="119-pakk-2026-12-19-syntees-114-118.md">Pakk 119 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 120 · 2026-12-19 — kolmas kuju, soovitud kanoonilisest erinev</h2>
+<ul>
+<li><b>Fact:</b> Kontroll tegi kõigil neljal mittekanoonilisel väljal kanoonilise käitumise (jääk suurimale murdosale, nullkaalud ValueError), nimetatud haru läbis 8/8 sondi mõlemal agendil. Värav: PASS, 17 väidet.</li>
+<li><b>Logic-deduction:</b> Ennustuse täpsus jälle 4/6 nagu pakkides 117 ja 118, aga vead kolmandas klassis: poliitikaks ennustatud väljad kadusid tegelikult.</li>
+<li><b>Likely:</b> Kaduvus sõltub soovitud ja kanoonilise käitumise vahemaast: pakis 118 soovitud oli kanooniline ja ei kadunud, siin erinev ja kadus 4/4.</li>
+<li><b>Theory:</b> WARN peaks küsima vahemaad, kas soovitud on kanooniline või mitte. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="120-pakk-2026-12-19-kolmas-kuju-kanoonilisest-erinev.md">Pakk 120 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 121 · 2026-12-19 — neljas kuju, vahemaa ennustus enne agente</h2>
+<ul>
+<li><b>Fact:</b> Ühes kujus segamini kanoonilised ja mittekanoonilised väljad: kolm suure vahemaaga välja kadusid kontrollis nagu ennustatud, nimetatud haru 8/8 ja 6/8. Värav: PASS, 17 väidet.</li>
+<li><b>Fact:</b> Kaks kanoonilist välja kukkusid kontrollis ikkagi ellipsise eelarve sidususe tõttu; ennustuse täpsus neljandat korda 4/6, veaklass jälle uus.</li>
+<li><b>Likely:</b> Vahemaa hüpotees pidas välja tasemel; välja tüüp on ka naaberväljade omadus.</li>
+<li><b>Theory:</b> WARN peaks küsima vahemaad ja sidusust. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="121-pakk-2026-12-19-neljas-kuju-vahemaa-ennustus.md">Pakk 121 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 122 · 2026-12-20 — süntees 119 kuni 121, ennustus tabab kadumist, mitte ohutust</h2>
+<ul>
+<li><b>Fact:</b> Pakid 119 kuni 121 kokku 56 väidet, Likely 8,93 protsenti; atlas enne pakki 122 faili ja 3133 väidet. Värav: PASS, 21 väidet.</li>
+<li><b>Fact:</b> Neli ennustuskatset igaüks 4/6; kaduvaks ennustatud väljadest kadusid 7/9, ohutuks ennustatutest kukkus ikkagi 4/7.</li>
+<li><b>Logic-deduction:</b> Ennustus on hea hoiatuse andja ja halb loa andja; WARNi küsimusi on kaks, vahemaa ja sidusus.</li>
+<li><b>Theory:</b> Järgmine aus samm ilma otsuseta on viies kuju mõlema küsimusega või rütmi aeglustamine. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="122-pakk-2026-12-20-syntees-119-121.md">Pakk 122 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 123 · 2026-12-20 — viies kuju, vahemaa standardist ei ole vahemaa idioomist</h2>
+<ul>
+<li><b>Fact:</b> Ennustus enne agente format_bytes_house kujul: kaduvaks F2 jagaja, F3 lõpunull, F4 pool-üles ümardus. Kontroll 7/8 ja 5/8, nimetatud mõlemad 8/8. Värav: PASS, 20 väidet.</li>
+<li><b>Fact:</b> F2 ei kadunud kummalgi kontrollagendil, mõlemad jagasid 1024-ga sildiga KB; F4 kadus mõlemal pangaringi tõttu, F3 jagunes 1/2.</li>
+<li><b>Logic-deduction:</b> Ennustuse skoor puhtalt 3/6; kaduvust ennustab kaugus mudeli idioomist, mitte kaugus SI/IEC standardist, sest kanooniline vorm on lõhestunud standardi ja JEDEC/Windowsi tava vahel.</li>
+<li><b>Theory:</b> WARN peab küsima vahemaad idioomist ja sidusust; kontrollharu on vahemaa definitsioon ise. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="123-pakk-2026-12-20-viies-kuju-vahemaa-sidusus.md">Pakk 123 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 124 · 2026-12-20 — kuues kuju, protsent: koma ei kadunud, lõpunull kadus</h2>
+<ul>
+<li><b>Fact:</b> Ennustus enne agente format_percent_house kujul: kaduvaks koma, tühik, pool-üles; ohutuks null, lõpunull, negatiivne. Kontroll 0/8 ja 2/8, nimetatud mõlemad 8/8. Värav: PASS, 23 väidet.</li>
+<li><b>Fact:</b> Koma ei kadunud kummalgi kontrollagendil, lõpunull kadus mõlemal kärpimise tõttu, tühik jagunes 1/2, pool-üles neelas täpsusväli.</li>
+<li><b>Logic-deduction:</b> Ennustuse skoor puhtalt 1,5/6; idioomi vahemaa on spetsi sõnastuse omadus, sõnad "Estonian report" aktiveerisid komaidioomi.</li>
+<li><b>Theory:</b> Ennustus ei saa olla loa alus kummaski suunas; BLOCK ainult tõendatud kadumisele. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="124-pakk-2026-12-20-kuues-kuju-protsent.md">Pakk 124 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 125 · 2026-12-20 — aktiveerija katse: ilma sõnadeta "Estonian report" koma kadus</h2>
+<ul>
+<li><b>Fact:</b> Sama protsendikuju ja sondid nagu pakis 124, kontrollspetsist sõnad "Estonian report" eemaldatud. Kontroll mõlemad 0/8 identselt, nimetatud mõlemad 8/8. Värav: PASS, 23 väidet.</li>
+<li><b>Fact:</b> Koma kadus mõlemal kontrollagendil ("12.5%"), tühik kadus mõlemal, lõpunull jäi kujult alles ("50.0%"), pool-üles kadus ("12.2%").</li>
+<li><b>Logic-deduction:</b> Ennustus väljade kaupa 6/6 ilma aktiveerijata, pakis 124 koos aktiveerijaga 1,5/6; aktiveerija lülitab kimbu, mitte ühe välja.</li>
+<li><b>Theory:</b> Kaks sõna ostsid koma ilma reeglita, aga ka soovimatu kärpimisidioomi; aktiveerija ei asenda majareeglite loetlemist. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="125-pakk-2026-12-20-aktiveerija-ilma-sonadeta.md">Pakk 125 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 126 · 2026-12-21 — ühe sõna doosikatse: "Estonian" üksi aktiveerib kimbu, "report" üksi mitte</h2>
+<ul>
+<li><b>Fact:</b> Sama protsendikuju ja sondid nagu pakkides 124/125, kaks kontrollharu ühe sõna kaupa. Haru E ainult "Estonian": mõlemad 2/8, koma ja tühik tulid, lõpunull kärbiti. Haru R ainult "report": mõlemad 0/8, koma ja tühik kadusid. Värav: PASS, 25 väidet.</li>
+<li><b>Fact:</b> E-agendid peaaegu identsed kärpimisidioomiga ("50 %", "12,25 %"); R-harus lõpunull jagunes, g-vormindus kärbib ka ilma aktiveerijata.</li>
+<li><b>Logic-deduction:</b> Aktiveerija on sõna "Estonian" üksi, mitte sõnapaar ega "report"; doos on binaarne, üks sõna andis sama kimbu nagu kaks sõna pakis 124.</li>
+<li><b>Theory:</b> WARNile kolmas küsimus vahemaa ja sidususe kõrvale: millised sõnad spetsis registri sisse lülitavad. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="126-pakk-2026-12-21-uhe-sona-doos.md">Pakk 126 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 127 · 2026-12-21 — aktiveerija teise keele sõnaga: "German" ja "Finnish" sama kimp nagu "Estonian"</h2>
+<ul>
+<li><b>Fact:</b> Sama protsendikuju ja sondid nagu pakkides 124-126, kaks kontrollharu ühe keelesõna kaupa. Haru G ainult "German": mõlemad 2/8. Haru F ainult "Finnish": mõlemad 2/8. Kõigil koma, tühik ja kärpimisidioom, väljundid identsed. Värav: PASS, 23 väidet.</li>
+<li><b>Fact:</b> Üks F-agent kasutas Decimal normalize teed, väljund ikka identne; kindlus kõigil unsure.</li>
+<li><b>Logic-deduction:</b> Aktiveerija ei ole eesti sõna eripära, vaid kümnendkoma-keele sõna üldiselt; kimp on keeleülene, kärpimine ei ole ühegi keele reegel.</li>
+<li><b>Theory:</b> Aus piir: agendid pärivad konteksti, kus paki 126 kood oli näha, kopeerimist ei saa täielikult välistada. Järgmine eristav katse on punktikeele sõna. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="127-pakk-2026-12-21-aktiveerija-teine-keel.md">Pakk 127 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 128 · 2026-12-21 — punktikeele aktiveerija: "English" ja "American" punkt ilma tühikuta, kimp jaguneb kaheks</h2>
+<ul>
+<li><b>Fact:</b> Sama protsendikuju ja sondid nagu pakkides 124-127, kaks kontrollharu ühe keelesõna kaupa. Haru EN ainult "English": mõlemad 0/8. Haru AM ainult "American": mõlemad 0/8. Kõigil punkt ilma tühikuta, väljundid identsed. Värav: PASS, 23 väidet.</li>
+<li><b>Fact:</b> Kärpimisidioom ja täpsusväli tulid ikkagi kaasa ("50%", "12.25%"); üks AM-agent tõi lisasondil tuhandete eraldaja "12,345.6%".</li>
+<li><b>Logic-deduction:</b> Aktiveerija ei ole keelesõna olemasolu ise, vaid vormingutava; kimp jaguneb keeleliseks osaks (eraldaja, tühik) ja keeleüleseks vaikemustriks (kärpimine, täpsus).</li>
+<li><b>Theory:</b> Punkt ilma tühikuta on ka vaikemuster, eristav tõend on koma kimbu puudumine keelesõnast hoolimata. Järgmine süntees 123 kuni 128. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="128-pakk-2026-12-21-punktikeele-aktiveerija.md">Pakk 128 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 129 · 2026-12-21 — süntees 123–128: aktiveerija rada koos, kimp jaguneb kaheks</h2>
+<ul>
+<li><b>Fact:</b> Pakid 123–128 kokku 137 väidet, Likely 8,76 protsenti; atlas 128 pakifaili, 3262 väidet. Värav: PASS, 25 väidet.</li>
+<li><b>Fact:</b> Aktiveerija tabel: "Estonian"/"German"/"Finnish" 2/8 koma ja tühikuga, "report"/"English"/"American" 0/8 punktiga; doos binaarne.</li>
+<li><b>Logic-deduction:</b> Kimp jaguneb keeleliseks osaks (eraldaja, tühik) ja keeleüleseks vaikemustriks (kärpimine, täpsus); ennustus on hoiatus, mitte luba.</li>
+<li><b>Theory:</b> WARNi kolm küsimust: vahemaa idioomist, sidusus, aktiveerija sõnad. Järgmine aktiveerija teisel kujul või otsusepakett. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="129-pakk-2026-12-21-syntees-123-128.md">Pakk 129 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 130 · 2026-12-22 — aktiveerija teisel kujul: kuupäev, "Estonian" 8/8, "American" ja sõnata 0/8</h2>
+<ul>
+<li><b>Fact:</b> Ennustus ja 8 sondi enne agente, kolm kontrollharu kahe agendiga, erinevus üks sõna. "Estonian" mõlemad 8/8 kujul "22. detsember 2026"; "American" mõlemad 0/8 kujul "12/22/2026"; keelesõnata mõlemad 0/8 ISO kujul "2026-12-22". Kõik kuus "unsure". Värav: PASS, 26 väidet.</li>
+<li><b>Fact:</b> Ennustuse skoorid pidasid, üks kuju kukkus: "American" andis numbrilise, mitte kuunimega vormi. CLDR esmaallikas: eesti muster "EEEE, d. MMMM y", inglise "EEEE, MMMM d, y".</li>
+<li><b>Logic-deduction:</b> Aktiveerija kimp kandus teisele kujule üle; protsendil 2/8 ja kuupäeval 8/8 vahe on kimbu ja majareeglite kokkulangevus, mitte aktiveerija tugevus.</li>
+<li><b>Theory:</b> Aus piir: majareeglid valiti pika eesti vormi järgi, numbrilise majareegliga vastukatse mõõtmata. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="130-pakk-2026-12-22-aktiveerija-kuupaevakuju.md">Pakk 130 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 131 · 2026-12-22 — numbrilise majareegli vastukatse: ennustus kukkus, "Estonian" numbriline 8/8 ja 2/8</h2>
+<ul>
+<li><b>Fact:</b> Samad spetsid nagu pakis 130, majareegel numbriline "22.12.2026" eesnullideta, neli haru kahe agendiga. "Estonian" et1 8/8, et2 2/8 eesnullidega; "American" 0/8; sõnata 0/8 ISO; nimetatud reeglid 8/8 mõlemal "sure". Värav: PASS, 24 väidet.</li>
+<li><b>Fact:</b> Ennustus ET 0/8 pika vormiga kukkus täielikult; CLDR esmaallikas: eesti keskmine muster "dd.MM.y" eesnullidega, nii et et2 vorm on registreeritud tavavorm.</li>
+<li><b>Logic-deduction:</b> Kimbu tuum on järjekord ja eraldaja; vormi pikkus ja eesnullid on hajuvad osad. Pakk 130 pikk vorm ja pakk 131 numbriline vorm sama spetsiga.</li>
+<li><b>Theory:</b> Kaks eristamatut seletust: kimbu hajuvus või päritud konteksti leke. Nimetamine fikseerib hajuvad väljad. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="131-pakk-2026-12-22-numbriline-majareegel.md">Pakk 131 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 132 · 2026-12-22 — ET haru jaotus: 8/8 numbriline eesnullidega</h2>
+<ul>
+<li><b>Fact:</b> Kaheksa agenti sama spetsiga "Estonian house form": kõik numbriline eesnullidega "05.01.2026", seitse koodi sõna-sõnalt identsed, kõik "unsure". Värav: PASS, 25 väidet.</li>
+<li><b>Fact:</b> Ennustuse eesnulli jagunemine kukkus; hajuvus on nähtud katsete vahel (pakk 130 pikk, 131 segatud, 132 eesnullidega), mitte katse sees. EKI juhend: pikk ja numbriline eesnullidega vorm on mõlemad ametlikud.</li>
+<li><b>Logic-deduction:</b> Kimbu tuum on järjekord ja eraldaja; vormi pikkus ja eesnullid hajuvad konteksti tasemel, mitte agendi tasemel. Agentide arvu suurendamine mõõdab sama valiku kordust.</li>
+<li><b>Theory:</b> Kaks eristamatut seletust: kimbu hajuvus või päritud konteksti leke. Nimetamine fikseerib hajuvad väljad. Otsusepakett ootab Margust.</li>
+</ul>
+<p><a href="132-pakk-2026-12-22-et-jaotus.md">Pakk 132 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 133 · 2026-12-22 — Süntees 129–132: tuum, hajuv osa, valiku tase</h2>
+<ul>
+<li><b>Fact:</b> Pakid 129–132: 100 väidet, Likely 11,0 protsenti; kogu atlas 3362 väidet, Likely 5,95 protsenti. Värav: PASS, 24 väidet.</li>
+<li><b>Fact:</b> Aktiveerija kahel kujul: protsent 2/8, kuupäev 8/8; skoor mõõdab kimbu ja majareegli klappi, mitte aktiveerija tugevust. Ennustus kukkus igas pakis 130–132 vähemalt ühes osas.</li>
+<li><b>Logic-deduction:</b> Kimp jaguneb kolmeks: fikseeritud tuum (järjekord, eraldaja), hajuv osa (pikkus, eesnullid) ja valiku tase (kontekst, mitte agent). Nimetamine fikseerib hajuvad väljad nagu gensym makro abinime.</li>
+<li><b>Theory:</b> WARN vajab neljandat küsimust: millisel tasemel hajuv osa valitakse. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="133-pakk-2026-12-22-syntees-129-132.md">Pakk 133 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 134 · 2026-12-23 — Kolmas kuju raha: euro ise on aktiveerija</h2>
+<ul>
+<li><b>Fact:</b> Neli haru kahe agendiga, 8 sondi: "Estonian" 8/8 ja 8/8, "American" 0/8 ja 0/8, keelesõnata 8/8 ja 8/8, nimetatud reeglid 8/8 ja 8/8. Ennustus keelesõnata 0–2/8 kukkus täielikult.</li>
+<li><b>Fact:</b> "Estonian" mõlema ja keelesõnata esimese agendi kood sõna-sõnalt identne. CLDR eesti valuutamuster "#,##0.00 ¤" märk pärast summat; koondaja tuhandete eraldaja on kitsas mittekatkev tühik, majareegel tavaline tühik.</li>
+<li><b>Logic-deduction:</b> Aktiveerija ei pea olema keelesõna: euroühiku nimi valib kimbu. Protsendi kärpimisidioom ei kandunud rahale, kaks kümnendkohta jäid alles ka keelesõnata.</li>
+<li><b>Theory:</b> Vastuväide: päritud konteksti leke. Eristab ühiku vahetus dollar/kroon samas kontekstis. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="134-pakk-2026-12-23-raha-kolmas-kuju.md">Pakk 134 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 135 · 2026-12-23 — Ühiku vahetus: dollar pöörab kimbu, kroon mäletab koma</h2>
+<ul>
+<li><b>Fact:</b> Neli haru ilma keelesõnata, 2 agenti, 8 sondi: euro ET 5/8 ja 8/8, dollar US 8/8 ja 5/8, kroon ET 5/8 ja 5/8, ühikuta US 5/8 ja 5/8. Tuum kõigil ühiku järgi: euro/kroon koma ja ühik pärast, dollar/ühikuta punkt.</li>
+<li><b>Logic-deduction:</b> Konteksti leke üksi paki 134 tulemust ei seleta: dollar pöördus samas kontekstis punktile. Ühiku sõna valib kimbu.</li>
+<li><b>Fact:</b> Kroon lakkas olemast seaduslik maksevahend 15. jaanuarist 2011 (ECB), aga mõlemad agendid kirjutasid ikka koma ja "kr" pärast summat. Surnud ühiku vorm elab vaikemustris edasi.</li>
+<li><b>Logic-deduction:</b> Tuhandete rühmitamine on hajuv osa, mitte tuum: rühmitas ainult 3 agenti 8-st, paki 134 ühtlus oli valimi juhus. Värav PASS 23 väidet.</li>
+</ul>
+<p><a href="135-pakk-2026-12-23-uhiku-vahetus.md">Pakk 135 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 136 — 2026-12-23 — Aktiveerijate konflikt: keelesõna võidab ühiku</h2>
+<ul>
+<li><b>Fact:</b> Neli konflikt-haru, 2 agenti, 8 sondi: "Estonian"+dollar jagunes 1:1 ("$1,234.56" vs "1 234,56 $"), "American"+kroon mõlemad US-tuum "kr 1,234.56", "Estonian"+ühikuta mõlemad "1 234,56", "German"+dollar mõlemad "1.234,56 $".</li>
+<li><b>Logic-deduction:</b> Hierarhia: keelesõna on esmane aktiveerija, ühiku sõna vaikimisi ainult keelesõnata (pakk 135). Ennustus "ühik võidab" kukkus kolmes harus neljast.</li>
+<li><b>Likely:</b> Dollar on tugevam aktiveerija kui surnud kroon, sest elav ja ülemaailmne; A haru jagunemine võib olla ka valimi müra.</li>
+<li><b>Logic-deduction:</b> Rühmitamine on keelesõna küljes kinni, ühiku küljes lahti. Värav PASS 23 väidet.</li>
+</ul>
+<p><a href="136-pakk-2026-12-23-aktiveerijate-konflikt.md">Pakk 136 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 137 — 2026-12-23 — A haru rohkemate agentidega: jagunemine ei kordunud</h2>
+<ul>
+<li><b>Fact:</b> "Estonian"+dollar 8 agenti: ET-tuum 7/8 "1 234,56 $", US-tuum 0/8, hübriid 1/8 "$1 234,56". Nael jagunes hübriidi ja ET vahel, jeen mõlemad ET. Kõik 12 "unsure". Värav PASS 20 väidet.</li>
+<li><b>Logic-deduction:</b> Hierarhia on väljade kaupa: eraldaja ja rühmitamine keelesõna omad kõigil 12 agendil, ühiku koht ainus jagunev väli (pärast 10/12, enne 2/12).</li>
+<li><b>Likely:</b> £ ja $ koha mälu on tugevam kui ¥ oma. Spetsi sõna "cents" andis jeenilegi kaks kümnendkohta.</li>
+<li><b>Theory:</b> Vastuväide: konteksti kopeerimine. Hübriidvormi pakis 136 ei olnud, puhas kopeerimine ei seleta. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="137-pakk-2026-12-23-a-haru-rohkem-agente.md">Pakk 137 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 138 — 2026-12-24 — Ühiku koha nimetamine: mõju mõõtmata, telefon aktiveerub numbritest</h2>
+<ul>
+<li><b>Fact:</b> Nimetatud koht 4/4 ja nimetamata kontroll samuti 4/4 väljundiga "1 234,56 $", hübriidi ei kordunud. Nimetamise mõju mõõtmata, nagu pakis 112. Värav PASS 19 väidet.</li>
+<li><b>Logic-deduction:</b> Jaotus elab jooksude vahel, mitte jooksu sees: koht enne pakkides 136-138 kokku 3/20 rahaagendil.</li>
+<li><b>Fact:</b> Telefon neljanda kujuna: keelesõnata haru andis samuti "5123 4567" ja "+372 5123 4567". Aktiveerija on numbritest endast (372, 5xxx), nagu euroühik pakis 134.</li>
+<li><b>Likely:</b> Jagunev väli telefonil on riigikoodi saatus: 3/4 alles +372-ga, 1/4 ära jäetud keelesõnaga harus. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="138-pakk-2026-12-24-uhiku-koha-nimetamine-telefon.md">Pakk 138 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 139 — 2026-12-24 — Süntees 134–138: hierarhia väljade kaupa</h2>
+<ul>
+<li><b>Fact:</b> Pakid 134–138 kokku 109 väidet, Likely 11,0 protsenti; atlas 3534 väidet. Värav PASS 23 väidet.</li>
+<li><b>Logic-deduction:</b> Aktiveerijad on keelesõna, ühiku sõna ja andmete kuju; hierarhia kehtib väljade kaupa, mitte kimbu kaupa. Jagunev väli on ühiku koht või riigikoodi saatus.</li>
+<li><b>Fact:</b> Ennustus kukkus osaliselt igas viies pakis; kindlus "unsure" 45/48 agendil ei erista midagi.</li>
+<li><b>Likely:</b> Jaotus elab jooksude vahel, mitte jooksu sees. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="139-pakk-2026-12-24-syntees-134-138.md">Pakk 139 täistekst tabelite ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 140 — 2026-12-24 — Riigikoodi nimetamine ei päästnud, kellaaeg viienda kujuna</h2>
+<ul>
+<li><b>Fact:</b> Nimetatud haru säilitas +372 ainult 2/3, nimetamata kontroll 3/3; välismaist koodi plussiga ei säilitanud ükski üheksast telefonagendist. Värav PASS 26 väidet.</li>
+<li><b>Fact:</b> Keelesõnata telefon pöördus USA vormi 3/3, vastuolus pakiga 138; andmete kuju üksi eesti kimpu ei aktiveeri.</li>
+<li><b>Fact:</b> Kellaaeg: ET punktiga "13.05" 2/2, US sõnadega "1:05 p.m.", keelesõnata kooloniga; CLDR eesti vorm on kooloniga, vastuolu kirjas.</li>
+<li><b>Logic-deduction:</b> Nimetamisest ei piisa, vaja täpset kuju ja sisendi märki. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="140-pakk-2026-12-24-riigikoodi-nimetamine-kellaaeg.md">Pakk 140 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 141 — 2026-12-24 — Pluss sisendis päästis kõik koodid, aadress kuuenda kujuna</h2>
+<ul>
+<li><b>Fact:</b> Plussiga sisendiga säilisid +372/+358/+44 kõigis kolmes harus 6/6, ka nimetamata kontrollis; pakis 140 ilma plussita välismaised 0/9. Värav PASS 22 väidet.</li>
+<li><b>Fact:</b> Täpse kuju haru rühmitas sõna-sõnalt neljakaupa ("+358 4012 3456 7"), nimetamata haru andis riigipõhise rühmituse; täpne kuju ostab nimetatud ja kaotab nimetamata.</li>
+<li><b>Fact:</b> Aadress: ET ja keelesõnata "Pikk 12, 10133 Tallinn" 4/4, US pööratud "12 Pikk, Tallinn 10133"; kellaaeg pöördus koolonile, vastuolus pakiga 140.</li>
+<li><b>Logic-deduction:</b> Odavaim parandus on andmete märk, mitte lause. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="141-pakk-2026-12-24-tapne-kuju-aadress.md">Pakk 141 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 142 — 2026-12-25 — Süntees 134–141: aktiveerija kolm allikat</h2>
+<ul>
+<li><b>Fact:</b> Pakid 134–141 kokku 180 väidet, Likely 11,11 protsenti; atlas 3605 väidet. Värav PASS 24 väidet.</li>
+<li><b>Logic-deduction:</b> Aktiveerija allikad: keelesõna, ühiku sõna, andmete kuju ja märk. Andmete märk (pluss) päästis 6/6 ka nimetamata, lause üksi ei päästnud.</li>
+<li><b>Fact:</b> Igal kujul on üks jagunev väli (ühiku koht, riigikood, kellaaja eraldaja) ja jaotus elab jooksude vahel.</li>
+<li><b>Likely:</b> Odavaim parandus: andmete märk, siis jaguneva välja nimetamine, siis täpne kuju. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="142-pakk-2026-12-25-syntees-134-141.md">Pakk 142 täistekst tabelite ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 143 — 2026-12-25 — Andmete märk rahal</h2>
+<ul>
+<li><b>Fact:</b> Sama neutraalne spets, ainult sisendi märk muutus: märgita "1,234.50" sure, € "1 234,50 €" unsure, $ "1,234.50 $" unsure. Värav PASS 18 väidet.</li>
+<li><b>Logic-deduction:</b> € märk aktiveeris kogu eesti kimbu ilma keelesõnata; andmete märk toimib nüüd kahel kujul (telefon, raha).</li>
+<li><b>Fact:</b> Ühiku koht jäi jagunevaks väljaks: $ jäi sisendi järgi pärast, mitte USA tava järgi enne.</li>
+<li><b>Theory:</b> Märk äratab locale-küsimuse ja ebakindluse; märgita vaikemuster ei tekita küsimustki. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="143-pakk-2026-12-25-andme-mark-raha.md">Pakk 143 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 144 — 2026-12-25 — Märk kuupäeval ja ühiku koha nimetamine</h2>
+<ul>
+<li><b>Fact:</b> Plain kuupäev andis juba eesti vormi "25.12.2026" 2/2, vastuolus pakiga 130; eesti märk jagunes numbrilise ja pika vormi vahel. Värav PASS 20 väidet.</li>
+<li><b>Fact:</b> Inglise märk andis Briti pika vormi ("Friday 25 December 2026"), mitte USA kaldkriipsuvormi; ennustus kukkus kahes kohas.</li>
+<li><b>Fact:</b> Ühiku koha nimetamine parandas $ koha "$1,234.50" 2/2; pakis 143 jäi nimetamata $ summa taha.</li>
+<li><b>Theory:</b> Märk ei lisa kimpu, kui kimp on kontekstis juba valitud; kindlus unsure 8/8. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="144-pakk-2026-12-25-mark-kuupaev-nimetamine.md">Pakk 144 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 145 — 2026-12-25 — Süntees 142–144: märk valib kimbu ainult siis, kui kimp pole juba valitud</h2>
+<ul>
+<li><b>Fact:</b> Pakid 142–144 kokku 62 väidet, Likely 9,68 protsenti; atlas sama meetodiga 3628 väidet, vastuolu pakis 142 nimetatud 3643-ga kirjas. Värav PASS 17 väidet.</li>
+<li><b>Logic-deduction:</b> Märk valib kimbu, nimetamine parandab jaguneva välja, kumbki ei tee teise tööd.</li>
+<li><b>Likely:</b> Märk ei lisa kimbu, kui kimp on kontekstis juba valitud; järgmine aus katse muudab konteksti, mitte kuju.</li>
+<li><b>Theory:</b> Kindlusmärge ei ole värav; see märgib küsimuse tekkimist. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="145-pakk-2026-12-25-syntees-142-144.md">Pakk 145 täistekst tabelite ja allikatega</a></p></div>
+
+
+<div class="card"><h2>Pakk 146 — 2026-12-26 — Märgi katse muudetud kontekstis: raam võidab märgi</h2>
+<ul>
+<li><b>Fact:</b> USA raamis € märgiga raha "€1,234.50": märk säilis, eraldajad ja ühiku koht jäid USA kimbu omaks; neutraalses raamis pakis 143 valis sama märk kogu eesti kimbu. Värav PASS.</li>
+<li><b>Fact:</b> Saksa raamis märgita raha "1.234,50 €": raam lisas eraldajad ja € ühiku, mida sisendis ei olnud. USA kuupäev "12/26/2026", Saksa "26.12.2026".</li>
+<li><b>Logic-deduction:</b> Hierarhia: raam või keelesõna, siis andmete märk, siis jaguneva välja nimetamine. Märk töötab ainult tühjas ruumis.</li>
+<li><b>Likely:</b> Kindlus järgib raami ja märgi kooskõla, mitte õigsust: unsure 4/6. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="146-pakk-2026-12-26-mark-muudetud-kontekstis.md">Pakk 146 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 147 — 2026-12-26 — Raami ja märgi konflikti kordus: mõlemas suunas raam võidab</h2>
+<ul>
+<li><b>Fact:</b> USA raamis euro summa 4/4 agenti identne kood, väljund "€1,234.50", sure 2 ja unsure 2. Värav PASS 16 väidet.</li>
+<li><b>Fact:</b> Saksa raamis dollari summa 4/4 agenti identne kood, väljund "1.234,50 $", unsure 4/4. Uus suund, sama tulemus.</li>
+<li><b>Logic-deduction:</b> Märk säilitab sümboli, raam annab eraldajad ja ühiku koha; hübriidi ei tekkinud. Identne kood on üks mõõtmine haru kohta.</li>
+<li><b>Theory:</b> Kindlus ei järgi väljundit: identne kood sai mõlemad märked. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="147-pakk-2026-12-26-raami-margi-konflikt-kordus.md">Pakk 147 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Pakk 148 — 2026-12-26 — Nõrga raami katse: ainult linna nimi käitub täisraamina</h2>
+<ul>
+<li><b>Fact:</b> Austin ja euro 2/2 identne kood, väljund "€1,234.50", unsure 2/2; München ja dollar 2/2 väljund "1.234,50 $", unsure 2/2. Sama mis tugeva raamiga pakis 147, hübriidi ei tekkinud. Värav PASS 18 väidet.</li>
+<li><b>Fact:</b> Ilma valuutata Austin "$1,234.50" sure 2/2 ja München "1.234,50 €" sure 2/2: linna nimi üksi lisas ka ühiku.</li>
+<li><b>Logic-deduction:</b> Raam on lüliti, mitte kraan: äratuntav koht lülitab kogu kimbu sisse ilma riigi sõnata.</li>
+<li><b>Theory:</b> Kindlus järgis raami ja märgi kooskõla, aga pakis 147 jagunes sama koodi peal; kindlusmärge ei ole värav. Otsusepakett ootab Margust alates pakist 46.</li>
+</ul>
+<p><a href="148-pakk-2026-12-26-nork-raam-linna-nimi.md">Pakk 148 täistekst mõõtmiste ja allikatega</a></p></div>
+
+<div class="card"><h2>Järjekorras</h2>
+<ol>
+<li>Värav cron-runi lõppu Marguse otsuse järgi (BLOCK peatab või hoiatab, hind arvudes pakis 24); kattekihi ja R1-R5 heakskiit; päris võti punases tsoonis</li>
+<li>datom-poe katse; päris mudeli programm meie piiridega; välisvektorite baiditabel; mitme mudeli sulgude mõõtmine; d2+värav ühendamise otsus</li>
+</ol></div>
+<p class="small">Sildid: Fact / Likely / Theory / Logic-deduction. Hüpotees ei muutu faktiks. Iga pakk lisab siia uue kaardi.</p>
+</body></html>

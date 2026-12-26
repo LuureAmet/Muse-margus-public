@@ -1,0 +1,285 @@
+# LISP suure uuringu kava
+
+Alustatud: 2026-12-14 01:10 EET, Marguse tellimusel. Rütm: iga 45 minuti tagant uus suur pakk (batch), mitte üks väike küsimus. Alguses kogume, näitame, tõestame; hiljem kujundame ümber ja otsustame, mida infoga teha.
+
+## Reeglid igale pakile
+- Iga pakk = mitu nurka korraga (vähemalt 4-6 alateemat), igaüks Fact / Likely / Theory / Logic-deduction sildiga.
+- Allikad lingina iga fakti juures. Hüpotees ei muutu faktiks.
+- Kaks kogumisrežiimi: **julgemalt** (hüpoteesid, lost potential, what-if, AI-keeled) ja **vaiksemalt** (kontrollitud faktid, versioonid, kasutus, allikad).
+- Iga pakk lõpeb: mis lisandus lehele, mis on järgmise paki järjekorras, mis jäi tõestamata.
+- Leht: `index.html` samas kaustas — oravapesa: kogume varusid, iga pakk lisab pesa juurde.
+
+## Pakiplaan (järjekord, iga 45 min üks pakk, pakid võivad hargneda)
+1. **Ajalugu ja tuum** — McCarthy 1958, eval, Lisp 1.5, Maclisp/Interlisp, Scheme 1975, Common Lisp ANSI 1994, Clojure 2007, Racket. Miks just sümbolid, mitte numbrid.
+2. **Kasutus täna** — tootmine: Google Flights/ITA QPX, Grammarly, Nubank/Walmart Clojure, Emacs Lisp, AutoLISP, Guix/Guile, Naughty Dog GOAL, Hacker News Arc. Kontrollida igaüks eraldi allikaga.
+3. **Versioonid ja murded** — Common Lisp (SBCL, CCL, ECL, ABCL), Scheme (Chez, Guile, Chicken, Gambit), Racket, Clojure/ClojureScript/Babashka/jank, Emacs Lisp, AutoLISP, Hy, Fennel, Janet, Carp, Ferret, PicoLisp, Bel, Arc, Clarity, uLisp/LispBM embedded.
+4. **Lost potential** — Lisp masinad (Symbolics, LMI), Genera, AI talv, hind 70-100k, Sun/SPARC murre; mis oleks juhtunud, kui riistvara oleks odavaks läinud varem; Interlisp keskkond vs Unix failimudel; Dylan ebaõnnestumine.
+5. **Kombinatsioonid** — Lisp + Prolog (Poplog, logic), Lisp + Python (Hy), Lisp + Lua (Fennel), Lisp + JVM/JS, Lisp + Rust (Steel, Carp borrow), Lisp + WASM (ECL port), Lisp + GPU, Lisp + SQL/Datalog (Datomic), Lisp + blockchain (Clarity).
+6. **AI ja Lisp nüüd** — S-expressions LLM-ile: AgentSlang/ASL, Lacuna Scheme, RTFS/CCOS, Pel; homoiconicity kui agentkeele alus; makro kui AI tööriist; REPL kui agendi silmus.
+7. **AI loodud / loodavad keeled** — keeled, mille AI on juba teinud või saaks teha: agent DSL-id, otsustusmudelite keel, tõendite/provenance keel (meie Hy katse 2026-12-11), consent-zones keel, mälukeel, unistuste keel; igaühele väike näide süntaksist.
+8. **Loomepotentsiaal** — muusika (Overtone, Common Music), graafika, mängud, CAD, kirjastamine (Pollen), keeleloome (Racket #lang), õpetamine (SICP, HTDP).
+9. **Hüpoteetilised tulevikud** — future hoped: Lisp-põhine agent-OS, isiklik arvuti kui Lisp image, 1000-aastane tarkvara, keele enda evolutsioon AI käes, väikesed keeled igale ülesandele.
+10. **Vastuväited ja piirid** — sulgude hirm, ökosüsteemi väiksus, tööturu nõrkus, tüübisüsteem, jõudlus, miks Python võitis AI-s; aus scorecard.
+11. **Eesti ja Marguse nurk** — mis sellest kõigest Marguse X Labile, otsustusmudelitele, agentide ruumile ja 7600-le kasu toob; väikesed katsed, mida saab kohe teha.
+12. **Süntees** — iga ~12 paki järel kokkuvõte: mis on tõestatud, mis on teooria, mis väärib ehitamist.
+
+## Järjekord (queue)
+Järgmine pakk võetakse siit; iga pakk lisab uued küsimused lõppu.
+- [x] Pakk 1: ajalugu + kasutus + murded + AI-keeled (esimene suur pakk, 2026-12-14)
+- [x] Pakk 2: lost potential süvitsi — Lisp masinad, Genera, Dylan, Interlisp vs Unix (2026-12-14; kuum leid: Genera elustumine dets 2026)
+- [x] Pakk 3: kombinatsioonid — Hy/Python, Fennel/Lua, Carp/Rust-mudel, Datomic/Datalog, WASM (+ Steel, jank/ClojureNative, Poplog, Clarity) (2026-12-14)
+- [x] Pakk 4: AI loodud keeled kataloog — ASL, Lacuna, RTFS, Pel + meie enda keelekavandid (2026-12-14; kuum: agentlanguages.dev 71 keelt, LOOM provenance)
+- [x] Pakk 5: loome — muusika, mängud, Pollen, Racket #lang keeleloome (2026-12-14; kuum: Pärdi Fratres Extempore õppematerjal, Overtone elustumine, Sonic Pi vastukaal)
+- [x] Pakk 6: vastuväited ausalt + miks Python võitis + kus Lisp ikka võidab (2026-12-14; kuum: Lisp Curse majanduspaber nov 2026, AI-curse)
+- [x] Pakk 7: hüpoteetilised tulevikud ja future hoped (2026-12-14; kuum: Register 8. dets — vähemalt 6 Lisp OS-i aktiivses arenduses, LLM kernelitöö hinnalangus)
+- [x] Pakk 8: Marguse nurk — katsed X Labile (2026-12-14; kuus katset Hy peal käivitatud, vaikne Keyword lõks leitud ja parandatud)
+- [x] Pakk 9: süntees — tõestatud / likely / theory, mida ehitada (2026-12-14; audit 13 170 sõna, otsus: vorm+kontrollija, mitte uus keel/OS; järgmine faas mõõtmine)
+- [x] Pakk 10: mõõtmine — 285 väidet eraldatud, 44 Fact ilma lingita, EDN vs JSON vs Hy kodeeringud, veasüstimine 40/40, käivitused mõõdetud, Hy failivea põhjus leitud (2026-12-14; otsus: EDN tekst + Python kontrollija, Babashka paigaldus Marguse otsus)
+- [x] Pakk 11: LOOM/Lion süvitsi — provenance trust gate päris andmetega (2026-12-14; kuum: meie 357 väidet, rollivärav 0/357, Fact on lubadus mitte värav)
+- [ ] Uus pakist 2: Portable Genera ärilised tingimused/hind; XL1200 emulaatori ja MiSTer core'i kättesaadavus ja litsents; Medley käivitamise katse (Eurisko)
+- [ ] Uus pakist 2: Sun vs Symbolics hinnavõrdluse esmaallikad; Open Dylan praegune tootmiskasutus
+- [ ] Uus pakist 3: Hy nimelised tootmiskasutajad; Carp embedded päriskasutus; Steel aus benchmark Rhai/Lua vastu; jank/ClojureNative nimevahetuse esmaallikas; Hoot tootmiskasutus väljaspool Spritelyt; datom-poe katse meie siltidele (pakk 8 materjal)
+- [ ] Uus pakist 4: ASL sõltumatu mõõtmine; RTFS esmaallikas; Lacuna Scheme implementatsiooni staatus; LOOM/Lion süvitsi (provenance trust gate päris andmetega); väidete keele Hy katse (pakk 8 materjal)
+- [ ] Uus pakist 5: Naughty Dog Racket toolchain esmaallikas; Extempore litsentsi tegelik seis; Overtone aktiivsus arvudes pärast 2023 taastamist; Polleni kasutajad väljaspool Buttericki raamatuid + Punct; regilaul/Pärt pattern-keele katse (pakk 8 materjal)
+- [ ] Uus pakist 6: sulgude loetavuse empiiriline uuring (HCI); SO Lisp/Clojure protsendid esmaallikast; Winslow curse-paberi täistekst; Coalton tootmiskasutus
+- [x] Uus pakist 7: tehtud pakis 15 (Modus MIT/ANSI 21681/21681/attesteeritud, Clara GPL-3, Schevana 345 rida litsents vaikus, Urbit 2026 elus arvud 2022, Goblins mäng mitte tootmine, agent-OS vaikus, sajakordne = ülevaatuseta)
+- [ ] Uus pakist 8: miks `hy fail.hy` selles keskkonnas kukub (Hy 1.3.1 + Python 3.12?); väidete vorm 7 paki päris väidete peal; tootmisvalik Hy vs Babashka vs Python+EDN mõõdetuna (käivitus, veasõnumid, LLM sulgude täpsus); rohkem Marguse reegleid koodi koos halbade näidetega
+- [ ] Uus pakist 9: Likely sildi audit — millised Fact väited on tegelikult Likely (esmaallikas puudub); sünteesi otsustusmaatriksi ülevaatus pärast mõõtmist
+- [ ] Uus pakist 10: :evidence tüüp vormi (:link/:run/:pack-ref/:none) ja kontrollija iga paki peal enne avaldamist; mudelite sulgude täpsus mitme mudeliga fikseeritud ülesannetel; Babashka paigaldusotsus Marguselt, siis käivitus meie masinas mõõta
+- [x] Pakk 12: evidence+anchors+ratified-by vorm ja kontrollija ehitatud, 385 väidet, 9 vastase testi, enda 2 viga parandatud (2026-12-14; kuum: 41 T0 Fact väidet, ratifitseerimine reeglite tasemel)
+- [x] Pakk 13: avatud küsimused pakkidest 2-8 — Genera hind avaldamata, Naughty Dog DC esmaallikas, Coalton quilc, Hy/Dylan tootmisvaikus, SO 2026 admired 55.4/desired 3.5, Extempore 3 litsentsivastust, Overtone arvud (2026-12-14)
+- [ ] Uus pakist 13: XL1200 emulaatori repo/litsents esmaallikast; DC praegune kasutus esmaallikast; SO 2026 kasutusprotsendid esmaallikast; Genera versioonivastuolu 2.0.6 vs 2.0.8
+- [x] Pakk 14: värav enne avaldamist ehitatud+leke parandatud, T0 42 audit (31 artefakt, 11 päris auk), ratifitseerimislogi räsi-ahel simulatsioon, ASL autor tunnistab mõõtmise puudumist, RTFS esmaallikas ikka vaikus, AGATE esmaallikas arXiv 2609.30830 (2026-12-14)
+- [ ] Uus pakist 14: 11 T0 augu parandus märkustena (vanu pakke üle kirjutamata); run-markeri kitsendamine kontrollijas (21 vale run-viidet); värav cron-runi lõppu; Marguse otsus reeglitele R1-R5; LOOM päris käivitamine (Marguse teadmisel)
+- [x] Pakk 15: Lisp OS-id esmaallikast (2026-12-14; kuum: Modus 799 commiti/nädal, agent keeldub attesteerimata marsruudist; värav PASS 44 väidet)
+- [ ] Uus pakist 15: Schevana litsents esmaallikast; Modus/Clara kasutajate arv või vaikus; lisp-over-linux süvitsi; Lean Machine; Urbit praegune kasutajate arv; Goblins tootmiskasutus väljaspool Spritelyt
+- [x] Pakk 16: 11 T0 auku kattekihina (10 kaetud, 1 ausalt T0), Masterscope/PA esmaallikas 1983 käsiraamat, Symbolics arvud MIT + 7000 parandus (paigaldatud baas tsitaat), XL1200 MIT + MiSTer GPL-2 ametlik, Genera 2.0.6/2.0.8 kaks kuupäeva, Schevana litsents ikka vaikus, run-marker 48 vs 13 (2026-12-14; värav PASS 29)
+- [ ] Uus pakist 16: pakk 01 rida 37 Hy provenance artefakti otsing; Portable Genera 2.0.8 esmaallikas; värav cron-runi lõppu run-artefaktiviite reegliga; Marguse otsus kattekihi heakskiidule
+- [x] Pakk 17: värav v3 (run-artefaktiviide + olemasolukontroll, 6 vastase testi), pakk01 artefakt leitud d2-lisp kaustast (11/11 T0 kaetud), SO 2026 kasutus Lisp 2,6/Clojure 1,3 admired 55,4/48,7, DC vaikus + nõrk 8000 faili, sulgude mõõtmine nov 2026 (6/12 CL ei laadinud), lisp-over-linux MIT vs Lean Machine (2026-12-14; värav PASS 36)
+- [x] Uus pakist 17: tehtud pakis 18 (d2 kihid süvitsi, 82 testi uuesti PASS, 576 väidet, derive pesemise simulatsioon, PROV/võimekus võrdlus, sulgude korpus 15/16 ellujäämise kallutatusega)
+- [x] Pakk 19: L5 konteksti sidumine ehitatud prototüübina (DSSE PAE, JWT valikulisuse auk, macaroonid/Biscuit caveatid, 16/16 vastase testi, piirid: valetav väljastaja/kell/tühistus) (2026-12-14; värav PASS 30)
+- [ ] Uus pakist 19: L5 avaliku võtmega (Ed25519) versioon ja päris pakkide ümbrikud; tühistusnimekirja ja kella usaldusmudel; esimese katse sulgude mõõtmine fikseeritud ülesannetel; värav cron-runi lõppu Marguse otsuse järgi; DC esmaallikas ikka lahti
+- [x] Pakk 20: L5 Ed25519 päris pakkidel 01-19, caveat auk (originaal tühistab kitsenduse), tühistus epoch + vana nimekirja auk, kell/skew, kolm võtmerolli (2026-12-14; värav PASS 36, 14/14 testi, prototüüpvõti hävitatud)
+- [ ] Uus pakist 20: Marguse otsus päris võtme loomise/hoidmise kohta (punane tsoon); append-only logi tasuvus meie mahus; esimese katse sulgude mõõtmine fikseeritud ülesannetel; värav cron-runi lõppu
+- [x] Pakk 21: esimese katse sulud 27/27 ausate piiridega, Merkle vs ahel arvudes, fork-probleem ja tunnistaja, DC vaikus, värav croni otsus (2026-12-14; värav PASS 36)
+- [x] Uus pakist 21: tehtud pakis 22 (checkpoint 01-21, tunnistaja fork/rollback/kasvu-fork testid, TOFU auk)
+- [x] Pakk 22: checkpoint juur 69978202..., 709 väidet, tunnistaja 3 rünnet tagasi, TOFU auk, Likely audit 29/709 ja 34 nõrga sõnaga Fact rida (2026-12-14; värav PASS 29)
+- [x] Uus pakist 22: tehtud pakis 23 (järjepidevuse tõend 8256/8256, 35 rida klassifitseeritud, pikk katse 2 agenti EDN+Hy)
+- [x] Pakk 23: järjepidevuse tõend lühikesel kujul (kasv 22→23 = 4 räsi), fork tõend kehtib fork juure vastu, 35 nõrga sõnaga rida (8-10 Likely kandidaati, üks rida kaks väidet muster), pikk esimene katse EDN 1963/Hy 2257 märki mõlemad tasakaalus (2026-12-14; värav PASS 31)
+- [x] Uus pakist 23: tehtud pakis 24 (välisvektorid struktuur klapib baiditabel saamata, vaba katse EDN/Hy tasakaalus, üks-rida heuristika 62,9% müra, BLOCK hind null uutele pakkidele)
+- [x] Pakk 24: välisvektorid + värav v4 läbikukkumine + vaba katse + BLOCK hind + katedraali piir (2026-12-14; värav PASS 40)
+- [ ] Uus pakist 24: sisu juurde tagasi (Steel benchmark Rhai/Lua vastu, Carp embedded päriskasutus, Hy nimelised tootmiskasutajad pakist 3); välisvektorite juurte baiditabel esmaallikast; mitme mudeli sulgude mõõtmine; semantiline kahe-väite kontroll ühe paki peal; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht
+- [x] Pakk 25: sisu juurde tagasi — Steel code-mode Rig agentis (sandbox 60s/1000 kõnet/64KiB, subagendid), benchmark vaikus 0 vs 186 sõltuvust, Carp embedded vaikus 0/2 SDL, Hy tootmisvaikus 2 repot >100 tähte (2026-12-14; värav PASS 33)
+- [x] Pakk 26: Fennel 1.6.1 2025-12-30, 2026 väljalaset ei ole, Neovim 149 vs game 1, code-mode levik TS/Python/JS/Rhai mitte Lisp (treeningandmete argument), Mistral patent + ToolPro WASM, run_steel katse piiridega (2026-12-14; värav PASS 34)
+- [x] Pakk 27: mudeli programm esimesel katsel mõlemas keeles õige 370, datom-pood 876 väidet as-of parandusega, sõltumatu tokenimõõtmine lävi 16 tööriista sääst 62-91% (2026-12-14; värav PASS 28)
+- [ ] Uus pakist 27: mudeliprogrammi edu määr paljudel ülesannetel; datom suures mahus; päris tokenizer; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht
+- [x] Pakk 28: edu määr 24 unikaalset programmi kõik õiged, identne kordus 24/24 paari, datom miljon 0,846s, kahe väite regex 86% müra, parandussilmus 2 ringi (2026-12-14; värav PASS 26)
+- [x] Uus pakist 28: tehtud pakis 29 (semantiline kontroll seemned 20/20, päris read 27/30 DOUBLE, parandussilmus lagi 6/6 mõlemas tingimuses)
+- [x] Pakk 29: semantiline kontroll + parandussilmus (2026-12-14; kuum: read ongi mitme väitega, tõendi ühtluse reegel, värav PASS 25)
+- [x] Uus pakist 29: tehtud pakis 30 (tõendi ühtlus pakk 29 peal, muteeritud parandus, raskem esimene katse ikka lagi)
+- [x] Pakk 30: tõendi ühtlus seemned 10/10 aga päris read 0 vs 6 heterogeenset, kokkulangevus 29/35, jagamiskulu +12 kuni +24 protsenti, 6 funktsiooni 12/12 esimesel katsel, muteeritud kood parandatud 12/12 nii näidetega kui staatusega (2026-12-14; värav PASS 27)
+- [x] Uus pakist 30: tehtud pakis 31 (piiripealsed seemned 12/12 identsed, puudulik spets konkreetne 8/8 vs staatus 6/8, sisu Janet/Babashka/Clarity/Hoot/Coalton/Guix)
+- [x] Pakk 31: kalibreerimine + puudulik spets + kuus murret (2026-12-14; kuum: viigireeglit ei saa staatusest arvata, Clarity 7 ainus uutele lepingutele, Guix 1.5.0; värav PASS 33)
+- [x] Pakk 32: vaidlusridad seemnetena 12/12 identsed, spetsifikatsiooni silt marsruudib (valetav täielik läbib vormi), Emacs 31.1/MELPA 6365 väline tootmisvaikus, AutoLISP külmutatud aga leviala laieneb, Electrical toolset AutoLISPis (2026-12-14; värav PASS 30)
+- [ ] Uus pakist 32: edu määr teise mudeliperega; Common Lisp / Scheme tootmine 2026 esmaallikast; Emacs 31.2 ilmumine esmaallikast; spetsifikatsiooni silt päris jooksudel; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht, tokenizer, Babashka
+- [x] Pakk 33: Common Lisp/Scheme tootmine 2026, Emacs 31.2 ei ole väljas (vastuolu lahenes), dir-locals turvaauk, 1006 väidet (2026-12-14; värav PASS 29)
+- [ ] Uus pakist 33: Clojure tootmine 2026 esmaallikast; Racket tootmine; Cisco Chez esmaallikas; Emacs 31.2 lõplik ilmumine; edu määr teise mudeliperega; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht, tokenizer, Babashka
+- [x] Pakk 34: Clojure/Racket tootmine 2026, Cisco Chez kuulujutt, Emacs 31.2 ikka ei ole väljas (2026-12-14; kuum: Nubank 139M/6000+ teenust vs Franz 5500 dollarit kokku, jank=ClojureNative 11. dets, ICLR Racket Pass@1 20,82; värav PASS 38)
+- [x] Pakk 35: süntees 25-34 + Likely audit (2026-12-14; kuum: 303 väidet, Likely 2 ehk 0,66 protsenti, nõrga sõnaga Fact 15, tootmiskaart täis ring, Rhombus mõõtmata, Walmart vaikus; värav PASS 28)
+- [ ] Uus pakist 35: edu määr teise mudeliperega; väidete vorm teise X Labi atlase peal päris kasutusena; Likely kandidaatide nimekiri kattekihi jaoks; Rhombuse/WalMarti esmaallikas ikka lahti; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht, tokenizer, Babashka
+- [x] Pakk 36: väidete vorm teistel atlastel (2026-12-14; kuum: eesti sildid 3 atlases, Likely 6,7-10,9 protsenti mujal vs 2,81 meil, värav vajab aliaste tõlget, 18 Likely kandidaati nimekirjas, Rhombus/Walmart vaikus püsib; värav PASS 21)
+- [x] Uus pakist 36: tehtud pakis 37 (aliaste katse LLM pakil 27, ulatus lüliti, aste puudub)
+- [x] Pakk 37: aliaste katse LLM atlasel ainult lugedes (2026-12-14; kuum: inglise värav 0 vs alias 27 väidet, sektsiooni ulatus blokeerib 19/19 Fakt, faili ulatus laseb 683/732, allikate aste puudub, wikipedia/aiwiki koondajad esmaallikatega ühes nimekirjas; värav PASS 21)
+- [x] Uus pakist 37: tehtud pakis 38 (aste tagasiulatuvalt + Steel/scheme-rs, Metacarp, Hy vastuolu); edu määr teise mudeliperega ikka lahti, keskkonnas üks mudelipere
+- [x] Pakk 38: astme väli tagasiulatuvalt (2026-12-14; kuum: domeeniheuristika 21/28 tundmatu, käsitsi koondaja 10/28, koondaja 13→1, artefakt 0→85/185, Steel vs scheme-rs benchmark vaikus, Hy wiki 1.3.0 vs Docker 1.3.1, Scarp vale sõber; värav PASS 30)
+- [ ] Uus pakist 38: astme väli uutel pakkidel 3 pakki katsetada ja hõõrdumist mõõta; koondaja osakaal kogu atlasel suurema valimiga; Carp embedded / Hy tootmine sisu; edu määr teise mudeliperega; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht koos Likely nimekirjaga, tokenizer, Babashka, astme pakkumine teistele atlastele
+- [x] Pakk 39: astme elus katse 1/3 + koondaja valim 61 rida (2026-12-14; kuum: koondaja 54 protsenti varajastes, 28 protsenti uuemates pakkides, Carp embedded ja Hy tootmine ikka vaikus, värav PASS 24)
+- [ ] Uus pakist 39: astme katse pakid 40-41 ja hõõrdumise otsus Margusele; astme pisteline audit; edu määr teise mudeliperega; Marguse otsused värav BLOCK/WARN, võti, R1-R5, kattekiht koos Likely nimekirjaga, tokenizer, Babashka, astme pakkumine teistele atlastele
+- [x] Pakk 40: astme katse 2/3 + paki 39 audit 4/6 selge 2 piiri peal, PicoLisp agent 26.9.1 ja Burger veatu väide mõõtmata, uLisp ARM 4.9c 1. dets 2026, Arc külmunud 2018 (2026-12-14; värav PASS 26, aste 8/8)
+- [x] Uus pakist 40: tehtud pakis 41 (astme katse 3/3, piiripealseid ~15%, soovitus alles jätta; PicoLisp 10 ülesannet 2 agenti ilma ilmse veata aga käivituseta ja üks mõõtmine; Hacker News Clarc/SBCL alates sept 2024 dang esmaallikas; LFE/Gerbil)
+- [x] Uus pakist 41: tehtud pakis 42 (Shen revival ChatGPT-ga sept 2026, Shen/JIT 768 commiti, Kawa nähtamatu tootmine App Inventoris, Bigloo 4.7b, Clarc arc0/arc1 dang esmaallikas); Marguse otsused ikka ootavad
+- [x] Pakk 42: katmata murded Shen/Kawa/Bigloo + Clarc astmed (2026-12-14; kuum: Shen elustumine 2026, tootmiskaardi neljas lahter nähtamatu tootmine; värav PASS 27, aste 15/15)
+- [ ] Uus pakist 42: Shen tüübid+Prolog süvitsi; nähtamatu tootmise lahter vanade pakkide peal tagasiulatuvalt; Shen/JIT AI kasutuse kinnitus; Kawa versioon App Inventori sees; Marguse otsused aste, PicoLisp paigaldus, värav BLOCK/WARN, võti, R1-R5, kattekiht, tokenizer, Babashka
+- [x] Pakk 43: Shen tüübid+Prolog üks mehhanism (datatype->defprolog), Tarveri plaanide datatype ChatGPT-ga, litsents BSD vs koondaja omandiväide vastuolu, nähtamatu tootmine tagasiulatuvalt 7 juhtumit, Shen/JIT AI kinnitus ikka vaikus, Kawa versioon App Inventoris vaikus (2026-12-14; värav PASS 30, aste 17/17)
+- [x] Pakk 44: R1-R5 Shen datatype kujul (3 positiivset mahub, R2/R3 keeld puudumisena, kelmireegel murrab R2, võltsitud ratified-by tuletub identselt, simulatsioon 9/9), Bel formaalne faas, Ferret nimekokkupõrge MontFerretiga, uLisp 5 versiooni ARM 4.9c, Shen tootmisvaikus ja Tarveri täistekst ikka vaikus (2026-12-14; värav PASS 35, aste 18/18)
+- [x] Pakk 45: LispBM VESC tootmises + IFL 2026 paber, Janet parser/PEG/väike tootmine, Clarc astmed + anti-abuse, embedded kaart (2026-12-14; kuum: mootorikontrolleri Lisp, changelog vastuolu 0.38 vs 0.41; värav PASS 42, aste 26/26)
+- [x] Uus pakist 45: tehtud pakis 46 (süntees 35-45, Lilt esmaallikas võidab Jilti, Janet vaikus on disain, LispBM ESCargot teine kodu, 0.41.0 kuupäev ikka vaikus, kogumi räsi sulgemine)
+- [x] Pakk 46: süntees 35-45 (2026-12-14; kuum: vaikuseridu 45 vs 16, aste otsustas vastuolu esimest korda, otsused on üks pakett; värav PASS 29, aste 8/8)
+- [ ] Uus pakist 46: vormi pakkumine teisele atlasele päris kasutusena; LispBM 0.41.0 kuupäev ikka lahti; edu määr teise mudeliperega; Marguse otsused ühe paketina: värav BLOCK/WARN, aste, R1-R5 koos sulgemisega, kattekiht koos Likely nimekirjaga, võti punases tsoonis, tokenizer, Babashka, PicoLisp paigaldus
+- [x] Pakk 47: vormi pakkumine teisele atlasele päris kasutusena ainult lugedes (94 väidet 5 pakist, Fact URL real ainult 2 atlases, aste ainult LISPis, hõõrdumine prog pakis 11 rida), Rhombus agentväide esmaallikast mõõtmata, LispBM vaikne 28-bidine kärpimine issue 80, 0.41.0 kuupäev ikka vaikus (2026-12-14; värav PASS 26, aste 7/7)
+- [ ] Uus pakist 47: Marguse otsused ühe paketina (värav BLOCK/WARN, aste koos laiendusõigusega, R1-R5 koos sulgemisega, kattekiht koos Likely nimekirjaga, vormi pakkumine, võti punases tsoonis, tokenizer, Babashka, PicoLisp); astmete laiendus kratt/ai-sona allikatüüpidele; Rhombuse agentväite mõõtmine; LispBM 0.41.0 kuupäev
+- [x] Pakk 48: astme laiendus arvudes (kratt folklore/raamat, ai-sona sõnaraamat/arhiiv), Rhombuse esimene katse 3/10 puhtad, Script-Fu nähtamatu tootmine, LispBM 0.41.0 kuupäev vaikus 4. pakki (2026-12-15; värav PASS 25, aste 8/8)
+- [x] Uus pakist 48: tehtud pakis 49 (süntees 46-48, otsus ei ole tulnud)
+- [x] Pakk 49: süntees 46-48 (2026-12-15; kuum: Likely 6,25 protsenti faasi märgina, vaikuseridu 20 protsenti, aste täistsükkel läbi, kaks vaikuse tüüpi, rütmi hind ilma otsuseta; värav PASS 26, aste 5/5)
+- [x] Uus pakist 49: tehtud pakis 50 (voolavuskatse Hy käivitatud 12/12, Fennel 10/10, Janet 8/10, Shen 9/10 kuju järgi, KiCad S-avaldus uus lahter vorm ilma keeleta, Squint 0.16.217, Emacs 31.2 ikka vaikus)
+- [x] Pakk 50: murrete voolavus + KiCad + Squint (2026-12-15; kuum: Rhombuse 3/10 on treeningandmete hõredus, kindlusmärge ei ole värav; värav PASS 28, aste 9/9)
+- [x] Pakk 51: raskem voolavus Hy 6/8 käivitatud (unless sure kukkus, threading tuumas ei ole), Fennel unless splice tõenäoliselt vale, Janet 7/8, WAT vorm ilma keeleta teine näide, Cherry esmaallikas 0.6.39 (2026-12-15; värav PASS 23, aste 6/6)
+- [ ] Uus pakist 51: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks Fenneli/Janeti käivitamine paigaldusotsusega, makrokatse teiste murretega, S-avaldusformaatide kolmas tööstus
+- [ ] Uus pakist 50: Marguse otsused ühe paketina (värav BLOCK/WARN, aste koos kohalike lisaväärtustega, R1-R5 koos sulgemisega, kattekiht koos Likely nimekirjaga, vormi pakkumine, võti punases tsoonis, tokenizer, Babashka, PicoLisp/Rhombus paigaldus, rütmi aeglustamine ilma otsuseta); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks voolavus raskemate ülesannetega, Fenneli/Janeti/Sheni käivitamine paigaldusotsusega, Cherry esmaallikas
+- [x] Pakk 52: makrokatse Hy 4/6 gensym murrab, SMT-LIB kolmas tööstus vorm ilma keeleta, LispBM kuupäev vaikus 5. pakki enam ei korrata (2026-12-15; värav PASS 20, aste 3/3)
+- [x] Uus pakist 52: tehtud pakis 53 (parandussilmus cond 11 vs 22 varjatud loogikaviga, hügieen 4/4 hy.gensym, Libgcrypt neljas tööstus, kanooniline kodeering 70 vs EDN 63)
+- [x] Pakk 53: parandussilmus + hügieen + Libgcrypt (2026-12-15; kuum: gensym viga varjas loogikavea, sure märge ei paljasta; värav PASS 16, aste 1/1)
+- [ ] Uus pakist 53: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks Fenneli käivitamine paigaldusotsusega, cond õige versiooni agentkatse
+- [x] Pakk 54: cond õige versiooni agentkatse Hy käivitatud (mõlemad unsure kohad valed, loogika õige, 12/22/5/5), Fennel/Janet akumulaator käivitamata, OCaml/Jane Street sexp viies tööstus vorm ilma keeleta (2026-12-15; värav PASS 16, aste 2/2)
+- [x] Uus pakist 54: tehtud pakis 55 (hügieenilõks 10 vs 105 ja 5 vs 6, sure 6/8 unsure 2/4, SPKI RFC 9804)
+- [x] Pakk 55: hügieenilõks + kindlusmärge 12 ülesandel + SPKI (2026-12-15; kuum: fikseeritud nimi annab vaikselt vale vastuse, gensym kukutas 3 sure makrot; värav PASS 16, aste 2/2)
+- [ ] Uus pakist 55: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks gensym impordiga makro lõksutest, SPKI kanooniline vorm meie väidetel
+- [x] Pakk 56: gensym läbib hügieenilõksu 10/10 (105/6 vs 55 pakis 10/5), import makro kehas, lõksuteadlik spets 2 agenti (A 5/6, B 1/6 defn nähtavus, sure 2/6 unsure 4/6, autori spetsiviga threading), SPKI vorm väidetel 149 vs EDN 134 (2026-12-15; värav PASS 19, aste 1/1)
+- [x] Uus pakist 56: tehtud pakis 57 (õiged piirid: B 6/6, A pesastamisel 40 vs 25; SPKI atlasel 1661 väidet roundtrip 1661/1661)
+- [x] Pakk 57: õigete piiridega spets + SPKI atlasel + kindlus koond (2026-12-15; kuum: fikseeritud nimi juhusliku lõpuga kukub pesastamisel, unikaalsus iga laienduse kohta; värav PASS 23, aste 1/1)
+- [x] Uus pakist 57: tehtud pakis 58 (loetlemata nimi, pesastamine läbib mõlemal, sihitud autori-nime test murrab fikseeritud nimed, tree-sitter kuues tööstus)
+- [x] Pakk 58: loetlemata nimi + sihitud test + tree-sitter (2026-12-15; kuum: let kaitseb pesastamist, oht on nime kokkulangemine; värav PASS 15, aste 2/2)
+- [ ] Uus pakist 58: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks tree-sitteri levik arvudes, autori-nime test teiste makroülesannetega
+- [x] Pakk 59: autori-nime test uutel makroudel (fikseeritud nimi üldtestid 8/8 aga sihitud 1/6, gensym ilma impordita 0/6 NameError, kindlus koond sure 24/36 unsure 16/24 viik, tree-sitter levik Neovim/Zed/GitHub esmaallikast, grammatikate koguarv vaikus) (2026-12-15; värav PASS 17, aste 4/4)
+- [x] Uus pakist 59: tehtud pakis 60 (täislause-spets: A impordi kuju vale 0/6, B kõik läbi; ekstraktor v2 mallinimed; tree-sitteri koguarv definitsioonita küsimus)
+- [x] Pakk 60: täislause-spets + ekstraktor + tree-sitteri arvud (2026-12-15; kuum: spets peab ütlema impordi täpse kuju, unsure 69 protsenti sure 61 vastu; värav PASS 18, aste 2/2)
+- [x] Uus pakist 60: tehtud pakis 61 (spets v2 parandas impordi mõlemal, kukkumine kolis if-else reeglile, ekstraktor v3 setv/for/defn)
+- [x] Pakk 61: spets v2 + ekstraktor v3 + Emacs 31.2 vaikus (2026-12-15; värav PASS 15, aste 2/2)
+- [ ] Uus pakist 61: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks spetsi lause v3 if-else osaga uute makroudega
+- [x] Pakk 62: spets v3 if/when-osaga 12/12 mõlemal agendil, kukkumine ei kolinud, unless Hyrule teegis mitte tuumas esmaallikast, ekstraktor v3 null sihtmärki (2026-12-15; värav PASS 14, aste 2/2)
+- [ ] Uus pakist 62: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks raskem makroülesanne kus v3 ei kata, lause-osade ja kukkumiste paaride vorm
+- [x] Pakk 63: raskem makroülesanne v3 lausega (agent B 6/6, agent A 2/6, kõik 4 kukkumist defmacro parameetrite destruktureerimine, esmaallikas parameetritüübid, lause-osade paarid, v4 kandidaat) (2026-12-15; värav PASS 16, aste 2/2)
+- [x] Uus pakist 63: tehtud pakis 64 (v4 lause mõlemad agendid 6/6, paaride vorm täielik)
+- [x] Pakk 64: spets v4 lamedate parameetrite osaga (2026-12-15; kuum: mõlemad 6/6, kukkumine ei kolinud, kindlus viik 74/74; värav PASS 15)
+- [ ] Uus pakist 64: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks makrot genereeriv makro, vaikeväärtusega parameetrid
+- [x] Pakk 65: makrot genereeriv makro + vaikeväärtus + märksõna (2026-12-15; kuum: agent A 5/6, B 2/6, kõik B kukkumised väljamõeldud hy.models nimed vanast Hy versioonist, defmacro märksõna ei toeta esmaallikast, kindlus sure 6/6 unsure 1/6; värav PASS 16)
+- [x] Uus pakist 65: tehtud pakis 66 (v5 nimi paranes, import jäi puudu, A 1/6 B 4/6, parandus käivitatud)
+- [x] Pakk 66: spets v5 mudelinimed (2026-12-15; kuum: luba ilma täpse kujuta tekitab kukkumisklassi, sure 5/12; värav PASS 16)
+- [x] Uus pakist 66: tehtud pakis 67 (v6 täpne impordikuju parandas impordi, def-binder üldkuju läbis mõlemal, kukkumine kolis list-funktsiooni)
+- [x] Pakk 67: spets v6 impordikuju (2026-12-15; kuum: A 4/6 B 6/6, NameError null, list ei ole variadic kaks kukkumist, v7 keeluosa kandidaat; värav PASS 15)
+- [x] Uus pakist 67: tehtud pakis 68 (v7 list-keeld, mõlemad 6/6, kukkumine ei kolinud)
+- [x] Pakk 68: spets v7 list-keeluosa (2026-12-15; kuum: mõlemad 6/6, (list args) lubatud kuju jäi kasutusse, kolm makrot identsed; värav PASS 14)
+- [x] Uus pakist 68: tehtud pakis 69 (keeluosa üldistus dict/set, mõlemad 6/6, kontrollharu puudub)
+- [x] Pakk 69: keeluosa üldistus dict/set konstruktoritele (2026-12-15; kuum: vormivalik järgis klassi mustrit nimetamata liikmetel, aga kontrollharuta ei tõesta keelu mõju; värav PASS 14)
+- [x] Uus pakist 69: tehtud pakis 70 (kontrollharu ilma keeluosata identne tulemus, üldistusväide kukkus)
+- [x] Pakk 70: kontrollharu v6 ilma keeluosata (mõlemad 6/6, sama vormivalik, gensym rituaal kasutamata muutujasse, literaalvormid esmaallikast) (2026-12-15; värav PASS 17, aste 2/2)
+- [x] Uus pakist 70: tehtud pakis 71 (süntees 61-70)
+- [x] Pakk 71: süntees 61-70 spetsilause v2-v7 (2026-12-15; kuum: 152 väidet, makro 101/120, kontrollharu kukutas ainsa kontrollitud üldistuse, otsusepakett muutumata alates pakist 46; värav PASS 27)
+- [x] Uus pakist 71: tehtud pakis 72 (str klassi vaikemuster ei olnud vale, kontroll ja keeld mõlemad 12/12)
+- [x] Pakk 72: keeluosa katse str klassil (2026-12-15; kuum: eeldus kukkus, Pythoni teadmine võitis Clojure harjumuse, vaikemuster tuleb enne mõõta; värav PASS 19, aste 2/2)
+- [x] Uus pakist 72: tehtud pakis 73 (unless/threading keeld, kontrollharu ei lekkinud, registriteooria)
+- [x] Pakk 73: keeluosa unless/threading klassil (2026-12-15; kuum: keelatud vorme 0/4 failis ka kontrollis, mõlemad harud 10/12, assoc uus leke, vale on klassi ja ülesande tüübi paar; värav PASS 19)
+- [x] Uus pakist 73: tehtud pakis 74 (registriteooria makrokatse, unless/threading ei lekkinud ka makro registris, lekke klass vahetus g! ja with-gensyms)
+- [x] Pakk 74: registriteooria katse makroülesandega (2026-12-15; kuum: g! nimi vaikselt vale [1] vs 100, with-gensyms valjult vale, keelu mõju ikka mõõtmata; värav PASS 20, aste 3/3)
+- [x] Uus pakist 74: tehtud pakis 75 (g! leke ei kordunud 0/4, gensym ilma impordita 3/4 agenti, kontroll 3/12 keeld 8/12)
+- [x] Pakk 75: g! keelu katse (2026-12-15; kuum: tegelik vaikemuster on gensym ilma impordita, keeld üksi asendust ei õpeta; värav PASS 19)
+- [x] Uus pakist 75: tehtud pakis 76 (keeld nimetas palja gensymi, 0/4 agenti kirjutas seda; keeluharu 10/12 leiutas kaks teed, asendusharu 12/12 identne tee; ainus kukkumine list klass)
+- [x] Pakk 76: keeld üksi vs keeld koos täpse asenduskujuga hügieenis (2026-12-15; kuum: asendus andis ühtluse mitte läbimise, keelu mõju kontrollharuta mõõtmata; värav PASS 21, aste 1/1)
+- [x] Uus pakist 76: tehtud pakis 77 (keeld kontrollharuga samas katses, raskem hügieen)
+- [x] Pakk 77: keeld kontrollharuga + raskem hügieen (kontroll 0/12 paljas gensym mõlemal, keeld 5/12 faili-alguse import/abifunktsioon makro kehas nähtamatu, keeld+asendus 11/12, ainus viga vaikne setv sidumine samas avaldises) (2026-12-15; värav PASS 22)
+- [x] Uus pakist 77: tehtud pakis 78 (kontroll valis fn-sidumise, setv kanari 0/6, fn neelab return ja break, let säilitab)
+- [x] Pakk 78: setv ja let sidumise klass (2026-12-15; kuum: nõue spetsis marsruudib, keelu mõju läbimises mõõtmata, tee valik mõõdetav; värav PASS 20)
+- [x] Uus pakist 78: tehtud pakis 79 (nõudeta haru fn/let, setv ei tekkinud; return-nõue marsruutis fn teelt ära, aga üks agent valis setv ja kukkus lekkes 0/6, let läbis kõik)
+- [x] Pakk 79: nõudeta spets + return-nõude marsruutimine (2026-12-15; kuum: kolm teed, igaüks kukub ühes nurgas, nõuded paarina; värav PASS 20, aste 2/2)
+- [x] Uus pakist 79: tehtud pakis 80 (nõudepaar raskematel makroudel, neljas tee salvestus-taastus, sama-avaldus 0/6)
+- [x] Pakk 80: nõudepaar raskematel makroudel (2026-12-16; kuum: paar marsruutis fn/setv teelt ära, aga salvestus-taastus tee abinimed result#/saved# kukkusid sama-avalduses 0/6, let läbis pärast gensym impordiparandust kõik; värav PASS 20, aste 1/1)
+- [x] Uus pakist 80: tehtud pakis 81 (unikaalsuse nõue tegi salvestus-taastus tee õigeks, sama-avaldus 6/6 vs 0/6, 319 vs 80 rida)
+- [x] Pakk 81: nõudepaar koos unikaalsuse nõudega (2026-12-16; kuum: nõue parandas tee, mitte ei kaotanud seda, gensym ilma impordita ja unless kukutasid käivituse, autori testijooksja viga parandatud; värav PASS 18, aste 1/1)
+- [x] Uus pakist 81: tehtud pakis 82 (süntees 71-81, 225 väidet, kogu atlas 2069, keeluosa ainult mõõdetult vale vaikemustri ja kontrollharuga, nõudekomplekt marsruudib semantikat mitte tee ühtlust)
+- [x] Pakk 82: süntees 71-81 (2026-12-16; kuum: spetsi kolmekihiline järjekord, otsusepakett muutumata alates pakist 46; värav PASS 29)
+- [x] Uus pakist 82: tehtud pakis 83 (nõudekomplekt Pythoni andmetöötluses, kontroll 6/6 ilma nõueteta, eeldus kukkus kolmandat korda)
+- [x] Pakk 83: nõudekomplekt väljaspool Hy makrosid (2026-12-16; kuum: kontroll identsed failid läbis kõik ütlemata nõuded, nõudeharu 70/81 vs 53 rida ja leiutatud äärekäitumine; värav PASS 22)
+- [x] Uus pakist 83: tehtud pakis 84 (failitöö osaline kirjutus, kontroll 11/15 ja 9/15, nõue 15/15 mõlemad)
+- [x] Pakk 84: failitöö osaline kirjutus (2026-12-16; kuum: kontroll kaotas originaali kolmes kohas, nõue aatomilise asendusega säilitas kõik, hind kolmekordne pikkus; värav PASS 27)
+- [x] Uus pakist 84: tehtud pakis 85 (ajavööndid, lünga klass kukkus mõlemal kontrollagendil, nõue 19/19)
+- [x] Pakk 85: ajavööndid (2026-12-16; kuum: olematu aeg vaikne teisendus mõlemal kontrollil, fold/ajakava juba õiged, elapsed jagunes; värav PASS 25)
+- [x] Uus pakist 85: tehtud pakis 86 (süntees 82-85, 103 väidet, register ei ennusta klass ennustab, hind 1,42-3,19)
+- [x] Pakk 86: süntees 82-85 kolme registri tsüklist (2026-12-16; kuum: nõue klassi omadus mitte registri, loendusmeetodi vahe 10 väidet välja näidatud; värav PASS 32)
+- [x] Uus pakist 86: tehtud pakis 87 (klassinõue 14/15 mõlemal, nimetatud klass 12/12, nimetamata lõpureavahetus kukkus mõlemal, hind 2,11 vs 3,19)
+- [x] Pakk 87: klassi kaupa nõude hind (2026-12-16; kuum: nõue ostab täpselt nimetatud klassi, kolmandiku odavam, leiutatud äärekäitumine jäi; värav PASS 21)
+- [ ] Uus pakist 87: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks teise klassi (lõpureavahetus) hind samas ülesandes
+- [x] Pakk 88: teise klassi hind lõpureavahetus (2026-12-16; kuum: hind 2,40 kallim kui osalise kirjutuse klass 2,11, nimetamata klass kaeti 11/12 ühise tee kaudu, leke asümmeetriline; värav PASS 23)
+- [x] Uus pakist 88: tehtud pakis 89 (kahe klassi koos hind 2,57, liitmise ennustus 502 rida vs tegelik 367, teine klass +24 rida lõpureavahetuse peale)
+- [x] Pakk 89: kahe klassi koos hind (2026-12-16; kuum: mõlemad 15/15, hinnad ei liitu ühise tee tõttu, leiutatud käitumine jäi; värav PASS 24)
+- [x] Uus pakist 89: tehtud pakis 90 (kolmas klass samaaegne kirjutus üksinda ja koos, hind üliaditiivne tee põrke tõttu)
+- [x] Pakk 90: kolmas klass samaaegne kirjutus (2026-12-16; kuum: koos hind 4,78 üliaditiivne, lukk inode'i küljes vastu asendus vahetab inode'i, aatomiline tee lõhkus samaaegse lisamise kontrollist halvemaks; värav PASS 27)
+- [x] Uus pakist 90: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 87 kuni 90
+- [x] Pakk 91: süntees 87-90 (2026-12-16; kuum: 95 väidet, atlas 2299, lisahind 24 vs 316 rida, ühik on tee mitte klassi nimi; värav PASS 22)
+- [x] Uus pakist 91: tehtud pakis 92 (andmebaasi register, kontroll leiutas kaitse ise, nõude hind 0,97)
+- [x] Pakk 92: andmebaasi register SQLite pearaamat (2026-12-16; kuum: kontroll B kõik läbi, A ainult ülekulu leiutatud semantikana, nõue ei maksnud midagi, vaikne ebaõnnestumine nõudeharus; värav PASS 31)
+- [x] Uus pakist 92: tehtud pakis 93 (võrguregister, kontroll 9/19 mõlemal, nõue 19/19, hind 1,63, ennustus pidas korduskatse klassides)
+- [x] Pakk 93: võrguregister (2026-12-16; kuum: kontroll leiutas tsüklikaitse ise, korduskatset ei leiutanud, tee allikaid kolm; värav PASS 29)
+- [x] Uus pakist 93: tehtud pakis 94 (sõnumijärjekorra register, kontroll 13/20 idioom kandis, hind 2,04)
+- [x] Pakk 94: sõnumijärjekorra register (2026-12-16; kuum: kontroll leiutas dedup/korduskatse/järjestuse/dead-letteri ise, kukkus poliitikavalikutes surnud pea ja teise võtme ootamine, nõue toorelt 19/20 autori testiveaga, hind 2,04; värav PASS 31)
+- [x] Uus pakist 94: tehtud pakis 95 (neutraalsed nimed 7/20 vs 13/20, sink pöördus ümber)
+- [x] Pakk 95: neutraalsed nimed (2026-12-16; kuum: idioom tuleb sõnavarast, neutraalne nimi asendab ühe idioomi teisega; värav PASS 32)
+- [x] Uus pakist 95: tehtud pakis 96 (dead_letter üksi 8/20 mõlemal, väljanimed üksi 7/20 ja 11/20, korduskatse kimbu käitumine)
+- [x] Pakk 96: ühe sõna kaupa tagasi (2026-12-16; kuum: üks sõna parandab ainult oma osa, sõnavara mõju tõenäosuslik; värav PASS 32)
+- [x] Uus pakist 96: tehtud pakis 97 (süntees 92 kuni 96)
+- [x] Pakk 97: süntees 92-96 (2026-12-16; kuum: 155 väidet, Likely 9,0 protsenti, tee allikas otsustab hinna, sõnavarakimp otsustab idioomi, poliitika on teine töö kui tee; värav PASS 32)
+- [x] Uus pakist 97: tehtud pakis 98 (eemaldamine täiskimbust)
+- [x] Pakk 98: eemaldamine täiskimbust (2026-12-16; kuum: väljanimede eemaldamine 13 pealt 7 peale mõlemal, dead_letter asendamine sinkiga 11 peale eri kukkumistega, korduskatse astmeline 2/2, 1/2, 0/2; värav PASS 26)
+- [x] Uus pakist 98: tehtud pakis 99 (sõnavarakimp võrguülesandel)
+- [x] Pakk 99: sõnavarakimp võrguülesandel (2026-12-16; kuum: kõik 4 agenti leiutasid GET korduskatse ka neutraalsete nimedega, rikkalik 16+19 neutraalne 15+14 vs pakk 93 kontroll 9/19, Idempotency-Key 3/4 aga POST korduskatse 1/4, production-lause konfound ausalt nimetatud; värav PASS 29)
+- [x] Uus pakist 99: tehtud pakis 100 (ilma production-lauseta kõik 7/19 identselt, korduskatset ega võtit ei leiutanud keegi, aktiveerija oli lause mitte protokollikonstandid ega nimed)
+- [x] Pakk 100: production-lause oli päästik (2026-12-16; kuum: ilma lauseta 19-21 rida ja staatus ignoreeritakse, lausega 133-284 rida, kindlus sure kõigil 7/19 peal; värav PASS 32)
+- [x] Uus pakist 100: tehtud pakis 101 (production-lause neutraalsel järjekorral 7/20 nagu ilma lauseta, teaching samuti 7/20 lühemalt, register vajab äratuntavat kuju)
+- [x] Pakk 101: production-lause ei aktiveerinud järjekorda (2026-12-16; kuum: kuju ja register kaks lülitit, production neutraalsete nimedega ostab ainult esituse; värav PASS 31)
+- [x] Uus pakist 101: tehtud pakis 102 (production pluss rikkalikud nimed 13/20 mõlemal, sama summa nagu pakis 94 aga kimp vahetus nelja juhtumi ulatuses, korduskatse kadus põhjendusega kõrvalmõjud ja uuesti tarnimine, teaching pluss rikkalik 8/20 ja 10/20 ilma dedup-ita, faktorilaud täis)
+- [x] Pakk 102: kuju pluss register (2026-12-16; kuum: register valib poliitikakimbu ja võib selle ümber pöörata, production järjekorras keelab korduskatse, võrgus ostis selle; värav PASS 34)
+- [x] Uus pakist 102: tehtud pakis 103 (omanikulause tõi korduskatse tagasi 15+13 vs neutraalne 12+12, püsivat viga korrati mõlemal, üks omanikuagent kaotas dedup-i, kontrollharu sulges raja erinevalt pakist 102)
+- [x] Pakk 103: omanikulause (2026-12-16; kuum: omanik on eraldi lüliti kuju ja registri kõrval, vealiigid ja dedup jäävad hajuvaks; värav PASS 34)
+- [x] Uus pakist 103: tehtud pakis 104 (vealiigid 16+16 vs kontroll 13+14, püsiv viga parandatud, 5 katset nimetamata piir)
+- [x] Pakk 104: vealiikide lause (2026-12-16; kuum: nelik osa/omanik/vealiigid/piir, rööbitus kukkus kõigil neljal; värav PASS 28)
+- [x] Uus pakist 104: tehtud pakis 105 (piiriga nelik, piir ostis täpselt 3 katset mõlemal, koguskoor 14+13 vs kontroll 16+14 nimetamata osade hajuvuse tõttu)
+- [x] Pakk 105: piiriga nelik (2026-12-16; kuum: nelik iga element eraldi mõõdetud, raja ja rööbitus viies ja kuues element, koguskoor ei mõõda ühe lause mõju; värav PASS 28)
+- [x] Uus pakist 105: tehtud pakis 106 (rajalause, rada avanes mõlemas harus 4/4, vaikemuster pöördus pakist 105, dedup kadus 3/4, backoff 0/4)
+- [x] Pakk 106: rajalause (2026-12-16; kuum: kontroll avas raja ilma lauseta, vaikemuster ei ole stabiilne konstant, rajalause mõju mõõtmata; värav PASS 29)
+- [x] Uus pakist 106: tehtud pakis 107 (rööbituslause ostis teise võtme ette laskmise mõlemal, kontroll kukkus mõlemal, koguskoor 14+18 vs 13+19, kindlus pöördus skoori vastu)
+- [x] Pakk 107: rööbituslause (2026-12-16; kuum: kuusiku iga element eraldi mõõdetud, rööbituse vaikemuster suletud ja stabiilne, raja oma pöördub; värav PASS 29)
+- [x] Uus pakist 107: tehtud pakis 108 (backoffilause, ajakava mõlemal, testi unevorm 1/2, kontroll leiutas ise 1/2, dedup ja vigane sõnum kadusid kõigil)
+- [x] Pakk 108: backoffilause (2026-12-16; kuum: ajakava osteti mõlemal, polling-uni varjas selle testis 828 920 mikround, tähelepanu-eelarve hüpotees; värav PASS 27)
+- [x] Uus pakist 108: tehtud pakis 109 (süntees 98 kuni 108)
+- [x] Pakk 109: süntees 98-108 (2026-12-16; kuum: 327 väidet, Likely 7,3 protsenti, kuju ja register kaks lülitit, iga poliitikaosa oma lüliti, tähelepanu-eelarve; värav PASS 25)
+- [x] Uus pakist 109: tehtud pakis 110 (dedup-lause taastas dedup-i mõlemal 19+18 vs kontroll 14+15 dedup kadunud, malformed kadus kõigil, rööbitus kukkus 2/4)
+- [x] Pakk 110: dedup-lause täieliku spetsi peal (2026-12-17; kuum: tähelepanu-eelarve puhtaim tugi, nimetamata malformed jäi kadunuks mõlemas harus; värav PASS 20)
+- [ ] Uus pakist 110: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks malformed-lause täieliku spetsi peal
+- [x] Pakk 111: malformed-lause täieliku spetsi peal (2026-12-17; kuum: malformed tagasi mõlemal 19+20, kontroll kukkus mõlemal eri viisil KeyError ja vaikne mahajätmine 19+18, rööbitus ikka 2/4, sondides erindite neelamine; värav PASS 19)
+- [x] Uus pakist 111: tehtud pakis 112 (erindite levimise lause, kontroll ei korranud neelamist, kõik 20/20)
+- [x] Pakk 112: erindite levimise lause sondide peal (2026-12-17; kuum: kõik neli 20/20, sondid levisid ka kontrollis, lause mõju mõõtmata, rööbitus läbis kõigil; värav PASS 18)
+- [x] Uus pakist 112: tehtud pakis 113 (lai püük importeri kujul, kontroll neelas tundmatu RuntimeErrori 2/2, erindipiir lasi levida 2/2, BaseException levis 4/4 mõlemas harus)
+- [x] Pakk 113: lai püük ja erindipiir (2026-12-17; kuum: lause ostis tundmatu Exceptioni, mitte BaseExceptioni, robustness üksi valib halva kirje lugemise; värav PASS 20)
+- [x] Uus pakist 113: tehtud pakis 114 (süntees 109-113, välja neli tüüpi)
+- [x] Pakk 114: süntees 109-113 (2026-12-18; kuum: 102 väidet, Likely 8,82 protsenti, atlas 2976, välja neli tüüpi kaduv/keele vaikemuster/poliitika/hajuv, tüüp ainult kontrollharust, tähelepanu-eelarve vastuolu pakiga 112; värav PASS 22)
+- [x] Uus pakist 114: tehtud pakis 115 (ilma sloganita kontroll lasi RuntimeErrori levida 2/2, slogan oli neelamise aktiveerija, piirilause mõju mõõtmata)
+- [x] Pakk 115: tundmatu erindi piir ilma robustness-lauseta (2026-12-18; kuum: välja tüüp on välja ja teksti paar, slogan varjatud väli; värav PASS 22)
+- [x] Uus pakist 115: tehtud pakis 116 (tüübiväli + sloganiväli prototüüp, tagasiulatuvalt 10/10, valetav tüüp ja sünonüüm lähevad läbi)
+- [x] Pakk 116: tüübiväli + sloganiväli väravas prototüübina (2026-12-18; kuum: BLOCK ainult kaduval väljal nimetamata, vorm ei kontrolli tõde; värav PASS 17)
+- [x] Uus pakist 116: tehtud pakis 117 (värava päris kasutus merge_config kujul, kaduvad 2/2 ennustatud, poliitika 0/2, evidence ei erista ennustust mõõtmisest); algne: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks prototüübi päris kasutus ühel uuel spetsil koos kontrollharuga või rütmi aeglustamine
+- [x] Uus pakist 117: tehtud pakis 118 (evidence tüüp, allocate kontroll 8/8, ennustatud kaduvad ei kadunud, BLOCK ainult mõõdetule ettepanek); algne: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks evidence tüüp (ennustus vs kontrollharu) prototüübis koos katsega teisel kujul või rütmi aeglustamine
+
+- [x] Uus pakist 118: tehtud pakis 119 (süntees 114-118, 101 väidet, Likely 8,91 protsenti, reegel BLOCK mõõdetule/WARN ennustatule tagasiulatuvalt 2/2 ja 2/4, tüüp on kolmiku omadus)
+- [x] Uus pakist 119: tehtud pakis 120 (kolmas kuju, soovitud kanoonilisest erinev kadus kontrollis 4/4, nimetatud 8/8, ennustus jälle 4/6 vead kolmandas klassis, vahemaa hüpotees)
+- [x] Uus pakist 120: tehtud pakis 121 (neljas kuju truncate_words, vahemaa ennustus enne agente, mittekanoonilised F3/F4/F5 kadusid ennustatult, kanoonilised F2/F6 kukkusid ellipsise eelarve sidususe tõttu, ennustus 4/6 neljandat korda uue veaklassiga, nimetatud 8/8 ja 6/8 tühik kolme punkti ees)
+- [x] Uus pakist 121: tehtud pakis 122 (süntees 119-121, 56 väidet, kaduvaks ennustamine 7/9, ohutuks ennustamine kukkus 4/7)
+- [x] Uus pakist 122: tehtud pakis 123 (viies kuju format_bytes_house, ennustus enne agente, F2 jagaja ei kadunud 2/2 idioom võitis standardi, F4 kadus 2/2, F3 jagunes, skoor puhtalt 3/6, vahemaa idioomist mitte standardist)
+- [x] Uus pakist 123: tehtud pakis 124 (kuues kuju protsent, ennustus 1,5/6, koma ei kadunud, lõpunull kadus mõlemal, aktiveerivad sõnad)
+- [ ] Uus pakist 124: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 123 kuni 124, sama protsendikuju ilma sõnadeta Estonian report või rütmi aeglustamine
+- [x] Uus pakist 124: tehtud pakis 125 (sama protsendikuju ilma sõnadeta "Estonian report": koma kadus mõlemal kontrollagendil, ennustus 6/6 vs 1,5/6 pakis 124, aktiveerija lülitab kimbu)
+- [x] Uus pakist 125: tehtud pakis 126 (ühe sõna doos: "Estonian" üksi aktiveerib kimbu 2/2, "report" üksi mitte 0/2, doos binaarne); algne: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule koos spetsi sõnastusega); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 123 kuni 125, ühe sõna "Estonian" doosikatse või rütmi aeglustamine
+- [x] Uus pakist 126: tehtud pakis 127 (aktiveerija teise keele sõnaga: "German" ja "Finnish" mõlemad 2/8 sama kimp nagu "Estonian", kontekstipiir ausalt nimetatud)
+- [x] Uus pakist 127: tehtud pakis 128 (punktikeele aktiveerija "English"/"American" mõlemad 0/8 punkt ilma tühikuta, kimp jaguneb keeleliseks ja keeleüleseks osaks, tuhandete eraldaja ühel AM-agendil)
+- [x] Uus pakist 128: tehtud pakis 129 (süntees 123-128, 137 väidet, Likely 8,76 protsenti, aktiveerija tabel ja kimbu jagunemine, WARNi kolm küsimust)
+- [x] Uus pakist 129: tehtud pakis 130 (aktiveerija kuupäevakujul: "Estonian" 8/8 mõlemal, "American" 0/8 numbriline, keelesõnata 0/8 ISO, kõik unsure, CLDR esmaallikas)
+- [x] Uus pakist 130: tehtud pakis 131 (numbriline majareegel, ennustus ET 0/8 kukkus, et1 8/8 et2 2/8 eesnullidega, nimetatud 8/8, CLDR dd.MM.y)
+- [x] Uus pakist 131: tehtud pakis 132 (ET jaotus 8/8 numbriline eesnullidega, 7 koodi identsed, hajuvus konteksti tasemel, EKI mõlemad vormid ametlikud)
+- [x] Uus pakist 132: tehtud pakis 133 (süntees 129–132, 100 väidet, Likely 11,0 protsenti, kimp kolmeks tuum/hajuv/valiku tase, ennustus kukkus igas pakis 130–132)
+- [x] Uus pakist 133: tehtud pakis 134 (raha kolmas kuju, euro aktiveerib 8/8 ka keelesõnata, ennustus kukkus); algne: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule koos spetsi sõnastusega ja valiku taseme küsimusega); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks kolmas kuju aktiveerijaga (raha/telefon) või rütmi aeglustamine
+- [x] Uus pakist 134: tehtud pakis 135 (ühiku vahetus: dollar ja ühikuta pöördusid punktile, euro ja kroon koma, konteksti leke üksi ei seleta, rühmitamine hajuv 3/8)
+- [x] Uus pakist 135: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule koos aktiveerija sõnade küsimusega); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 134-135, neljas kuju aktiveerijaga või rütmi aeglustamine — tehtud pakis 136 (aktiveerijate konflikt, keelesõna võidab ühiku, A haru jagunes)
+- [x] Uus pakist 136: tehtud pakis 137 (A haru 8 agenti ET 7/8 US 0/8 hübriid 1/8, hierarhia väljade kaupa, ühiku koht ainus jagunev väli, nael hübriid, jeen ET; värav PASS 20)
+- [x] Uus pakist 137: tehtud pakis 138 (ühiku koha nimetamine mõju mõõtmata, kontroll 4/4; telefon neljas kuju, keelesõnata +372, aktiveerija numbritest)
+- [x] Uus pakist 138: tehtud pakis 139 (süntees 134-138, 109 väidet, Likely 11,0 protsenti, hierarhia väljade kaupa, ennustus kukkus osaliselt 5/5, unsure 45/48)
+- [x] Uus pakist 139: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule koos kolme aktiveerija küsimusega: keelesõna, ühiku sõna, andmete kuju); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks riigikoodi nimetamise katse telefonil, viies kuju aktiveerijaga või rütmi aeglustamine — tehtud pakis 140 (riigikoodi nimetamine ei päästnud N 2/3 vs C 3/3, välismaised koodid 0/9, keelesõnata telefon USA vorm vastuolus pakiga 138, kellaaeg ET punkt US sõnad NL koolon; värav PASS 26)
+- [x] Uus pakist 140: tehtud pakis 141 (pluss sisendis päästis kõik koodid 6/6 ka kontrollis, täpne kuju rühmitus halvem, aadress kuues kuju ET/NL sama US pööratud, kellaaeg koolon vastuolus pakiga 140; värav PASS 22)
+- [x] Uus pakist 141: tehtud pakis 142 (süntees 134-141, 180 väidet, Likely 11,11 protsenti, aktiveerija kolm allikat + andmete märk, jagunev väli igal kujul; värav PASS 24)
+- [ ] Uus pakist 142: Marguse otsused ühe paketina (sh BLOCK ainult tõendatud kadumisele, WARN ennustatule koos nelja küsimusega: kaugus idiomist, sidusus, aktiveerija sõnad, andmete märk); ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks seitsmes kuju aktiveerijaga, andmete märgi katse uuel kujul või rütmi aeglustamine
+- [x] Pakk 143: andmete märk rahal (2026-12-25; kuum: € aktiveeris eesti kimbu ilma keelesõnata, $ koht jagunev, kindlus pöördus sure/unsure; värav PASS 18)
+- [x] Uus pakist 143: tehtud pakis 144 (plain juba eesti, inglise märk Briti vorm, $ koha nimetamine parandas, unsure 8/8; värav PASS 20); algne: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks märgi katse kolmandal kujul (kuupäev märgiga) või ühiku koha nimetamine märgi kõrval
+- [x] Uus pakist 144: tehtud pakis 145 (süntees 142-144, 62 väidet, Likely 9,68 protsenti, loendusvastuolu 3628 vs 3643, märk ei lisa kimpu kui kimp juba valitud; värav PASS 17); algne: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 142-144 või märgi katse neljandal kujul, kus vaikemuster on kindlalt teine
+- [ ] Uus pakist 145: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks märgi katse muudetud kontekstis või rütmi aeglustamine
+- [x] Uus pakist 145: tehtud pakis 146 (märgi katse muudetud kontekstis: USA raamis € märk ei valinud kimbu, Saksa raam lisas ühiku märgita sisendile, hierarhia raam>märk>nimetamine)
+- [x] Uus pakist 146: tehtud pakis 147 (raami ja märgi konflikti kordus 8 agenti: USA raam euro "€1,234.50" 4/4 identne, Saksa raam dollar "1.234,50 $" 4/4 identne, raam võidab mõlemas suunas, kindlus unsure 6/8; värav PASS 16)
+- [ ] Uus pakist 147: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 145-147, nõrga raami katse ainult linna nimega või rütmi aeglustamine
+- [x] Uus pakist 147: tehtud pakis 148 (nõrga raami katse ainult linna nimega: Austin+euro "€1,234.50" 2/2 unsure, München+dollar "1.234,50 $" 2/2 unsure, ilma märgita Austin "$1,234.50" ja München "1.234,50 €" sure 4/4, raam on lüliti, hübriidi ei tekkinud; värav PASS 18)
+- [ ] Uus pakist 148: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 145-148, mitmetähendusliku linna katse või rütmi aeglustamine
