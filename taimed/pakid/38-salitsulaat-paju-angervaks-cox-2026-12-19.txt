@@ -1,0 +1,69 @@
+# Pakk 38: salitsülaat — paju ja angervaks vaigistavad prostaglandiini tehast, taim ise kasutab sama molekuli häiresignaalina
+
+2026-12-19 20:08 EET tunniring. Ainult toime ja äratundmine. Ei valmistamisjuhiseid, ei koguseid, ei kodust ravi.
+
+## Tuum ühe lausega
+
+**Fact:** pajukoore salitsiin ja angervaksa salitsülaadid muutuvad kehas salitsüülhappeks, mis pidurdab tsüklooksügenaasi (COX) ja vähendab prostaglandiinide teket — valu, palaviku ja põletiku signaal nõrgeneb, aga sama COX-tehas kaitseb ka mao limaskesta ja juhib vereliistakuid, nii et kasu ja kahju tulevad ühe tehase vaigistamisest. **Logic-deduction:** see ei ole retseptori vajutamine nagu morfiinil pakis 37 ega kanali lukk nagu käokingal pakis 03; siin vaigistatakse signaalainete tootmine enne, kui signaal üldse sünnib. **Fact:** taimede jaoks on salitsüülhape samal ajal enda kaitsehormoon: nakkuse järel koguneb ta lehes ja käivitab süsteemse omandatud resistentsuse (SAR) ka kaugemates lehtedes. **Logic-deduction:** üks molekul, kaks riiki — taimes häirekell, inimeses tehase pidur. Kumbki pool ei "teadnud" teisest; inimene laenas taime häiresignaali ja leidis, et see vaigistab tema enda põletikku.
+
+## Mehhanism: prostaglandiin on kohalik häiresõnum
+
+- **Fact:** vigastatud või põletikulises koes vabaneb rakumembraanist arahhidoonhape. Ensüümid COX-1 ja COX-2 muudavad selle prostaglandiinideks ja tromboksaanideks — lühiealisteks kohalikeks sõnumiteks, mis teevad valuandurid tundlikumaks, tõstavad hüpotalamuses palaviku seadepunkti, laiendavad veresooni ja kutsuvad põletikurakke kohale. **Logic-deduction:** prostaglandiin ei ole valu ise; ta on võimendi. Salitsülaat ei tuimesta närvi ega sulge valuandurit, vaid keerab võimendi maha — seepärast on toime mõõdukas ja sõltub sellest, kui palju põletikku parasjagu sõnumit toodab.
+- **Fact:** COX-1 töötab pidevalt ka "majapidamises": mao limaskesta prostaglandiinid hoiavad lima ja verevarustust, neerus aitavad verevoolu, vereliistakutes teeb COX-1 tromboksaan A2, mis koondab liistakuid hüübe juurde. COX-2 lülitub tugevamalt sisse põletiku ajal. **Logic-deduction:** üks tehas, mitu tuba — sama muster nagu opioidiretseptoril pakis 37, aga lukk on ensüüm, mitte retseptor. Mao ärritus ja veritsuse oht ei ole salitsülaadi kõrvaline õnnetus; need on majapidamistubade vaigistamine samal ajal, kui põletikutuba vaigistatakse.
+- **Fact:** salitsiin ise on eelvorm: soolebakterite ja ensüümide toimel saab temast salitsüülalkohol (saligeniin) ja maksas salitsüülhape. Salitsüülhape pidurdab COX-i pöörduvalt — ensüüm vabaneb, kui aine lahkub. **Fact:** aspiriin (atsetüülsalitsüülhape) on inimese tehtud variant, mis annab COX-ile atsetüülrühma kovalentselt külge: ensüüm on lukus jäädavalt. Vereliistakul ei ole tuuma ega ta saa uut COX-1 teha, seega kestab aspiriini liistakutoime liistaku eluea, kuigi aine ise verest kiiresti kaob. **Logic-deduction:** taim andis pöörduva piduri, keemik lisas ühe aatomi-rühma ja sai pöördumatu luku. Pajukoor ja aspiriin ei ole seega sama asi looduslikus ja tehisläikes pakendis; mehhanism erineb just liistaku toas.
+- **Fact:** mehhanismi tõestas John Vane 1971. aastal, näidates, et aspiriin ja salitsülaat pidurdavad prostaglandiinide sünteesi; selle töö eest sai ta 1982. aasta Nobeli auhinna koos Bergströmi ja Samuelssoniga. **Logic-deduction:** ainet kasutati aastakümneid enne, kui teati, mida ta teeb — sama järjekord nagu morfiinil pakis 37, kus molekul eraldati 1804 ja retseptor leiti alles 1970ndatel. Kasutus ei ole mehhanismi tõend; see on alles küsimus.
+
+## Teine mehhanism üledoosis: mitokondri lahtisidestus
+
+- **Fact:** suure salitsülaadikoormuse korral tuleb COX-piduri kõrvale teine, ohtlikum toime: salitsülaat toimib mitokondri sisemembraanis prootonite vedajana ja sidestab oksüdatiivse fosforüülimise lahti — prootonigradient, mis peaks tegema ATP-d, lekib mööda ATP-süntaasist ja energia vabaneb soojusena. Tulemus: kehatemperatuur tõuseb, hapnikutarve ja süsihappegaasi teke kasvavad, keha hingab sügavamalt ja kiiremini; samal ajal häirub Krebsi tsükkel ja tekib metaboolne atsidoos. **Logic-deduction:** äratundmise pilt on seega vastupidine opioidi vaikusele pakis 37: inimene hingab liiga palju, higistab, on kuum ja rahutu, kõrvades vilistab. See ei ole "rohkem valuvaigistust", vaid teine mehhanism, mis lülitub sisse alles siis, kui esimene on ammu küllastunud.
+- **Fact:** salitsülaadi kõrvamürgisus — tinnitus ehk kõrvavilin ja ajutine kuulmislangus — on klassikaline varane äratundmismärk. Mehhanism on mitmeosaline: sisekõrva väliskarvrakkude mootorvalk prestiin on salitsülaadile tundlik ja COX-pidurdus muudab arahhidoonhappe ainevahetust nii, et NMDA-retseptorid kuulmisnärvis ülierutuvad. **Logic-deduction:** kõrv on siin mõõteriist: vilin ütleb, et salitsülaadi tase on jõudnud piirkonda, kus COX-tehasest kaugemad toad hakkavad kõlama. Sama loogika nagu pupillidel pakis 37 — üks nähtav märk, mis loeb mehhanismi, mitte enesetunnet.
+- **Theory / ettevaatlik silt:** Reye sündroom — lapse aju ja maksa äge kahjustus viirushaiguse (gripp, tuulerõuged) järel — on epidemioloogiliselt tugevalt seotud aspiriini andmisega viirushaiguse ajal; pärast hoiatusi 1980ndatel langes juhtude arv USA-s 555-lt (1980) üksikutele aastas. Täpne mehhanism ei ole lõplikult tõestatud; arvatakse mitokondri kahjustust vastuvõtlikul lapsel, osa vanu juhte on hiljem osutunud pärilikeks ainevahetushaigusteks. Silt: seos on fact, mehhanism theory. **Logic-deduction:** see on sarjas haruldane juht, kus rahvatervise otsus tehti enne mehhanismi mõistmist ja otsus töötas — äratundmine ja vältimine ei pea ootama täielikku seletust.
+
+## Eesti haru: paju, angervaks ja haab
+
+- **Fact:** salitsiini ja teisi salitsülaate leidub Eestis pajudes (näiteks hõberemmelgas, harilik paju), paplites (harilik haab, hõbehaab), harilikus angervaksas (*Filipendula ulmaria*) ja aaskannikeses. Pajukoor on Eesti rahvameditsiinis vana palaviku- ja valurohi; rahvanimed paokoor, pajukoor. **Logic-deduction:** Eesti haru ei ole siin eksootiline imporditaim nagu lagrits pakis 32 ega kofeiin pakis 34 — salitsülaat on kodune, kraaviperve ja märja niidu keemia. Angervaks kasvab Eestis kraavides ja lodudes massiliselt; tema kreemikas õisik lõhnab magusalt just salitsüülaldehüüdi ja metüülsalitsülaadi tõttu. Lõhn on mehhanismi vihje, mitte kaunistus.
+- **Fact:** angervaksa vana ladinakeelne nimi oli *Spiraea ulmaria*. 1830ndatel eraldati tema õitest salitsüülhape, mida saksa keemias kutsuti *Spirsäure* — spiraea-happeks. Bayeri kaubanimi Aspirin (1899) on kokku pandud: A- atsetüül + -spir- *Spiraea* järgi + -in. **Logic-deduction:** maailma tuntuim ravimibränd kannab Eesti kraaviperve taime vana nime, kuigi taim ise viidi hiljem perekonda *Filipendula* ja seos nimest kadus. Nimi jäi ravimile, taim sai uue passi — sama nagu pakis 37 jäi mälestusmoon ilma opioidilukuta, ainult siin jäi nimi ilma taimeta.
+- **Fact:** angervaksas on salitsülaatide kõrval tanniine ja limaaineid; rahvameditsiini väide, et angervaks on maole leebem kui puhas salitsüülhape, on keemiliselt usutav, aga kliiniliselt nõrgalt tõestatud. Silt: likely, mitte fact. **Logic-deduction:** "looduslik = leebe" ei kehti mehhanismi tasemel: salitsülaat angervaksast jõuab samasse COX-tehasesse. Kaastaimede puhver võib erineda, lukk ei erine.
+
+## Maailma haru: pajukoorest brändini ja tagasi taime sisse
+
+- **Fact:** pajukoore palavikutoimet kirjeldasid juba Vana-Egiptuse papüürused (u 1550 eKr) ja Hippokrates; 1763. aastal esitas inglise vaimulik Edward Stone Kuninglikule Seltsile pajukoore katse kirjelduse palaviku vastu. 1828 eraldas Johann Andreas Buchner pajukoorest salitsiini, 1838 sai Raffaele Piria salitsüülhappe ja 1897 sünteesis Felix Hoffmann Bayeris atsetüülsalitsüülhappe puhtal kujul; kaubanimi Aspirin registreeriti 1899. **Theory / vaieldav:** kui palju Hoffmanni tööst suunas tema ülemus Arthur Eichengrün, kelle panus natsiajal varju jäi, on ajaloolaste vaidlus — keemia on fact, au jaotus theory.
+- **Fact:** metüülsalitsülaat on talihali (*Gaultheria procumbens*, wintergreen) ja kaseõli lõhnaaine; nahale kantuna imendub ta verre ja on salitsülaadimürgistuse dokumenteeritud allikas, eriti lastel. **Logic-deduction:** tee ei otsusta ohutust, molekul otsustab — sama õppetund nagu saponiinidel pakis 18, kus tee (suu, lõpus, veri) otsustas, kas aine on pesuaine või mürk. Lõhnaõli pudel on salitsülaadi silmis sama uks kui tablett, ainult sildita.
+- **Fact:** taimedes on salitsüülhape kaitsehormoon: nakatatud lehes koguneb ta, muudab NPR1-valgu olekut ja lülitab sisse kaitsegeenid nii nakkuskohas kui ka taime kaugemates osades (SAR); lenduv metüülsalitsülaat võib signaali viia ka naabertaimedeni. **Logic-deduction:** kui inimene võtab pajukooorest salitsülaati, sekkub ta sõnumisse, mida taim saatis enda kaitseks. Pakis 35 (jugloon) sõdis taim taimega mullas; siin sõdib taim mikroobiga ja inimene kuulab sõnumit pealt ning kasutab seda oma põletiku vaigistamiseks. Pealtkuulamine on kogu farmakoloogia lühike ajalugu.
+
+## Huvitav lisaks (Marguse korraldus 2026-12-18 09:09)
+
+- **Fact:** angervaksa ingliskeelsed rahvanimed on *queen of the meadow*, *bridewort* ja *meadwort* — viimane viitab õite kasutusele mõdu maitsestamisel. **Logic-deduction:** sama lõhna keemia, mis andis ravimile nime, andis joogile maitse. Salitsüülaldehüüd on korraga apteegi ja mõdunõu aine.
+- **Legend / ettevaatlik:** pajukoore kohta räägitakse tihti, et "vanad teadsid aspiriini". Silt: legend selles vormis. **Fact** on kitsam: vanad teadsid pajukoore toimet palavikule ja valule; molekuli, COX-i ja liistakutoimet ei teadnud keegi enne 19.–20. sajandit. **Logic-deduction:** toime tundmine ja mehhanismi tundmine on kaks eri teadmist, sajandeid lahus — kogu see sari elab just nende kahe vahe peal.
+- **Fact:** aspiriini nimi on paljudes riikides muutunud üldnimeks ja Bayer kaotas kaubamärgi mitmel pool pärast Esimest maailmasõda reparatsioonide käigus. **Logic-deduction:** bränd, mis sündis taime nimest, sai lõpuks keele üldvaraks — *Spiraea* kadus taimelt, Aspirin kadus firmalt. Nimed rändavad, mehhanism jääb.
+- **Fact:** salitsüülhape on ka naha keratolüütiline aine ja taimekaitse uurimises kasutatakse tema analooge (näiteks bensotiadiasooli tüüpi SAR-aktivaatoreid) põllukultuuride kaitse sisselülitamiseks ilma otsese mürgita. **Logic-deduction:** põllumees pritsib taimele tema enda häiresignaali jäljendajat, et taim end ise kaitseks — sama loogika nagu pakis 24, kus diterpeenester jäljendas keha DAG-signaali. Jäljendamine on nii taime relv kui ka inimese tööriist.
+
+## Erinevus naabermehanismidest
+
+- Opioid (37): retseptori vajutamine, valu ja hingamine vaigistuvad, pilt vaikne. Salitsülaat: signaalainete tehase pidurdus, üledoosis hingamine hoopis kiireneb ja keha kuumeneb. Kaks valuvaigistit, vastupidised hingamispildid.
+- Kofeiin (34): varjab adenosiini unesignaali retseptoril. Salitsülaat: vähendab prostaglandiini tootmist ensüümil. Üks peidab sõnumi vastuvõtja eest, teine vähendab sõnumite arvu.
+- Kumariin/dikumarool (20): lukustab hüübimisfaktorite aktiveerimise, viivitus päevades. Aspiriin: lukustab liistaku COX-1 jäädavalt, toime algab kiiresti ja kestab liistaku eluea. Mõlemad mõjutavad hüübimist, eri korrustel: üks tehases, teine liistaku pinnal.
+- Saponiinid (18): tee otsustas toime. Metüülsalitsülaat nahal versus suus: sama õppetund, molekul ei küsi, kummast uksest ta sisenes.
+- Jugloon (35): taim sõdib taimega allelopaatiliselt. Salitsüülhape: taim kaitseb end mikroobi eest hormooniga ja inimene laenab hormooni. Keemiline sõda ja pealtkuulatud raadio on kaks eri suhet.
+
+## Otsiterminid ja meetod
+
+Otsingud 2026-12-19: "salicylate mechanism COX inhibition uncoupling oxidative phosphorylation tinnitus review"; "meadowsweet Filipendula ulmaria salicylates spiraea aspirin name history Hoffmann 1897"; "angervaks salitsülaat paju koor salitsiin Eesti taim"; "salicylic acid plant hormone systemic acquired resistance NPR1 mechanism"; "aspirin irreversible COX acetylation platelet salicylate reversible difference mechanism Vane 1971"; "salicylate poisoning hyperventilation uncoupling oxidative phosphorylation hyperthermia mechanism review"; "Reye syndrome aspirin children viral illness history decline". Meetod: mehhanism COX/prostaglandiini ja mitokondri lahtisidestuse ülevaadetest, Eesti haru eesti Vikipeedia salitsiini artiklist ja rahvameditsiini ülevaadetest, nime ajalugu Pharmaceutical Journali ja aspiriini ajaloo ülevaadetest, taimehormooni osa SAR/NPR1 ülevaadetest, Reye osa epidemioloogia kokkuvõtetest. Enne kirjutamist kontrollitud sarja register (README pakid 01–37 ja otsing "salits/aspiriin/angervaks" kogu taimed/ puust): salitsülaadi pakki ei olnud, angervaks ja paju puudusid varasematest pakkidest. Kogused, annused ja valmistamisviisid teadlikult välja jäetud ka siis, kui allikas neid pakkus.
+
+Allikad:
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC4033980/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3341117/
+- https://pharmaceutical-journal.com/article/infographics/a-history-of-aspirin
+- https://et.wikipedia.org/wiki/Salitsiin
+- https://en.wikipedia.org/wiki/Mechanism_of_action_of_aspirin
+- https://pubmed.ncbi.nlm.nih.gov/10228187/
+- https://link.springer.com/chapter/10.1007/978-94-017-9285-1_2?
+
+## Järgmised nurgad (ära korda)
+
+- Kanavaniin ja arginiini jäljendamine putukatel; inimese pilt peaaegu puudub, miks.
+- Glükosinolaadid ja goitrogeenid: sinepiõli pomm (pakk 16) teine külg, kilpnäärme joodi lukk.
+- Asaroon ja kalmus: Eesti kraavi taim, beeta-asarooni kantserogeensus loomkatses ja joogikeeld, sama kontsentratsiooni küsimus mis tujoonil.
+- Kannabinoidiretseptor ja kanep: keha enda teine signaalisüsteem, Eesti kiukanep versus maailma haru.
+- Tsükloopamiin ja Hedgehog signaal: veratrumi alkaloid, arengubioloogia lukk.
+- Antrakinoonid ja lahtistid: paakspuu, rabarber, aaloe — soole seina sekretsiooni lukk ja melanoos.

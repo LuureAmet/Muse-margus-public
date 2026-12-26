@@ -1,0 +1,49 @@
+# Pakk 71 — Ksüleemi veesammas: puu ei pumpa, õhk tõmbab ja sammas võib katkeda
+
+2026-12-21 05:08 EET tunniring. Mehhanism: vee kaugtransport ksüleemis kohesiooni–tensiooni, kavitatsiooni ja embolismi kaudu — Eesti haru kask, kuusk ja mänd; maailma haru sekvoia, kadakas ja vahtrasiirupi vahtrad.
+
+## Põhileid ühe lausega
+
+**Fact:** puu ei suru enamikku veest juurtest üles nagu pump, vaid lehtede aurumine tõmbab surnud ksüleemtorudes pidevat veesammast negatiivse rõhu all; kui tõmme läheb liiga suureks, pääseb õhk läbi pooride naabertorusse, sammas katkeb (kavitatsioon) ja õhuga täitunud toru (embolism) lakkab vett juhtimast — põu tapab puu sageli mitte „janu" kui tunde, vaid torustiku katkemise kaudu.
+
+## Mehhanism sammhaaval
+
+1. **Fact — tõmme sünnib lehes, mitte juures:** vesi aurub lehe rakkude märgadelt seinapindadelt õhulõhede kaudu välja. Rakuseina nanomeetristes poorides tekivad kõverad veepinnad (meniskid) ja pindpinevus teeb neist väga tugeva tõmbeallika. Vesiniksidemed hoiavad veemolekulid üksteise küljes (kohesioon) ja toru seina küljes (adhesioon), nii et tõmme kandub mööda pidevat sammast alla juurteni. Dixon ja Joly pakkusid selle kohesiooni–tensiooni mehhanismi välja 1894.
+2. **Fact — rõhk on negatiivne ja kõrgus maksab:** iga meetri kõrgust lisab umbes 0,01 MPa tõmmet ainuüksi gravitatsiooni eest; 100 m puu ladvas on see juba umbes −1 MPa enne hõõrdumist. Tavapärane ksüleemirõhk transpiratsiooni ajal on suurusjärgus −0,5 kuni −10 MPa liigiti ja olukorrati. Juurerõhk ja õhurõhk üksi ei seletaks kõrget puud: vaakumpump tõstaks vett umbes 10 m, kapillaarsus ksüleemi mõõdus torudes alla meetri.
+3. **Fact — vesi on metastabiilses olekus:** puhas vesi taluks teoreetiliselt palju suuremat tõmmet, aga tegelikus ksüleemis on nõrk koht torudevahelised poorimembraanid. Kui naabertoru on juba õhuga täitunud ja tõmme ületab membraani suurima poori kapillaarjõu (õhu külvamine, *air-seeding*), imetakse õhk läbi, mull paisub ja toru emboliseerub. Üks toru on kaotus, mitte surm: torustik on võrk ja teised teed kannavad edasi.
+4. **Fact — lävi, mitte libisev skaala:** liigi vastupidavust mõõdetakse P50-ga — veepotentsiaaliga, mille juures pool hüdraulilisest juhtivusest on kadunud. Õhulõhed sulguvad tavaliselt enne ohtlikku läve (siin kohtub pakk 57 abtsiishappega), aga sulgemine peatab ka CO₂ sissepääsu (pakk 70). Kui põud jätkub, levib embolism poorist poorini ja juhtivuse kadu kiireneb; paljudel liikidel on umbes 88–90% juhtivuse kadu lähedal pöördumatu kokkuvarisemise punkt. Logic-deduction: puu võib näida kaua „veel elus ja kuivav", kuigi tema torustik läheneb järsule lävele.
+5. **Fact — okaspuu klapp versus lehtpuu sõel:** kuuse ja männi trahheiidid on kitsad üksikrakud, mille poorimembraanil on paksenenud keskosa (torus) ja poorne serv (margo). Kui naabertrahheiid täitub õhuga, surub rõhuvahe toruse vastu poorava ja klapp sulgeb tee õhu levikule. Lehtpuu laiemad sooned juhivad sama ristlõike kohta rohkem vett, aga iga emboliseerunud soon on suurem kaotus ja õhu külvamine käib ühtlase poorimembraani kaudu. See on tõhususe–ohutuse vahetus, mitte „okaspuu on primitiivne".
+6. **Logic-deduction:** ksüleem on surnud torustik elava puu sees. Elusad rakud selle ümber reguleerivad, parandavad ja ehitavad igal aastal uue aastarõnga, aga vett ennast kannavad surnud seinad ja füüsika. Puu on korraga elus organism ja tema enda ehitatud, hooldatav veevärk.
+
+## Eesti haru
+
+- **Fact — kask parandab kevadel talve kahju:** külmumis-sulamise tsüklid tekitavad talvel ksüleemis embolisme, sest jäätuvast veest eraldunud gaas mullistub sulamisel. Arukase puhul tekib mulla sulamise ja pungade puhkemise vahel ksüleemis positiivne rõhk ning talvised embolismid täituvad uuesti veega; Soomes mõõdetud töö näitas, et rõhu teke ja täitumine kestavad nädalaid ja elusad parenhüümirakud annavad vett soontele, öösel täituvad nad mullast uuesti. Täpne rõhu tekitaja on siiani osalt lahtine — see on Fact, et mehhanism pole lõpuni selge, mitte tühimik, mida legendiga täita.
+- **Fact — kasemahl on sama mehhanismi nähtav külg:** kevadine mahlajooks toimub just selles aknas, enne lehtede puhkemist, kui aurumistõmmet veel pole ja rõhk tüves on positiivne. Pärast lehtimist lülitub kask ümber negatiivsele tõmbele nagu iga teine puu. Rahvakalendri aprillinimi *mahlakuu* ja tähelepanek, et mahlajooks algab juurte lahtisulamisega ja lõpeb pungade puhkemisega, kirjeldavad sama akent ilma rõhust rääkimata.
+- **Fact — kuusk ja mänd kannavad klappi:** Eesti metsade põhipuud on trahheiidide ja torus–margo klapiga okaspuud. Nende kitsas toru on aeglane, aga embolismi levik on klapiga piiratud ja talvine külmumisembolism on kitsas trahheiidis väiksem probleem kui laias soones. Logic-deduction: boreaalne mets on valinud ohutuse ja parandatavuse, mitte maksimaalse voolu — Eesti kliimas on talv sama suur torustiku vaenlane kui suvine põud.
+- **Theory:** kuumemad ja kuivemad suved nihutavad Eesti kuuskede riski põua-embolismi poole, eriti õhukesel mullal; aga üks kuiv suvi ei tõesta mehhanismi — äratundmine nõuab juhtivuse või veepotentsiaali mõõtmist, mitte ainult pruuni ladva vaatamist, sest putukad ja seened (pakk 64 immuunkaitse) tapavad sageli juba nõrgenenud puu.
+
+## Maailma haru
+
+- **Fact — kõrguse lagi on hüdrauliline:** Koch, Sillett jt mõõtsid 2004 *Nature*'is ranniksekvoiade (*Sequoia sempervirens*) ladvalehti ja hindasid puu maksimaalseks kõrguseks umbes 122–130 m, kui mehaanilist kahjustust mitte arvestada: kõrgemal sööb gravitatsiooni ja hõõrdumise tõmme lehe turgori ja fotosünteesi ära ka märja mulla korral. Tuntud kõrgeim elus puu Hyperion on umbes 116 m. Logic-deduction: Maa kõrgeim puu ei ole piiratud mitte valguse ega geenide, vaid veesamba tõmbega.
+- **Fact — vastupidavuse äärmus:** okaspuude P50 ulatub mõõdetud liikidel umbes −2,9 kuni −11,3 MPa; kuivade alade kadakad taluvad veel suuremat tõmmet. Sama klapp, mis Eesti kuusel talve üle elab, on kõrbes ellujäämise eeldus — mehhanism on üks, surve allikas erineb.
+- **Fact — vahtrasiirup on teine surve:** suhkruvahtra kevadine mahlavool ei tule peamiselt juurerõhust, vaid tüve ja okste külmumis-sulamise rõhust; kase puhul on juurte ja tüve positiivne rõhk kesksem. Kaks „mahlajooksu" rahvatraditsioonis, kaks erinevat füüsikat. Äratundmine: ühine nimetus ei tähenda ühist mehhanismi — sama hoiatus nagu pakis 70 paksu lehe ja CAM-i puhul.
+
+## Äratundmine / erinevus teistest mehhanismidest
+
+- **Kiirus:** kavitatsioon ise on hetkeline (mull paisub murdosa sekundiga ja on tundliku mikrofoniga kuulda klõpsuna), aga embolismi levik ja puu kokkuvarisemine käivad päevade kuni hooaegade skaalal; kase kevadine parandus nädalate skaalal. See ei ole signaal (pakid 54–67) ega süsiniku tootmine (pakk 70), vaid **varustuse torustik**, millest mõlemad sõltuvad.
+- **Seos pakiga 57:** abtsiishape sulgeb õhulõhed — nüüd on näha, mida ta kaitseb: mitte vett kui varu, vaid veesamba terviklikkust. Seos pakiga 63: elektri- ja kaltsiumilaine on teade, ksüleem on toru; teade liigub elavates rakkudes, vesi surnud torudes.
+- **Lõks äratundmises:** närtsimine ei tähenda alati kuiva mulda — emboliseerunud torustikuga puu närtsib ka märja mulla peal, sest vesi ei jõua kohale. Ja vastupidi: positiivne rõhk kevadel ei tähenda, et puu „pumpab" suvel samamoodi. Rõhu märk vahetub hooajaga.
+
+## Huvitav lisakiht (Marguse 2026-12-18 korraldus)
+
+- **Fact:** kavitatsiooni klõpse on kasutatud puude põuastressi kuulamiseks — akustiline emissioon annab märku toru katkemisest enne nähtavat närtsimist. Puu „räägib" siin sõna otseses mõttes, aga see on füüsika, mitte keel: iga klõps on üks katkenud sammas.
+- **Fact:** Dixon oli botaanik ja Joly füüsik Dublinis; mehhanism sündis kahe ala piiril ja seda vaidlustati aastakümneid, sest negatiivne rõhk vedelikus tundus võimatu. Tänane mõõtmine kinnitab tõmmet, aga kase kevadise rõhu täpne tekitaja on ikka osalt lahtine — 130 aastat hiljem on torustiku üks ots selge ja teine mitte.
+- **Legend / rahvatarkus:** „mahlakuu" ja vanarahva tähelepanekud kase mahlajooksu alguse ja lõpu kohta on täpne fenoloogia: juurte lahtisulamine, jahe kevad pikendab jooksu, pungade puhkemine lõpetab. Rahvas mõõtis rõhuakent ilma manomeetrita ja pani selle kalendrisse kirja.
+- **Logic-deduction:** aastarõngas on torustiku ehituslogi. Kevadpuit laiemate soontega on kiire voolu ehitus, sügispuit kitsam ohutuse ehitus — puu kirjutab iga aasta oma veevärgi projekti tüvesse ja me loeme seda dendrokronoloogias kliimaajalooks.
+
+## Otsiterminid ja meetod
+
+- Otsingud: „xylem cohesion tension cavitation embolism mechanism drought tree mortality hydraulic failure"; „birch sap flow spring root pressure xylem freeze thaw embolism repair mechanism"; „tallest tree hydraulic limitation xylem water column negative pressure MPa stomata"; „conifer torus margo pit membrane cavitation spruce tracheid air seeding"; „kasemahl kevad juurerõhk kask mahlajooks Eesti".
+- Meetod: kontrollisin pakkide 01–70 nimekirja (viimane 70 Rubisco/C3/C4/CAM; veetranspordi pakki polnud, pakk 57 abtsiishape on õhulõhede sulgemine ja pakk 63 elektrilaine on signaal, mitte torustik), viis otsingut, eelistasin eelretsenseeritud allikaid (Hölttä jt kase kevadise rõhu töö, Koch jt 2004 *Nature* kõrguse piir, Delzon jt okaspuude kavitatsioon) ja Eesti rahvakalendri materjali mahlakuu kohta.
+- Ei korratud: abtsiishappe õhulõhede sulgemine (pakk 57 — siin ainult ristviide), elektri-/kaltsiumilaine (pakk 63), Rubisco ja CO₂ pump (pakk 70).
+- Allikad: https://www.researchgate.net/publication/324985560_Water_relations_in_silver_birch_during_springtime_How_is_sap_pressurised ; https://www.researchgate.net/publication/8602284_The_limit_to_tree_height_Nature_428_851-854 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3003904/ ; https://academic.oup.com/plphys/article/153/4/1919/6111381 ; https://annaabi.ee/metsade-saast-m19713.html
