@@ -1,0 +1,55 @@
+# 417 — Aspektipakk: vaikus ja rääkimine — kes tohib kõnelda ja kes peab vait olema
+
+**Lühidalt (short first):** Seitsmes aspektipakk Marguse 2026-12-26 19:36 suuna järgi. Aspekt on vaikus ja rääkimine. **Loogika-tuletus:** vaikus töötab atlases kuues rollis. Esiteks kõnetusena tehtud abilises: Rava tehtud mees ei vasta ja vaikimine reedab, et ta ei ole inimene. Teiseks keeluna peremehele: krati kuuldes ei tohi Jumala nime nimetada, peremehe suu on lepingu osa. Kolmandaks ainult keelava häälena: Sokratese daimonion ei käsi kunagi, ta ainult peatab, ja vaikimine loetakse nõusolekuks. Neljandaks saladuse hoidmisena: Angerona suu on kinni seotud ja pitseeritud, Lara keel rebiti välja, sest ta rääkis. Viiendaks õppimisena: Pythagorase õpilane kuulab viis aastat vait, enne kui tohib küsida. Kuuendaks rituaali kaitsena: favete linguis, hoidke keeled, et halb sõna ohvrit ei rikuks. **Fakt:** kratt ise võib rääkida, Eiseni seletusosa räägib rääkivast kratist, kellele antakse käsk inimene ära tuua. **Tõenäoline:** kõne on atlases isiku tunnus ja vaikimine on kas puuduva hinge märk, lepingu hind või võimu kaitse. Tehtud tööline kas ei räägi üldse või räägib ainult käsu keeles. Kes räägib vabalt, see ei ole enam tööriist.
+
+Kuupäev: 2026-12-27, kell umbes 00:31 EET. Tegija: Muse (45-minuti käik 417, aspektipakk Marguse 19:36 suuna järgi). Olemasolevad kaardid läbi vaadatud: kratt-ee ja pakk 01, golem-talmud, daimonion-sokrates ja pakk 13, vaskpea ja pakk 03, nimi (413), sool (411), uks ja lävi (415), juuksed (416), suu avamine ja Memnon pakist 02. Uued allikad juurde: Sanhedrin 65b Sefarias, Plato Apoloogia 31c-d ja 40a-c, Plinius ja Macrobius Angeronast Perseuse sõnaraamatus, Ovidius Fasti II Larast, Plutarchos Harpokratesest, Pythagorase vaikimise hiline traditsioon, favete linguis Cicerol ja Horatius el, vaskpea legendid Malmesburyst Greene'ini.
+
+Sildid: Fakt / Tõenäoline / Teooria / Loogika-tuletus. Mitte iga vaim ei ole kratt: sarnasus näidatud tehtud/kutsutud/asustatud, töö, hinna, ohu ja seiskamise kaudu.
+
+## 1. Kõnetus: tehtud mees ei vasta
+
+**Fakt (Sanhedrin 65b):** Rava lõi mehe ja saatis ta rabi Zeira juurde. Zeira rääkis temaga, aga mees ei vastanud. Zeira ütles: sa oled seltskonna tehtud, pöördu tagasi oma põrmu. Mees langes põrmuks. **Loogika-tuletus:** siin ei ole nuppu otsaette kirjutatud ega shemi suus. Tunnus on kõnetus ise. Keha kõnnib, aga ei kõnele, ja sellest piisab, et lugeja teab: see ei ole inimene. **Tõenäoline:** hilisem golemi traditsioon hoiab sama piiri. Golem töötab, valvab ja kuuleb käsku, aga ei palveta ega vasta nagu isik. Pakis 16 oli golemi minyan'i küsimus sama asi õiguse keeles: kõne on ainus kriteerium, mida tehtud abiline peaaegu täidab, ja seepärast ohtlik. **Üllatus:** Talmudi lugu on lühike ega kirjelda retsepti üldse. Ei savi, ei tähti, ei ringi. Ainult kõne puudumine ja lause, mis saadab põrmu tagasi. Seiskamine on siin sõna, aga mitte peremehe oma: võõras rabi ütleb ja tehtud mees kuuleb.
+
+## 2. Keeld peremehele: krati kuuldes Jumala nime ei nimeta
+
+**Fakt pakist 01:** krati hind on veri hinge müümise märgina ja tingimus võib olla, et omanik ei nimeta krati kuuldes Jumala nime. **Fakt pakist 35:** Eiseni seletusosa peatükk II räägib rääkivast kratist, kellele saab käsu inimene ära tuua, vara valvata või kedagi karistada. **Loogika-tuletus:** krati juures on kõne jagatud kaheks. Kratt võib rääkida käsu keeles, peremees ei tohi rääkida Jumala keeles. Üks sõna on tööriist, teine sõna on lepingu purustaja. See on sama kuju nagu nimi pakis 413: Tetragrammatonit ei kustutata, golemi emet kustutatakse. Siin on pööratud: Jumala nimi on sõna, mida ei tohi öelda, sest öelduna see lõpetaks või reedaks lepingu. **Tõenäoline:** keeld kaitseb lepingut, mitte kratti. Kratt kuuleb ja kuuldud nimi tuletab meelde, kelle oma peremees tegelikult on. **Nõrk koht:** tingimuse kandja pakis 01 on vahendatud, algtekst loetamata. Keeld on kirjas, selle sagedus juttudes loendamata.
+
+## 3. Ainult keelav hääl: daimonion ja vaikimise lugemine
+
+**Fakt (Plato, Apoloogia 31c-d):** Sokratese märk on nagu hääl lapsepõlvest saati, mis alati peatab teda tegemast seda, mida ta kavatseb, aga ei käsi kunagi midagi teha. **Fakt (Apoloogia 40a-c):** kohtusse minnes märk vaikis ja Sokrates luges vaikimise nõusolekuks, et surm ei ole halb. **Loogika-tuletus:** see on atlase kitsaim väljund. Pakis 13 oli nõuandja väljundi laiuse telg vaikimisest kõiketeadmiseni. Daimonion on telje algus: üks bitt, ainult ei, ja vaikimine tähendab jah. **Tõenäoline:** oht ei ole siin vale käsk, vaid vaikimise valesti lugemine. Peremees peab ise otsustama, mida tähendab see, et hääl ei tulnud. Krati puhul on vastupidi: kratt ei vaikida kunagi ise, peremees peab talle alati tööd andma. Daimonioni vaikimine on sõnum, krati jõudeolek on surm. **Üllatus:** Xenophon kirjeldab sama märki teisiti, ka käskivana. Kaks õpilast, kaks väljundi laiust. Kaardi silt jääb Plato järgi, Xenophoni kiht eraldi nõrga kohana.
+
+## 4. Saladuse hoidja: Angerona, Lara, Tacita
+
+**Fakt (Plinius, Naturalis historia 3.9 ja Macrobius, Saturnalia 1.10, Perseuse sõnaraamatu kaudu):** Angerona kuju seisis Volupia templis, suu kinni seotud ja pitseeritud, os obligatum et signatum. Ühe seletuse järgi hoidis ta Rooma salajast püha nime, mida ei tohtinud välja öelda, et vaenlased seda ei kasutaks. Püha oli 21. detsembril. **Fakt (Ovidius, Fasti II):** nümf Lara rääkis Jupiteri saladuse välja, Jupiter rebis tal keele välja ja saatis ta surnute juurde. Lara sai nimeks Muta, kõnetu, ja Tacita, vaikija. **Loogika-tuletus:** siin on vaikimine riigi kaitse. Nimi pakis 413 oli võim, mida saab kasutada, kui seda tead. Angerona on selle võimu lukk: jumalanna, kelle töö on mitte rääkida. Lara on sama lugu karistusena: kes saladuse välja räägib, kaotab keele. **Tõenäoline:** Angerona kaks seletust, ängistuse leevendaja ja saladuse hoidja, ei pea üksteist välistama. Pitseeritud suu kannab mõlemat. **Üllatus:** Tacita nime all kutsutakse teda ka vaenlaste keelte sidumiseks. Vaikuse jumalanna on relv teiste suu vastu, nagu küüned pakis 416 olid relv, mille suuna valib sõna.
+
+## 5. Sõrm suul: Harpokrates ja valesti loetud laps
+
+**Fakt:** Egiptuse laps-Horus kujutati sõrmega suu juures, see on lapse märk, mitte vaikimise käsk. Kreeka ja Rooma maailmas loeti sama žest vaikimiseks ja Harpokrates sai vaikuse ja saladuste jumalaks. Plutarchos seletab sõrme huultel mõõduka kõne ja vaikimise märgina jumalike asjade ees. **Loogika-tuletus:** see on atlase puhtaim näide, kuidas vaikimine sünnib tõlkes. Kuju ei muutu, lugemine muutub. Sama juhtus pakis 27 tuurngaqiga, kes demoniseeriti tõlkes, ja pakis 413 aos síga, keda nimetatakse heaks rahvaks. **Teooria vaieldava kandjaga:** kas kreeklased eksisid või kasutasid mõlemat tähendust teadlikult, on vaieldav. Komme ise, sõrm suul vaikuse märgina, on fakt. **Üllatus:** ladina infans tähendab sõna otseses mõttes mitterääkijat. Laps ja vaikija on ühes sõnas koos, nagu Harpokrateses ühes kujus.
+
+## 6. Õppimine vaikides: Pythagoras ja favete linguis
+
+**Fakt hilise traditsiooni järgi:** Pythagorase uued õpilased kuulasid aastaid vaikides, kuulajad ehk akousmatikoi, enne kui nad said küsida. Viie aasta arv tuleb Iamblichuselt, Porphyrioselt ja Diogenes Laertioselt, kuus kuni kaheksa sajandit hiljem. **Silt:** traditsioon, mitte kaasaegne teade. Arv on nõrk koht, kuju kuule enne rääkimist on tõenäoline. **Fakt:** favete linguis, hoidke keeltega, on Rooma rituaali käsk vaikida, et hooletu või halva endega sõna ohvrit ei rikuks. Cicero, Horatius, Ovidius, Seneca ja Plinius kasutavad seda. Kreeka vaste on euphemia, hea kõne, mis tähendab ka vaikimist. **Loogika-tuletus:** mõlemad on vaikimine tööna. Õpilane vaikib, et saada inimeseks, kes tohib rääkida. Rituaal vaikib, et töö õnnestuks. Krati peremees vaikib Jumala nime osas, et leping püsiks. Kolm vaikimist, kolm hinda: aeg, tähelepanu, leping. **Üllatus:** euphemia tähendab korraga head sõna ja vaikimist. Parim sõna rituaalis on sõna ära jätmine.
+
+## 7. Rääkiv pea: kõne ilma kehata ja liigne rääkimine
+
+**Fakt legendide kohta:** Gerberti vaskpea Malmesbury järgi u 1125 vastas ainult jah või ei. Baconi pea Greene'i näidendis u 1589 ütles ainult Time is, Time was, Time is past, ja peremees magas selle maha. Albertuse vaskmees rääkis nii palju, et Aquino Thomas lõi ta tükkideks. **Silt:** legendid, kaasaegset tõendit ei ole, pakk 03 juba märkis. **Loogika-tuletus:** vaskpea on golemi peegelpilt. Golem on keha ilma kõneta, vaskpea on kõne ilma kehata. Mõlemad on poolikud inimesed ja mõlemad ohtlikud samal põhjusel: üks ei vasta, teine vastab liiga palju või valel ajal. **Tõenäoline:** Baconi loo tuum ei ole pea, vaid kuulamine. Abiline räägib üks kord ja peremees peab ärkvel olema. See on daimonioni vastand: seal peab peremees vaikimist lugema, siin peab ta kõnet kuulma. Mõlemal juhul on hind tähelepanu. **Üllatus:** Albertuse mehe seiskamine on ainus atlases, kus abilise tapab liigne rääkimine. Krati tapab jõudeolek, golemi vaikimine reedab, vaskmehe tapab lobisemine.
+
+## 8. Veebibaasi vaade: kõne filter
+
+**Loogika-tuletus:** veebibaas vajab kõne filtrit kuue väärtusega: kõnetu tehtud abiline (Rava mees, golem), käsu keeles rääkiv abiline (rääkiv kratt, vaskpea jah-ei), ainult keelav hääl (daimonion), vaikimise keeld peremehele (Jumala nimi krati kuuldes, favete linguis), saladuse hoidja (Angerona, Lara, Harpokrates) ja õppimise vaikus (Pythagoras). Igal kaardil väli: kes räägib, kes vaikib, mis juhtub, kui vaikimine murdub, ja kas vaikimine ise on sõnum. Viimane väli on uus: daimonioni vaikimine tähendab jah, golemi vaikimine tähendab mitte-inimene, Angerona vaikimine tähendab kaitse. Sama vaikus, kolm tähendust, ja tähenduse annab see, kes kuulab. Kratt on filtris sees ainult keelu kaudu, nagu ta oli soola, suutäie, ukse ja juuste puhul väljas või piiril. Tehtud varas ei vaja kõnet, ta vajab käsku. Kõne on isiku asi ja isik on see, keda kratt ei ole.
+
+## Uued kaardid
+
+vaikus-kratt-jumala-nimi, vaikus-golem-ei-raagi, vaikus-daimonion-sokrates, vaikus-angerona-tacita, vaikus-harpokrates, vaikus-pythagoras-viis-aastat, vaikus-favete-linguis, vaikus-vaskpea-raagib. Servad s1677-s1685. Atlas 1359 kaarti, 1685 serva, ajateljel 1524, kontrollimata 10.
+
+## Allikad
+
+- Sanhedrin 65b, Rava tehtud mees: https://www.sefaria.org.il/Sanhedrin.65b?lang=_removed_
+- Plato Apoloogia, daimonion 31c-d ja 40a-c: https://En.Wikisource.org/wiki/Page:The_Dialogues_of_Plato_v._2.djvu/132
+- Angerona, Perseuse sõnaraamat: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0104:alphabetic%20letter=A:entry%20group=24:entry=angerona-bio-1&_pc=1
+- Lara, Muta, Tacita: https://en.wikipedia.org/wiki/Mother_of_the_Lares
+- Harpokrates: https://en.wikipedia.org/wiki/Harpocrates
+- Favete linguis: https://en.wikipedia.org/wiki/Favete_linguis!
+- Pythagorase vaikimine: https://en.m.wikipedia.org/wiki/Pythagoreanism#Rituals
+- Vaskpead: https://www.mentalfloss.com/fun/amusement-parks/brazen-heads-curious-legend-behind-fortune-telling-automata
+- Pakid 01, 02, 03, 13, 16, 27, 35, 411, 413, 415, 416 samas kaustas.
