@@ -1,16 +1,16 @@
 {
- "built": "2026-12-28 04:46",
- "packs": 469,
- "max_num": 468,
- "cards": 827,
- "gate": 691,
- "cards_version": "v432",
- "total_words": 788996,
+ "built": "2026-12-28 05:08",
+ "packs": 470,
+ "max_num": 469,
+ "cards": 829,
+ "gate": 693,
+ "cards_version": "v433",
+ "total_words": 790781,
  "kinds": {
   "muu": 30,
   "rapid A-H": 8,
   "süntees": 137,
-  "far-out": 134,
+  "far-out": 135,
   "kontrollkäik": 160
  },
  "files": [
@@ -482,6 +482,7 @@
   "465-suntees-136-vaikimise-kolm-suunda-koputaja-hind-loendaja-neljas-kiht.md",
   "466-far-out-135-vaikimine-valjaspool-oigust-koputaja-hind-moodetuna.md",
   "467-kontrollkaik-161-organid-prantsusmaa-eitc-pew-kaardi-viga.md",
-  "468-suntees-137-teine-varavavaht-oeldud-moodetud-unustamine-vaikija-haal.md"
+  "468-suntees-137-teine-varavavaht-oeldud-moodetud-unustamine-vaikija-haal.md",
+  "469-far-out-136-teine-varavavaht-uued-valdkonnad-oeldud-moodetud-unustamine-agent.md"
  ]
 }
