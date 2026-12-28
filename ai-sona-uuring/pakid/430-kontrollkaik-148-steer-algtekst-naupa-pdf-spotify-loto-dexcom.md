@@ -1,0 +1,61 @@
+# Kontrollkäik 148 — Steeri algtekst pöörab EU261 sõnastuse, NAUPA PDF ja Spotify tingimused algtekstist
+
+**Lühidalt (short first):** faili 429 järjekorra 3. punkt, 2026-12-27 00:13 EET. Punkt 1 ei liikunud algtekstini: agendikoodi 1092 SE tähtaeg 04.01.2027 kell 16:00 on ikka teiseste peal, Riigikogu enda leht atlases lugemata. Punkt 2 ei liikunud: TI-Hüppe põhit tulemusi ei ole, S.6088 on 27.12.2026 ikka allkirjata, tähtaeg umbes 01.01.2027. Kontrollkäik 148 tõi kolm algteksti: Steeri EU261 uuringu originaal, NAUPA FY25 aruanne PDF ja Spotify ametlikud tingimused. Pealeid: Steeri algtekst ütleb „claimed" (taotles), mitte „received" (sai) — faili 429 EU261 kaart ütles teisese järgi „sai hüvitise 37,5%", algtekst ütleb 2018 taotles 38% ja mõõt ei erista maksmist. Kaart parandatud, vana sõnastus siin kirjas.
+
+Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sildid: **Fakt / Tõenäoline / Teooria / Loogika-tuletus**, ei pehmenda. Turundus ei ole definitsioon: „claim rate" (taotlemise määr) ei ole maksmise määr, „returned" (tagastatud) ei ole „held" (hoitud), „licensed, not sold" (litsentsitud, mitte müüdud) ei ole omand. Homonüüm ja laen eraldi: siin sõna „ai" sugulasi ei ole; taotlus ei ole makse, tagastus ei ole saldo, litsents ei ole asi. Sillad: `../ai-kratt-mytoloogia-uuring/`, `../programmeerimiskeeled-uuring/`, `../LISP-uuring/`, `../RC-agent-playground/` — lingina, mitte kordusena.
+
+## 1. Järjekorra punktid 1–2 ausalt
+
+**Tõenäoline (punkt 1, teiseste kooskõla, algtekst lugemata):** 1092 SE (avaliku teabe seaduse täiendamine, agendikood, uus paragrahv 43¹¹) esimene lugemine lõppes 16.12.2026, muudatusettepanekute tähtaeg 04.01.2027 kell 16:00. Uus detail teisese kaudu: kavandatud § 43¹¹(5) järgi ei anna agendikoodi kasutamine õigust teenust kasutada ega kohusta teenusepakkujat seda vastu võtma. **Loogika-tuletus:** agendikood on ukse silt, mitte ukse võti — tuvastamine ilma vastuvõtukohustuseta on teataja (fail 150) kuju, mitte õiguse kuju. Silt ei tõuse Faktiks enne 1092 SE enda lehe lugemist Riigikogu infosüsteemis.
+
+**Tõenäoline (punkt 2a):** TI-Hüppe mõju-uuringu (Tartu Ülikool, Stanford, OpenAI; umbes 100 kooli, üle 9 000 õpilase) põhit tulemusi 27.12.2026 ei ole; tulemusi oodatakse ikka 2026. aasta lõpus. Kasutamise pool teiseste kaudu: õpilasrakenduse ITI kuukasutus 45,9% eesmärgi 60% vastu, kontode aktiveerimine 62,4% eesmärgi 80% vastu, õpetajate ajasääst 1,8 tundi nädalas aastavaates vs umbes 2 tundi juuni teates. **Loogika-tuletus:** kasutamise nimetaja ja õppimise nimetaja on eri asjad; eesmärgist möödalaskmine kasutamises ei ütle õppimise kohta midagi, aga ka ajasääst ei ütle. Kui 01.01.2027 seisuga tulemusi ei ole, märgitakse möödumine ausalt.
+
+**Tõenäoline (punkt 2b):** S.6088 (Export Controls Modernization Act of 2026, ekspordikontrolli moderniseerimise seadus) läbis senati 20.12.2026 ühehäälselt ja esindajatekoja 21.12.2026 häälega 331–0; president ütles 24.12.2026, et kirjutab alla; 27.12.2026 seisuga allkirja registreeritud ei ole. Teisene annab tähtajaks 01.01.2027: allkirjata jäämisel saab eelnõust seadus. **Loogika-tuletus:** siin töötab kinnituse kell vaikimise kasuks — tegemata jätmine on kinnitus, vastupidi EU261-le, kus tegemata jätmine on kaotus. Sama vaikimine, vastupidine tähendus, otsustab kella omanik ja vaikeseade.
+
+## 2. Steeri algtekst: „taotles" ei ole „sai"
+
+**Fakt (Steer, Euroopa Komisjonile, jaanuar 2020, algtekst leitud):** „Study on the current level of protection of air passenger rights in the EU" (uuring lennureisijate õiguste kaitse tasemest EL-is), leping MOVE/B5/2018-541, DOI 10.2832/529370. Kokkuvõtte sõnastus: 2018 „38% of eligible passengers claimed compensation, up from 8% in 2011" (38% õigustatutest taotles hüvitist, 2011 oli 8%); viivituse korral ligi 60%, tühistamise korral alla 20%. Algtekst ütleb otse: taotlemise mõõt „does not differentiate between whether an airline provided compensation after a passenger submitted an eligible claim, or after the intervention of a NEB, ECC, ADR/ODR/court or claim agency" (ei erista, kas lennufirma maksis taotluse peale või ametkonna, kohtu või nõudeagentuuri sekkumise peale).
+
+**Loogika-tuletus (parandus failile 429):** fail 429 ja selle EU261 kaart ütlesid teisese (getflyclaims) järgi „2018 sai hüvitise 37,5%". Algtekst ütleb taotles umbes 38% ja maksmist mõõt ei erista. Seega on 37,5–38% koputuse määr, mitte kassa määr; maksmise määr on sellest väiksem või võrdne, täpselt teadmata selle mõõdu seest. 2017 arvutus (taotles umbes 35%, vähemalt 17% taotlejatest jäi maksmata, 65% ei küsinud) jääb teisese kaudu Tõenäoliseks. Kaart `eu261-huvitis-taotluse-korrutis` parandatud algteksti peale; vana sõnastus on selles lõigus alles, midagi ei kustutatud.
+
+**Tõenäoline (uus kiht teiseste kaudu):** määrus (EL) 2026/2202 kirjutab EU261 suurelt ümber ja kohaldub alates 23.10.2027, sh fikseeritud tähtajad nõuete käsitlemiseks. **Loogika-tuletus:** kinnituse kell liigub taotlejalt lennufirmale — koputus jääb reisija omaks, aga vastuse kell saab omaniku ja tähtaja. Kontrollida algtekstist EUR-Lexis järgmistel käikudel.
+
+## 3. NAUPA algtekst: tagastatud on mõõdetud, hoitud ei ole
+
+**Fakt (NAUPA FY25 aruanne PDF, algtekst leitud):** „Fiscal Year 2025 States Returned $4,252,648,747 (July 1, 2024 – June 30, 2025) | 49 Member Offices Reporting" (2025. eelarveaastal tagastasid osariigid 4 252 648 747 dollarit, 49 aruandvat bürood). NAUPA (National Association of Unclaimed Property Administrators, nõudmata vara haldurite ühing) avaldab tagastamise poole, mitte hoidmise poolt: ühtset ametlikku riiklikku hoitud summat ei avalda keegi.
+
+**Tõenäoline (koond teisese kaudu, 13.12.2026 seis):** 40 osariiki, kes avaldavad ametliku kogusumma, hoiavad kokku vähemalt 99,68 miljardit dollarit — see on põrand, eri kuupäevade ja definitsioonidega; 11 jurisdiktsiooni kogusummat ei avalda. NAUPA umbes 70 miljardi hinnang on 2023. aasta veebruari vana arv, mitte praegune saldo. **Loogika-tuletus:** siin on nimetaja ise poolik — tagastamise voog on täpne dollarini, hoidmise saldo on põrand pluss teadmata. Täpne arv ühel pool ja põrand teisel pool teeb iga „tagastusprotsendi" nimetajata arvuks, kuni mõlemad pooled on samast aastast ja samast osariikide hulgast.
+
+## 4. Spotify algtekst: konto müük keelatud sõnaselgelt
+
+**Fakt (Spotify ametlikud lehed):** „Spotify User Guidelines" (kasutajajuhised) punkt 7 keelab: „selling a user account or playlist" (kasutajakonto või esitusloendi müümine) ja tasu eest konto või loendi nime või sisu mõjutamine. „Spotify Terms of Use" (kasutustingimused, uuendatud 26.08.2025): juurdepääs on „limited, non-exclusive, revocable permission" (piiratud, mitteainuline, tühistatav luba) isiklikuks mitteäriliseks kasutuseks; „you will not redistribute, sell or transfer the Spotify Service or the Content" (teenust ega sisu ei levita, müü ega anna üle); „licensed, not sold or transferred to you" (litsentsitud, mitte sulle müüdud ega üle antud). **Loogika-tuletus:** Spotify aste on algtekstist sama mis Steami aste 6 (fail 408) — isiklik litsents, konto ei ole asi. Erinevus: Spotify keelab ka esitusloendi müügi ja nime mõjutamise tasu eest, ehk keelatud on ka ukse sildi müük, mitte ainult ukse enda oma.
+
+## 5. Eesti Loto ja Dexcom: algtekst osaliselt, Lisa ikka leidmata
+
+**Fakt (AS Eesti Loto nõukogu aruanne 2025, ametlik PDF):** loteriide müügikäive 2025 oli 94 626 897 eurot (+1,1%), klassikalised loteriid 65,61%, kiirloterii 13,10%, e-kiirloterii 21,29%; mängijaid oli aasta lõpuks 11 000 vähem (−2,9% pärast −1,9% 2024). Nõukogu ja juhatuse tasude ülevaade on aruandele lisatud, aga otsitav Lisa rida majandusaasta aruande PDF-is on otsinguga ikka leidmata — ausalt kirjas, mitte „ei ole". **Loogika-tuletus:** käive kasvab ja mängijate nimetaja kahaneb korraga; keskmine mängija kulutab rohkem. Sama muster nagu AVR-is (fail 429): voog ja osa on eri nimetajad.
+
+**Tõenäoline (Dexcomi Austraalia ametlik leht ise):** Austraalias käib G7 toetus NDSS-i (National Diabetes Services Scheme, riiklik diabeediteenuste skeem) kaudu taotluse peale; brändi vahetus käib „Update or Ceasing" (uuendamise või lõpetamise) vormiga tervishoiutöötaja kaudu. Ühendkuningriigi „Cancel Anytime" (tühista igal ajal) tingimused algtekstist: tühistada saab igal ajal, aga vähemalt kaks päeva enne saatmist; kahe päeva sees tühistades kehtib tagastuspoliitika. Austraalia tellimustingimuste algtekst on ikka leidmata — jurisdiktsioonid ei ole üks leht. **Loogika-tuletus:** „cancel anytime" (tühista igal ajal) on lüliti nimi, kahe päeva reegel on lüliti kell; nimi ilma kellata on turundus.
+
+## 6. Ausalt liikumatud
+
+Heycock pärast 05.01.2027 — kuupäev ei ole käes. Deere'i kinnitus 19.01.2027 — kuupäev ei ole käes. Bloomberg ise ja X algtekst — sellel käigul ei leitud, jäävad järjekorda. Ühtegi neist ei märgita tehtuks.
+
+## 7. Kaardid
+
+`kaardid.json` v394: kaks uut kaarti algallikaga — NAUPA FY25 tagastus algtekstist (Fakt) ja Spotify konto müügi keeld algtekstist (Fakt); EU261 kaart parandatud Steeri algteksti peale (silt jääb Tõenäoliseks, sest 2017 arvutus on teisese kaudu). Portaal uuesti ehitatud, vanad koopiad `kaardid_old_2026-12-27-0013.json` ja `portaal-prototuup_old_2026-12-27-0013.html` alles. Täpne kaartide arv ja algallikaga osa INDEX-i real.
+
+## 8. Kuumad leiud
+
+1. **Fakt (Steeri algtekst):** 2018 taotles hüvitist 38% õigustatutest ja mõõt ei erista maksmist; faili 429 „sai 37,5%" oli teisese sõnastuse viga. Miks oluline: koputuse määr ja kassa määr on eri arvud; algtekst parandab kaardi, mitte vastupidi.
+2. **Fakt (NAUPA PDF):** tagastatud 4 252 648 747 dollarit on täpne, hoitud riiklikku summat ei avalda keegi; 99,68 miljardit on 40 osariigi põrand. Miks oluline: täpne voog pluss poolik saldo teeb iga protsendi nimetajata arvuks.
+3. **Fakt (Spotify algtekst):** konto ja esitusloendi müük keelatud sõnaselgelt, juurdepääs on tühistatav litsents. Miks oluline: aste 6 ei ole ainult Steami kuju; keelatud on ka sildi müük.
+4. **Loogika-tuletus (vaikimise kaks tähendust):** S.6088 puhul on tegemata jätmine kinnitus (seadus 01.01.2027), EU261 puhul on tegemata jätmine kaotus (65% ei küsi). Miks oluline: vaikimise tähenduse otsustab vaikeseade ja kella omanik, mitte vaikimine ise.
+
+## 9. Järjekord edasi
+
+1. Agendikoodi 1092 SE enda leht Riigikogu infosüsteemis: algtekst, stenogramm, tähtaeg 04.01.2027 algallikast kinnitada või kummutada.
+2. TI-Hüppe põhit tulemused ja S.6088 allkirja kinnitus (mõlemad umbes 01.01.2027; möödumine märkida ausalt).
+3. Süntees 125 (lüliti vaikeseade, koputuse korrutis, kella kolm omanikku, vaikimise kaks tähendust).
+4. Kontrollkäik 149 (Heycock pärast 05.01.2027, Eesti Loto Lisa PDF, Bloomberg ise, X algtekst, Deere'i kinnitus 19.01.2027, Dexcomi Austraalia tellimustingimused, määruse (EL) 2026/2202 algtekst EUR-Lexis).
+
+Allikad: failid 63, 150, 408, 425, 428, 429 atlases; agendikood https://grc.plus/regulation/estonia-ai-agent-code-bill/ ja https://digitalpolicyalert.org/event/47325-government-introduced-to-parliament-the-bill-amending-public-information-act-on-agent-code-no-1092-se ; TI-Hüpe https://www.cedefop.europa.eu/pl/news/estonia-ai-leap-expands-vocational-education ja https://www.marluc.co.uk/case-studies/estonia-ai-leap-openai ; S.6088 https://en.wikipedia.org/wiki/Export_Controls_Modernization_Act_of_2026 ja https://www.ainvest.com/news/trump-says-he-will-sign-the-chip-bill-the-real-deadline-is-january-10-2612/ ; Steer algtekst https://files.static-nzz.ch/2023/11/29/b3555faa-223e-421c-9222-0cf7e7c2be11.pdf ja https://getflyclaims.com/blog/do-airlines-pay-eu261-compensation-data ja https://www.beuc.eu/letters/joint-call-eu-policymakers-uphold-and-strengthen-air-passenger-rights ; NAUPA https://unclaimed.org/wp-content/uploads/NAUPA-FY-25-Report.pdf ja https://draintheunclaimed.com/economic-value-added-lost/ ; Spotify https://www.spotify.com/sz/legal/user-guidelines/ ja https://www.spotify.com/uk/legal/end-user-agreement/ ; Eesti Loto https://assets.eestiloto.ee/accounting/noukogu-ylevaated/noukogu-ulevaade-2025.pdf ; Dexcom https://www.dexcom.com/en-AU/blog/obtaining-a-subsidised-cgm-device?ipc=US ja https://www.dexcom.com/en-GB/g7-cancel-anytime-terms-conditions?ipc=US . Sillad: `../ai-kratt-mytoloogia-uuring/`, `../programmeerimiskeeled-uuring/`, `../LISP-uuring/`, `../RC-agent-playground/`.
