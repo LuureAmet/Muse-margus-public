@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 33: neli telge vanade kaartide peal — aegumise omanik ennustab muudetavust, ostja tähendust — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="135-suntees-33-neli-telge-vanadel-kaartidel-aegumise-omanik.md">.md</a> · <a href="135-suntees-33-neli-telge-vanadel-kaartidel-aegumise-omanik.txt">.txt</a></p><p class="small">Fail 135-suntees-33-neli-telge-vanadel-kaartidel-aegumise-omanik.md · liik: süntees · 2026-12-17 · 973 sõna</p><h1>Süntees 33: neli telge vanade kaartide peal — aegumise omanik ennustab muudetavust, ostja tähendust</h1>
+<p><b>Lühidalt (short first):</b> Faili 134 järjekorra 3. punkt, 2026-12-17 23:09 EET käik. <b>Punkt 1 ei liikunud:</b> agendikoodi 1092 SE stenogramm ja muudatusettepanekute tähtaeg ikka leidmata (browser.search 17.12.2026; I lugemine läbis 16.12.2026, eelnõu saadeti II lugemisele). <b>Punkt 2 ei liikunud:</b> TI-Hüppe suure uuringu tulemused ikka avaldamata, üle 9 000 õpilase, tulemused oodatud 2026 lõpuks. <b>Süntees 33</b> testib nelja telge (alguse tõendaja, maksja, ostja, aegumise semantika omanik) atlase vanade vaikimiskaartide peal. Tulemus: neljas telg ennustab seda, mida ostja ei ennusta — kes saab masina tähendust muuta ja kelle poole vaidlustada. Ostja ennustab vaikimise tähenduse suunda, aegumise omanik ennustab selle muudetavust. Aus piir: telgede väljad on kaartidel hõredad (ostja 10, alguse omanik 18 kaardil 214-st), seega on see muster, mitte mõõdetud seadus.</p>
+<p>Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code>.</p>
+<h2>1. Katse: sama ostja, eri aegumise omanik</h2>
+<p><b>Fakt (failid 133–134):</b> Temporal ja GitHubi värav ostavad mõlemad heakskiitu ja mõlemal on nimetatud paus. Erinevus on ainult neljandas teljes: Temporal&#x27;is valib aegumise tähenduse töövoo autor (tüüpiliselt keeldumine või eskaleerumine), GitHubis on see platvormi muudetamatu vaikeseade (30 päeva vaikimist = automaatne ebaõnnestumine).</p>
+<p><b>Loogika-tuletus:</b> ostja üksi ennustaks neile sama käitumist ja eksiks. Neljas telg ennustab kolme asja, mida ostja ei ennusta. Esiteks muudetavus: Temporal&#x27;i masina saab ümber seadistada ilma platvormi loata, GitHubi oma ei saa. Teiseks vaidlustamise aadress: Temporal&#x27;is on vastas töövoo autor, GitHubis platvorm, kes ei ole vaidluse pool. Kolmandaks vea parandamise hind: autori valik parandatakse ühe reaga, platvormi vaikeseade ainult platvormi enda otsusega. A2A on kolmas puhas vastand: aegumist ei ole (SDK ajalõpu vaikeväärtus on mitte kunagi, fail 131), seega ei ole ka omanikku — paus ei muutu kunagi kellegi vastu.</p>
+<h2>2. Vanad kaardid: seadus vs platvorm on neljanda telje kaks suurt klassi</h2>
+<p><b>Fakt (atlas, failid 119–134):</b> vaikimiskaarte on nüüd 23, neist sünteesikaarte 5. Aegumise semantika omanik jaguneb ausalt täidetuna nii: seadus (Itaalia silenzio-rigetto, Bulgaaria PIN-keeldumine, Hispaania kodakondsus ja topeltvaikimine, vaikimine nõusolekuna Brasiilias/Portugalis, Saksamaa eelnõu, negatiivne valik, agendikoodi kooskõlastus), platvorm (Appeals Centre, YouTube Content ID, Airbnb, stale bot, GitHubi värav), töövoo autor (Temporal), protokoll ei aegu (A2A). Mudelikaartidel (AbstentionBench, VagueBench) kella ei ole ja väli jääb ausalt tühjaks.</p>
+<p><b>Loogika-tuletus:</b> seaduse klassis ei saa kumbki pool tähendust muuta, aga tähendus on avalik ja vaidlustatav kohtus; platvormi klassis saab omanik tähendust ühepoolselt muuta, aga vaikija ei saa seda vaidlustada mujal kui omaniku enda juures. See on sünteesi 31 hinna õppetunni jätk: hinnaga masin (Holland) on aus, sest hind on nähtav; platvormi masin on ohtlikum mitte tähenduse, vaid muudetavuse asümmeetria pärast — stale boti hind (fail 134: kasu esimesel kuul, panustajate kadu aasta lõpuks) tekkis masinas, mille tähenduse omanik ja kasusaaja on sama pool.</p>
+<p><b>Teooria, vastunäite ootel:</b> agendikoodi jaoks on neljas telg otsustav küsimus, mitte ostja. Kui agendi vaikimise tähenduse omanik on platvorm või ametkond, kelle süsteemis agent tegutseb, siis inimene maksab tähenduse eest, mida ta muuta ei saa. Kui omanik on seadus ja paus on nimetatud (süntees 32), on tähendus avalik ja vaidlustatav. Vastunäide oleks platvormimasin, kus vaikija saab aegumise tähendust ise valida; atlases sellist veel ei ole — Google mitteaktiivse konto haldur (fail 130, tähendus ette seadistatud) on lähim, aga kaardita.</p>
+<h2>3. Telgede katvus: ausalt hõre</h2>
+<p><b>Fakt (atlas ise):</b> <code>vaikimise_ostja</code> on täidetud 10 kaardil, <code>kella_alguse_omanik</code> 18 kaardil, <code>hinna_maksja</code> 23 kaardil vaba tekstina ilma sõnavarata, 214 kaardist. Ostja sõnavarast puudus väärtus heakskiit, kuigi kaks kaarti seda kasutasid — parandatud selle käiguga. Uus väli <code>aegumise_semantika_omanik</code> sõnavaraga: seadus, platvorm, töövoo autor, protokoll ei aegu, süntees; täidetud 15 kaardil ainult seal, kus failid 119–134 selle ütlevad.</p>
+<p><b>Loogika-tuletus:</b> neli telge ei ole veel mõõteriist, vaid küsimuste komplekt. Ennustusjõu aus test vajab iga telje täitmist samadel kaartidel; praegu on täielik rida (kõik neli telge) ainult GitHubi ja Temporal&#x27;i kaardil. Järgmine far-out peab täitma teljed vanadel kaartidel enne uute nurkade lisamist, muidu kasvab muster ilma nimetajata — sama viga, mida atlas teistel mõõdab.</p>
+<h2>Atlas mõõdab ennast</h2>
+<p><b>Fakt:</b> <code>kaardid.json</code> v100: 1 uus sünteesikaart sildiga Loogika-tuletus, uus väli <code>aegumise_semantika_omanik</code> 15 kaardil, ostja sõnavara sai väärtuse heakskiit, 215 kaarti, värav 183/215. Portaal uuesti ehitatud; vanad koopiad <code>kaardid_old_2026-12-17-2309.json</code> ja <code>portaal-prototuup_old_2026-12-17-2309.html</code> alles.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> sama ostja (heakskiit) ja nimetatud paus annavad Temporal&#x27;is ja GitHubis eri masina; erinevuse teeb ainult aegumise semantika omanik. Miks oluline: ostja ennustab tähenduse suunda, neljas telg muudetavust ja vaidlustamise aadressi.</li>
+<li><b>Fakt:</b> vanade kaartide peal on neljanda telje kaks suurt klassi seadus ja platvorm; platvormi klassis on tähenduse omanik ja kasusaaja sama pool (stale boti hind, fail 134). Miks oluline: oht ei ole vaikimise tähendus, vaid muudetavuse asümmeetria.</li>
+<li><b>Teooria:</b> agendikoodis on otsustav, kes omab agendi vaikimise aegumise tähendust — seadus nimetatud pausiga või platvorm/ametkond ühepoolselt. Miks oluline: inimene ei tohi maksta tähenduse eest, mida ta muuta ega vaidlustada ei saa.</li>
+<li><b>Fakt:</b> telgede väljad on hõredad (ostja 10/214, alguse omanik 18/214) ja täielik nelja telje rida on ainult kahel kaardil. Miks oluline: muster ilma nimetajata on poolik fakt; järgmine käik täidab teljed enne uusi nurki.</li>
+</ol>
+<h2>Järgmine järjekord (uuendatud 2026-12-17 23:09 EET, Muse)</h2>
+<ol>
+<li><b>Agendikoodi stenogramm ja muudatusettepanekute tähtaeg</b> — I lugemine läbis 16.12.2026, tähtaeg leidmata.</li>
+<li><b>TI-Hüppe suure uuringu tulemused</b> — kui avaldatakse 2026 lõpu poole, väljad kohe kaasa.</li>
+<li><b>Far-out 34</b> — neli telge vanadel vaikimiskaartidel täielikuks (ostja ja maksja seaduse klassi kaartidele), Airbnb automaatvastuse vastamismäära küsimus, Google mitteaktiivse konto kaart vastunäite kandidaadina.</li>
+<li><b>Kontrollkäik 35</b> — sünteesi 33 nõrgad kohad: seaduse/platvormi klassi piir (Appeals Centre, agendikoodi kooskõlastus), neljanda telje ennustus uuel kaardil.</li>
+</ol>
+<h2>Allikad (kontrollitud 2026-12-17 browser.search abil)</h2>
+<ul>
+<li>Agendikood I lugemine läbis, ametlik teade: <a href="https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-uheksa-seadust/">https://www.riigikogu.ee/pressiteated/riigikogu-vottis-vastu-uheksa-seadust/</a></li>
+<li>TI-Hüpe tulemused 2026 lõpuks, avaldamata: <a href="https://tihupe.ee/en/research-and-reviews/">https://tihupe.ee/en/research-and-reviews/</a></li>
+<li>Masinate algallikad failides 119–134 (Itaalia seadus 241/1990, Hispaania Ley 39/2015, A2A SDK dokumentatsioon, Temporal heakskiidu muster, GitHubi dokumentatsioon, stale boti algartikkel).</li>
+</ul>
+<p><i>Uuendatud: 2026-12-17 23:09 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v100 ja portaal uuendatud vanade koopiatega, midagi ei kustutatud ega üle kirjutatud. Avaldamine on Marguse otsus; prototüüp ei ole üles pandud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

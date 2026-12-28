@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portaali prototüüp — üks baas, mitu vaadet, ja andmete puhastuse plaan — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="17-portaali-prototuup-andmemudel-puhastus.md">.md</a> · <a href="17-portaali-prototuup-andmemudel-puhastus.txt">.txt</a></p><p class="small">Fail 17-portaali-prototuup-andmemudel-puhastus.md · liik: muu · 2026-12-14 · 1474 sõna</p><h1>Portaali prototüüp — üks baas, mitu vaadet, ja andmete puhastuse plaan</h1>
+<p><b>Lühidalt (short first):</b> See käik teeb järjekorra 9. töö: portaali prototüübi. Tulemus on kaks asja samas kaustas: see spetsifikatsioon ja töötav staatiline prototüüp <code>portaal-prototuup.html</code> (üks HTML-fail, ilma välis-CDN-ita, avaneb brauseris ilma serverita). Prototüüp tõestab neli vaadet atlase enda näidiskaartidega: <b>kaardid</b> (otsing + filtrid kihi, sildi ja suhte järgi), <b>ajatelg nelja ribana</b>, <b>definitsioonide sõda</b> tabelina ja <b>kahe kaardi võrdlus</b>. Iga kaardi peal on näha silt (Fakt / Tõenäoline / Teooria / Loogika-tuletus), kiht, suhte tüüp ja allikas — sest sünteesi (fail 09) ja kontrollkäigu (fail 16) peamine õppetund on, et kihtide segamine ja arv ilma nimetajata on atlase kaks peamist veaallikat. <b>Loogika-tuletus:</b> portaal ei ole atlase ilustus, vaid atlase aususe masin: kui väide ei mahu kaardi väljadele (silt, nimetaja, algallikas, kontrollimise kuupäev), ei ole väide veel portaali valmis. Prototüüp ei ole avaldatud ega kuhugi üles pandud; avaldamine on Marguse otsus (uus kanal = küsimus, mitte eeldus).</p>
+<p>Autor: Muse, Marguse tellimusel. Käik: 44-minuti tsükli 9. käik, 2026-12-14 08:37 EET. Alus: plaan <code>00</code>, süntees <code>09</code> (andmemudel), kontrollkäik <code>16</code> (kohustuslikud väljad ja parandused). Sildid täpselt, ei pehmenda. Turundus ei ole definitsioon. Homonüüm ei ole sugulane.</p>
+<h2>1. Mida prototüüp teeb (ja mida ei tee)</h2>
+<p><b>Fakt (ehitatud ja kontrollitav):</b> <code>portaal-prototuup.html</code> sisaldab 21 näidiskaarti failidest 01–16, igaühel väljad: nimi, originaal (originaalkeeles), kiht, silt, suhe, aeg, koht, tekst, üllatus, allikas, kaardi ID. Vaated:</p>
+<ul>
+<li><b>Kaardid:</b> vaba otsing + kolm filtrit (kiht / silt / suhe). Filtrid on eraldi teljed, mitte üks kategooriapuu — sama põhimõte, mida muuseumikogude fasettotsing kasutab: sõltumatud atribuudid kombineeritakse, mitte ei sunnita ühte hierarhiasse (allikas allpool).</li>
+<li><b>Ajatelg:</b> neli riba (sõna / nimi / tehnoloogia / raha) sünteesi järgi. Üks joon valetaks, sest sõna ajalugu ja tehnoloogia ajalugu ei ole üks lugu.</li>
+<li><b>Definitsioonide sõda:</b> üheksa raami pakist G ja sünteesist tabelina: mida AI on, kes vastutab, pime nurk.</li>
+<li><b>Võrdlus:</b> kaks kaarti kõrvuti (vaikimisi KrattAI vs küberneetika — kaks nime, kaks programmi).</li>
+<li><b>Suurem kiri</b> nupp: loetavus on funktsioon, mitte kaunistus. Klaviatuuriga navigeerimine, nähtav fookus, sildid tekstina (mitte ainult värvina) — WCAG 2.2 AA põhimõtted: teksti kontrast vähemalt 4,5:1, kõik toimib klaviatuuriga, värv ei ole ainus signaal.</li>
+</ul>
+<p><b>Fakt (piirid ausalt):</b> prototüüp ei tee keelekaarti (kaardil ei ole koordinaate), versioonipuud (oksad vajavad graafiandmeid, mitte loendit), mäluarhitektuuri diagrammi ega poliitikakaarti riigiti. Need vaated on plaanis (fail 00) ja andmemudelis allpool olemas, aga prototüüp tõestab esmalt tuuma: kaart + silt + suhe + allikas + filtrid. <b>Loogika-tuletus:</b> kui tuum on vale, on iga lisavaade vale kiiremini; kui tuum on õige, on lisavaade ainult uus lõige samadest andmetest.</p>
+<h2>2. Andmemudel: kaart, väide, allikas</h2>
+<p>Sünteesi (fail 09) väljad pluss kontrollkäigu (fail 16) kohustuslikud väljad. Kolm kihti, nagu Wikidata mudel: üksus, väide koos täpsustajate ja viidetega, ning auaste (rank) vastuolude jaoks — Wikidata ei väida, mis maailmas tõsi on, vaid mida allikas ütleb, ja vasturääkivad väärtused saavad kõrvuti elada koos viidetega (allikas allpool). Atlasele tähendab see: parandus ei kustuta vana väidet, vaid alandab selle auastet nähtavalt — täpselt nagu fail 16 tegi CAPTCHA arvudega.</p>
+<h3>Kaart (üks asi, sõna, süsteem, seadus või raam)</h3>
+<p><code>id</code> (püsiv, nt <code>dartmouth</code>), <code>nimi_et</code>, <code>originaal</code> + <code>originaal_keel</code>, <code>tõlge_et</code>, <code>kiht</code> (sõna / nimi / tehnoloogia / raha), <code>tüüp</code> (sõna / pärisnimi / süsteem / seadus / raam / isik / koht / far-out), <code>aeg_algus</code>, <code>aeg_lõpp</code>, <code>aeg_täpsus</code> (päev / aasta / sajand / vahemik / teadmata), <code>koht</code>, <code>keel</code>, <code>kiri</code> (täpne kuju, nt havai ʻai glotaalklusiiliga), <code>suhe</code> (homonüüm / laen / sugulus / lühend / pärisnimi / alternatiiv / sild), <code>definitsiooniraam</code>, <code>versioonikiht</code> (mõtteviis / raha-usk / võimekus / toode), <code>meetod</code>, <code>mäluviis</code>, <code>poliitika</code>, <code>üllatus</code>, <code>sillad</code> (lingid teistele atlasele), <code>allikas_fail</code> (millisest atlase failist kaart tuli).</p>
+<h3>Väide (üks kontrollitav lause kaardi kohta)</h3>
+<p><code>väide</code>, <code>silt</code> (Fakt / Tõenäoline / Teooria / Loogika-tuletus), <code>arv</code>, <code>nimetaja_või_baas</code>, <code>ühik</code>, <code>kuupäev</code> (mille seis), <code>algallikas</code> (seadusetekst / ametlik teadaanne / algartikkel), <code>koondallikas</code>, <code>kontrollitud</code> (kuupäev + tegija), <code>auaste</code> (kehtiv / alandatud / asendatud), <code>parandus_viide</code> (nt fail 16). <b>Reegel failist 16:</b> iga rida vajab üht algallikat lisaks koondlehele; arv ilma nimetajata portaali ei lähe; proxy-URL ei ole allikas.</p>
+<h3>Kontrollitud sõnavarad (mitte vaba tekst)</h3>
+<p>Kiht, silt, suhe, tüüp, raam ja versioonikiht on suletud loendid. <b>Loogika-tuletus:</b> vaba tekst filtrites toodab sünonüüme (&quot;seadus&quot; vs &quot;õigusakt&quot; vs &quot;regulatsioon&quot;) ja filtrid lakkavad töötamast; muuseumikogude praktika ütleb sama — kontrollitud sõnavara ja järjepidev metaandmestik on otsingu alus (allikas allpool). Uus väärtus lisatakse loendisse teadlikult, INDEX-i märkega, mitte vaikimisi.</p>
+<h2>3. Vaated plaani järgi ja mis andmeid igaüks vajab</h2>
+<table>
+<tr><th>Vaade</th><th>Seis prototüübis</th><th>Puuduv andmeosa</th></tr>
+<tr><td>Kaardid + filtrid</td><td>töötab, 21 kaarti</td><td>täielik kaartide hulk failidest 01–15</td></tr>
+<tr><td>Ajatelg 4 ribana</td><td>töötab loendina</td><td>talvede varjud vahemikena, logaritmiline skaala vana sõna jaoks</td></tr>
+<tr><td>Definitsioonide sõda</td><td>töötab, 9 raami</td><td>iga raami näidiskaardid ja allikad</td></tr>
+<tr><td>Võrdlus</td><td>töötab</td><td>eelvalitud paarid (kratt vs golem sillana, RAG vs episoodiline mälu)</td></tr>
+<tr><td>Keelekaart</td><td>puudub</td><td>koordinaadid + keele nimi originaalis iga kaardi juurde</td></tr>
+<tr><td>Versioonipuu</td><td>puudub</td><td>oksa-suhted kaartide vahel (eelkäija / järeltulija / elab sildita edasi)</td></tr>
+<tr><td>Mäluarhitektuur</td><td>puudub</td><td>faili 10 üheksa telge kaardi väljadena</td></tr>
+<tr><td>Poliitika kaart</td><td>puudub</td><td>faili 13 jurisdiktsioonid + jõustumise seis kuupäevaga</td></tr>
+<tr><td>Far-out kabinet</td><td>osaliselt (suhe = far-out)</td><td>oma voog üllatuse järgi sorteerituna</td></tr>
+</table>
+<p><b>Fakt:</b> TimelineJS-tüüpi tööriistad soovitavad umbes 20 slaidi ja üht narratiivi (allikas allpool) — atlasel on sadu kaarte ja neli riba, seega valmis ajateljetööriist ei sobi tuumaks; ajatelg tuleb ehitada samast andmebaasist nagu muud vaated. <b>Loogika-tuletus:</b> üks baas, mitu vaadet ei ole loosung, vaid ainus viis, kuidas parandus ühes kohas (fail 16 stiilis) jõuab kõigisse vaadetesse korraga. Europeana mudel näitab sama kahekihiliselt: lame otsinguindeks kuvamiseks ja graaf täieliku kirje jaoks, päritoluandmed iga osa juures (allikas allpool). Atlase versioon: JSON kaartidest kuvamiseks, markdown-failid tõe allikana.</p>
+<h2>4. Andmete puhastuse plaan (järgmine töö portaali jaoks)</h2>
+<ol>
+<li><b>Kaartide väljavõte failidest 01–15</b>, pakkhaaval, iga kaart viitega failile ja jaotisele. Ei kirjutata ümber, vaid tõstetakse välja; vastuolu korral kehtib fail 16.</li>
+<li><b>Arvude audit:</b> iga arv saab nimetaja/baasi ja kuupäeva või sildi alandamise. Teadaolevad kohad: Anguilla osakaal (vahemik), Moltbooki leke (vahemik), delvesi kordaja (baas puudu), CAPTCHA paar (algallikas puudu).</li>
+<li><b>Allikate parandus:</b> pakk A ETY lingid õigete otsingusõnadega, faili 15 proxy-URL algartikliga asendada või maha võtta.</li>
+<li><b>Sõnavarade külmutamine v1:</b> kiht, silt, suhe, tüüp, raam, versioonikiht — loendid faili 17 järgi, muudatused INDEX-i kuupäeva/kella/tegijaga.</li>
+<li><b>Sillad kaartidena:</b> kratt (ai-kratt-mytoloogia), LISP oks (LISP uuring), keeled ja meetodid (programmeerimiskeeled), agentne süsteem (RC Agent Playground) — link, mitte koopia; silla kaart ütleb, mis teises atlases on, ja ei korda seda.</li>
+<li><b>JSON eksport:</b> kaardid ühte <code>kaardid.json</code> faili, prototüüp loeb sealt; markdown jääb tõe allikaks, JSON on ehitatav koopia. Staatiline leht ilma serverita ja ilma kontodeta — ei uut kontot, ei jälgimist, ei küpsiseid.</li>
+<li><b>Kontrollvärav:</b> kaart läheb portaali ainult siis, kui silt, suhe ja vähemalt üks allikas on olemas; arvuga väide ainult nimetajaga. Värav on kontroll-loend, mitte maitse.</li>
+</ol>
+<p><b>Teooria:</b> portaali suurim väärtus ei ole ilus kaart, vaid see, et iga külastaja näeb kohe, mis on Fakt ja mis on Teooria, ning saab kahe kaardi võrdluses näha, kuidas nimi (kratt vs küberneetika vs artificial intelligence) muudab vastutust. See on atlase tees tööriistana.</p>
+<h2>5. Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> Portaal on aususe masin, mitte ilustus. Miks oluline: väljade kohustuslikkus (silt, nimetaja, algallikas) sunnib iga väite enne avaldamist kontrollkäigu faili 16 reeglite alla; mis väljadele ei mahu, ei ole veel teadmine.</li>
+<li><b>Fakt:</b> Wikidata mudel lahendab atlase parandusprobleemi: väide + täpsustajad + viited + auaste. Miks oluline: vana väidet ei kustutata ega kirjutata üle (Marguse reegel), vaid alandatakse nähtavalt — CAPTCHA ja agendikoodi parandused saavad portaalis kuju.</li>
+<li><b>Fakt:</b> Valmis ajateljetööriist (TimelineJS, soovitus umbes 20 slaidi, üks narratiiv) ei kanna nelja riba ja sadu kaarte. Miks oluline: ajatelg tuleb ehitada samast baasist; muidu tekib teine, parandusteta koopia tõest.</li>
+<li><b>Fakt:</b> Prototüübi 21 kaarti näitasid kohe, millised väljad puuduvad: koordinaadid keelekaardile, oksa-suhted versioonipuule, jurisdiktsiooni seis poliitikale. Miks oluline: puhastuse järjekord tuleb nüüd andmetest, mitte arvamisest.</li>
+</ol>
+<h2>Järjekord edasiseks</h2>
+<p>Järgmine järjekorras: <b>10 mälu ja identiteet/pärand</b>, siis 11 keha ja energia, 12 uued piirkonnad. Portaali andmete puhastus (punkt 4) lisandub järjekorda uue piirkonnana pärast 12. punkti või Marguse sõnal varem; INDEX-is märgitud. Lahtised küsimused: kas prototüüp avaldada olemasoleval GitHubi lehel koos teiste atlasega või hoida esmalt kohalikuna (Marguse otsus, uus kanal); kas kaartide JSON hoida samas kaustas või eraldi andmekaustas; keelekaardi koordinaatide allikas.</p>
+<h2>Allikad (selle käigu otsingukontroll, 2026-12-14, browser.search)</h2>
+<ul>
+<li>Wikidata väidete mudel (väide, täpsustajad, viited, auaste, vasturääkivad väärtused koos viidetega): <a href="https://www.wikidata.org/wiki/Help:Statements/eo">https://www.wikidata.org/wiki/Help:Statements/eo</a></li>
+<li>Wikidata andmemudeli analüüs (päritolu ja auaste vastuolude jaoks): <a href="https://iccl.inf.tu-dresden.de/w/images/f/f7/HMS19-discovering-wikidata.pdf">https://iccl.inf.tu-dresden.de/w/images/f/f7/HMS19-discovering-wikidata.pdf</a></li>
+<li>TimelineJS piirid (umbes 20 slaidi soovitus, üks narratiiv, JSON või tabel): <a href="https://circagraph.org/help/comparison-of-timeline-tools">https://circagraph.org/help/comparison-of-timeline-tools</a></li>
+<li>Fasettfiltrid ja kategooriate lahushoidmine muuseumikogudes: <a href="https://cuberis.com/logical-facets-and-filters-for-museum-events-calendars/">https://cuberis.com/logical-facets-and-filters-for-museum-events-calendars/</a></li>
+<li>Kontrollitud sõnavara ja metaandmete järjepidevus kogude otsingus: <a href="https://www.resourcespace.com/blog/why-effective-search-improves-access-to-collections">https://www.resourcespace.com/blog/why-effective-search-improves-access-to-collections</a></li>
+<li>Europeana kahekihiline mudel (lame otsinguindeks + graafkirje, päritolu): <a href="https://danielefrisanco.github.io/blog/flat-index-vs-knowledge-graph/">https://danielefrisanco.github.io/blog/flat-index-vs-knowledge-graph/</a></li>
+<li>WCAG 2.2 AA põhinõuded (kontrast 4,5:1, klaviatuur, värv ei ole ainus signaal): <a href="https://convarso.com/blog/web-accessibility-guide-wcag/">https://convarso.com/blog/web-accessibility-guide-wcag/</a></li>
+</ul>
+<p>Uuendatud: 2026-12-14 08:37 EET, Muse (44-minuti tsükli 9. käik, portaali prototüüp).</p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>
