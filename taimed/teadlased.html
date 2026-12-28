@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Teadlaste kataloog</title><style>body{font-family:Georgia,serif;max-width:46rem;margin:0 auto;padding:1rem;line-height:1.65;color:#1d2419;background:#f7f5ee}
+a{color:#7a1f1f}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+nav{font-family:Helvetica,Arial,sans-serif;font-size:.95rem;margin-bottom:1rem}
+.card{background:#fff;border:1px solid #d8d2c0;border-radius:.6rem;padding:.8rem 1rem;margin:.6rem 0}
+input{width:100%;padding:.7rem;font-size:1.05rem;border:1px solid #999;border-radius:.5rem;box-sizing:border-box}
+table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid #bbb;padding:.35rem .6rem}
+code{background:#eee;padding:.1rem .3rem}blockquote{border-left:4px solid #7a1f1f;margin-left:0;padding-left:1rem;color:#444}
+.meta{color:#555;font-size:.92rem}
+:root{--bg:#f7f5ee;--fg:#1d2419;--link:#7a1f1f;--card:#fff;--border:#d8d2c0;--muted:#555;--code:#eee}
+[data-theme="oranz"]{--bg:#14100c;--fg:#ffb066;--link:#ff8c1a;--card:#1f1811;--border:#5a3a1a;--muted:#d99a5b;--code:#2a1e12}
+[data-theme="navy"]{--bg:#0a1628;--fg:#d7e6f5;--link:#7fc4e8;--card:#10233c;--border:#274a6e;--muted:#9db8d2;--code:#16293f}
+body{background:var(--bg);color:var(--fg)}
+a{color:var(--link)}
+.card{background:var(--card);border-color:var(--border)}
+code{background:var(--code)}
+blockquote{color:var(--muted);border-color:var(--link)}
+.meta{color:var(--muted)}
+input,select{background:var(--card);color:var(--fg);border:1px solid var(--border);padding:.6rem;border-radius:.5rem;font-size:1rem}
+td,th{border-color:var(--border)}
+.teemad{font-family:Helvetica,Arial,sans-serif;font-size:.9rem;margin:.4rem 0 1rem}
+.teemad button{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:1rem;padding:.3rem .8rem;margin-right:.4rem;cursor:pointer}
+.devlog{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;background:var(--card);border:1px solid var(--border);border-radius:.6rem;padding:.8rem 1rem}
+.devlog button{background:var(--bg);color:var(--fg);border:1px solid var(--border);border-radius:1rem;padding:.2rem .7rem;margin:0 .3rem .6rem 0;cursor:pointer}
+.hoiatus{border:2px solid var(--link);border-radius:.6rem;padding:1rem;background:var(--card)}
+</style><script>try{var t=localStorage.getItem('taimed-teema');if(t)document.documentElement.dataset.theme=t}catch(e){}
+function teema(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('taimed-teema',t)}catch(e){}}</script></head><body><nav><a href="index.html">Taimed: mürgised ja lihasööjad — esileht ja indeks</a></nav><div class="teemad">Teema: <button onclick="teema('hele')">hele</button><button onclick="teema('oranz')">tume-oranž</button><button onclick="teema('navy')">Navy tume</button> · <a href="entities/index.html">entiteedid</a> · <a href="teadlased.html">teadlaste kataloog</a> · <a href="index.html#devlog">dev log</a></div><h1>Teadlaste kataloog</h1>
+<div class="hoiatus" id="hoiatus">
+<p><strong>Hoiatus ja protokoll.</strong> See osa on teadlastele ja uurijatele, mitte tavalugejale.
+Mitte sellepärast, et keegi oleks halvem, vaid elementaarsest hoolivusest: kääre ei jäeta lastele
+lauale, kaitsekiht käib ümber. Siin on keemiaperekonnad, mehhanismid ja tugevuse suurusjärk
+kvalitatiivse klassina, allikad iga kirje küljes. Valmistamisjuhiseid, koguseid ega annuseid siin ei ole.</p>
+<p class="meta">Ajalooline viide irooniaga, sildiga: see ei ole midagi võrreldes Laboratory 1 ja
+Biopreparat tasemetega. Paroolivärav on kliendipoolne kaitsekiht, mitte krüpteerimine; seepärast
+ei ole siin midagi, mis lekke korral juhisena töötaks.</p>
+<p><input id="pw" type="password" placeholder="parool" onkeydown="if(event.key=='Enter')ava()">
+<button onclick="ava()">Ava</button></p>
+<p class="meta" id="viga"></p></div>
+<div id="kataloog" style="display:none">
+<p>Filtrid: <select id="fm" onchange="kf()"><option value="">kõik mehhanismid</option><option>GABA pidur maas, krambid</option><option>GABA-A pidur, absindi legend vaieldav</option><option>Na-kanal lahti, vagus peale</option><option>Na/K-pump lukus</option><option>UVA valgus keevitab DNA külge</option><option>adenosiini unesignaal varjatud</option><option>eel-mürk, sööja maks aktiveerib</option><option>ensüüm tellitakse saagi peale</option><option>kaheosaline relv, hingamisahel lukus</option><option>kaks puudutust, kaltsiumiloendur</option><option>keha aktiveerib, DNA addukt jääb</option><option>kortisooli valvur neerus maas</option><option>membraani kolesterool, nõrk AChE pidur</option><option>mikrotuubul ei ehitu</option><option>muskariiniuks kinni</option><option>naatriumikanal jääb lahti</option><option>nikotiiniuks, närv-lihas ühendus</option><option>oksüdatiivne koormus, geen otsustab</option><option>ptaquilosiid avaneb ise, DNA alküleerimine</option><option>südame Na- ja Ca-kanal korraga; mikrotuubul lukus</option><option>üks adeniin ribosoomilt, valgutehas vaikib</option><option>μ-retseptor, valu ja hingamine vaigistuvad</option></select>
+<select id="fp" onchange="kf()"><option value="">kõik keemiaperekonnad</option><option>aristolohhhapped</option><option>bensüülisokinoliinalkaloidid</option><option>diterpenoidalkaloidid</option><option>elektriline loendur</option><option>furokumariinid</option><option>glükoalkaloidid</option><option>graianotoksiinid</option><option>metüülksantiinid</option><option>monoterpeenketoonid</option><option>norseskviterpeenglükosiidid</option><option>piperidiinalkaloidid</option><option>polüatsetüleenid</option><option>pürimidiinglükosiidid</option><option>pürrolisidiinalkaloidid</option><option>ribosoomi inaktiveeriv valk</option><option>seedimisensüümid püünises</option><option>südameglükosiidid</option><option>taksaanid</option><option>triterpeensaponiinid</option><option>tropaanalkaloidid</option><option>tropoloonalkaloidid</option><option>tsüanogeensed glükosiidid</option></select>
+<select id="fk" onchange="kf()"><option value="">kõik tugevusklassid</option><option>aeglane kumulatiivne klass</option><option>grammide suurusjärgu klass</option><option>kokkupuute ja valguse klass</option><option>korduva tarvitamise klass</option><option>mikro-aktiivne klass</option><option>purustamisel vabanev klass</option><option>püünise mehhanismi klass</option><option>sööja geenist sõltuv klass</option><option>väike kogus aktiivne klass</option></select></p>
+<table><tr><th>Taim</th><th>Keemiaperekond</th><th>Mehhanism</th><th>Tugevusklass</th><th>Allikas</th></tr>
+<tr data-m="naatriumikanal jääb lahti" data-p="diterpenoidalkaloidid" data-k="mikro-aktiivne klass"><td>Käoking</td><td>diterpenoidalkaloidid</td><td>naatriumikanal jääb lahti</td><td>mikro-aktiivne klass</td><td><a href="pakid/03-naatriumikanal-kaoking-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="na/k-pump lukus" data-p="südameglükosiidid" data-k="mikro-aktiivne klass"><td>Maikelluke / sõrmkübar</td><td>südameglükosiidid</td><td>Na/K-pump lukus</td><td>mikro-aktiivne klass</td><td><a href="pakid/02-sudame-pump-maikelluke-ja-sormkubar-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="muskariiniuks kinni" data-p="tropaanalkaloidid" data-k="väike kogus aktiivne klass"><td>Belladonna / koera-pöörirohi</td><td>tropaanalkaloidid</td><td>muskariiniuks kinni</td><td>väike kogus aktiivne klass</td><td><a href="pakid/04-atropiini-retseptor-koerapoorirohi-ogaoun-belladonna-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="nikotiiniuks, närv-lihas ühendus" data-p="piperidiinalkaloidid" data-k="väike kogus aktiivne klass"><td>Surmaputk</td><td>piperidiinalkaloidid</td><td>nikotiiniuks, närv-lihas ühendus</td><td>väike kogus aktiivne klass</td><td><a href="pakid/08-nikotiiniretseptor-surmaputk-kuldvihm-kuraare-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="gaba pidur maas, krambid" data-p="polüatsetüleenid" data-k="väike kogus aktiivne klass"><td>Mürkputk</td><td>polüatsetüleenid</td><td>GABA pidur maas, krambid</td><td>väike kogus aktiivne klass</td><td><a href="pakid/09-gaba-pidur-murkputk-pikrotoksiin-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="üks adeniin ribosoomilt, valgutehas vaikib" data-p="ribosoomi inaktiveeriv valk" data-k="mikro-aktiivne klass"><td>Riitsinus</td><td>ribosoomi inaktiveeriv valk</td><td>üks adeniin ribosoomilt, valgutehas vaikib</td><td>mikro-aktiivne klass</td><td><a href="pakid/10-ribosoom-riitsinus-abrus-puuvoorik-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="südame na- ja ca-kanal korraga; mikrotuubul lukus" data-p="taksaanid" data-k="väike kogus aktiivne klass"><td>Jugapuu</td><td>taksaanid</td><td>südame Na- ja Ca-kanal korraga; mikrotuubul lukus</td><td>väike kogus aktiivne klass</td><td><a href="pakid/30-taksiin-jugapuu-sudame-kaks-kanalit-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="mikrotuubul ei ehitu" data-p="tropoloonalkaloidid" data-k="väike kogus aktiivne klass"><td>Sügislill</td><td>tropoloonalkaloidid</td><td>mikrotuubul ei ehitu</td><td>väike kogus aktiivne klass</td><td><a href="pakid/07-mikrotuubulid-sugislill-jugapuu-igihali-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="uva valgus keevitab dna külge" data-p="furokumariinid" data-k="kokkupuute ja valguse klass"><td>Karuputk</td><td>furokumariinid</td><td>UVA valgus keevitab DNA külge</td><td>kokkupuute ja valguse klass</td><td><a href="pakid/06-valgus-kui-teine-voti-karuputk-ja-naistepuna-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="na-kanal lahti, vagus peale" data-p="graianotoksiinid" data-k="väike kogus aktiivne klass"><td>Küüvits / sookail</td><td>graianotoksiinid</td><td>Na-kanal lahti, vagus peale</td><td>väike kogus aktiivne klass</td><td><a href="pakid/19-graianotoksiinid-kuuvits-sookail-hull-mesi-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="eel-mürk, sööja maks aktiveerib" data-p="pürrolisidiinalkaloidid" data-k="aeglane kumulatiivne klass"><td>Ristirohi</td><td>pürrolisidiinalkaloidid</td><td>eel-mürk, sööja maks aktiveerib</td><td>aeglane kumulatiivne klass</td><td><a href="pakid/17-purrolisidiinalkaloidid-maks-aktiveerib-murgi-ristirohi-varemerohi-crotalaria-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="kaheosaline relv, hingamisahel lukus" data-p="tsüanogeensed glükosiidid" data-k="purustamisel vabanev klass"><td>Toomingas / maniokk</td><td>tsüanogeensed glükosiidid</td><td>kaheosaline relv, hingamisahel lukus</td><td>purustamisel vabanev klass</td><td><a href="pakid/13-tsuanogeensed-glukosiidid-toomingas-ristik-maniokk-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="membraani kolesterool, nõrk ache pidur" data-p="glükoalkaloidid" data-k="grammide suurusjärgu klass"><td>Kartul / maavits</td><td>glükoalkaloidid</td><td>membraani kolesterool, nõrk AChE pidur</td><td>grammide suurusjärgu klass</td><td><a href="pakid/33-solaniin-glukoalkaloidid-kartul-maavits-tomat-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="adenosiini unesignaal varjatud" data-p="metüülksantiinid" data-k="grammide suurusjärgu klass"><td>Kofeiinitaimed</td><td>metüülksantiinid</td><td>adenosiini unesignaal varjatud</td><td>grammide suurusjärgu klass</td><td><a href="pakid/34-kofeiin-adenosiin-unesignaali-varjamine-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="kortisooli valvur neerus maas" data-p="triterpeensaponiinid" data-k="korduva tarvitamise klass"><td>Lagrits</td><td>triterpeensaponiinid</td><td>kortisooli valvur neerus maas</td><td>korduva tarvitamise klass</td><td><a href="pakid/32-glutsurritsiin-lagrits-kortisooli-valvur-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="oksüdatiivne koormus, geen otsustab" data-p="pürimidiinglükosiidid" data-k="sööja geenist sõltuv klass"><td>Põlduba</td><td>pürimidiinglükosiidid</td><td>oksüdatiivne koormus, geen otsustab</td><td>sööja geenist sõltuv klass</td><td><a href="pakid/26-favism-polduba-g6pd-sooja-geen-otsustab-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="μ-retseptor, valu ja hingamine vaigistuvad" data-p="bensüülisokinoliinalkaloidid" data-k="väike kogus aktiivne klass"><td>Unemoon</td><td>bensüülisokinoliinalkaloidid</td><td>μ-retseptor, valu ja hingamine vaigistuvad</td><td>väike kogus aktiivne klass</td><td><a href="pakid/37-opioidiretseptor-unimagun-morfiin-kodeiin-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="gaba-a pidur, absindi legend vaieldav" data-p="monoterpeenketoonid" data-k="väike kogus aktiivne klass"><td>Koirohi / elupuu</td><td>monoterpeenketoonid</td><td>GABA-A pidur, absindi legend vaieldav</td><td>väike kogus aktiivne klass</td><td><a href="pakid/36-tujoon-koirohi-elupuu-absindi-legend-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="ptaquilosiid avaneb ise, dna alküleerimine" data-p="norseskviterpeenglükosiidid" data-k="aeglane kumulatiivne klass"><td>Kilpjalg</td><td>norseskviterpeenglükosiidid</td><td>ptaquilosiid avaneb ise, DNA alküleerimine</td><td>aeglane kumulatiivne klass</td><td><a href="pakid/25-kilpjalg-ptaquilosiid-tiaminaas-kolm-relva-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="keha aktiveerib, dna addukt jääb" data-p="aristolohhhapped" data-k="aeglane kumulatiivne klass"><td>Metspipar</td><td>aristolohhhapped</td><td>keha aktiveerib, DNA addukt jääb</td><td>aeglane kumulatiivne klass</td><td><a href="pakid/21-aristolohhape-metspipar-tobivaat-balkan-2026-12-19.html">pakk</a></td></tr>
+<tr data-m="ensüüm tellitakse saagi peale" data-p="seedimisensüümid püünises" data-k="püünise mehhanismi klass"><td>Huulhein / võipätakas</td><td>seedimisensüümid püünises</td><td>ensüüm tellitakse saagi peale</td><td>püünise mehhanismi klass</td><td><a href="pakid/12-ensuumid-puunistes-seedimine-ilma-maota-2026-12-18.html">pakk</a></td></tr>
+<tr data-m="kaks puudutust, kaltsiumiloendur" data-p="elektriline loendur" data-k="püünise mehhanismi klass"><td>Kärbsepüüdja</td><td>elektriline loendur</td><td>kaks puudutust, kaltsiumiloendur</td><td>püünise mehhanismi klass</td><td><a href="pakid/01-puuniste-loendur-ja-vaakum-2026-12-18.html">pakk</a></td></tr></table>
+<p class="meta">Tugevusklass on kvalitatiivne suurusjärk: mikro-aktiivne versus grammide suurusjärk
+annab arusaama asja olemusest ilma täpsete kogusteta. Iga kirje allikas on pakk, kus mehhanism on lahti kirjutatud.</p>
+</div>
+<script>
+function ava(){if(document.getElementById('pw').value=='salajane'){sessionStorage.setItem('taimed-teadlased','1');naita()}
+else document.getElementById('viga').textContent='Vale parool.'}
+function naita(){document.getElementById('hoiatus').style.display='none';document.getElementById('kataloog').style.display=''}
+if(sessionStorage.getItem('taimed-teadlased')=='1')naita();
+function kf(){var m=document.getElementById('fm').value.toLowerCase(),p=document.getElementById('fp').value.toLowerCase(),k=document.getElementById('fk').value.toLowerCase();
+for(const r of document.querySelectorAll('tr[data-m]'))r.style.display=(!m||r.dataset.m==m)&&(!p||r.dataset.p==p)&&(!k||r.dataset.k==k)?'':'none'}
+</script><hr><p class="meta">Margus Meigo taimede uuring, avaldatud 2026-12-26 tema otsusel. Ainult toime ja äratundmine: valmistamisjuhiseid, koguseid ega kodust ravi siin ei ole. Sildid Fact / Likely / Theory / Logic-deduction on ausalt iga väite juures.</p></body></html>

@@ -1,0 +1,13 @@
+# Alraun ehk mandragora
+
+- **Võti:** `alraun + taim`
+- **Tüüp:** taim
+
+## Väited allikaga
+- Fact legendina: Karjuv juur ja koer, kes tõmbab; karjumine jõudis Euroopasse 12. sajandil. [allikas: huvitav-01]
+
+## Seosed pakkidega
+- [2026-12-18-huvitav-01-ajalugu-kultuur-veidrad-seosed](../pakid/2026-12-18-huvitav-01-ajalugu-kultuur-veidrad-seosed.md)
+
+## Versioonide ajalugu
+- 2026-12-28 v1: entiteedifail loodud portaali v2 kihis, Marguse korraldus 04:18 EET

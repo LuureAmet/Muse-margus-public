@@ -122,3 +122,4 @@ Marguse otsus 2026-12-18 09:07 EET: mõlemad paralleelselt, Eesti ja maailm eral
 - Rapid: iga 4 minuti, umbes 15 minutit, stop reegel juhises.
 - Tunnine: iga tunni tagant mõneks päevaks, lõpus kokkuvõte ja pikenduse küsimine Marguselt.
 
+
