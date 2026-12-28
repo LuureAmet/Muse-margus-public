@@ -107,6 +107,7 @@ Marguse otsus 2026-12-18 09:07 EET: mõlemad paralleelselt, Eesti ja maailm eral
   - [Pakk 73: plasmodesmid ja sümplast](pakid/73-plasmodesmid-sumplast-kalloos-pungatalv-2026-12-21.md) — 2026-12-21 07:08 EET tunniring, rakkudevahelised ~50 nm uksed kalloosi riiviga: lühipäev ja ABA sulgevad kase/haava pungameristeemi uksed talveks, pikk külm avab; maailmast TMV liikumisvalk murrab ukse lahti, KNOTTED1 ja SHORT-ROOT liiguvad ise naaberrakku, Tangl 1879 strühniinipuu seemnes
   - [Pakk 74: külmakindlus ja karastumine](pakid/74-kulmakindlus-karastumine-jaa-valjas-klaas-rakus-2026-12-21.md) — 2026-12-21 08:08 EET tunniring, jää juhitakse apoplasti ja rakk kuivab kontrollitult, CBF-kaskaad, AFP jäävalvurid väikese hüstereesiga, ülijahutumine ja klaasistumine; Eesti haru mänd/kuusk/kask ja sula oht, huvitavaks *Pseudomonas syringae* InaZ, Snomax ja Sakai vedela lämmastiku oksad
   - [Pakk 75: tunniringi kokkuvõte](pakid/75-kokkuvote-tunniring-2026-12-21.md) — 2026-12-21 09:08 EET, aja reegli kokkuvõte: pakid 01–74 + huvitav-01, umbes 96 500 sõna, kaks kaarti (mürk on lukk / taim on signaalimasin), ausad lüngad ja pikenduse valikud Margusele; cron `taimed-toimed-1h` välja lülitatud, pikendus Marguse valikul
+  - [Pakk 76: kultuur ja mütoloogia — rahvanimed, pärimus, nimede lood](pakid/76-kultuur-ja-mutoloogia-rahvanimed-parimus-2026-12-28.md) — 2026-12-28 Marguse otsusel, q336 suund kultuur/mütoloogia: Eesti rahvanimed kui kokkupressitud vaatlus (koerapöörirohi, kooljaking, aidamees), käoking eri keeltes munk/kiiver/hunt, võipätakas ja piima hapendamine bakteritega, maikelluke ja sõrmkübar luules, sügislill/karulauk äratundmine lõhna järgi, kanntaime üürnikud, lootos, Athena oliivipuu ja sõnajalaõis jaaniööl; legend sildiga, ausad lüngad kirjas
 
 ## Reeglid
 
@@ -120,3 +121,4 @@ Marguse otsus 2026-12-18 09:07 EET: mõlemad paralleelselt, Eesti ja maailm eral
 
 - Rapid: iga 4 minuti, umbes 15 minutit, stop reegel juhises.
 - Tunnine: iga tunni tagant mõneks päevaks, lõpus kokkuvõte ja pikenduse küsimine Marguselt.
+
