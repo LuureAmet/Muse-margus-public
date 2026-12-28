@@ -291,4 +291,5 @@ Järgmine pakk võetakse siit; iga pakk lisab uued küsimused lõppu.
 - [ ] Uus pakist 151: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks puhas mitmetähenduslik linn sama kirjapildiga ja erinevate eraldajatega (Ateena seletuse eristuskatse) või rütmi aeglustamine
 - [x] Uus pakist 151: tehtud pakis 152 (puhas mitmetähenduslik linn Lisbon/Warsaw: Lisbon pöördus 2/2 sure nagu Ateena, Warsaw jagunes 1:1, kimbu tugevus astmeline, ennustus Warsaw hoidmisest ja kindlusest kukkus; värav PASS 18)
 - [x] Uus pakist 152: tehtud pakis 153 (Madrid hoiab 2/2 ennustus pidas, Vienna hoiab 2/2 ennustus jagunemisest kukkus, piir ei jookse riigi suuruse järgi; värav PASS 17)
-- [ ] Uus pakist 153: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks nõrga keeleala teine linn (Porto/Thessaloniki), süntees 152-153 või rütmi aeglustamine
+- [x] Uus pakist 153: tehtud pakis 154 (Porto dollar jaguneb 1:1, Thessaloniki hoiab 2/2, pöördumine vajab nimekaimu ja nõrka kimpu koos; värav PASS 19)
+- [ ] Uus pakist 154: Marguse otsused ühe paketina; ilma otsuseta ainult uus lahter, uus esmaallikas või käivitatav mõõtmine, näiteks süntees 152-154, nimekaimuga nõrga ala kolmas linn või rütmi aeglustamine
