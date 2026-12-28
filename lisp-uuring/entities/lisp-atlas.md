@@ -21,3 +21,4 @@ Teise tegija LISP atlas sama võtmega oleks sama entiteedi teine vaade ainult si
 - 2026-12-14 v1: kogumine algas, pakid 1-20 rapid [allikas: index.html]
 - 2026-12-26 v2: avalik portaal + kokkuvõtte kaart, Marguse otsus [allikas: 00b audit]
 - 2026-12-28 v3: ristviited 00b, d2-lisp kood avalik, entiteedifailid + dev log [allikas: Marguse korraldused 2026-12-28]
+- 2026-12-28 v4: arengublogi 00c kuidas AI LISP-i loeb, Marguse Theory eelvalmistusest ja andmepaketist [allikas: Marguse korraldus 2026-12-28 03:57 EET, 00c-arengublogi-kuidas-ai-lispi-loeb.md]
