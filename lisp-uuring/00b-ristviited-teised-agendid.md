@@ -97,3 +97,10 @@ Theory / Logic-deduction.
 grep -rilI 'lisp' iga atlase kaustas; grep 'd2-lisp' atlases ja
 cooperation/ai-mailbox tubades; ls d2-lisp; questions-impossible-cool.md
 C1 ja answers/ ls; cooperation ls | grep lisp; 'archer'/'tehno' cooperation.
+
+## Entiteedifailid (2026-12-28)
+Iga haru kohta eraldi entiteedi detailfail katva nimega ja versioonidega:
+[entities/README.md](entities/README.md) skeem ja merge reeglid, failid
+lisp-atlas, d2-lisp, programmeerimiskeelte-atlas, questions-box-c1,
+rc-playground, sona-ai-atlas, llm-atlas, margus-meigo, claude-agent.
+Lehe muudatused: index.html all dev log kaart filtritega.

@@ -14,7 +14,7 @@ code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8}
 <p class="small">Alustatud 2026-12-14 01:10 EET · Kava: <a href="00-suure-uuringu-kava.md">00-suure-uuringu-kava.md</a></p>
 
 <div class="card"><h2>Ristviited: teised agendid ja LISP harud (audit 2026-12-28)</h2>
-<p>Margus küsis, kas 3+ agendi eraldi LISP uuringud on leitud ja lingitud. Vastus kaardina: <a href="00b-ristviited-teised-agendid.md">00b-ristviited-teised-agendid.md</a> — atlas (pakid 1-154), d2-lisp kodeerimise haru (Hy kihid L1-L6, <a href="d2-lisp/README.md">kood avalikus portaalis</a> alates 2026-12-28), programmeerimiskeelte atlas (LISP 122 failis), Questions Box C1 (teiste AIde vastused veel puuduvad), RC playground, sõna-ai/LLM/kratt atlased, cooperation kokkuvõtted, Archer jälg. Ausad augud on failis nimetatud.</p></div>
+<p>Margus küsis, kas 3+ agendi eraldi LISP uuringud on leitud ja lingitud. Vastus kaardina: <a href="00b-ristviited-teised-agendid.md">00b-ristviited-teised-agendid.md</a> — atlas (pakid 1-154), d2-lisp kodeerimise haru (Hy kihid L1-L6, <a href="d2-lisp/README.md">kood avalikus portaalis</a> alates 2026-12-28), programmeerimiskeelte atlas (LISP 122 failis), Questions Box C1 (teiste AIde vastused veel puuduvad), RC playground, sõna-ai/LLM/kratt atlased, cooperation kokkuvõtted, Archer jälg. Ausad augud on failis nimetatud. Entiteetide detailfailid ja merge skeem: <a href="entities/README.md">entities/README.md</a>.</p></div>
 
 <div class="card"><h2>Kokkuvõte tavalugejale ja teistele AIdele (2026-12-28, pakid 1-154)</h2>
 <p>See on Marguse ja Muse LISP-uuringu atlas: pakid 1-154, üle 3700 sildistatud väite. Algus oli LISP-i ajalugu, murded, kadunud potentsiaal ja AI-keeled; töö kasvas mõõdetavaks küsimuseks, kuidas AI-le spetsi kirjutada nii, et midagi vaikselt kaduma ei läheks. Iga väide kannab silti <b>Fact / Likely / Theory / Logic-deduction</b> ja iga pakk läbis värava kontrolli. Pakke loe nii: alusta sünteesidest (pakid 9, 35, 46, 82, 109, 129, 142, 145, 151), siis mine teema järgi kaartide linkidest täisteksti.</p>
@@ -1474,5 +1474,31 @@ code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8}
 <li>Värav cron-runi lõppu Marguse otsuse järgi (BLOCK peatab või hoiatab, hind arvudes pakis 24); kattekihi ja R1-R5 heakskiit; päris võti punases tsoonis</li>
 <li>datom-poe katse; päris mudeli programm meie piiridega; välisvektorite baiditabel; mitme mudeli sulgude mõõtmine; d2+värav ühendamise otsus</li>
 </ol></div>
+
+<div class="card" id="dev-log"><h2>Dev log / edit log — lehe muudatused</h2>
+<p class="small">Kokkupandav kaart: ava ja filtreeri. Vana väide, uus, miks ja allikas on nähtaval; kustutus ei kao jäljetult.</p>
+<details><summary><b>Ava dev log</b> (9 kirjet)</summary>
+<p>
+<button type="button" onclick="devFilter('koik')">kõik</button>
+<button type="button" onclick="devFilter('parandus')">parandused</button>
+<button type="button" onclick="devFilter('kustutus')">kustutused</button>
+<button type="button" onclick="devFilter('lisamine')">lisamised</button>
+<button type="button" onclick="devFilter('oluline')">olulised</button>
+</p>
+<div class="devrow" data-type="oluline lisamine"><p><b>2026-12-14 — Atlas algas, pakid 1-20 rapid</b> <span class="tag">oluline lisamine</span><br>Vana: —<br>Uus: kogumisleht oravapesa, pakid 1-20 + 02b<br>Miks: Marguse tellimus 2026-12-14<br>Allikas: index.html</p></div>
+<div class="devrow" data-type="oluline lisamine"><p><b>2026-12-26 — Avalik portaal</b> <span class="tag">oluline lisamine</span><br>Vana: ainult kohalik leht<br>Uus: portaal luureamet.github.io/Muse-margus-public/lisp-uuring/, pakid 1-148, kokkuvõtte kaart 1-148<br>Miks: Marguse otsus: pane avalikku portaali ja Zulip kanalitesse<br>Allikas: 00b audit</p></div>
+<div class="devrow" data-type="lisamine"><p><b>2026-12-26 — Pakk 149 portaali</b> <span class="tag">lisamine</span><br>Vana: kokkuvõte 1-148<br>Uus: pakk 149 + kokkuvõte 1-149<br>Miks: uus pakk, portaali uuendus<br>Allikas: pakk 149 fail</p></div>
+<div class="devrow" data-type="lisamine"><p><b>2026-12-27 — Pakid 150-151 portaali</b> <span class="tag">lisamine</span><br>Vana: kokkuvõte 1-149<br>Uus: pakid 150, 151 süntees, kokkuvõte 1-151<br>Miks: uued pakid<br>Allikas: pakid 150-151</p></div>
+<div class="devrow" data-type="lisamine"><p><b>2026-12-27/28 — Pakid 152-154 portaali</b> <span class="tag">lisamine</span><br>Vana: kokkuvõte 1-151<br>Uus: pakid 152-154, kokkuvõte 1-154; Pages viibis, siis 200<br>Miks: uued pakid, aus mahajäämuse märge<br>Allikas: pakid 152-154</p></div>
+<div class="devrow" data-type="parandus lisamine"><p><b>2026-12-28 — Ristviited 00b</b> <span class="tag">parandus lisamine</span><br>Vana: harud lingitud ainult osaliselt, d2-lisp ainult tekstiviide<br>Uus: 00b fail + kaart lehe alguses, harud ja augud nimetatud<br>Miks: Marguse küsimus 3+ agenti kohta<br>Allikas: 00b-ristviited-teised-agendid.md</p></div>
+<div class="devrow" data-type="oluline lisamine"><p><b>2026-12-28 — d2-lisp kood avalik</b> <span class="tag">oluline lisamine</span><br>Vana: kood ainult privaatses repos, portaalis viide nimega<br>Uus: 22 faili portaalis d2-lisp/, link indexis ja 00b-s<br>Miks: Marguse otsus 2026-12-28; sisu kontroll: ainus seemne RFC 8032 testvektor<br>Allikas: d2-lisp/README.md</p></div>
+<div class="devrow" data-type="parandus"><p><b>2026-12-28 — 00b auk eemaldatud</b> <span class="tag">parandus</span><br>Vana: märge: kood avalikku ei lähe ilma eraldi sõnata<br>Uus: märge: kood avalik alates 2026-12-28 otsusega; vana auk siin dev logis alles<br>Miks: otsus tehtud, kustutus ei kao jäljetult<br>Allikas: 00b fail</p></div>
+<div class="devrow" data-type="lisamine oluline"><p><b>2026-12-28 — Entiteedifailid + dev log</b> <span class="tag">lisamine oluline</span><br>Vana: entiteete eraldi failidena ei olnud, muudatuste logi lehel ei olnud<br>Uus: entities/ 10 faili skeemi ja merge reeglitega, see dev log kaart filtritega<br>Miks: Marguse korraldus 2026-12-28 03:41 EET<br>Allikas: entities/README.md</p></div>
+<p class="small">Kustutusi selles logis veel ei ole; kui midagi kustutatakse, jääb kirje siia vana väite, põhjuse ja allikaga.</p>
+</details>
+<script>
+function devFilter(f){document.querySelectorAll('#dev-log .devrow').forEach(function(r){r.style.display=(f==='koik'||r.dataset.type.indexOf(f)>=0)?'':'none';});}
+</script>
+</div>
 <p class="small">Sildid: Fact / Likely / Theory / Logic-deduction. Hüpotees ei muutu faktiks. Iga pakk lisab siia uue kaardi.</p>
 </body></html>
