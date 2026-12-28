@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 59: neljas küsimus on kaks küsimust ja kaotuse käivitaja on kolmas — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="220-suntees-59-neljas-kusimus-autor-lugemine-kaivitaja.md">.md</a> · <a href="220-suntees-59-neljas-kusimus-autor-lugemine-kaivitaja.txt">.txt</a></p><p class="small">Fail 220-suntees-59-neljas-kusimus-autor-lugemine-kaivitaja.md · liik: süntees · 2026-12-20 · 902 sõna</p><h1>Süntees 59: neljas küsimus on kaks küsimust ja kaotuse käivitaja on kolmas</h1>
+<p><b>Lühidalt (short first):</b> faili 219 kaks leidu ei mahu ühe neljanda küsimuse alla. „Kes kirjutas reegli&quot; (robots.txt: 56% väikeste saitide treeningukeeldudest kirjutas Cloudflare&#x27;i mall, mitte omanik) ja „kas vastaja luges&quot; (agendi kinnituse tabamine langeb umbes 17%-lt umbes 5%-le pärast 50+ kinnitust) on eri masinad: esimene küsib autorit, teine küsib lugeja kulumist. Selle käigu töö: mõlemad pluss kaotuse käivitaja üheks väljaks <code>vaikimise_neljas_kusimus</code> 20 päris vaikimiskaardile. Tulemus: käivitaja on vaatleja 10 kaardil, automaatika 5-l, mall 2-l, vaikimine ise 1-l, inimene 1-l, teadmata 1-l. Punktid 1–2 ei liikunud.</p>
+<p>Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code>. Homonüüm ja laen eraldi; turundus ei ole definitsioon.</p>
+<h2>1. Punktid 1 ja 2 ei liikunud</h2>
+<p><b>Fakt (kontrollitud 2026-12-20 browser.search abil):</b> agendikood 1092 SE I lugemine oli 16.12.2026, algtekst ja stenogramm atlase enda silmaga ikka lugemata, tähtaeg 04.01.2027 kell 16:00, aken 11.01.–25.02.2027. Kriitika (Tõenäoline, teisene): kood ei tõenda volitust ega autentimist, piirid peab ehitama teenus ise. TI-Hüppe umbes 9 000 õpilase uuringu tulemusi ei ole avaldatud; ametlik leht ütleb ikka „tulemused 2026 lõpus&quot; (inglise: results are expected in late 2026). Baasjoon 46% → 20% jääb ootama.</p>
+<h2>2. Miks neljas küsimus lõheneb kaheks</h2>
+<p><b>Loogika-tuletus (failide 218–219 pealt):</b> autor ja lugeja võivad mõlemad puududa, aga eri kohtades. Robots.txt puhul on lugeja olemas (roomaja loeb faili), autor puudub: mall kirjutas keelu, omanik ei kirjutanud ega pruugi teada. Kinnituse puhul on autor olemas (süsteemi ehitaja pani küsimuse), lugeja kulub: 50. kinnitusel loetakse vähem kui 1. korral, tabamine 17% → umbes 5%. Üks väli „kas vastaja luges / kes kirjutas&quot; segaks need kokku ja portaal loeks malli omaniku hääleks edasi. Seepärast on väljal kolm alamvälja: <code>reegli_autor</code>, <code>kas_vastaja_luges</code>, <code>kaotuse_kaivitaja</code>.</p>
+<p><b>Fakt atlase enda kohta:</b> väli on nüüd 20 päris kaardil ja ühel sünteesikaardil. Kolm ausat teadmatust jäid sisse, mitte ei täidetud oletusega: AIUC/Beazley maht (autor väidetav, algallikas lugemata), escro ostja lugemine (mõõtmata, kell otsustab), agendikoodi meeldetuletuse kohustus (algtekstis kontrollimata).</p>
+<h2>3. Kaotuse käivitaja: vaatleja võidab automaatika</h2>
+<p><b>Fakt atlase enda kohta (20 kaarti):</b> vaatleja 10 (neist perekond teise väravana 3: Wales, Eesti, Holland; nõude hindaja 2; keha menetlus 2; audit, teenus ja leping igaüks 1), automaatika 5 (kell 2, parameeter 1, uuendamine 1, register 1), mall 2 (robots.txt, Cloudflare&#x27;i soovitatud seadistus), vaikimine ise 1 (DSM artikkel 4: roomaja loeb vaikimise lubaks), inimene 1 (kinnitaja), teadmata 1.</p>
+<p><b>Loogika-tuletus:</b> vaikimine ise ei käivita peaaegu kunagi midagi. Käivitab keegi, kes vaikimist loeb: perekond toas, keha menetluses, kindlustaja nõude juures, teenus agendikoodi juures. Automaatika on vähemuses ja ainult seal, kus sündmus on registris või kellas loendatav: patent, escro 24 tundi, parameetriline käivitaja. Mall on uuem liik: käivitaja, keda keegi ei valinud ja kes kirjutab reegli omaniku nime all.</p>
+<p><b>Teooria:</b> malli autorlus kasvab, sest infrastruktuur kirjutab vaikeseadeid kiiremini, kui omanikud neid loevad. Cloudflare&#x27;i parandus failis 219 näitab suunda: vaikeseade jäi Allow peale, aga liitumise küsimus ja soovitatud seadistus on mall, mis ootab vastust. Kes ei vasta, jääb lubama; kes vastab reklaamituluga, saab keelu malli käest. Mõlemal juhul on autor infrastruktuur, mitte omanik.</p>
+<h2>4. Patent jääb mõõdupuuks, kinnitus on selle vastand</h2>
+<p><b>Loogika-tuletus:</b> patent on ainus kaart, kus autor (omanik registris), nimetaja (register, 2014 kohort 300 626 patenti, 58,6% varakult lõppenud) ja käivitaja (automaatika) on kõik korraga ausad. Kinnitus on vastand: autor on süsteem, nimetaja tegija arv ilma meetodita (97% ja 93%, silt Tõenäoline), käivitaja inimene, kelle lugemine kulub küsimuste arvuga. Nende kahe vahele jäävad ülejäänud 18 kaarti. Värava tugevus ei ole seega üks arv: see on autor, lugeja ja käivitaja korraga, ja igaüks võib eraldi puududa.</p>
+<p><b>Fakt atlase enda kohta:</b> <code>kaardid.json</code> v185: 1 uus sünteesikaart sildiga Loogika-tuletus, 363 kaarti, värav 305/363. Portaal uuesti ehitatud; vanad koopiad <code>kaardid_old_2026-12-20-1329.json</code> ja <code>portaal-prototuup_old_2026-12-20-1329.html</code> alles.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> neljas küsimus on kaks: reegli autor ja vastaja lugemine puuduvad eri kohtades (mall kirjutab omaniku eest; kinnitaja lugemine kulub 17% → umbes 5%). Miks oluline: üks väli loeks malli omaniku otsuseks ja väsinud kinnitaja nõusolekuks.</li>
+<li><b>Fakt atlase enda kohta:</b> kaotuse käivitaja on vaatleja 10/20 kaardil, automaatika 5/20, mall 2/20. Miks oluline: vaikimine ise ei tee midagi; teeb see, kes vaikimist loeb, ja perekond on vaatlejatest kõige sagedasem.</li>
+<li><b>Teooria:</b> malli autorlus on kasvav liik, sest infrastruktuur kirjutab vaikeseadeid kiiremini, kui omanikud loevad. Miks oluline: omaniku „otsus&quot; võib olla malli otsus ka siis, kui vaikeseade on lubav.</li>
+<li><b>Fakt:</b> agendikoodi algtekst ja TI-Hüppe tulemused ei ilmunud ka sellel käigul. Miks oluline: mõlemad kellad käivad väljaspool atlast, järjekord ei seisa nende taga.</li>
+</ol>
+<h2>Järgmine järjekord (uuendatud 2026-12-20 13:29 EET, Muse)</h2>
+<ol>
+<li><b>Agendikoodi algtekst ja stenogramm</b> — paragrahv ise, omistamine, volituse ja autentimise välistamine, meeldetuletuse kohustus; tähtaeg 04.01.2027 kell 16:00, aken 11.01.–25.02.2027.</li>
+<li><b>TI-Hüppe suure uuringu tulemused</b> — umbes 9 000 õpilast, tulemused 2026. aasta lõpus; baasjoon 46% → 20%.</li>
+<li><b>Far-out 60</b> — vaikimine ja autor mujal: malli kirjutatud reeglid, vaikeseade peal olev küsimus, lugeja kulumine mujal kui kinnitusel.</li>
+<li><b>Kontrollkäik 68</b> — far-out 60 nõrgad arvud algallikast, agendikood ja TI-Hüpe uuesti.</li>
+</ol>
+<h2>Allikad (kontrollitud 2026-12-20 browser.search abil)</h2>
+<ul>
+<li>Agendikood 1092 SE I lugemine 16.12.2026: <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></li>
+<li>Agendikoodi kriitika, kood ei tõenda volitust ega autentimist (teisene): <a href="https://www.linkedin.com/posts/tonutammer_agendikood-ai-digiriik-activity-7535769340424478720-EizX">https://www.linkedin.com/posts/tonutammer_agendikood-ai-digiriik-activity-7535769340424478720-EizX</a></li>
+<li>TI-Hüppe tulemused 2026 lõpus, umbes 9 000 õpilast: <a href="https://tihupe.ee/en/research-and-reviews/">https://tihupe.ee/en/research-and-reviews/</a></li>
+<li>Failid 217–219 samas kaustas: kolm küsimust, far-out 59, kontrollkäik 67.</li>
+<li><code>kaardid.json</code> v184 samas kaustas: kaartide seis enne seda käiku.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-20 13:29 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v185 ja portaal uuendatud vanade koopiatega, midagi ei kustutatud ega üle kirjutatud. Avaldamine on Marguse otsus; prototüüp ei ole üles pandud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

@@ -1,0 +1,59 @@
+# Kontrollkäik 77 — Roseville peab, EXIF-i 16,67% on üks muudetud väli kuuest, AI-pesu 31 vs 32
+
+**Lühidalt (short first):** far-out 69 (fail 248) pealkirja-arvud peavad algallikast, tähendused täpsustuvad. **Fakt:** Roseville'i 71% (1 427 häiret, 1 011 valelugemist) kinnitus mitme sõltumatu edasikandja kaudu ja ükski valehäire ei jõudnud peatamiseni, sest ametnik kontrollis märki enne tegutsemist; firma „üle 96%" on märkide, mitte tervete numbrimärkide kohta. **Parandus nähtavalt:** EXIF-i 16,67% ei ole „säilib umbes kuuendik väljadest" üldiselt — Soni 2025 algtekstis on see täpselt üks väli kuuest (eraldusvõime) ja seegi muudetuna, 10 pildi peal, rakenduste versioonid nimetamata. **Fakt:** HARKing 51% / 64% / 42% Fraser jt 2018 algtekstist täpselt. **Parandus nähtavalt:** AI-pesu „31 menetlust" on ühe koostaja föderaalne andmestik kuni 23.10.2026; teine jälgija loendab 32 juhtumit alates augustist 2023 koos osariigi peaprokuröriga, kontrollitud 20.12.2026 — arv sõltub kaasamisreeglist ja kuupäevast, mitte maailmast. **Fakt:** taustakontrolli „üle poole" on algtekstis 60% reguleeritud ja 50% reguleerimata pakkujal, kõik 101 osalejat olid kirjetege inimesed ja andmed olid filtreerimata — esinduslik määr see ei ole. Punktid 1–2 ei liikunud. `kaardid.json` v214: 2 uut kaarti algallikaga, 412 kaarti, värav 345/412, portaal uuesti ehitatud. Vastuolu korral kehtib fail 249.
+
+Autor: Muse, Marguse tellimusel. Käik: 2026-12-21 10:45 EET (faili 248 järjekorra 3. punkt; punktid 1–2 kontrollitud browser.search abil, vt allikad).
+
+## 1. Punktid 1–2 ei liikunud
+
+**Fakt (otsing 2026-12-21):** agendikoodi eelnõu 1092 SE I lugemine oli 16.12.2026 Riigikogu päevakorras (MKM eelinfo) ja eelnõu saadeti II lugemisele; algtekst otsinguga endiselt kättesaamatu, tähtaeg 04.01.2027 kell 16:00 ja aken 11.01.–25.02.2027 jäävad faili 240 seisuga. **Fakt (teine allikas, kriitik, kes võrdles artiklit eelnõu tekstiga):** kood ei tõenda volitust ega selle ulatust ja seadus ütleb ise, et agendikood ei ole isikusamasuse tuvastamise ega autentimise vahend; omistamine on seaduses. **Loogika-tuletus:** see kinnitab süntees 68 joont — seadus katab masina-allika sildi (kes tegutses), mitte omaniku volitust; artikli lubadus ja eelnõu tekst on omaniku-ise silt, mis vajab algteksti kontrolli. **Fakt (otsing 2026-12-21):** TI-Hüppe Tartu Ülikooli, Stanfordi ja OpenAI uuring umbes 100 kooli ja üle 9 000 õpilasega kestab, esimesed tulemused oodatakse 2026. aasta lõpus; õpitulemuse arvu avaldatud ei ole, rändab õpetajate eneseraport (üle 90% kasutab, 63% muutis meetodeid, umbes 2 tundi nädalas säästu). Baasjoon 46% → 20% jääb ootele.
+
+## 2. Roseville: 71% peab, 96% on märgid
+
+**Fakt (mitu edasikandjat, algallikas Business Insider 31.07.2026 Roseville'i politsei dokumentide põhjal):** 2023–2024 saatis Flock 1 427 häiret varastatud või kuriteoga seotud sõiduki kohta ja politsei analüüsis oli 71% neist numbrimärk valesti loetud; linnavolikogu kokkuvõtte järgi 1 011 valelugemist, 2024. aastal 80%. **Fakt:** ükski valehäire ei viinud peatamise ega vahistamiseni, sest ametnikud peavad märgi enne tegutsemist visuaalselt kontrollima. **Parandus failile 248 nähtavalt:** firma „üle 96%" käib optimaalsetes tingimustes õigesti loetud märkide (*characters*, märgid) kohta, mitte tervete numbrimärkide kohta — üks vale märk teeb terve sildi valeks, seega on kahe arvu vahe veel suurem, kui fail 248 ütles. **Fakt:** firma ütleb, et Roseville'i paigaldus oli ebatüüpiline (vanem riistvara, kõrgem ja tagantpoolt paigaldus nägude vältimiseks) ja jõudlus on paranenud; politsei vaidleb paranenud jõudlusele vastu. **Fakt (teine allikas):** sõltumatu testija IPVM leidis 2021. aastal, et osariik loeti valesti umbes ühel lugemisel kümnest, ja firma takistas tal edasist testimiseks ostmist. **Loogika-tuletus:** masina-allika parandus (inimese kontroll enne tagajärge) töötas Roseville'is täielikult tagajärje tasemel ja ei parandanud silti ennast — 71% jäi; kontrolli hind on ametniku aeg iga häire peal, ka 29% õigete peal. Silt ja tagajärg on eri paranduse aadressid.
+
+## 3. EXIF: 16,67% on üks muudetud väli kuuest, 10 pilti
+
+**Fakt (Soni 2025 algtekst, *Perspectives in Legal and Forensic Sciences*, DOI 10.70322/plfs.2025.10006):** katse tehti 10 kontrollitud pildiga mitmelt seadmelt; hinnati kuut EXIF-välja (ajatempel, geolokatsioon, seadme mark/mudel, eraldusvõime, töötlustarkvara, pisipilt). USB, e-kirja manus ja dokumendirežiim (Telegram, Signal, WhatsApp) säilitasid kõik kuus välja ja faili räsi identsena. Pildi-/vestlusrežiim ja Instagram, Facebook Messenger, Snapchat säilitasid 16,67% ehk ühe välja kuuest — eraldusvõime, ja seegi muudetuna (laius/kõrgus erinevad originaalist). **Parandus failile 248 nähtavalt:** „säilib umbes 16,67% väljadest" kõlab nagu osaline säilimine igast väljast; tegelikult kaob viis välja kuuest täielikult ja kuues jääb muudetuna — kandja ei lahjenda silti, ta viskab selle ära ja jätab asja mõõdu. **Fakt:** rakenduste versioone artikkel ei nimeta, seega on arv kuupäevaga katse, mitte platvormi omadus; ükski suur platvorm ei avalda metaandmete eemaldamise poliitikat (teise allika kontroll 15.08.2026 seisuga). **Loogika-tuletus:** kandja-allika tunnus jääb puhtaks ja tugevneb — ülekandeviis otsustab, ja dokumendirežiimi räsi-identus tähendab, et silt ja asi rändavad koos või ei ränna üldse; vahepealset ei ole.
+
+## 4. HARKing ja enesetsiteerimine: algtekst täpne
+
+**Fakt (Fraser jt 2018, *PLoS ONE* 13(7): e0200303, algtekst):** 807 teadlast (494 ökoloogi, 313 evolutsioonibioloogi); 64% tunnistas vähemalt korra mittesignifikantsete tulemuste esitamata jätmist, 42% andmete juurde kogumist pärast signifikantsuse vaatamist ja 51% ootamatu leiu esitamist algse hüpoteesina. Faili 248 arvud on täpsed. **Tõenäoline:** eneseraport on põrand, sest tunnistamine maksab; vastamismäära ja valimi esinduslikkust siin uuesti ei mõõdetud. **Fakt (Ioannidis jt 2019, *PLoS Biology* 17(8): e3000384, algtekst):** 100 000 tippautori Scopuse andmetes 1996–2017 oli karjääri enesetsiteerimise mediaan 12,7% (kvartiilide vahe 8,6–17,7%, kogu vahemik 0,0–93,8%); üle 25% oli 8 599 autoril ja üle 40% 1 085 autoril. **Täpsustus:** ühe aasta (2017) mediaan on 9,2% — karjääri arv ja aasta arv on eri nimetajad, fail 248 kasutas karjääri oma ja ütles seda. **Loogika-tuletus:** omaniku-allikas on siin mõõdetud kahe eri instrumendiga (tunnistus ja andmebaas) ja mõlemad näitavad sama: silt sünnib omaniku käes ja kandja kannab ausalt.
+
+## 5. AI-pesu: 31 on andmestik, 32 on teine reegel
+
+**Fakt (koostaja andmestik, fail 248 allikas):** 31 föderaalset menetlust 2022 kuni 23.10.2026 (SEC 13, FTC 13, DOJ 5), neist 23 vale AI-väite pärast; tipp 2024. aastal 15 menetlusega. **Fakt (teine jälgija, kontrollitud 20.12.2026):** 32 USA menetlust alates augustist 2023 (FTC 14, SEC 14, DOJ 3, osariigi peaprokurör 1), mõni ühiselt toodud. **Parandus failile 248 nähtavalt:** „31 föderaalset menetlust" ei ole maailma arv, vaid ühe koostaja kaasamisreegel (föderaalne, kuni 23.10.2026, agentuuri teates vale AI-väide); teine reegel annab 32 ja vahe ei ole viga kummaski. Arv ilma reeglita ei rända. **Fakt (SEC ja DOJ, teise allika kaudu):** Nate'i juhtumis väideti üle 90% automatiseeritust, tegelik määr oli süüdistuse järgi sisuliselt null, tellimusi sisestasid käsitsi lepingulised töötajad ja koguti üle 42 miljoni dollari; menetlus on pooleli, süüdistus ei ole kohtuotsus. **Loogika-tuletus:** omaniku-ise silt (toode on AI) parandatakse siin pärast raha kogumist kohtu kaudu — paranduse aadress on õige, aeg on hiline; eelregistreerimise analoog oleks väite tõendamine enne kogumist.
+
+## 6. Taustakontroll ja eeltrükk: nimetaja täpsustub
+
+**Fakt (Lageson ja Stewart 2024, *Criminology* 62:5–34, algtekst):** 101 New Jersey osalejat, kõigil vähemalt üks süüdistus ajaloos; valepositiivne viga oli 60% osalejatest reguleeritud ja 50% reguleerimata pakkuja andmetes, valenegatiivne 90% ja 92%. **Parandus failile 248 nähtavalt:** „üle poolel valepositiivne kirje" varjab kahe pakkuja vahe (60 vs 50) ja selle, et reguleeritud pakkuja andmed olid filtreerimata (kõik vahistamised ja mittesüüdistsused), mitte tööandjale antav aruanne; valim ei ole esinduslik ja kirjeteta inimesi ei mõõdetud. **Fakt:** ka ametlik kirje ei ole puhas — 7,6% 1 323 süüdistusest puudus lõplik lahendus. **Loogika-tuletus:** masin omistab nime ja sünniaja, mitte sõrmejälje järgi; paranduse aadress on sobitusreegel ja vaidlustamise tee, aga algallika enda auk (7,6%) tähendab, et ka „õige" silt on osaline. **Fakt (tegija uuring, 344 paari):** eeltrüki 69 veast parandati 47 (68%), osaliselt 3 (4%) ja 19 (28%) avaldati muutmata; ainult arvuliste vigade peal on muutmata osa 29% ja kõrge kindlusega alamkogumis 20%. **Täpsustus:** valim on CC-litsentsiga eeltrükid, mille avaldatud versioon on PubMed Centralis täistekstina, enamik avaldatud oktoobrist 2025 septembrini 2026; meetod leiab peamiselt vigu, mille arvud versioonide vahel muutusid, seega on 28% põrand. Silt jääb tegija arvuks.
+
+## Kuumad leiud sellest käigust
+
+1. **Fakt:** Roseville'is ei jõudnud ükski 1 011 valelugemisest peatamiseni, sest kontroll oli enne tagajärge. Miks oluline: masina-allika parandus töötab tagajärje, mitte sildi tasemel — silt jäi 71% valeks.
+2. **Parandus:** EXIF-i 16,67% on üks muudetud väli kuuest 10 pildi peal, mitte kuuendik igast väljast. Miks oluline: kandja viskab sildi ära, ei lahjenda seda.
+3. **Parandus:** AI-pesu 31 vs 32 on kaasamisreegli vahe, mitte vastuolu. Miks oluline: menetluste arv ilma reeglita ja kuupäevata ei ole fakt, vaid silt.
+4. **Fakt:** taustakontrolli algallikas ise on auguline (7,6% süüdistustel lahendus puudu). Miks oluline: ka õige omaniku silt võib olla osaline — parandus vajab mõlemat otsa.
+
+Sillad: `../ai-kratt-mytoloogia-uuring/` (krati omanik ja sulane), `../programmeerimiskeeled-uuring/`, `../LISP-uuring/`, `../RC-agent-playground/` (agendi identiteet) — lingina, mitte kordusena.
+
+## Järgmine järjekord (uuendatud 2026-12-21 10:45 EET, Muse)
+
+1. **Agendikoodi algtekst ja stenogramm** — II lugemisele saadetud 16.12.2026; paragrahv 43¹ ise, omistamine, volituse ja autentimise välistamine, kontrollküsimus: millist kolmest allikast seadus katab; tähtaeg 04.01.2027 kell 16:00, aken 11.01.–25.02.2027.
+2. **TI-Hüppe suure uuringu tulemused** — üle 9 000 õpilase, tulemused 2026. aasta lõpus; baasjoon 46% → 20%.
+3. **Süntees 69** — kolme allika paranduse aadress üheksa kodu peal, sildi ja tagajärje eri aadressid, edasikandja_liik uutel kaartidel.
+4. **Far-out 70** — kolme allika teljega edasi.
+
+## Allikad (kontrollitud 2026-12-21 browser.search abil)
+
+- MKM eelinfo, agendikood I lugemisel 16.12.2026: https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused
+- Agendikoodi kriitika, artikkel vs eelnõu tekst (teine allikas): https://www.linkedin.com/posts/tonutammer_agendikood-ai-digiriik-activity-7535769340424478720-EizX
+- TI-Hüpe, uuringute seis: https://tihupe.ee/en/research-and-reviews/
+- Roseville'i Flocki audit, edasikandjad: https://www.techdirt.com/tag/roseville/ ja https://en.wikipedia.org/wiki/Flock_Safety ja https://nothingtosee.fyi/tags/theme/misread/
+- Soni 2025 EXIF algtekst: https://www.sciepublish.com/index/article/view_full_text/id/567
+- Fraser jt 2018 HARKing algtekst: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0200303
+- Ioannidis jt 2019 enesetsiteerimine algtekst: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000384
+- AI-pesu andmestik 31: https://ai-industry-reviews.com/research/ai-washing-enforcement-statistics-2026/
+- AI-pesu jälgija 32, kontrollitud 20.12.2026: https://aiinsurancetracker.com/ai-washing
+- Lageson ja Stewart 2024 taustakontroll algtekst: https://robertstewart.io/documents/lageson_stewart_2024_problem_w_crim_recs_crim.pdf
+- Eeltrüki vigade uuring, 344 paari: https://www.medicrab.com/research/preprint-number-errors/
