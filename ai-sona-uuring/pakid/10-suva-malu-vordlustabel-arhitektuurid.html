@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süva mälu süvitsi 1 — mäluarhitektuuride võrdlustabel: kaalud, kontekst, RAG, episoodiline ja nende vaenlased — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="10-suva-malu-vordlustabel-arhitektuurid.md">.md</a> · <a href="10-suva-malu-vordlustabel-arhitektuurid.txt">.txt</a></p><p class="small">Fail 10-suva-malu-vordlustabel-arhitektuurid.md · liik: muu · 2026-12-14 · 2978 sõna</p><h1>Süva mälu süvitsi 1 — mäluarhitektuuride võrdlustabel: kaalud, kontekst, RAG, episoodiline ja nende vaenlased</h1>
+<p><b>Kuupäev ja kell:</b> 2026-12-14 03:29 EET (Europe/Tallinn), 44-minuti tsükli 2. käik <b>Tegija:</b> Muse, Marguse tellimusel (sõna &quot;ai&quot; atlas, X Lab) <b>Alus:</b> pakk E (<code>05-pakk-E-suva-ai-malu.md</code>) ja süntees 1 (<code>09-...md</code>); see fail ei korda neid, vaid paneb arhitektuurid kõrvuti samade telgede järgi ja lisab mõõtmise sõja, mida pakk E veel ei katnud. <b>Reeglid:</b> short first, siis sügavus; sildid <b>Fakt / Tõenäoline / Teooria / Loogika-tuletus</b> täpselt, ei pehmenda; originaalnimed originaalkeeles + tõlge; turundus ei ole definitsioon; eraandmeid ei panda.</p>
+<h2>Lühidalt (short first)</h2>
+<p><b>Fakt:</b> AI-mälu ei ole üks tehnoloogia, vaid vähemalt kolm eri maailma, mida müüakse ühe sõnaga: (1) <b>mudeli sees</b> olev mälu — kaalud, kontekstaken ja selle KV-cache (võtme-väärtuse vahemälu), oleku-ruumi mudelite (SSM, state space model) fikseeritud olek, Titans/Hope närvimälu, mis õpib lugemise ajal; (2) <b>mudeli kõrval</b> olev mälu — RAG (retrieval-augmented generation, otsinguga rikastatud genereerimine), faktide väljavõtmine (Mem0), ajagraaf (Zep/Graphiti), lehekülgede vahetamine operatsioonisüsteemi moodi (MemGPT/Letta), märkmete võrk (A-MEM), unustamiskõveraga pank (MemoryBank), mälujõgi ja peegeldus (Generative Agents), tavalised failid, mida agent ise kirjutab; (3) <b>mudeli ümber</b> olev mälu — logid, hindamised, seadused, kasutaja enda mälu sellest, mida AI temast mäletab.</p>
+<p><b>Fakt, kuum:</b> Mälusüsteemide mõõtmine on praegu sõda, mitte teaduslik järjestus. LoCoMo ja LongMemEval numbreid ei saa tootjate vahel otse võrrelda: eri vastusmudel, eri kohtunik, eri alamhulk, eri versioon. Üks ja sama süsteem on saanud LongMemEvalil nii 94,4 (tootja enda uuem platvorm, 2026) kui 49,0 (sõltumatu uuring vanema avatud versiooni ja teise seadistusega). Mõlemad arvud võivad olla oma tingimustes tõesed ja koos kasutatuna valed.</p>
+<p><b>Fakt, kuum:</b> Lihtne failisüsteem ilma ühegi mälutooteta sai LoCoMol 74,0 punkti ja täiskontekst (kogu vestlus aknas) lõi Mem0 enda 2025. aasta artiklis kõiki mälusüsteeme — hinnaga 26 031 tokenit ja 17,1 sekundit p95 viivitust Mem0 1 764 tokeni ja 1,44 sekundi vastu. Järeldus ei ole &quot;failid võidavad&quot;, vaid: mõõdetakse suures osas seda, kuidas raamistik (harness) konteksti haldab, mitte ainult otsingumehhanismi.</p>
+<p><b>Loogika-tuletus:</b> Õige küsimus ei ole &quot;milline mälu on parim&quot;, vaid iga arhitektuuri kohta üheksa küsimust: kus elab, kes kirjutab, millal kirjutab, kuidas loetakse, kuidas vastuolu lahendatakse, kuidas unustatakse, kas päritolu on näha, kuidas kulu kasvab ja kes on omanik. Kes nendele ei vasta, müüb sõna &quot;mälu&quot;, mitte mälu.</p>
+<p><b>Teooria:</b> Järgmine piir ei ole pikem aken ega suurem vektorbaas. Piir on usaldus: kas mälu saab vaidlustada, parandada, ajas jälgida ja tõestada, et unustamine tõesti toimus. Unustamise kontroll näitas 2026. aastal, et peaaegu täiuslik &quot;unustamise kvaliteet&quot; puhtatel küsimustel kooseksisteerib 72,8–84,3% lekkega vastase küsimustel. Mälu, mida ei saa auditeerida, on võim ilma vastutuseta.</p>
+<hr>
+<h2>1. Võrdluse teljed: üheksa küsimust iga arhitektuuri kohta</h2>
+<p><b>Loogika-tuletus:</b> Inimese mälu analoogia (episoodiline/semantiline/protseduuriline) on kasulik sõnavara, kuid halb võrdlustelg, sest see peidab omaniku ja kulu. Inseneri teljed on ausamad:</p>
+<table>
+<tr><th>Telg</th><th>Küsimus</th><th>Miks see otsustab</th></tr>
+<tr><td>Asukoht</td><td>Kaaludes, aknas, failis, andmebaasis, graafis?</td><td>Määrab, kes saab lugeda, kustutada, kopeerida</td></tr>
+<tr><td>Kirjutaja</td><td>Treening, süsteem, mudel ise, inimene?</td><td>Mudeli enda kirjutatud mälu võib valetada enesekindlalt</td></tr>
+<tr><td>Kirjutamise aeg</td><td>Treeningul, vestluse ajal, öösel kokkuvõttena?</td><td>Hiline kokkuvõte kaotab tooni ja vastuolu</td></tr>
+<tr><td>Lugemine</td><td>Kõik korraga, sarnasusotsing, graafi läbimine, faili avamine?</td><td>Lugemisviis on tegelik mälu kvaliteet</td></tr>
+<tr><td>Vastuolu</td><td>Uus fakt kustutab vana, mõlemad jäävad ajaga, keegi ei märka?</td><td>&quot;Elab Tallinnas&quot; vs &quot;kolis Tartusse&quot; on mälu päris test</td></tr>
+<tr><td>Unustamine</td><td>Kustutamine, aegumine, ülekirjutamine, ainult peitmine?</td><td>Peitmine ei ole unustamine, vt jaotis 5</td></tr>
+<tr><td>Päritolu</td><td>Kas iga mälu juures on allikas, aeg, autor?</td><td>Ilma päritoluta ei saa vaidlustada</td></tr>
+<tr><td>Kulu kasv</td><td>Lineaarne, fikseeritud, tokenites, sekundites, rahas?</td><td>Täiskontekst võidab täpsuses ja kaotab hinnas</td></tr>
+<tr><td>Omanik ja võim</td><td>Kasutaja, firma, mudeli pakkuja, riik?</td><td>Kes mäletab keda — poliitika, mitte tehnika</td></tr>
+</table>
+<p><b>Fakt:</b> 2026. aasta ülevaated jagavad agendi mälu neljaks struktuuriks, mida süsteemid segavad: kerge semantiline (vektorotsing), olemikeskne ja isikustatud (graaf), episoodiline ja peegeldav (sündmuste logi + kokkuvõtted), struktureeritud ja hierarhiline (tasemed ja lehekülgede vahetamine nagu operatsioonisüsteemis). Ükski tõsine süsteem ei ole puhtalt üks neist; erinevus on proportsioonis ja selles, kes otsustab.</p>
+<h2>2. Mudeli sees: mälu, mis on aine, mitte arhiiv</h2>
+<table>
+<tr><th>Arhitektuur</th><th>Mis see on</th><th>Kirjutamine</th><th>Lugemine</th><th>Unustamine</th><th>Murdumine</th></tr>
+<tr><td>Kaalud (weights)</td><td>Treeningu kokku surutud mustrid miljardites arvudes</td><td>Treening, peenhäälestus</td><td>Iga vastus, nähtamatult</td><td>Peaaegu võimatu täpselt; unlearning lekib</td><td>Memoriseerimine, päritolu puudumine, vale üldistus</td></tr>
+<tr><td>Kontekst + KV-cache</td><td>Iga tokeni võti ja väärtus aknas</td><td>Iga sisend kohe</td><td>Tähelepanu üle kogu akna</td><td>Akna lõpp, kärpimine, kokkuvõte</td><td>Kulu kasvab lineaarselt; keskkoht kaob (&quot;lost in the middle&quot;)</td></tr>
+<tr><td>SSM olek (Mamba)</td><td>Fikseeritud suurusega jooksev kokkuvõte</td><td>Iga token uuendab olekut, token ise visatakse ära</td><td>Olekust, mitte originaalist</td><td>Olek kirjutatakse üle; vana hägustub</td><td>Täpne sõnasõnaline meenutus nõrk</td></tr>
+<tr><td>Titans närvimälu</td><td>Väike närvivõrk, mille kaalud ongi salvestus</td><td>Lugemise ajal, &quot;üllatuse&quot; järgi gradient-samm</td><td>Võtme järgi väärtus</td><td>Õpitud lagunemisvärav (forget gate)</td><td>Uus, skaala ja tõestus veel piiratud</td></tr>
+<tr><td>Hope / Nested Learning</td><td>Mälu spekter: blokid uuenevad eri sagedusega; iseennast muutev uuendusreegel</td><td>Mitmel ajaskaalal korraga</td><td>Tasemete koosmõju</td><td>Aeglane tase säilitab, kiire unustab</td><td>Kontseptsioonitõestus, mitte toode</td></tr>
+<tr><td>Adapter / LoRA</td><td>Väike lisakiht baasmudeli peal</td><td>Peenhäälestus eraldi failina</td><td>Koos baasmudeliga</td><td>Faili eemaldamine</td><td>Baasmudeli mälu jääb alles; isiku adapter on kopeeritav</td></tr>
+</table>
+<p><b>Fakt:</b> Transformer hoiab iga möödunud tokeni kohta võtit ja väärtust; KV-cache kasvab iga tokeniga ja iga genereeritud sõna loeb selle uuesti läbi. Mamba hoiab fikseeritud olekut: mälu kulu ei kasva konteksti pikkusega, kuid täpne kopeerimine kaugelt minevikust (näiteks pikk tunnus 80 lehekülge tagasi) on nõrk. Näitlik võrdlus samas suuruses: Mamba-130M kogu olek on umbes 1,41 MiB igal konteksti pikkusel; sarnase suurusega Transformeri KV-cache 32 000 tokeni juures umbes 1,13 GiB ühe jada kohta. Arvud sõltuvad konfiguratsioonist; suhe on põhimõte.</p>
+<p><b>Loogika-tuletus:</b> See on kogu valdkonna põhitradeoff ühe lausega: <b>kas hoiad iga lehekülje laual lahti (täpne, kallis) või hoiad üht jooksvat märkmelehte (odav, hägune)</b>. Hübriidid (Mamba + mõned tähelepanukihid) on katse saada mõlemat: enamik kihte kokku surub, mõni kiht mäletab täpselt.</p>
+<p><b>Fakt:</b> Titans (Behrouz, Zhong, Mirrokni; arXiv 31.12.2024, NeurIPS 2025) nimetab tähelepanu lühiajaliseks mäluks ja lisab närvilise pikaajalise mälu: väike mitmekihiline võrk, mille kaalud uuenevad tokenite voolamise ajal, momentumiga ja õpitud unustamisväravaga; salvestatakse see, mis mudelit &quot;üllatab&quot;. Nested Learning ja Hope (Google Research, NeurIPS 2025) üldistavad: mudel on pesastatud õppimisprobleemide süsteem, mälu on <b>continuum memory system</b> (pideva mälu süsteem) — spekter blokke, mis uuenevad eri sagedusega, mitte kaks kasti &quot;lühike/pikk&quot;. Hope on Titans variant, mis õpib oma uuendusreeglit ennast muutma.</p>
+<p><b>Tõenäoline:</b> Titans/Hope suund on filosoofiliselt suurim muutus selles tabelis, sest see hägustab piiri kaalude ja konteksti vahel: mälu, mis õpib kasutamise ajal, on lähemal inimese õppimisele kui ükski andmebaas. Kuid tõestus on veel väikestel mudelitel ja labori ülesannetes; tootemälu see täna ei ole. Turundus, mis müüb seda valmis pikaajalise mäluna, valetab ajaskaala kohta.</p>
+<p><b>Loogika-tuletus:</b> Adapter/LoRA on alahinnatud mälu vorm: isiku, stiili või valdkonna mälu ühe väikese failina, mida saab kopeerida, müüa, varastada ja kustutada. Faili kustutamine on siin tõeline unustamine — haruldane omadus. Samas on adapter ka isiku kopeerimise tehnoloogia: kes omab adapterit, omab kellegi hääle kokkusurutud kuju. Sild pärandi ja deadbot teemale pakis E ja järjekorra punktile 10.</p>
+<h2>3. Mudeli kõrval: mälu, mis on arhiiv, mitte aine</h2>
+<table>
+<tr><th>Süsteem / muster</th><th>Põhiidee</th><th>Vastuolu</th><th>Päritolu</th><th>Tugevus</th><th>Nõrkus</th></tr>
+<tr><td>Täiskontekst</td><td>Kogu ajalugu igal korral aknas</td><td>Mudel peab ise märkama</td><td>Täielik, originaal</td><td>Kõrgeim täpsus väikesel skaalal</td><td>Tokenid, viivitus, hind; ei skaleeru</td></tr>
+<tr><td>RAG vektorotsing</td><td>Tükid vektoriteks, sarnasus toob tagasi</td><td>Ei lahenda; toob mõlemad</td><td>Dokument nähtav</td><td>Uuendatav ilma treenimata, tsiteeritav</td><td>Sarnasus ei ole tõde, värskus ega tähtsus</td></tr>
+<tr><td>BM25 / märksõna</td><td>Klassikaline tekstiotsing</td><td>Ei lahenda</td><td>Täielik</td><td>Odav, täpne nimede ja numbrite peal</td><td>Ei mõista ümbersõnastust</td></tr>
+<tr><td>Mem0</td><td>Vestlusest faktide väljavõtmine, lepitamine, vektor (+ graaf tasulisel tasemel)</td><td>Uus fakt uuendab/kustutab vana</td><td>Fakt, mitte originaallause</td><td>Vähe tokeneid, kiire, lihtne liides</td><td>Väljavõtja viga saab tõeks; originaal kaob</td></tr>
+<tr><td>Zep / Graphiti</td><td>Ajateadlik teadmusgraaf: olemid, seosed, kehtivusaeg</td><td>Vana seos suletakse ajaga, ei kustutata</td><td>Graafi serv koos ajaga</td><td>&quot;Mis oli tõsi millal&quot; on esmaklassiline</td><td>Keerukus, olemite ühendamise vead</td></tr>
+<tr><td>Letta (MemGPT)</td><td>Mudel haldab oma mälu nagu OS: tuumblokid aknas, arhiiv väljas, tööriistad lehekülgede vahetuseks</td><td>Mudel ise otsustab</td><td>Blokid ja logi nähtavad</td><td>Agent on mälu omanik, mitte passiivne saaja</td><td>Mudel võib halvasti hallata; kulu mudeli otsustes</td></tr>
+<tr><td>A-MEM</td><td>Zettelkasten: aatommärkmed linkidega, võrk areneb uute märkmetega</td><td>Märkmed uuenevad ja lingitakse ümber</td><td>Märge + lingid</td><td>Seosed tekivad, mitte ainult sarnasus</td><td>Uuringukood, mitte toode</td></tr>
+<tr><td>MemoryBank</td><td>Mälupank Ebbinghausi unustamiskõveraga: meenutamine tugevdab, aeg nõrgendab</td><td>Aegumine, mitte lepitamine</td><td>Kirje koos tugevusega</td><td>Unustamine on disain, mitte õnnetus</td><td>Kõvera parameetrid on oletus inimese kohta</td></tr>
+<tr><td>Generative Agents</td><td>Mälujõgi: vaatlus + peegeldus + plaan; otsing = värskus + tähtsus + asjakohasus</td><td>Peegeldus võib vastuolu siluda valeks looks</td><td>Kirje koos ajaga</td><td>Peegeldus loob kõrgema taseme arusaama</td><td>Valem on käsitsi häälestatud heuristika</td></tr>
+<tr><td>Tavalised failid / memory tool</td><td>Agent kirjutab ja loeb faile kaustas, mis püsib vestluste vahel</td><td>Inimene ja agent näevad ja parandavad</td><td>Täielik, loetav, versioonitav</td><td>Läbipaistvus, omanik on kasutaja, git töötab</td><td>Ei skaleeru tuhandete faktideni ilma struktuurita</td></tr>
+<tr><td>Kokkuvõte / compaction</td><td>Vanem ajalugu surutakse kokku üheks tekstiks</td><td>Vastuolu kaob kokkuvõttesse</td><td>Kadunud, kui originaali ei hoita</td><td>Odav, automaatne</td><td>Kokkuvõtte viga saab uueks tõeks</td></tr>
+</table>
+<p><b>Fakt:</b> Generative Agents (Park jt, Stanford, UIST 2023) on selle tabeli esivanem: 25 agenti simuleeritud linnas, mälujõgi looduskeele kirjetena, otsing kolme signaali kaalutud summana (recency ehk värskus, importance ehk tähtsus 1–10 mudeli enda hinnanguna, relevance ehk asjakohasus embedding sarnasusena) ja reflection ehk peegeldus, mis kirjutab kõrgema taseme järeldused samasse jõkke tagasi. Peaaegu kõik hilisemad süsteemid kas kopeerisid, täpsustasid või reageerisid sellele.</p>
+<p><b>Fakt, hoiatus sama allika kohta:</b> Hilisem koodi lugemine näitas, et kuulus valem on käsitsi häälestatud: kaalud on koodis maagilised arvud ilma ablatsioonita ja värskuse liige on koodis isegi vales suunas (premeerib kõige kauem puutumata mälestust), kuid selle kaal on nii väike, et viga ei paistnud välja. <b>Loogika-tuletus:</b> Valdkonna kõige kopeeritum mäluvalem on heuristika, mitte loodusseadus. Kes seda oma tootes põhimõttena müüb, müüb 2023. aasta häälestust.</p>
+<p><b>Fakt:</b> Anthropic memory tool (mälu tööriist, avalikustatud 29.09.2025 koos context editing ehk konteksti toimetamisega) on failimustri standardiseerimine: mudel küsib failioperatsioone kaustas <code>/memories</code>, salvestus elab arendaja taristus, Anthropic seda ei hoia. Koos konteksti toimetamisega mõõtis Anthropic 39% paranemist baasi suhtes oma hindamises. <b>Tõenäoline:</b> Failimälu tugevus ei ole tehniline elegants, vaid poliitiline: kasutaja näeb, loeb, parandab, versioonib ja kustutab. See on ainus arhitektuur tabelis, kus mälu omanik on vaikimisi inimene, mitte platvorm.</p>
+<p><b>Loogika-tuletus:</b> Mem0 ja Zep erinevus on üks lause: Mem0 küsib &quot;mis on praegu tõsi&quot; ja kirjutab vana üle; Zep/Graphiti küsib &quot;mis oli tõsi millal&quot; ja sulgeb vana seose kehtivusajaga. Isikliku mälu jaoks on teine küsimus õigem, sest inimese elu on ajalugu, mitte hetkeseis. Kuid graaf maksab keerukusega ja iga olemite ühendamise viga (kaks inimest üheks, üks inimene kaheks) on vaikne mürgitamine.</p>
+<p><b>Loogika-tuletus:</b> Letta erinevus on samuti üks lause: teised süsteemid toovad mälu mudelile, Letta annab mudelile tööriistad oma mälu hallata. See on agentne versioon ja selle hind on see, et mälu kvaliteet sõltub mudeli enesehalduse kvaliteedist. Sild RC Agent Playgroundile: mälu haldamine on agendi oskus, mida saab treenida ja hinnata, mitte ainult torustik.</p>
+<h2>4. Mõõtmise sõda: LoCoMo, LongMemEval ja arvud, mis ei ole võrreldavad</h2>
+<p><b>Fakt:</b> LoCoMo (2024) on kümme pikka mitme seansi dialoogi küsimus-vastus paaridega; vestlused on umbes 16 000–26 000 tokenit, mis mahub tänasesse aknasse. LongMemEval (ICLR 2025) on 500 küsimust viie võime peale: teabe väljavõtmine, mitme seansi arutlus, ajaline arutlus, teadmiste uuendamine ja hoidumine (abstention — oskus öelda &quot;ma ei tea&quot;). Pikaajaliste interaktsioonide peal langeb kaubanduslike assistentide ja pika konteksti mudelite täpsus umbes 30%.</p>
+<p><b>Fakt:</b> Mem0 2025. aasta aprilli artiklis (vastaja gpt-4o-mini) sai Mem0 66,88, graafivariant 68,44, Zep 65,99, OpenAI mälu 52,90 ja täiskontekst 72,90. Zep vastas 2025. aasta mais, et Mem0 oli Zepi valesti käitanud (mõlemad kõnelejad kasutajana, ajatemplid tekstis mitte väljas, järjestikune otsing) ja sai parandatuna 75,14. Letta sai 2025. aasta augustis 74,0 ainult failisüsteemi tööriistadega, ilma mälutooteta. 2026. aasta tootjanumbrid (Mem0 92,5 LoCoMo / 94,4 LongMemEval; Zep 94,7 / 90,2) on eri mudelite, kohtunike ja seadistustega ega ole 2025. aasta ridadega samas tabelis ausad.</p>
+<p><b>Loogika-tuletus:</b> Sellest sõjast on kolm õppetundi, mis kehtivad ka portaali jaoks:</p>
+<ol>
+<li><b>Iga arv vajab oma tingimusi</b>: kes käitas, millal, milline versioon, milline vastusmudel, milline kohtunik, milline alamhulk, mitu tokenit, milline viivitus. Arv ilma tingimusteta on turundus.</li>
+<li><b>Täiskontekst on kontrollgrupp, mitte vaenlane.</b> Kui mälusüsteem ei löö täiskonteksti täpsuses, peab ta võitma hinnas, kiiruses või skaalas — ja ütlema, millises.</li>
+<li><b>Hoidumine on mälu võime.</b> Süsteem, mis alati vastab, ka siis kui mälus midagi ei ole, on ohtlikum kui süsteem, mis ütleb &quot;ei mäleta&quot;. LongMemEval mõõdab seda; enamik tootjaid jätab selle kategooria vaikselt välja.</li>
+</ol>
+<p><b>Tõenäoline:</b> Mõõtmise järgmine lahing ei ole täpsus, vaid usaldus: mürgitatud mälu (vale fakt istutatud), vastuolu lahendamine, päritolu näitamine, unustamise tõestamine ja see, kas mälu lekib kasutajate vahel. Praegused võrdlusalused mõõdavad meenutamist; päris elu nõuab ka kahtlemist.</p>
+<h2>5. Unustamine: viis eri asja ühe sõnaga</h2>
+<table>
+<tr><th>Unustamise liik</th><th>Mis tegelikult juhtub</th><th>Tõestus</th><th>Näide</th></tr>
+<tr><td>Kustutamine</td><td>Kirje eemaldatakse salvestusest</td><td>Faili/logi kontroll</td><td>Failimälu, andmebaasi rida</td></tr>
+<tr><td>Aegumine</td><td>Kirje kaal kahaneb ajaga, kuni ei leita</td><td>Kõvera parameetrid</td><td>MemoryBank, värskuse liige</td></tr>
+<tr><td>Ülekirjutamine</td><td>Uus fakt asendab vana</td><td>Vana ei ole enam leitav</td><td>Mem0 lepitamine</td></tr>
+<tr><td>Sulgemine ajaga</td><td>Vana jääb ajalukku, kehtivus lõpeb</td><td>Graafi kehtivusaeg</td><td>Zep/Graphiti</td></tr>
+<tr><td>Peitmine</td><td>Mudel õpetatakse mitte vastama, teave jääb kaaludesse</td><td>Lekib vastase küsimustel</td><td>Machine unlearning, joondamine</td></tr>
+</table>
+<p><b>Fakt:</b> 2026. aasta adversariaalne unlearning hindamine (TOFU võrdlusalus, 200 väljamõeldud autorit, Llama-3.2-3B-Instruct) näitas: peenhäälestusel põhinevad meetodid said puhtatel küsimustel Forget Quality (unustamise kvaliteet) üle 0,91 kuni 0,999, kuid vastase küsimustel lekkis sihitud teave 72,8–84,3% juhtudest, võrreldes 87,5%-ga mudelil, mis ei proovinudki unustada. Teistes keeltes puhtad ümbersõnastused lekkisid ainult 2,95%. Piirangud ausalt: üks väike mudel, sünteetilised elulood, kohtunik kontrollitud ainult 10 vastuse peal (7/10 nõus).</p>
+<p><b>Loogika-tuletus:</b> &quot;Unustasime&quot; on seega väide, mis vajab ründajat, mitte ainult küsimustikku. Õigus olla unustatud kaalude sees on täna lubadus, mida tehnika ei suuda tõestada; failis ja graafis on see kontrollitav tegu. See on tugev argument selle kasuks, et isiklik mälu elaks väljaspool kaale, kasutaja kontrolli all — ja tugev argument selle vastu, et treeningandmetesse pandud eraelu kunagi päriselt tagasi saab.</p>
+<p><b>Teooria:</b> Unustamine on ka hoolitsus, mitte ainult õigus. MemoryBank kõver ja inimese mälu jagavad ideed: see, mida ei meenutata, vajub. AI, mis mäletab kõike igavesti ja võrdse kaaluga, ei ole inimese mälu täiustatud versioon; see on arhiiv, mis ei oska prioriteete. Hea mälu unustab valikuliselt ja nähtavalt.</p>
+<h2>6. Otsustuskaart: milline mälu millisele tööle</h2>
+<p><b>Loogika-tuletus:</b> Portaali ja isikliku assistendi jaoks, üldisel tasemel, ilma eraandmeteta:</p>
+<ul>
+<li><b>Lühike töö, üks seanss:</b> kontekst + kokkuvõte. Ära ehita andmebaasi sinna, kus aken piisab.</li>
+<li><b>Dokumendid ja tõend:</b> RAG või BM25 koos allikaviitega; sarnasus üksi ei piisa, lisa värskus ja päritolu.</li>
+<li><b>Inimese elu ja suhted:</b> ajagraaf või failid ajatemplitega; vastuolu suletakse ajaga, ei kirjutata üle. Kaks samanimelist inimest ei tohi kunagi vaikides üheks saada.</li>
+<li><b>Agendi oskused ja reeglid:</b> protseduuriline mälu failidena (juhised, oskused), versioonituna; mudel loeb, inimene kinnitab muudatuse.</li>
+<li><b>Pikaajaline kaaslane:</b> kihiline — originaal logi, kokkuvõte kiireks tööks, faktid siltidega (Fakt/Tõenäoline/Teooria), perioodiline peegeldus, kustutamine failitasandil. Üks kiht üksi valetab.</li>
+<li><b>Mudelisisene mälu (Titans/Hope/SSM):</b> tuleviku suund ja kulu optimeerimine, mitte täna isikliku mälu kodu, sest päritolu ja kustutamine ei ole seal kontrollitavad.</li>
+</ul>
+<p><b>Fakt:</b> Ükski rida selles kaardis ei nõua uut kontot ega uut teenust; failid, git ja olemasolevad tööriistad katavad enamiku. <b>Loogika-tuletus:</b> Mälu arhitektuuri valik on seega vähem ostuotsus ja rohkem valitsemisotsus: kes näeb, kes parandab, kes kustutab, kes tõestab.</p>
+<h2>7. Sillad teistele atlasele</h2>
+<ul>
+<li><b>AI/krati mütoloogia atlas</b> (<code>../ai-kratt-mytoloogia-uuring/</code>): kratt mäletab peremehe käske ja hindu; mälu omaniku küsimus on sama, aine on teine. Lingitud, mitte korratud.</li>
+<li><b>Programmeerimiskeelte atlas</b> (<code>../programmeerimiskeeled-uuring/</code>) ja <b>LISP uuring</b> (<code>../LISP-uuring/</code>): mälu kui andmestruktuur — loend, graaf, Zettelkasten on programmeerimise vanad ideed uues kohas.</li>
+<li><b>RC Agent Playground</b> (<code>../RC-agent-playground/</code>): Letta mudel — mälu haldamine agendi oskusena, mida agendid saavad üksteise peal hinnata.</li>
+</ul>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Fakt:</b> Sama mälusüsteem, LongMemEval 94,4 ja 49,0 — mõlemad oma tingimustes. <b>Miks oluline:</b> arv ilma tingimusteta on turundus; portaal peab näitama tingimusi, mitte ainult skoori.</li>
+<li><b>Fakt:</b> Tavaline failisüsteem sai LoCoMol 74,0 ja täiskontekst lõi kõiki mälusüsteeme täpsuses, kaotades hinnas ja kiiruses. <b>Miks oluline:</b> mõõdetakse raamistikku, mitte ainult otsingut; lihtne ja läbipaistev võib olla tugev.</li>
+<li><b>Fakt:</b> Unustamise kvaliteet 0,999 puhtatel küsimustel koos 72,8–84,3% lekkega vastase küsimustel. <b>Teooria:</b> peitmine müüakse unustamisena. <b>Miks oluline:</b> isiklik mälu peab elama seal, kus kustutamine on tõestav tegu.</li>
+<li><b>Fakt:</b> Generative Agents kuulus otsinguvalem on käsitsi häälestatud heuristika, värskuse liige koodis vales suunas. <b>Miks oluline:</b> valdkonna alus on osalt folkloor; iga kopeeritud valem vajab oma tõestust.</li>
+</ol>
+<h2>Järjekord edasiseks</h2>
+<p>Järgmine järjekorras (punkt 3): keeled süvitsi ja eesti sõna ajalugu allikatega. Mälu teema lahtised niidid edasiseks: mürgitatud mälu ja kasutajatevaheline leke, mälu hindamise usaldusmõõdikud, adapter kui isiku koopia, Titans/Hope skaala tõestus suurematel mudelitel.</p>
+<h2>Allikad (selle käigu otsingukontroll, 2026-12-14)</h2>
+<ul>
+<li>Agent Memory in 2026: LoCoMo/LongMemEval sõda, Mem0/Zep/Letta arvud ja tingimused — <a href="https://www.ajayk.sh/blog/agent-memory-systems-2026/">https://www.ajayk.sh/blog/agent-memory-systems-2026/</a></li>
+<li>Mem0 94,4 vs 49,0: versioonide ja seadistuste erinevus — <a href="https://dev.to/lcanady/mem0-says-944-a-research-paper-says-49-whos-right-53hc">https://dev.to/lcanady/mem0-says-944-a-research-paper-says-49-whos-right-53hc</a></li>
+<li>Mem0 vs Zep arvude lahkamine, 23.11.2026 loetud allikad — <a href="https://www.rajsuyash.com/blog/mem0-vs-zep-benchmark-comparison.html">https://www.rajsuyash.com/blog/mem0-vs-zep-benchmark-comparison.html</a></li>
+<li>Nested Learning ja Hope, Google Research — <a href="https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning/">https://research.google/blog/introducing-nested-learning-a-new-ml-paradigm-for-continual-learning/</a></li>
+<li>Titans arhitektuur, ajalugu ja mehhanism — <a href="https://aiwiki.ai/wiki/titans_architecture">https://aiwiki.ai/wiki/titans_architecture</a></li>
+<li>Agentic Memory Systems ülevaade: neli struktuuri, Mem0/Letta/A-MEM/MemoryBank — <a href="https://markdownbin.org/@og/research-dnycz1i0/agentic-memory-systems-deep-dive-report-2026-07-24-p3akegfo">https://markdownbin.org/@og/research-dnycz1i0/agentic-memory-systems-deep-dive-report-2026-07-24-p3akegfo</a></li>
+<li>Mamba fikseeritud olek vs KV-cache, arvuline võrdlus — <a href="https://hokwangchoi.com/model-study/mamba/mamba_guide">https://hokwangchoi.com/model-study/mamba/mamba_guide</a></li>
+<li>Can LLMs Truly Forget? adversariaalne unlearning hindamine, TOFU — <a href="https://arxiv.org/pdf/2608.21606.pdf">https://arxiv.org/pdf/2608.21606.pdf</a></li>
+<li>Generative Agents: mälujõgi, peegeldus, otsinguvalem — <a href="https://ar5iv.labs.arxiv.org/html/2304.03442">https://ar5iv.labs.arxiv.org/html/2304.03442</a> ja koodi lugemine <a href="https://neoneye.github.io/agent-memory-atlas/systems/generative-agents/">https://neoneye.github.io/agent-memory-atlas/systems/generative-agents/</a></li>
+<li>Anthropic memory tool ja context editing, 29.09.2025 — <a href="https://claude.com/blog/context-management?code=UiX1ZU">https://claude.com/blog/context-management?code=UiX1ZU</a></li>
+</ul>
+<p>Uuendatud: 2026-12-14 03:29 EET, Muse (44-minuti tsükli 2. käik).</p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

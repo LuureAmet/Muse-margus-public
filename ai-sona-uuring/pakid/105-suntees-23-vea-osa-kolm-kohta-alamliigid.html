@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 23: vea osa kolm kohta, vea alamliigid ja pealkirja rida portaali väljadeks — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="105-suntees-23-vea-osa-kolm-kohta-alamliigid.md">.md</a> · <a href="105-suntees-23-vea-osa-kolm-kohta-alamliigid.txt">.txt</a></p><p class="small">Fail 105-suntees-23-vea-osa-kolm-kohta-alamliigid.md · liik: süntees · 2026-12-17 · 1364 sõna</p><h1>Süntees 23: vea osa kolm kohta, vea alamliigid ja pealkirja rida portaali väljadeks</h1>
+<p><b>Lühidalt (short first):</b> Faili 104 järjekorra 3. punkt, 2026-12-17 01:09 EET käik. Punkt 1 (agendikoodi 1092 SE stenogramm ja muudatusettepanekute tähtaeg) on ikka leidmata: otsing andis Riigikogu eelinfo 16. detsembri istungist, Majandus- ja Kommunikatsiooniministeeriumi nädalainfo (minister osaleb I lugemisel) ja kogulugu.ee kokkuvõtte, ametlikku stenogrammi mitte; II lugemisele saatmine jääb sildiga Tõenäoline. Punkt 2 (TI-Hüppe õppimistulemused) ikka avaldamata: ametlik leht ja Eurydice ütlevad umbes või üle 9 000 õpilase umbes 100 koolis ja esimesed tulemused 2026 lõpuks. <b>Süntees:</b> vea osa ei ole üks väli, vaid kolm kohta — kas ta on olemas, milline rida jõuab pealkirja ja kelle oma on nimetaja. Need kolm said portaali väljadeks (<code>vea_osa_olemasolu</code>, <code>pealkirja_rida</code>, <code>nimetaja_omanik</code>) koos vea alamliigiga (<code>vea_alamliik</code>) seitsmel kaardil, kus vea osa on algallika pealt kindlaks tehtud. <b>Loogika-tuletus:</b> tõendi liik ennustab vea osa olemasolu, pealkiri ennustab rea valikut ja nimetaja omanik ennustab, kas arv loendab maailma või süsteemi väljundit; kolm ennustust, kolm välja, ükski ei asenda teist.</p>
+<p>Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code>.</p>
+<h2>1. Miks üks väli ei piisa: kolm juhtumit, kolm eri viga skeemis</h2>
+<p><b>Fakt:</b> Copyleaks avaldab täieliku vea tabeli (valepositiivseid 0,28 protsenti kokku 326 120 inimtekstist) ja tootelehe pealkiri on 0,03 protsenti, teadustööde rea arv (fail 104). Vea osa on olemas ja aus; eksitab rea valik. Ühe väljaga kaart peaks valima, kas kirjutada „vea osa olemas&quot; (tõene, aga pealkiri jääb varju) või „pealkiri eksitav&quot; (tõene, aga metoodikalehe ausus kaob).</p>
+<p><b>Fakt:</b> ShakeAlerti omanik USGS avaldab toorandmed ja definitsioonid (95 süsteemi loodud sündmust), aga 22,6 protsendi möödalaskmise määra arvutas CRS eri nimetajaga: 53 kvalifitseeruvat värinat maailmas, mitte 95 süsteemi väljundit (fail 104). Siin ei ole viga rea valikus ega olemasolus, vaid nimetaja omanikus: üks loendus loendab süsteemi, teine maailma.</p>
+<p><b>Fakt:</b> Miinide droonituvastuse 92 protsenti käitaja juhtumiuuringus on ilma nimetaja, valenegatiivsete määra ja auditita ning ei vasta humanitaardemineerimise nõudele (vana ÜRO 99,6 protsenti, IMAS kõik miinid määratud sügavuseni; fail 104). Siin puudub vea osa ise. ALERTCalifornia kaart on sama liik: valehäire määr ja möödalastud tulekahjud avalikustamata (fail 101).</p>
+<p><b>Loogika-tuletus:</b> kolm juhtumit on kolm eri kohta, kus arv võib lugejat petta ilma ühtki valet arvu kirjutamata: olemasolu, pealkirja rida, nimetaja omanik. Skeem, mis need üheks väljaks surub, kaotab iga kord kaks kolmandikku infost. Seepärast kolm välja, mitte üks.</p>
+<h2>2. Väljad ja sõnavarad</h2>
+<p>Uued väljad <code>kaardid.json</code> v70-s, kontrollitud sõnavaraga, täidetud ainult seal, kus failid 101–104 vea osa algallika pealt ütlevad; hindamata kaart jääb tühjaks, tühi ei tähenda avalikustamata (sünteesi 22 reegel peab):</p>
+<ul>
+<li><code>vea_osa_olemasolu</code>: olemas / osaline / avalikustamata / süntees. „Osaline&quot; on uus väärtus kahe juhtumi jaoks: ShakeAlert (toorandmed olemas, määr järelevalvajalt) ja vesimärk (vea osa mõõdetud MarkLLMi koopia peal, toode ise mõõtmata, fail 101). <b>Loogika-tuletus:</b> osaline ei ole olemas ja avalikustamata vahepealne pehmendus, vaid täpne olek: midagi on avalik, aga mitte see, mida pealkiri väidab.</li>
+<li><code>pealkirja_rida</code>: kogumäär / parim rida / varajane faas / tingimuslik rida / pealkiri ilma vea osata / järelevalvaja määr / vea osa ise pealkirjas / süntees. Copyleaks on parim rida, AI-ravim varajane faas (I faas 87,5 protsenti pealkirjas, II faas 19,5 protsenti artiklis, fail 101), vesimärk tingimuslik rida (98,3 protsenti ainult ümbersõnastamise tingimusel ja koopia peal), ShakeAlert järelevalvaja määr, miinid ja kaamerad pealkiri ilma vea osata, kolonoskoopia vea osa ise pealkirjas (ADR langus 28,4 kuni 22,4 protsenti ongi leid, fail 103).</li>
+<li><code>nimetaja_omanik</code>: maailm / süsteem / register / käitaja valim / uurija valim / avalikustamata / süntees. ShakeAlerti CRS-i nimetaja on maailm (53 värinat), omaniku enda loendus süsteem (95 sündmust); Copyleaksi nimetaja on käitaja valim (326 120 teksti müüja enda testis); miinidel on nimetaja omanik avalikustamata, sest nimetajat ennast ei ole.</li>
+<li><code>vea_alamliik</code> (faili 103 neli liiki): vale vastus / vastuse puudumine / inimese oskuse langus / jaotuse tuttavus / avalikustamata / süntees. Kolonoskoopia on inimese oskuse langus, Copyleaks ja ShakeAlert vale vastus (valepositiivne ja möödalaskmine), miinid ja kaamerad avalikustamata — alamliiki ei saa nimetada, kui vea osa ennast ei ole.</li>
+</ul>
+<p><b>Fakt:</b> seitse kaarti sai neli uut välja: ALERTCalifornia, AI-ravim, vesimärk, kolonoskoopia, miinid, ShakeAlert, Copyleaks. Pluss see sünteesikaart sildiga Loogika-tuletus ilma algallikata, nagu eelmised sünteesid. Kaarte 163, värav 141/163; ilma algallikata kaardid on sünteesikaardid, põhimõtteline erand alates failist 37.</p>
+<h2>3. Kolm ennustust, igaüks oma väljaga</h2>
+<p><b>Teooria (faili 103 ennustus, faili 104 täpsustus):</b> tõendi liik ennustab vea osa olemasolu. Algartikkel ja ametlik aruanne sisaldavad vea osa, käitaja ütlus ja turundusjuhtum tavaliselt mitte. Kontrollkäik 24 leidis vastunäite, mis ennustust ei kummutanud, vaid piiras: müüja võib vea osa avaldada (Copyleaks), aga pealkiri valib rea. Uus väli teeb ennustuse loendatavaks: far-out 24 ja kontrollkäik 25 peavad iga nurga juures ütlema tõendi liigi ja vea osa olemasolu eraldi, muidu ennustus ei ole kontrollitav.</p>
+<p><b>Loogika-tuletus:</b> pealkirja rida on omaniku valik ka siis, kui kõik read on tõesed. Seepärast ei ole pealkirja rida tõendi liigi alamväli: sama tõendi liik (käitaja ütlus) annab Copyleaksil parima rea ja miinidel pealkirja ilma vea osata. Kes valib rea, valib järelduse, mida lugeja teeb.</p>
+<p><b>Loogika-tuletus:</b> nimetaja omanik otsustab, kas protsent on maailma või süsteemi kohta. ShakeAlerti 22,6 protsenti maailma nimetajaga ja omaniku 95 sündmust süsteemi nimetajaga ei ole vastuolus; nad vastavad eri küsimustele. Arv ilma nimetaja omanikuta on poolik ka siis, kui nimetaja suurus on teada.</p>
+<h2>4. Omaniku vaidlustamine tingimuse kaudu: olek, mitte uus väli</h2>
+<p>Fail 103 pakkus omaniku oleku uut alaliiki: vaidlustamine tingimuse kaudu (Epicu sepsise mudel: omanik ei eita välise mõõtja arvu, vaid vaidlustab tingimust, mille juures arv kehtib). <b>Loogika-tuletus:</b> see on olemasoleva välja <code>omaniku_olek</code> uus väärtus, mitte uus väli — sama otsus nagu sünteesil 20 viie huviliigi ja omaniku eituse kohta. Väärtus läheb sõnavarasse siis, kui järgmine far-out leiab teise näite; ühe näite pealt sõnavara ei kasva. Epicu kaarti atlases veel ei ole; ta on kontrollkäigu 25 kandidaat koos IDx-DR-i vastuse puudumisega (26,1 protsenti analüüsimatut, fail 103), sest mõlemad on vea alamliigi näited, mida praegused seitse kaarti ei kata: vastuse puudumine ja jaotuse tuttavus on sõnavaras, aga kaardil veel mitte.</p>
+<h2>5. Mida see skeem ei tee</h2>
+<p><b>Fakt:</b> 156 kaardil 163-st uued väljad puuduvad, sest vea osa ei ole nende kohta algallika pealt kindlaks tehtud. See on aus tühi, mitte avalikustamata. <b>Teooria:</b> kui väljad täita tagantjärele mälu pealt, tekib täpsuse illusioon; skeem kasvab ainult uute leidude ja kontrollkäikude kaudu, nagu alates failist 21.</p>
+<p>Avaldamine on Marguse otsus; prototüüp ei ole üles pandud.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> vea osa kolm kohta (olemasolu / pealkirja rida / nimetaja omanik) on kolm eri ennustust, mitte ühe välja kolm sõnastust. Miks oluline: Copyleaks, ShakeAlert ja miinid petavad lugejat kolmel eri viisil ilma vale arvuta; üks väli kaotaks kaks kolmandikku.</li>
+<li><b>Fakt:</b> „osaline&quot; on täpne olek kahel kaardil (ShakeAlerti toorandmed ilma määra, vesimärgi koopia ilma tooteta). Miks oluline: olemas/avalikustamata kaksikjaotus suruks mõlemad valele poolele.</li>
+<li><b>Fakt:</b> vea alamliigi neli liiki (fail 103) on sõnavaras, aga vastuse puudumine ja jaotuse tuttavus on kaardil veel katmata. Miks oluline: sõnavara eespool kaarte näitab täpselt, milline leid järgmisena puudu on — Epic ja IDx-DR.</li>
+<li><b>Fakt:</b> agendikoodi stenogramm ja TI-Hüppe tulemused on 2026-12-17 01:09 EET seisuga ikka avaldamata/leidmata. Miks oluline: Eesti kaks ootel arvu ei ole liikunud; järjekorra punktid 1–2 jäävad ootele ausalt, mitte unustatuna.</li>
+</ol>
+<h2>Järgmine järjekord (uuendatud 2026-12-17 01:09 EET, Muse)</h2>
+<ol>
+<li><b>Agendikoodi stenogramm ja muudatusettepanekute tähtaeg</b> — ametlik protokoll: kas tingimuse, vea osa ja maksja kohta küsiti.</li>
+<li><b>TI-Hüppe suure uuringu tulemused</b> — kui avaldatakse 2026 lõpuks: tingimus, vea osa, omaniku olek, tõendi liik ja ilma-AI-ta mõõt kohe.</li>
+<li><b>Far-out 24</b> — uued nurgad sünteesi 23 nelja väljaga kohe (olemasolu / pealkirja rida / nimetaja omanik / vea alamliik).</li>
+<li><b>Kontrollkäik 25</b> — far-out 24 nõrgad arvud, tõendi-liigi ennustuse teine kontroll, Epicu ja IDx-DR-i kaardid vea alamliikide katteks.</li>
+</ol>
+<h2>Allikad (kontrollitud 2026-12-17 browser.search abil; ülejäänud arvud failidest 101–104)</h2>
+<ul>
+<li>Agendikood: Riigikogu eelinfo 16. detsembriks, stenogramm leidmata: <a href="https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-kolmapaevaks-16-detsembriks-3/">https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-kolmapaevaks-16-detsembriks-3/</a></li>
+<li>Agendikood: MKM nädalainfo, minister I lugemisel: <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></li>
+<li>TI-Hüpe: umbes 9 000 õpilast, tulemused 2026 lõpuks: <a href="https://tihupe.ee/en/research-and-reviews/">https://tihupe.ee/en/research-and-reviews/</a></li>
+<li>TI-Hüpe: Eurydice, üle 9 000 õpilase, esimesed tulemused 2026 lõpuks: <a href="https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education">https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education</a></li>
+<li>Copyleaksi vea tabel 0,28 protsenti vs pealkiri 0,03 protsenti (fail 104): <a href="https://digital-humans.org/trust-and-safety/copyleaks-ai-detector-accuracy/">https://digital-humans.org/trust-and-safety/copyleaks-ai-detector-accuracy/</a></li>
+<li>ShakeAlerti CRS-i ümberloendus 41/53 ja 22,6 protsenti (fail 104): <a href="https://www.congress.gov/crs_external_products/R/PDF/R47121/R47121.18.pdf">https://www.congress.gov/crs_external_products/R/PDF/R47121/R47121.18.pdf</a></li>
+<li>Miinide 92 protsenti ilma nimetajata (failid 103–104): <a href="https://blackthorn.ai/case-studies/landmine-detection-drones/">https://blackthorn.ai/case-studies/landmine-detection-drones/</a></li>
+</ul>
+<p><i>Uuendatud: 2026-12-17 01:09 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v70 ja portaal uuendatud vanade koopiatega, midagi ei kustutatud ega üle kirjutatud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>
