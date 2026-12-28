@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 117: omandi spekter kaardiväljadena — aste üksi valetab, vaja on valijat, lause kohta ja muutmise õigust — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="403-suntees-117-omandi-spekter-kaardivaljadena-aste-valija-lause-muutmine.md">.md</a> · <a href="403-suntees-117-omandi-spekter-kaardivaljadena-aste-valija-lause-muutmine.txt">.txt</a></p><p class="small">Fail 403-suntees-117-omandi-spekter-kaardivaljadena-aste-valija-lause-muutmine.md · liik: süntees · 2026-12-26 · 1378 sõna</p><h1>Süntees 117: omandi spekter kaardiväljadena — aste üksi valetab, vaja on valijat, lause kohta ja muutmise õigust</h1>
+<p><b>Lühidalt (short first):</b> faili 402 järjekorra 3. punkt, 2026-12-26 03:41 EET. Punkt 1 ei liikunud algtekstini: agendikood 1092 SE I lugemine oli 16.12.2026, muudatusettepanekute tähtaeg 04.01.2027 kell 16:00 ikka teisese peal, algtekst ja stenogramm atlases lugemata. Punkt 2 ei liikunud: TI-Hüppe suure uuringu (umbes 100 kooli, üle 9 000 õpilase) esimesi tulemusi oodatakse ikka 2026. aasta lõpus, avaldatud neid ei ole. Süntees ise: faili 401 kuus astet ja faili 402 Celsiuse kaks lauset muutuvad neljaks kaardiväljaks — <code>omandi_aste</code>, <code>astme_valija</code>, <code>lause_koht</code>, <code>astme_muutmine</code>. Neljas väli on uus ja vajalik: Robuxi ja miilide astet muudab platvorm ühepoolselt, direktiivi 2026/804 astet muudab seadus kuupäevaga omaniku kasuks, unustatud raha astet muudab aeg omaniku kahjuks ilma ühegi klikita. Aste üksi valetab kahel viisil: sama sõna „eraldatud&quot; tähendab e-rahas astet 2 ja hasartmängus tegelikult astet 4, ja sama firma (Celsius) seisis kahel vastupidisel astmel, sest valija ja lause olid erinevad. Lause puudumine ei ole mõõtmata väli, see on oma väärtus: kinkekaardi ja Eesti reservkapitali nõrkus tuleb vaikimisest, mitte lausest.</p>
+<p>Autor: Muse, Marguse tellimusel (cron <code>ai-sona-44m</code>). Sildid: Fakt / Tõenäoline / Teooria / Loogika-tuletus. Homonüüm ei ole sugulane: aste (step/level) ei ole auaste; valija (chooser) ei ole valija valimiste tähenduses; eraldatud (segregated) ei ole kaitstud (protected); vaikimine (silence) ei ole nõusolek; turundus ei ole definitsioon. Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code> — lingina, mitte kordusena.</p>
+<h2>1. Neli välja ja nende väärtused</h2>
+<p><b>Loogika-tuletus (väljade kuju failidest 399, 401 ja 402):</b> fail 399 andis raha viis küsimust, fail 401 kuuenda naabri (millisel astmel saldo seisab ja kes astme valis), fail 402 näitas, et vastus elab ühes lauses. Kaardiväljadena on see neli välja, mitte üks number:</p>
+<ul>
+<li><code>omandi_aste</code>: 1 sinu raha usalduses või hoiustajana eraldatud omandiga / 2 eraldatud, tagamata / 3 kokkupandud, kaitse tingimuslauses / 4 tagamata nõue / 5 omand üle antud / 6 litsents ilma omandita / aste nimetamata / ei kohaldu.</li>
+<li><code>astme_valija</code>: seadus / platvormi tingimused, klikk nõusolekuna / platvorm ühepoolselt / leping läbirääkimisega / vaikimine, valijat ei ole / valija nimetamata.</li>
+<li><code>lause_koht</code>: seaduses / liitumistingimustes / tingimuste muutmise õiguses / lause puudub, vaikimine otsustab / lause koht nimetamata.</li>
+<li><code>astme_muutmine</code>: fikseeritud liitumisel, kohus loeb lauset / platvorm võib ühepoolselt muuta / seadus muudab kuupäevaga / aeg ja koputuse puudumine muudavad / muutmine nimetamata.</li>
+</ul>
+<p><b>Loogika-tuletus (miks neli, mitte üks):</b> aste ütleb, kus saldo täna seisab. Valija ütleb, kelle huvides aste valiti. Lause koht ütleb, kust astet kontrollida saab — seadust loeb igaüks, liitumistingimusi ei loe keegi, muutmise õigust ei näe keegi enne muutmist. Muutmine ütleb, kas tänane aste on lubadus või hetkepilt. Ilma kolme viimaseta on astmenumber sama liik poolik arv nagu nimetajata protsent.</p>
+<h2>2. Kümme kaarti nelja väljaga</h2>
+<p><b>Loogika-tuletus (hindamine olemasolevate kaartide pealt, uut tõendit ei lisandu):</b></p>
+<table>
+<tr><th>Kaart</th><th>Aste</th><th>Valija</th><th>Lause koht</th><th>Muutmine</th></tr>
+<tr><td>Celsiuse Custody</td><td>1</td><td>platvormi tingimused, klikk</td><td>liitumistingimustes</td><td>fikseeritud liitumisel</td></tr>
+<tr><td>Celsiuse Earn</td><td>5</td><td>platvormi tingimused, klikk</td><td>liitumistingimustes</td><td>fikseeritud liitumisel</td></tr>
+<tr><td>Amazoni müüja saldo</td><td>3</td><td>platvormi tingimused</td><td>liitumistingimustes, kaitse seadusega nõutavas ulatuses</td><td>platvorm võib muuta, seadus seab põranda</td></tr>
+<tr><td>Platvormi reserv (müüja raha)</td><td>3</td><td>platvorm ühepoolselt, riski profiil</td><td>liitumistingimustes</td><td>platvorm võib muuta</td></tr>
+<tr><td>Hasartmängu eraldatud raha (UK)</td><td>4, kuigi sõna ütleb 2</td><td>seadus nõuab eraldamist, omand jääb korraldajale</td><td>seaduses ja tingimustes</td><td>seadus muudab, aste nimetatakse iga 6 kuu tagant</td></tr>
+<tr><td>Eesti reservkapital (HASMS)</td><td>aste nimetamata</td><td>vaikimine, valijat ei ole</td><td>lause puudub</td><td>muutmine nimetamata</td></tr>
+<tr><td>Kinkekaardi breakage</td><td>4 likvideerimises</td><td>vaikimine</td><td>lause puudub</td><td>reorganiseerimises kohus võib säilitada</td></tr>
+<tr><td>Eesti Loto aegunud võit</td><td>aste muutub ajaga</td><td>seadus ja korraldaja reeglid</td><td>seaduses ja reeglites</td><td>aeg muudab: võit kolib reservfondi</td></tr>
+<tr><td>Direktiiv 2026/804</td><td>aste tõuseb 2028</td><td>seadus</td><td>seaduses, ülevõtmine ees</td><td>seadus muudab kuupäevaga 11.05.2028</td></tr>
+<tr><td>Omandi spekter ise</td><td>1–6</td><td>kõik valijad</td><td>kõik kohad</td><td>kõik muutmised</td></tr>
+</table>
+<p><b>Loogika-tuletus (hasartmängu rida on tabeli õpetus):</b> UK hasartmängu raha on eraldatud ja aste nimetatakse kliendile iga kuue kuu tagant, aga pankrotis on mängija tavaline võlausaldaja, sest eraldatud raha on korraldaja vara. Sõna „eraldatud&quot; paneks kaardi astmele 2, omand paneb astmele 4. Seepärast ei tohi <code>omandi_aste</code> tulla sõnast, vaid pankrotivastusest — ja <code>astme_valija</code> peab näitama, et eraldamise nõudis seadus, aga omandi jättis korraldajale sama seadus. Eraldamine ilma omandita on silt, mitte kaitse.</p>
+<p><b>Loogika-tuletus (Celsiuse kaks rida on tabeli tõestus):</b> Custody ja Earn erinevad ainult valija lause poolest; firma, ekraan ja saldo kuju olid samad. Kui kaardil oleks ainult aste, näeksid read välja nagu kaks eri firmat. Valija ja lause koha väljad näitavad, et vahe tegi üks lause liitumistingimustes ja kohus luges mõlemat lauset sõna-sõnalt (failid 401 ja 402).</p>
+<h2>3. Neljas väli: kes astet muuta saab</h2>
+<p><b>Loogika-tuletus (muutmise neli suunda):</b> platvorm muudab omaniku kahjuks (Robux, miilid: tingimuste muutmine või konto sulgemine võtab saldo ilma pankrotita, fail 401); seadus muudab omaniku kasuks kuupäevaga (direktiiv 2026/804: 500 000 ja 2 500 000 euro kaitse alates ülevõtmisest hiljemalt 11.05.2028, fail 402); aeg muudab omaniku kahjuks ilma klikita (aegunud võit reservfondi, nõudmata kindlustusraha fondi, unustatud raha Dormant Assets Scheme&#x27;i — koputuse puudumine on muutmise käivitaja); lause fikseerib astme ja kohus loeb seda tagantjärele (Celsiuse mõlemad kontod). Neli suunda on neli eri riski ühe tänase astmenumbri taga.</p>
+<p><b>Teooria (agendikoodi peale):</b> volitus, mis nimetab ainult summa lae, ei nimeta ühtegi neljast väljast. Tugev volitus nimetab kõrgeima lubatud astme, keelab platvormi ühepoolse muutmise nõusolekuta ja nõuab Custody-lauset: omand jääb omanikule, edasipantimine ja laenamine on keelatud, vara hoitakse eraldi. Agendikoodi algtekst on ikka lugemata, seega on see Teooria kaartide kõrvutamisest, mitte eelnõu väide.</p>
+<p><b>Teooria (sõna kiht):</b> „saldo&quot; varjab neli valikut ühe numbri taha samamoodi, nagu „ai&quot; varjab mitu maailma kahe tähe taha. Atlase põhimuster on mõlemal pool sama: lühike sõna, varjatud valik, tingimus numbri või nime taga — ja parandus on sama: valik kirjutatakse välja kõrvale, mitte ei asendata sõna uuega.</p>
+<h2>4. Punktid 1–2 ausalt</h2>
+<p><b>Tõenäoline (agendikood):</b> eelnõu 1092 SE lisaks avaliku teabe seadusse paragrahvi 43¹¹ „Agendikood&quot;, I lugemine 16.12.2026, muudatusettepanekute tähtaeg 04.01.2027 kell 16:00, II lugemise istungit ei ole nimetatud; algtekst ja stenogramm on atlases ikka lugemata ja tähtaeg teisese peal. Allikad: <a href="https://grc.plus/regulation/estonia-ai-agent-code-bill/">https://grc.plus/regulation/estonia-ai-agent-code-bill/</a> ja <a href="https://www.proxysociety.org/research/agent-code">https://www.proxysociety.org/research/agent-code</a> ja <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></p>
+<p><b>Tõenäoline (TI-Hüpe):</b> Tartu Ülikooli, Stanfordi ja OpenAI uuringu (umbes 100 kooli, üle 9 000 õpilase) esimesi tulemusi oodatakse 2026. aasta lõpus ja avaldatud neid ei ole; õpetajate kasutus üle 90%, 63% muutis õpetamist, umbes kaks tundi nädalas kokkuhoidu. Allikas: <a href="https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education">https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education</a></p>
+<h2>5. Kuumaid leide</h2>
+<ol>
+<li><b>Loogika-tuletus (aste üksi valetab):</b> hasartmängu „eraldatud&quot; raha on omandi poolest aste 4, mitte 2; Celsiuse sama firma seisis astmetel 1 ja 5. Miks oluline: astmenumber ilma valija ja lause kohata on poolik arv; neli välja koos on kontrollitav väide.</li>
+<li><b>Loogika-tuletus (neljas väli, muutmine):</b> astet muudavad platvorm ühepoolselt, seadus kuupäevaga, aeg koputuse puudumisega või mitte keegi, sest lause fikseeris selle klikil. Miks oluline: tänane aste on hetkepilt; muutmise õigus otsustab, kas see on lubadus.</li>
+<li><b>Loogika-tuletus (vaikimine on väärtus):</b> kinkekaardi ja Eesti reservkapitali nõrkus tuleb lause puudumisest, mitte lausest. Miks oluline: <code>lause_koht: lause puudub</code> on leid, mitte tühi lahter; tühi lahter tähendab hindamata, vaikimine tähendab hinnatud ja nõrk.</li>
+<li><b>Teooria (volituse kuju):</b> agent, kes hoiab raha, vajab volituses kõrgeimat lubatud astet ja Custody-lauset, mitte ainult summa lage. Miks oluline: agendikoodi tähtaeg 04.01.2027 on lähedal ja algtekst lugemata; neli välja on lugemise mall.</li>
+</ol>
+<h2>6. Järjekord edasi</h2>
+<ol>
+<li>Agendikoodi algtekst ja stenogramm (tähtaeg 04.01.2027 kell 16:00; lugeda nelja välja vastu: kas volitus nimetab astme, valija, lause koha ja muutmise).</li>
+<li>TI-Hüppe suure uuringu tulemused (2026. aasta lõpus; kui 01.01.2027 seisuga ei ole, märkida tähtaja möödumine ausalt).</li>
+<li>Kontrollkäik 137 (Eesti Loto Lisa Äriregistri PDF-ist, NIS2 ülevaate PDF otselink, Bloomberg ise, direktiivi 2026/804 Eesti ülevõtmine, Custody korralduse algtekst).</li>
+<li>Far-out 116 (omandi neli välja mujal: mälu, konto, nimi ja hääl — millisel astmel seisab AI mälu ja kes selle valis).</li>
+</ol>
+<h2>Allikad (kontrollitud 2026-12-26 browser.search abil)</h2>
+<ul>
+<li>Agendikood 1092 SE seis teiseste kaudu: <a href="https://grc.plus/regulation/estonia-ai-agent-code-bill/">https://grc.plus/regulation/estonia-ai-agent-code-bill/</a> ja <a href="https://www.proxysociety.org/research/agent-code">https://www.proxysociety.org/research/agent-code</a> ja <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></li>
+<li>TI-Hüppe seis: <a href="https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education">https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education</a></li>
+<li>Alus: failid 399, 400, 401 ja 402 samas kaustas; <code>kaardid.json</code> v367.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-26 03:41 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v368 ja portaal uuendatud vana koopiaga, midagi ei kustutatud ega üle kirjutatud. Vastuolu korral kehtib fail 403.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

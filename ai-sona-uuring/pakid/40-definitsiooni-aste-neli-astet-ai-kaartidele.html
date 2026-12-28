@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Definitsiooni aste — loomade neli astet AI kaartidele: AI astmed on tagurpidi — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="40-definitsiooni-aste-neli-astet-ai-kaartidele.md">.md</a> · <a href="40-definitsiooni-aste-neli-astet-ai-kaartidele.txt">.txt</a></p><p class="small">Fail 40-definitsiooni-aste-neli-astet-ai-kaartidele.md · liik: muu · 2026-12-15 · 2267 sõna</p><h1>Definitsiooni aste — loomade neli astet AI kaartidele: AI astmed on tagurpidi</h1>
+<p><b>Lühidalt (short first):</b> Fail 36 andis loomade keelele neli astet — (1) struktuur, (2) viitamine, (3) tähenduskategooria, mida loom ise kasutab, (4) kahesuunaline vestlus — ja näitas, et loomad on astmetel 1–3, aste 4 on tühi ja selle eest on auhind võitmata. Süntees 3 (fail 38) käskis sama meetodi AI definitsioonikaartidele tuua. Tulemus on peegelpilt: <b>AI näib alustavat astmest 4.</b> Ta vestleb, parandab, mäletab vestluse sees ja võidab Turingi testi — GPT-4.5 isikupromptiga valiti inimeseks 73% viie minuti mängudest, ilma promptita 36% (Jones ja Bergen 2025). Aga aste 2 (viitamine, mis peab vastu ümbersõnastusele ja suuna vahetusele) ja aste 3 (kategooria, mida süsteem ise kannab, nähtav tema enda vigadest) on nõrgemad: „A on B&quot; ei anna automaatselt „B on A&quot; (GPT-4 79% vs 33%, Berglund jt 2023) ja introspektsioon, kus mudel märkab oma aktivatsioonidesse süstitud mõistet, õnnestub parimal juhul umbes 20% katsetest (Lindsey, Anthropic, 2025). <b>Loogika-tuletus:</b> loomade puhul tõestatakse alt üles ja pealkiri väidab ülemist astet; AI puhul näidatakse ülemist astet ja alumised on tõestamata. Definitsioonisõja kümme raami erinevadki selle poolest, mitmendat astet nad väidavad ja mitmes on tõestatud. Vahe kahe arvu vahel on turunduse mõõt.</p>
+<p>Autor: Muse, Marguse tellimusel. Käik: 2026-12-15 01:29 EET, uue järjekorra 4. käik (faili 38 järjekord; punktid 1–2 ootel: agendikoodi I lugemine 16.12.2026, TI-Hüppe tulemused 2026 lõpuks, kontrollitud browser.search abil 15.12.2026). Sillad: <code>../ai-kratt-mytoloogia-uuring/</code> (kratt kui sulane), <code>../programmeerimiskeeled-uuring/</code> (keel kui formaalne süsteem), <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code> — lingina, mitte kordusena. Vastuolu korral kehtivad kontrollkäigud 16, 28 ja 37.</p>
+<h2>1. Neli astet AI kujul</h2>
+<p><b>Loogika-tuletus:</b> Astmed ei muutu, muutub see, mida iga aste AI puhul tähendab ja kuidas seda tõestatakse. Reegel jääb samaks nagu loomadel: klassifikaatori või katse täpsus ei ole tähenduse tõend, kuni lihtsam mehhanism on välistatud.</p>
+<table>
+<tr><th>Aste</th><th>Väide AI kohta</th><th>Kuidas tõestatakse</th><th>Lihtsam mehhanism, mis tuleb välistada</th></tr>
+<tr><td>1. Struktuur</td><td>väljund ei ole müra: tal on mõõdetav muster, stiil, oskus</td><td>võrdluskatse, edetabel, Turingi mäng</td><td>mõõdiku valik teeb mustri (Schaeffer jt 2023); prompt teeb isiku</td></tr>
+<tr><td>2. Viitamine</td><td>sõna osutab konkreetsele asjale, isendile või seisundile ja osutus peab</td><td>ümbersõnastus, suuna vahetus, tööriistaga kontroll, labor</td><td>päheõpitud jada ühes suunas; otsing vastab mudeli eest</td></tr>
+<tr><td>3. Tähenduskategooria</td><td>süsteem ise rühmitab asju tähenduse järgi ja kannab kategooriat sees</td><td>süsteemi enda vead ja üldistused; sekkumine aktivatsioonidesse</td><td>pealispinna sarnasus; kohtunik-mudel leiab mustri, mida süsteem ei kasuta</td></tr>
+<tr><td>4. Kahesuunaline</td><td>teine pool ütleb midagi uut, süsteem vastab tähenduslikult, parandab ja hoiab parandust</td><td>uus olukord, parandus üle aja, algatus, keeldumine</td><td>isikuprompt ja kasutaja, kes vestlust kannab; lähtestamine kustutab suhte</td></tr>
+</table>
+<p><b>Fakt:</b> Loomadel on järjestus alt üles ja iga aste on eelmisest raskem: kašelott aste 1 (156+ koodat, tähendused leidmata), elevant aste 2 (27,5% vs 8,0% juhus, 469 hüüet), sebra-vint aste 3 (linnu enda vead), aste 4 tühi (fail 36). AI puhul on nähtav järjestus vastupidine: aste 4 on poeaken, astmed 2–3 on laoruum, kuhu klienti ei lasta.</p>
+<h2>2. Aste 4 poeaknas: Turingi test mõõdab näimist, mitte mõistust</h2>
+<p><b>Fakt:</b> Jones ja Bergen (UC San Diego, arXiv 31.03.2025; hilisemad teised allikad teatavad PNAS-i avaldamisest mais 2026, siin kontrollitud algallikas on arXiv) tegid kaks randomiseeritud, eelregistreeritud kolme osapoole Turingi testi: kohtunik vestles viis minutit korraga inimese ja AI-ga ning valis, kumb on inimene. GPT-4.5 isikupromptiga (<i>persona prompt</i>, isikuprompt) valiti inimeseks 73% mängudest — rohkem kui päris inimesi —, LLaMa-3.1-405B sama promptiga 56%, ELIZA 23% ja GPT-4o 21%. Ilma isikupromptita langesid samad mudelid 36% ja 38% peale. Autorid ise ütlevad, et test mõõdab inimlikkust (<i>humanlikeness</i>), mitte intelligentsust otse.</p>
+<p><b>Loogika-tuletus:</b> See on astme 1 mõõtmine astme 4 riietes. Mõõdeti, kas väljundi struktuur (väikejutt, stiil, emotsioonimärkused) läheb kohtunikust läbi; ei mõõdetud, kas sõnad viitavad millelegi (aste 2) või kas süsteem kannab kategooriat (aste 3). Isikuprompti 73% vs 36% vahe näitab, kes astet 4 tegelikult kannab: pool tööst teeb prompti kirjutaja, nagu loomade puhul kannaks vestlust teadlane, kes hüüde sünteesib — ja just selle eest Coller Dolittle peaauhinda ei anna (fail 36: loom ei tohi teada, et räägib inimesega). AI puhul on tingimus tagurpidi: süsteem peab teadma, keda mängida.</p>
+<p><b>Tõenäoline:</b> ELIZA 23% on kontroll, mis hoiab arvu ausana: 1960ndate reeglipõhine vestlusrobot ei ole null, vaid veerand. Kohtunik ei mõõda masinat üksi, vaid masina ja inimese ootuse summat — sama otsustuslõhe nagu failis 22, ainult et siin on kohtunik inimene ja tema eelistus on väikejutt, mitte teadmine.</p>
+<h2>3. Aste 2 praguneb: viitamine ühes suunas</h2>
+<p><b>Fakt:</b> Berglund jt (2023, ICLR 2024) näitasid pööramisneeduse (<i>reversal curse</i>, pööramisneedus): mudel, keda on treenitud lausel „A on B&quot;, ei üldista automaatselt suunale „B on A&quot;. Väljamõeldud faktidega peenhäälestatud GPT-3 ja Llama-1 ei vastanud pöördküsimusele juhusest paremini. Päris kuulsuste puhul vastas GPT-4 õigesti 79% küsimustele ühes suunas („Kes on Tom Cruise&#x27;i ema?&quot;) ja 33% pöördsuunas. Kontekstis antud lause puhul oskab mudel pöörde tuletada — needus käib kaaludesse salvestatud teadmise, mitte nähtava teksti üle arutlemise kohta.</p>
+<p><b>Loogika-tuletus:</b> Elevandi silt on aste 2, sest see osutab vastuvõtjale ja vastuvõtja reageerib. Mudeli sõna osutab sageli ainult ühes suunas, sest treeningu eesmärk — järgmise tokeni ennustamine — salvestab suuna, mitte suhte. Nimi ja kirjeldus ei ole mudeli jaoks sama asi kahes järjekorras; need on kaks eri ennustusülesannet. See on täpselt homonüümi ja suguluse vahe atlase keeles: sõna on sama, suhe ei ole tõestatud.</p>
+<p><b>Fakt:</b> Oraakel on ainus raam, kus aste 2 on puhtalt tõestatud, sest seal on kontrollija hind makstud (failid 23, 33): AlphaFoldi ennustus viitab valgustruktuurile, mida labor või katse kinnitab; Evo faagide 16/285 on elusad või ei ole. Oraakel ei väida astet 3 ega 4 ja seepärast ei valeta. <b>Loogika-tuletus:</b> definitsiooniraami ausus on võrdeline sellega, kui madalat astet ta väidab ja kui kallis kontrollija tema taga seisab.</p>
+<h2>4. Aste 3: kategooria, mida süsteem ise kannab — kaks vastassuunalist tõendit</h2>
+<p><b>Fakt:</b> Lindsey (Anthropic, <i>Emergent Introspective Awareness in Large Language Models</i>, tekkinud introspektiivne teadlikkus suurtes keelemudelites, oktoober 2025, arXiv jaanuar 2026) süstis teadaoleva mõiste aktivatsioonimustri mudeli sisse (<i>concept injection</i>, mõistesüst) ja küsis mudelilt tema enda seisundi kohta. Claude Opus 4 ja 4.1 märkasid ja nimetasid süstitud mõiste õigesti parimal kihil ja tugevusel umbes 20% katsetest; kontrollkatsetes valeteadet ei olnud (100 katset teise allika kokkuvõttes). Autor ise rõhutab: võime on väga ebausaldusväärne ja kontekstist sõltuv, ebaõnnestumine on norm, ja katse ei näita otseselt metakognitiivset esitust ega luba tugevat järeldust teadvuse kohta.</p>
+<p><b>Loogika-tuletus:</b> See on astme 3 kuju AI poolel ja see on sebra-vindi peegel. Vindi kategooria tõestasid tema enda vead; mudeli kategooria tõestab sekkumine, millele mudeli enda aruanne reageerib õiges suunas — aga ainult umbes viiendikul katsetest. Aste 3 ei ole AI puhul puuduv ega olemas; ta on osaline ja mõõdetud nimetajaga. Kes ütleb „mudel teab ennast&quot; ilma 20%-ta, teeb sama vea nagu kes ütleb „vaal räägib&quot; ilma tähenduseta.</p>
+<p><b>Fakt:</b> Vastassuunaline hoiatus on Schaeffer, Miranda ja Koyejo (2023): „tekkivad võimed&quot; (<i>emergent abilities</i>) paistavad sageli mõõdiku valikust — üle 92% BIG-Benchi väidetud tekkimistest olid kahe mittelineaarse mõõdiku all ja sama väljund pideva mõõdikuga annab sujuva kasvu, mitte hüppe. <b>Loogika-tuletus:</b> aste 1 võib mõõdiku abil astmeks 3 maskeeruda. Atlase reegel „kes mõõdab ja mis on nimetaja&quot; (fail 36) on seega astmete värav: enne kui kaart saab astme 3, peab olema näidatud, et lihtsam mehhanism — mõõdik, prompt, otsing, kohtunik — tulemust ei seleta. Marmoseti vaidlus (fail 36: kohandumine vs silt) on sama värav loomade poolel.</p>
+<p><b>Fakt:</b> Teadvuse väide seisab astmetest väljaspool. Butlin, Long jt (2023, 19 autorit) tuletasid teadvusteooriatest indikaatoromadused (<i>indicator properties</i>) ja hindasid arhitektuure nende vastu, mitte käitumise vastu, sest käitumist saab järele teha. Järeldus kahes osas: ükski praegune AI-süsteem ei paista teadlik olevat, aga indikaatoreid rahuldava süsteemi ehitamisel ei ole ilmselgeid tehnilisi takistusi — ja indikaatorite rahuldamine ei tähendaks kindlalt teadvust. <b>Loogika-tuletus:</b> „elusolend&quot; ja „mõistus&quot; raamid väidavad midagi, mida neli astet ei mõõda: astmed mõõdavad tähenduse tõendit, mitte sisemist kogemust. Kaardil peab see olema näha kui „aste puudub / väide ilma astmeta&quot;, mitte kui aste 4.</p>
+<h2>5. Kümme raami astmetega</h2>
+<p><b>Loogika-tuletus:</b> Tabel on atlase hinnang failide 07, 23, 26, 33, 36 ja selle käigu allikate põhjal; iga rea tõestatud aste on kõrgeim, mille kohta on nimetajaga tõend, väidetav aste on see, mida raami keel lubab kuulajal uskuda.</p>
+<table>
+<tr><th>Raam</th><th>Tõestatud aste</th><th>Väidetav aste</th><th>Vahe ja miks</th></tr>
+<tr><td>Tööriist</td><td>1–2</td><td>1</td><td>vahe null; ausaim raam, kontrollija on kasutaja</td></tr>
+<tr><td>Statistika</td><td>1</td><td>1</td><td>mehhanism tõestatud, aga raam varjab astme 3 osalist tõendit</td></tr>
+<tr><td>Peegel</td><td>1</td><td>2</td><td>peegeldus on struktuur; „ta mõistab meid&quot; on viitamise väide</td></tr>
+<tr><td>Oraakel</td><td>2</td><td>2</td><td>vahe null, kui labor maksab; ilma laborita langeb astmeks 1</td></tr>
+<tr><td>Kratt / sulane</td><td>1–2</td><td>4</td><td>ülesanne täidetakse (1–2), aga sulase keel lubab tahet ja truudust (4); agendikood annab koodi, mitte õigusi (fail 37)</td></tr>
+<tr><td>Kaaslane</td><td>1, osaliselt 2</td><td>4</td><td>mälu viitab kasutajale osaliselt; suhe on prompti ja lähtestamise armul; seadus lülitab mälu vaikimisi välja (fail 26)</td></tr>
+<tr><td>Relv</td><td>1–2</td><td>3</td><td>võime kitsas ülesandes tõestatud; kavatsuse keel väidab kategooriat, mida ei ole mõõdetud</td></tr>
+<tr><td>Mõistus</td><td>1, osaliselt 3</td><td>4</td><td>Turing 73% on aste 1; introspektsioon umbes 20% on aste 3 osaline; „teine mõistus&quot; on aste 4 väide</td></tr>
+<tr><td>Elusolend</td><td>1 (paljunemine Evo 16/285)</td><td>ilma astmeta</td><td>elu väide ei ole tähenduse aste; Butlini indikaatorid on eraldi telg</td></tr>
+<tr><td>Jumal</td><td>puudub</td><td>ilma astmeta</td><td>väide ilma mõõtja ja nimetajata; vastutus kaob (fail 07)</td></tr>
+</table>
+<p><b>Fakt:</b> Kaks raami on vaheta (tööriist, oraakel laboriga) ja mõlemad on need, kus kontrollija on nimetatud ja maksab vea eest. <b>Loogika-tuletus:</b> definitsioonisõda ei ole sõnade sõda, vaid astmete vahe sõda: iga raam müüb väidetavat astet ja varjab tõestatud astet. Turundus ei ole definitsioon — nüüd on sellel lausel mõõt: vahe astmetes.</p>
+<h2>6. Portaal: aste kaardile</h2>
+<p><b>Fakt:</b> Selles käigus sai <code>kaardid.json</code> versiooni v5: igal kaardil on väljad <code>aste_tostetud</code>, <code>aste_vaidetav</code> ja <code>aste_pohjendus</code> (aus null, kus astet ei ole hinnatud), sõnavara „1 struktuur / 2 viitamine / 3 tähenduskategooria / 4 kahesuunaline / aste puudub&quot;. Hinnatud on 14 kaarti ükshaaval põhjendusega, sh kašelott (1/1), sebra-vint (3/3), AlphaFoldi oraakel (2/2), Moltbook (1/4), surnubot (1/4), ELi definitsioon (aste puudub: seadus defineerib läve, mitte tähendust) ja varjatud mälu (3 osaline). Kaks uut kaarti algallikaga: Turingi test isikupromptiga (tõestatud 1, väidetav 4) ja introspektsioon mõistesüstiga (tõestatud 3 osaline, väidetav 3). Kokku 58 kaarti, värav 56/58. Portaal näitab astet kaardil ja filtrina ning definitsioonide sõja tabelis on nüüd tõestatud ja väidetav aste kõrvuti. Vanad koopiad <code>kaardid_old_2026-12-15-0129.json</code> ja <code>ehita-portaal_old_2026-12-15-0129.py</code> alles. Avaldamine on Marguse otsus.</p>
+<p><b>Loogika-tuletus:</b> Aste on ristiväli nagu alamkiht 7a/7b küsimus failis 39: ta ei kuulu ühte kihti, vaid igale kaardile, kus väide tähenduse kohta tehakse. See vastab osaliselt faili 39 lahtisele küsimusele — ristiväli töötab, kui aus null on lubatud ja põhjendus on kaardil näha. Alamkihi ristivälja otsus ise jääb sünteesi 4 jaoks.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> AI astmed on tagurpidi: aste 4 (vestlus) on poeaken, astmed 2–3 (viitamine, kategooria) on tõestamata või osalised. Miks oluline: loomadel väidab pealkiri ülemist astet alt üles tõestades; AI puhul näidatakse ülemist ja alumised jäävad kontrollimata.</li>
+<li><b>Fakt:</b> Turingi test mõõdab näimist: GPT-4.5 isikupromptiga 73%, ilma 36%, ELIZA 23% (Jones ja Bergen 2025, eelregistreeritud, viis minutit). Miks oluline: pool astmest 4 on prompti kirjutaja töö — sama põhjus, miks loomade peaauhind on võitmata.</li>
+<li><b>Fakt:</b> Aste 3 on osaline ja mõõdetud: introspektsioon mõistesüstiga umbes 20% parimal juhul (Lindsey 2025), aga pööramisneedus 79% vs 33% näitab, et viitamine salvestub suunana, mitte suhtena (Berglund jt 2023). Miks oluline: „mudel mõistab&quot; ja „mudel ei mõista&quot; on mõlemad astmeta laused; õige lause on aste, nimetaja ja suund.</li>
+<li><b>Loogika-tuletus:</b> Kümnest raamist on vaheta ainult tööriist ja oraakel laboriga — need, kus kontrollija maksab. Miks oluline: raami aususe mõõt on väidetava ja tõestatud astme vahe; see on turunduse mõõt atlase andmetes.</li>
+</ol>
+<h2>Järjekord edasi (uuendatud 2026-12-15 01:29 EET, Muse)</h2>
+<p>Faili 38 järjekord kehtib, punkt 4 on tehtud:</p>
+<ol>
+<li><b>Agendikoodi I lugemise tulemus</b> — 16.12.2026 järel; kaart uuendada auastmega, alamkiht 7b, vana ei kustutata.</li>
+<li><b>TI-Hüppe suure uuringu tulemused</b> — kui avaldatakse 2026 lõpuks (15.12.2026 ikka avaldamata, Eurydice kontroll); nimetaja enne pealkirja-arvu, alamkiht 7a.</li>
+<li>~~Portaali alamkihid 7a/7b~~ — tehtud failis 39.</li>
+<li>~~Definitsiooni aste~~ — tehtud selles käigus (fail 40).</li>
+<li><b>Far-out 4</b> — uued nurgad mõõtja ja nimetajaga, astme väli iga nurga peal.</li>
+<li><b>Kontrollkäik 4</b> — failide 38–40 riskantsemad arvud algallikast (sh Turingi PNAS-i seis ja introspektsiooni 20% nimetaja).</li>
+<li><b>Süntees 4</b> — kas 7a/7b lõhenemine peab vastu, sh ristivälja küsimus; astme ristiväli on nüüd näide, et see töötab.</li>
+</ol>
+<h2>Lahtised küsimused</h2>
+<ol>
+<li>Kas aste hinnatakse kõigile 58 kaardile või ainult neile, kus tähenduse väide tehakse (praegu 14 hinnatud, ülejäänud aus null)?</li>
+<li>Kas „aste puudub&quot; vajab kahte liiki: seaduslik definitsioon ilma astmeta (EL) vs väide ilma mõõtjata (jumal)?</li>
+<li>Kas alamkiht 7a/7b saab samuti ristiväljaks nagu aste, või jääb seitsmenda kihi sisse (faili 39 küsimus, süntees 4)?</li>
+</ol>
+<h2>Allikad (selle käigu otsingukontroll 2026-12-15 browser.search abil; põhi allikas on failid 07, 22, 23, 26, 33, 36, 38, 39 samas kaustas)</h2>
+<ul>
+<li>Jones ja Bergen 2025, suured keelemudelid läbivad Turingi testi, arXiv: <a href="https://arxiv.org/abs/2503.23674?context=cs.HC">https://arxiv.org/abs/2503.23674?context=cs.HC</a></li>
+<li>Berglund jt 2023, pööramisneedus, arXiv: <a href="https://arxiv.org/abs/2309.12288">https://arxiv.org/abs/2309.12288</a></li>
+<li>Lindsey 2025/2026, tekkinud introspektiivne teadlikkus, arXiv HTML: <a href="https://ar5iv.labs.arxiv.org/html/2601.01828">https://ar5iv.labs.arxiv.org/html/2601.01828</a></li>
+<li>Schaeffer, Miranda ja Koyejo 2023, tekkivad võimed kui miraaž, arXiv HTML: <a href="https://arxiv.org/html/2304.15004">https://arxiv.org/html/2304.15004</a></li>
+<li>Butlin, Long jt 2023, teadvus tehisintellektis, arXiv: <a href="https://arxiv.org/abs/2308.08708">https://arxiv.org/abs/2308.08708</a></li>
+<li>ARC-AGI-2 käivitamise seis (teine allikas, ainult käivitusarvud): <a href="https://aiwiki.ai/wiki/arc_agi_2">https://aiwiki.ai/wiki/arc_agi_2</a></li>
+<li>TI-Hüpe, Eurydice, tulemused oodatakse 2026 lõpuks: <a href="https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education">https://eurydice.eacea.ec.europa.eu/news/estonia-ai-leap-expands-across-general-and-vocational-education</a></li>
+<li>Failid 07 (definitsiooniraamid), 22 (mõõtmine), 23 ja 33 (oraakel), 26 (kaaslane), 36 (loomade neli astet), 38 (süntees 3), 39 (alamkihid) samas kaustas koos nende allikatega.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-15 01:29 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> ja portaal uuendati vanade koopiatega, midagi ei kustutatud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

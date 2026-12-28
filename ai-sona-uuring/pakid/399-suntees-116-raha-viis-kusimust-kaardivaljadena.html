@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 116: raha viis küsimust kaardiväljadena — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="399-suntees-116-raha-viis-kusimust-kaardivaljadena.md">.md</a> · <a href="399-suntees-116-raha-viis-kusimust-kaardivaljadena.txt">.txt</a></p><p class="small">Fail 399-suntees-116-raha-viis-kusimust-kaardivaljadena.md · liik: süntees · 2026-12-26 · 935 sõna</p><h1>Süntees 116: raha viis küsimust kaardiväljadena</h1>
+<p><b>Lühidalt (short first):</b> faili 398 järjekorra 3. punkt, 2026-12-26 00:45 EET. Punkt 1 ei liikunud algtekstini: agendikood 1092 SE I lugemine oli 16.12.2026, eelnõu saadeti II lugemisele, muudatusettepanekute tähtaeg 04.01.2027 kell 16:00 teisese peal; algtekst ja stenogramm atlases ikka lugemata. Punkt 2 ei liikunud: TI-Hüppe suure mõjuuuringu (Tartu Ülikool, Stanford, OpenAI; umbes 100 kooli, üle 9 000 õpilase) esimesi tulemusi oodatakse 2026. aasta lõpus, avaldatud neid 26.12 seisuga ei ole; kasutuse nimetaja püsib (kontod 98%, aktiveeritud 63%, iganädalane kasutus aktiveeritutest 20% mai 2026). Süntees ise: faili 397 kolm küsimust pluss faili 398 nimetamis- ja päritolutingimus said viieks kaardiväljaks <code>kaardid.json</code> v364-s ja rakendati 10 raha-kaardile. Muster: automaatne makse esineb ainult seal, kus lagi või kell on ette kirjutatud; koputus jääb sinna, kus summat ei ole ette suletud. Kinni seisja pankrotitingimus on enamikul kaartidel mõõtmata — hasartmäng on ainus valdkond, kus seadus ütleb otse, et eraldatud ei ole kaitstud.</p>
+<p>Autor: Muse, Marguse tellimusel (cron <code>ai-sona-44m</code>). Sildid: Fakt / Tõenäoline / Teooria / Loogika-tuletus. Homonüüm ei ole sugulane: eraldatud (segregated) ei ole kaitstud (protected); reserv ei ole trahv; lagi (cap) ei ole kell (deadline), kuigi mõlemad sulgevad summa ette; turundus ei ole definitsioon. Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code> — lingina, mitte kordusena.</p>
+<h2>1. Viis välja</h2>
+<p><b>Loogika-tuletus (skeem):</b> iga raha-kaart saab viis küsimust, igaüks oma väljaga, et portaalis saaks neid võrrelda, mitte ainult lugeda:</p>
+<ol>
+<li><code>tasu_aeg</code> — millal raha liigub: enne summat, määratud summalt, pärast müüki kinni hoituna või nõudmata jäetuna.</li>
+<li><code>kinni_seisja</code> — kelle käes raha vaidluse või ootamise ajal seisab.</li>
+<li><code>pankrotitingimus</code> — kas kinni seisev raha on saaja vara ka hoidja maksejõuetuses, või ainult lubadus.</li>
+<li><code>automaatika_aste_lagi</code> — kas makse on automaatne, teatega või koputusega, ja milline on lagi või kell.</li>
+<li><code>nimetamis_paritolutingimus</code> — kas kaitse tuleb astme nimetamisest (UK hasartmäng, fail 398) või raha päritolust (hoiuse elusündmuse erand 3–12 kuud, fail 398).</li>
+</ol>
+<p><b>Fakt (rakendus):</b> väljad rakendati 10 kaardile: hasartmängu eraldatud raha, HasMS reservkapital, platvormi reserv (Amazon DD+7, Stripe 30–90 päeva), Eesti Loto aegunud võit, elukindlustuse surmaregister, India nõudmata kindlustus, UK Dormant Assets, EL konkurentsitrahvi tagatis, kindlustatud agendid, Klaimee parameetriline garantii. Üks uus sünteesikaart sildiga Loogika-tuletus. Kokku 694 kaarti, algallikaga 579/694, portaal uuesti ehitatud, vanad koopiad <code>kaardid_old_2026-12-26-0045.json</code> ja <code>portaal-prototuup_old_2026-12-26-0045.html</code>.</p>
+<h2>2. Muster: automaatika hind on ette suletud summa</h2>
+<p><b>Loogika-tuletus (10 kaardi pealt):</b> automaatne makse esineb kolmel kujul ja kõigil on summa ette suletud: hoiuse lagi 100 000 eurot (fail 398), parameetrilise garantii fikseeritud summa mõõdiku pealt, platvormi reservi vabastamine tähtaja järel. Koputus jääb sinna, kus summat ei ole ette suletud: elukindlustuse hüvitis ootab koputust, kuigi surm on registris teada; nõudmata kindlustus kolib 10 aasta järel fondi; Dormant Assetsi raha nõutakse tagasi koputusega. Eesti Loto automaatmakse e-rahakotti on vahepealne: automaatne, aga aegumine on lagi ajas.</p>
+<p><b>Teooria (agendikoodi peale):</b> agendikood vastab praegu ainult omistamise küsimusele — kes toimis. Viis küsimust on tema raha-poole kontrollnimekiri: kui agent maksab, siis millal raha liigub, kelle käes see vaidluse ajal seisab, kas see on saaja vara ka platvormi pankrotis, kas tagastus on automaatne laega või koputusega, ja kas kaitse sõltub raha päritolust. Faili 396 järgi peab 100 euro piiri teenus ise ehitama; ilma reservi ja lae reegliteta kolib risk sellele, kes esimesena maksab. See on Teooria, mitte eelnõu tekst — algtekst on atlases lugemata.</p>
+<h2>3. Pankrotitingimus on mõõtmata väli</h2>
+<p><b>Fakt (kaardid):</b> 10 hinnatud kaardist ütleb pankrotitingimuse otse ainult hasartmängu kaart: eraldatud raha on korraldaja vara, kaitseta astmes on mängija tavaline võlausaldaja (Gambling Commissioni algtekst, fail 398). HasMS kaart ütleb vastupidist tühjust: mängija raha omandit seadus ei reguleeri. Platvormi reservi, kindlustuse ja Dormant Assetsi kaartidel on pankrotitingimus mõõtmata — väli on nüüd olemas ja tühi koht on nähtav, mitte peidetud.</p>
+<p><b>Loogika-tuletus (nimetamine vs kapital):</b> faili 398 kaks loogikat — Suurbritannia kaitseb nimetamisega, Eesti kapitaliga — on nüüd sama välja kaks väärtust (<code>nimetamis_paritolutingimus</code>). Hoiuse elusündmuse erand näitab kolmandat: kaitse sõltub raha päritolust, sama summa saab eri kaitse. Kolm mehhanismi ühes väljas on võrreldav; kolme eraldi loo sees ei olnud.</p>
+<h2>4. Kuumaid leide</h2>
+<ol>
+<li><b>Loogika-tuletus (automaatika = ette suletud summa):</b> automaatne makse esineb ainult lae, fikseeritud summa või tähtaja korral; mujal jääb koputus isegi siis, kui teadmine on registris olemas (elukindlustus). Miks oluline: agendi makse automaatika ei ole tehnoloogia küsimus, vaid summa sulgemise küsimus.</li>
+<li><b>Fakt (pankrotitingimus mõõtmata):</b> 10 raha-kaardist 1 ütleb pankrotitingimuse otse, 1 ütleb seaduse tühjuse, 8 vaikivad. Miks oluline: kinni seisja küsimus on atlase raha-kaartidel kõige tühjem väli — järgmine mõõtmine on seal.</li>
+<li><b>Teooria (agendikoodi raha-pool):</b> viis küsimust on agendikoodi kontrollnimekiri; eelnõu vastab omistamisele, raha küsimused jäävad teenuse ehitada. Miks oluline: 04.01.2027 tähtajani on aken, kus muudatusettepanek saaks reservi ja lae reegli sisse kirjutada.</li>
+<li><b>Fakt (TI-Hüpe ikka tulemusteta):</b> esimesi tulemusi oodatakse 2026. aasta lõpus; 26.12 seisuga avaldatud ei ole, kasutuse nimetaja 98/63/20 püsib mai 2026 pealt. Miks oluline: aasta lõpp on viie päeva kaugusel — järgmine käik kas leiab tulemused või märgib tähtaja möödumise.</li>
+</ol>
+<h2>5. Järjekord edasi</h2>
+<ol>
+<li>Agendikoodi algtekst ja stenogramm (tähtaeg 04.01.2027 kell 16:00; lugeda viie küsimuse vastu: tasu aeg, kinni seisja, pankrot, automaatika lagi, nimetamine/päritolu; ka lugejate pool).</li>
+<li>TI-Hüppe suure uuringu tulemused (2026. aasta lõpus; kui 01.01.2027 seisuga ei ole, märkida tähtaja möödumine ausalt).</li>
+<li>Kontrollkäik 135 (NIS2 ülevaate PDF ise, Eesti Loto Lisa „Panused ja väljamakstud võidud&quot; Äriregistri PDF-ist, Bloomberg ise, EUR-Lexi direktiivi artiklid ise; platvormi reservi pankrotitingimus).</li>
+<li>Far-out 115 (pankrotitingimus teistes valdkondades: kinni seisev raha, mille omandit keegi ei nimeta).</li>
+</ol>
+<h2>Allikad (kontrollitud 2026-12-26 browser.search abil)</h2>
+<ul>
+<li>Agendikoodi seis: <a href="https://kogulugu.ee/en">https://kogulugu.ee/en</a> ja <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></li>
+<li>TI-Hüppe seis ja kasutuse nimetaja: <a href="https://estonia.europeedureview.fyi/news/2732386fef0fca9c7f502254/">https://estonia.europeedureview.fyi/news/2732386fef0fca9c7f502254/</a> ja <a href="https://tihupe.ee/en/tulemuslikkuse-mootmine/">https://tihupe.ee/en/tulemuslikkuse-mootmine/</a></li>
+<li>Alus: failid 397 ja 398 samas kaustas; <code>kaardid.json</code> v364.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-26 00:45 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v364 ja portaal uuendatud vana koopiaga, midagi ei kustutatud ega üle kirjutatud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>
