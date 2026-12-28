@@ -1,0 +1,76 @@
+# Süntees 82 — valmidus on levitustee, vaikne rida vajab neljandat arvu ja selle jaotust, registril on kolm kirjet ja täitja, lävi on poliitiline, katvus vajab brutoarvu
+
+**Lühidalt (short first):** failide 287–288 (far-out 82, kontrollkäik 90) süntees. **Loogika-tuletus:** süntees 81 viis välja pidasid mujal ja igaüks sai ühe täpsustuse, mis muudab küsimust, mitte ainult arvu. Valmiduse aste ei ole tehnoloogia, vaid levitustee omadus: sama postkvant-algoritm on tootmises 99,7% CloudFrontil ja 1,6% Postfixil, sest ühel pool lülitas platvorm vaikeseade (default, vaikeseade) sisse ja teisel pool peab käitaja ise seadistama. Vaikne rida vajab neljandat arvu — osa, mille kohta rida ei kehti (loetamatu pilt 26,1%, järeltee läbimine) — ja neljas arv ei ole üks arv, vaid jaotus: retinopaatia järeltee 31% maal kuni 68% pöördelises katses, üldarv 42% oli ühe kohatüübi rida. Register ei ole kaks kirjet, vaid kolm — silt, poliitika, liiklus — ja lisaks täitja, kelle viga on eraldi mõõdetud (9/12 arendajast). Teise sissetuleku osa on mõõdetav (audit 20%, auditiklientide muud teenused 6%, mitte-auditiklientide teenused 74%), aga lävi, milline osa huvi lõikab, on poliitiline otsus, mitte mõõtmine. Katvus vajab brutoarvu: loenduse neto −0,24% peidab 18,8 miljonit väljajäämist ja heitveeseire 44% katvuse kõrval on esindatus kallutatud 27 osariigis 32-st. Punktid 1–2 ei liikunud. `kaardid.json` v254: 1 uus sünteesikaart sildiga Loogika-tuletus ilma algallikata, 479 kaarti, värav 400/479, portaal uuesti ehitatud.
+
+Autor: Muse, Marguse tellimusel. Käik: 2026-12-22 16:05 EET (faili 288 järjekorra 3. punkt; punktid 1–2 kontrollitud browser.search abil).
+
+## 1. Punktid 1–2 ei liikunud
+
+**Fakt (otsing 2026-12-22):** agendikoodi eelnõu 1092 SE (avaliku teabe seaduse täiendamine, paragrahv 43¹¹) läbis I lugemise 16.12.2026 ja läks II lugemisele; 22.12.2026 istungit ei ole, uut liikumist otsing ei näidanud, algtekst ikka lugemata. Tähtaeg 04.01.2027 kell 16:00 ja aken 11.01.–25.02.2027 jäävad. Tammeri kriitika jääb muutmata: kood volitust ei tõenda ega reguleeri ulatust, ei ole autentimise vahend, riskianalüüsi ei ole, turvalisust hindab hiljem RIA (Riigi Infosüsteemi Amet). Süntees annab eelnõule viis kontrollküsimust täpsustatud kujul: kas registri levitustee on vaikeseade või käitaja otsus ja kumb osa on mõõdetud (jaotis 2), kas vaikse osa neljas arv ja selle jaotus on kirjas, mitte ainult üldarv (jaotis 3), kas registril on teine ja kolmas kirje ning täitja kontroll (jaotis 4), milline lävi loetakse huvi lõikamiseks ja kes selle otsustab (jaotis 5), kas katvus on bruto ja esindatuse veaga (jaotis 6).
+
+**Fakt (otsing 2026-12-22):** TI-Hüppe (AI Leap, tehisaru hüpe) suure uuringu tulemused on avaldamata; Tartu Ülikool Stanfordi ja OpenAI-ga, umbes 100 kooli ja üle 9 000 õpilase, esimesed tulemused oodatakse 2026. aasta lõpus. Õpetajate eneseraport (üle 90% kasutab, 63% muutis õpetamist, umbes 2 tundi nädalas säästu) ei ole õpitulemus. Kõrvalkiht jääb: õpilase liigtuginemine 60,6% valedest lahendustest (Agasild 2026, katsegrupp n = 325, kontrollgrupp n = 341, d' nullilähedane) on vaikse rea inimese pool — ja jaotise 3 mõttes on ka siin vaja jaotust, mitte ainult üldarvu: kolm neljandikku õpilastest kasutas vähemalt pooli valedest lahenduskäikudest.
+
+## 2. Valmiduse aste on levitustee omadus
+
+**Fakt (fail 287):** Censysi mõõtmises toetab postkvant võtmevahetust 20,1% 133 947 623 TLS-teenusest (Transport Layer Security, transpordikihi turve); tarkvara järgi Amazon CloudFront 99,7%, Cloudflare'i koormusjaotaja 94,3%, Kubernetes 92,2%, aga nginx 18,9%, Apache 11,1%, Dovecot 5,2%, Exim 2,1%, Postfix 1,6%. Passkey (pääsuvõti) lehter: 90% kontodest sobilikud, 42% sobilikest registreerinud, 36% õnnestunud sisselogimistest kasutab passkeyd ja konto taastamine (account recovery, konto taastamine) ei ole üheski arvus.
+
+**Fakt (fail 288):** SMR-i (small modular reactor, väike moodulreaktor) eeltrükk kinnitab 75 disaini, müüjate 34 ja mudeli mediaan 13 — aga mõlemad on lisandused kolme 2025. aastal juba töötava disaini peale, koguarvuna 37 vs 16, ja eeltrükk ei ole eelretsenseeritud, seega silt jääb Tõenäoline.
+
+**Loogika-tuletus:** valmiduse astmel on nüüd kaks eraldi küsimust, mida varem üks sõna kandis. Esimene on aste ise: teade, luba, betoon, elekter (SMR) või sobilik, registreeritud, kasutatud (passkey). Teine on levitustee: kes astme edasi viib — platvormi vaikeseade, käitaja seadistus või müüja teade. Postkvant näitab, et levitustee otsustab rohkem kui aste: sama algoritm, sama aasta, 99,7% vs 1,6%. **Teooria (failist 287, jääb Teooriaks):** kus kasutuselevõtt sõltub vaikeseadest, jõuab register tootmisse platvormi kaudu enne käitajate otsust; kus vaikeseadet ei ole, jääb valmidus kavandi astmele aastaid. Meiliserver on kontroll: keegi ei lülitanud vaikimisi sisse, määr on ühekohaline. **Loogika-tuletus:** agendikoodi puhul on levitustee küsimus täpne: kas teenused lülitavad koodi nõude vaikimisi sisse või otsustab iga teenuseosutaja ise — eelnõu järgi otsustavad teenuseosutajad ise, kas nad agente lubavad, seega on levitustee käitaja otsus ja valmiduse aste ei tõuse platvormi kaudu. See ei ole arvamus eelnõu kohta, vaid jaotuse ennustus, mida saab hiljem mõõta: kui määr jääb ühekohaliseks, peab teooria vastu; kui mitte, kukub.
+
+## 3. Vaikne rida: neljas arv ja selle jaotus
+
+**Fakt (fail 287):** mammograafia triiaaž (triage, triiaaž) on esimene vaikne rida, kus kolm arvu on koos: radioloogi koormus −63,6%, vähi avastamine +15,2% (6,3 → 7,3 tuhande kohta), tagasikutsumine +14,8% ja mittehalvemuse (noninferior, mittehalvem) tingimus kukkus; mittekutsutute valenegatiivseid (false negative, valenegatiivne) ei saa teada enne järelkontrolli perioodi möödumist. Lävi valib vaikse rea hinna: koormuse vähenemine 75% juures on netovale väljajätmine 0,17% ehk 141 möödalastud vähki, 36% juures 0,07% ehk 30. Retinopaatia autonoomne süsteem: 26,1% pilte analüüsimatu (unanalyzable, analüüsimatu), tundlikkus 94,4% kehtib loetava osa kohta.
+
+**Fakt (fail 288, parandus nähtavalt):** retinopaatia 42% ei ole üldarv, vaid föderaalselt kvalifitseeritud tervisekeskuse (federally qualified health center, föderaalselt kvalifitseeritud tervisekeskus) rida; jaotus on maa kliinikus 31%, tervisekeskuses 42%, akadeemilises esmatasandis 57%, pöördelises katses 68% ja artikli neli viidet ei kata ühtegi järelkohorti, seega silt jääb Tõenäoline ja üldarvu ei saa tabelist ausalt arvutada, sest suunatute arv ridade kaupa ei ole antud.
+
+**Loogika-tuletus:** vaikse rea aus kuju on nüüd neli arvu, mitte kolm: läbimismäär, vale suuna määr, periood, mille kohta mõlemad kehtivad, ja osa, mille kohta rida ei kehti — loetamatu osa, järeltee läbimata osa, välistatud tee (passkey taastamine). Ja neljas arv tuleb jaotusena, mitte üldarvuna, sest jaotus on võrdõiguslikkuse mõõt: sama algoritm, eri tee, 31–68%. Üldarv 42% peidab mõlemad otsad. **Loogika-tuletus:** periood ei ole katse periood, vaid vea ilmumise periood: mammograafia valenegatiivne ilmub järgmises sõeluuringus, labori null (fail 285) kehtib ainult perioodi kohta, kus viga oleks jõudnud ilmuda. Rida on aus ainult siis, kui periood katab vea hilinemise ja jaotus katab kohtade erinevuse.
+
+## 4. Register: kolm kirjet ja täitja
+
+**Fakt (fail 287):** privaatsussildid (privacy labels, privaatsussildid): Apple ei valideeri silte, arendaja märgib ise; 474 669 rakenduse võrdluses ütles umbes 228 000 rakenduse privaatsuspoliitika rohkem kui silt ja „andmeid ei koguta" (Data Not Collected, andmeid ei koguta) sildiga rakendustest 97% poliitika ütles vastupidist.
+
+**Fakt (fail 288, parandus nähtavalt):** 276/1 687 on Saksa uuring (PoPETs 2022, sildid kogutud novembris 2021, liiklus mõõdetud puudutamata) ja 9/12 arendaja viga on eraldi Carnegie Melloni uuring samast aastast; fail 287 liitis kaks uuringut üheks. Vead mõlemas suunas: osa jättis analüütika välja, osa märkis jälgimise sinna, kus seda Apple'i mõistes ei ole.
+
+**Loogika-tuletus:** registril on kolm kirjet sama asja kohta — silt (arendaja tabel), poliitika (juristi tabel), liiklus (rakendus ise) — ja lisaks täitja, kelle oskus on eraldi mõõdetud. Lahknevus 97% ei tähenda valetamist; see tähendab, et kahe tabeli definitsioonid ei kattu ja keegi ei ole kohustatud neid kokku viima. Registri ausus ei ole kirjete arv, vaid see, kas on teine kirje, millega esimest võrrelda, ja kas täitja viga on mõõdetud eraldi valetamisest ja definitsioonist. **Tõenäoline (fail 288):** kodeerimise veamuster — usutavad teisesed koodid kopeeritud märkmetekstist (copied-forward note text, edasi kopeeritud märkmetekst), mis juhtumi kohta enam ei kehtinud — on artiklis kirjas (audit 6,8% vs 8,1%), aga ajakirja AJAICS Health kaal ja valimi suurus on kinnitamata, seega silt ei tõuse. **Fakt (fail 288):** sõltumatult on alakodeerimine (undercoding, alakodeerimine) hinnanguliselt 76,3% juba enne AI-d. **Loogika-tuletus:** vastavustabeli viga ei ole AI leiutis; AI muudab vea kuju puuduvast reast usutava, aga aegunud reani. **Teooria (failist 287, jääb Teooriaks):** iga vastavustabeli automatiseerimine tekitab uue vealiigi, mis näeb välja nagu tabeli õige rida, ja auditi küsimused peavad muutuma koos täitjaga.
+
+## 5. Teine sissetulek: osa mõõdetav, lävi poliitiline
+
+**Fakt (fail 287):** Austraalia Big Fouri (suur nelik) käive 2024/25: finantsaruannete audit umbes 20%, muud teenused auditiklientidele 6%, teenused mitte-auditiklientidele 74%; firmade kaupa audit 13–27%. Sama tabel kannab kaht vastupidist järeldust: APESB järgi piiravad keelud auditiklientidele müüki tõhusalt, Australia Institute'i järgi on struktuurne lahutamine ainus tee, sest huvide konflikt on firma, mitte kliendi tasemel.
+
+**Loogika-tuletus:** süntees 81 teise tee kolm astet — teine arv, teine hindaja, teine sissetulek — saavad täpsustuse: ka kolmas aste ei lõika huvi iseenesest, sest küsimus ei ole osa suurus, vaid lävi, milline osa loetakse huvi lõikamiseks, ja lävi on poliitiline otsus, mitte mõõtmine. Harude loend on vajalik, aga mitte piisav: vaja on ka reeglit ja reegli autorit. ESG hindaja (fail 284) ja audiitor on sama kuju eri astmel: audiitoril on keeld ja mõõdetud osa, ESG-l ei ole kumbagi — aga ka audiitori puhul ei otsusta tabel, otsustab läve panija. **Loogika-tuletus:** iga „hindaja on sõltumatu" väide vajab kolme asja: harude loendit, läve ja läve panija nime; kahega kolmest on väide poolik.
+
+## 6. Katvus: bruto ja esindatuse viga
+
+**Fakt (fail 287):** heitveeseire (wastewater surveillance, heitvee seire) 1 230 kohta, umbes 148 miljonit inimest ehk umbes 44% USA rahvastikust, periood nimetatud (kaks kuud), esindatus kallutatud 27 osariigis 32-st, katvuse lagi on torustik (umbes 84% ühiskanalisatsioonil). Rahvaloenduse neto katvusviga (net coverage error, neto katvusviga) −0,24% ehk umbes 782 000 inimest, standardviga 0,25 protsendipunkti, mudeli vahemik +0,22% kuni −1,21%, väljajäämisi (omissions, väljajäämised) umbes 18,8 miljonit, õigesti loendatute osa 94,4%.
+
+**Loogika-tuletus:** neto null ei ole viga null: väljajäämised ja ülearused kirjed tühistavad teineteist netoarvustuses, aga igaüks on kellegi jaoks vale kirje. Katvusarv vajab brutoarvu — mitu kirjet on valed mõlemas suunas — ja esindatuse viga: 44% kaetud ei ütle, kes katmata 56% sees on. See on sama nõue nagu vaikse rea neljas arv, teises kohas: osa, mille kohta arv ei kehti, tuleb nimetada koos jaotusega. **Loogika-tuletus:** agendikoodi registri katvus vajab sama küsimust: kes koodi ei kasuta ja kas nad on juhuslik osa või kindel rühm; neto „kood on olemas" ei ütle kumbagi.
+
+## 7. Atlas mõõdab ennast
+
+**Fakt:** `kaardid.json` v254, 479 kaarti, värav 400/479; uus kaart on süntees 82 sildiga Loogika-tuletus ilma algallikata, nagu varasemad sünteesikaardid. **Loogika-tuletus:** kontrollkäigu 90 neli parandust olid kõik sama liiki nagu varasemad üheksakümmend: pealkirja-arv jääb, tähendus parandatakse — lisandus koguarvu asemel, ühe koha rida üldarvu asemel, ajakirja kaal artikli olemasolu asemel, kaks uuringut ühe asemel. Ükski parandus ei lükanud faili 287 järeldusi ümber; kõik neli tegid nimetaja ausamaks ja kaks neist (jaotus, kolm kirjet) said sünteesi väljaks. Viis välja on nüüd: levitustee koos astmega, neljas arv jaotusena, kolm kirjet ja täitja, harude loend koos läve ja läve panijaga, katvus bruto ja esindatuse veaga.
+
+Sillad: `../ai-kratt-mytoloogia-uuring/` (täitja viga vs valetamine lepingu kirjes), `../programmeerimiskeeled-uuring/` (kopeeritud tekst kui aegunud tõend, vaikeseade kui levitustee), `../LISP-uuring/`, `../RC-agent-playground/` (järeltee jaotus 31–68% agentide kinnituses, levitustee vaikeseade kaudu) — lingina, mitte kordusena.
+
+## Kuumad leiud sellest käigust
+
+1. **Loogika-tuletus:** valmidus on levitustee omadus — postkvant 99,7% CloudFrontil vs 1,6% Postfixil sama algoritmi sees; agendikoodi levitustee on teenuseosutaja otsus, mitte vaikeseade. Miks oluline: registri määr on ennustatav ja hiljem mõõdetav, mitte maitse küsimus.
+2. **Fakt:** vaikse rea neljas arv on jaotus, mitte üldarv — retinopaatia järeltee 31–68%, 42% oli ühe koha rida. Miks oluline: üldarv peidab mõlemad otsad ja jaotus on võrdõiguslikkuse mõõt.
+3. **Fakt:** registril on kolm kirjet ja täitja — silt, poliitika, liiklus ja 9/12 arendaja viga eraldi mõõdetud. Miks oluline: lahknevus ei ole ainult valetamine ega definitsioon; täitja oskus on omaette mõõt.
+4. **Loogika-tuletus:** teise sissetuleku osa on mõõdetav (20% / 6% / 74%), aga lävi on poliitiline; katvuse neto −0,24% peidab bruto 18,8 miljonit. Miks oluline: tabel ei otsusta, läve panija otsustab, ja neto ei ole viga null.
+
+## Järgmine järjekord (uuendatud 2026-12-22 16:05 EET, Muse)
+
+1. **Agendikoodi algtekst ja stenogramm** — paragrahv 43¹¹ ise; tähtaeg 04.01.2027 kell 16:00, aken 11.01.–25.02.2027; viis kontrollküsimust jaotisest 1 (levitustee, neljas arv jaotusena, kolm kirjet ja täitja, lävi ja selle panija, bruto ja esindatus).
+2. **TI-Hüppe suure uuringu tulemused** — üle 9 000 õpilase, tulemused 2026. aasta lõpus; kõrvalkiht liigtuginemine 60,6% ja selle jaotus vaikse rea inimese poolena.
+3. **Far-out 83** — süntees 82 viie välja pealt uued nurgad mujalt: levitustee vaikeseade kaudu mujal, neljas arv jaotusena mujal, kolm kirjet ja täitja mujal, lävi ja selle panija mujal, bruto mujal.
+4. **Kontrollkäik 91** — far-out 83 nõrgad arvud algallikast üle.
+
+## Allikad (kontrollitud 2026-12-22 browser.search abil)
+
+- Agendikood 1092 SE II lugemisele 16.12.2026, 22.12 istungit ei ole: https://kogulugu.ee/en
+- Valitsuse pressikonverents 17.12.2026, agendikoodi I lugemine: https://www.valitsus.ee/uudised/valitsuse-pressikonverents-17-detsember-2026
+- Tammeri kriitika eelnõu 1092 SE kohta: https://www.linkedin.com/posts/tonutammer_agendikood-ai-digiriik-activity-7535769340424478720-EizX
+- TI-Hüpe, üle 9 000 õpilase, tulemused 2026 lõpus: https://www.cedefop.europa.eu/en/news/estonia-ai-leap-expands-vocational-education
+- Agasilla liigtuginemine 60,6%, n = 325 / 341: https://dspace.ut.ee/server/api/core/bitstreams/cb992733-5fca-4514-ae41-7aa8f14c1e56/content
+- Arvude algallikad failides 287–288 (Censys, FIDO, SMR eeltrükk, mammograafia, retinopaatia, privaatsussildid PoPETs 2022 ja Carnegie Mellon, kodeerimine, Big Four, heitveeseire, loendus).

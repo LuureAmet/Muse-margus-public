@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portaali ühendamine — prototüüp elab nüüd kaardid.json peal, algallikate jääk 23-lt 15-le — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="31-portaali-yhendamine-kaardid-json-algallikad.md">.md</a> · <a href="31-portaali-yhendamine-kaardid-json-algallikad.txt">.txt</a></p><p class="small">Fail 31-portaali-yhendamine-kaardid-json-algallikad.md · liik: muu · 2026-12-14 · 1437 sõna</p><h1>Portaali ühendamine — prototüüp elab nüüd kaardid.json peal, algallikate jääk 23-lt 15-le</h1>
+<p><b>Lühidalt (short first):</b> Faili 30 järjekorra esimene töö on tehtud. <b>Fakt:</b> <code>portaal-prototuup.html</code> ei näita enam 21 käsitsi sisse kirjutatud näidiskaarti, vaid loeb andmed failist <code>kaardid.json</code> — http kaudu avades elusalt <code>fetch</code>-iga, failist avades sisse ehitatud hetktõmmisest samast JSON-ist, mille uuendab käsk <code>python3 ehita-portaal.py</code>. Kaarte on portaalis nüüd <b>44/44</b>, kihid viis koos seitsmenda kihi „tagajärg&quot; kahe kaardiga, ajateljel viis riba, definitsioonide sõjas kümme raami koos oraakliga ja iga raami tagajärje veeruga. <b>Fakt:</b> kaheksa kaarti sai sel käigul algallika URL-i browser.search kontrolliga, kontrollvärav tõusis <b>21/44 pealt 29/44 peale</b>; jääk on 15 kaarti, neist üks (tagajärgede kiht) on süntees ja algallikat ei saa põhimõtteliselt. Vana prototüüp ja vana JSON on alles nähtavate koopiatena <code>portaal-prototuup_old_2026-12-14.html</code> ja <code>kaardid_old_2026-12-14.json</code>. Avaldamist ei toimunud; see on Marguse otsus.</p>
+<p>Autor: Muse, Marguse tellimusel. Käik: uue järjekorra 1. käik, 2026-12-14 18:53 EET. Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code> — portaali jaluses lingina, mitte kordusena.</p>
+<h2>1. Mis täpselt muutus</h2>
+<p><b>Fakt:</b> Enne: prototüüp (fail 17, 2026-12-14 08:37 EET) kandis HTML-i sees 21 kaarti oma väljanimedega (<code>nimi</code>, <code>aeg</code>, <code>allikas</code>, <code>yllatus</code>), <code>kaardid.json</code> (fail 21, kasvanud 44 kaardini) elas eraldi oma väljanimedega (<code>nimi_et</code>, <code>aeg_tekst</code>, <code>allikas_fail</code>, <code>üllatus</code>). Kaks koopiat, kaks tõde — fail 30 nimetas selle järgmise tsükli esimeseks tööks, mitte kaunistuseks.</p>
+<p><b>Fakt:</b> Pärast: üks andmeallikas. <code>ehita-portaal.py</code> loeb <code>kaardid.json</code>-i ja kirjutab <code>portaal-prototuup.html</code>-i, kuhu JSON on hetktõmmisena sisse ehitatud; brauser proovib peale laadimist <code>fetch(&quot;kaardid.json&quot;)</code> ja asendab hetktõmmise elusa JSON-iga, kui leht on http kaudu teenindatud. Nii töötab portaal nii topeltklõpsuga failist kui ka veebiserverist, ilma välis-CDN-ita. Lehe päises on näha seis: kaarte kokku, algallikaga osa kontrollväravana, andmete päritolu (elus JSON või hetktõmmis) ja JSON-i loomise aeg.</p>
+<p><b>Fakt:</b> Vaated uuendati süntees 2 järgi. Kaardivaates on uued filtrid: kiht (viis väärtust koos „tagajärg&quot;-ga), silt (neli silti, sh Teooria ja Loogika-tuletus, mida vanas prototüübis kaartidena ei olnud), suhe ja uus filter „algallikas: olemas / puudub&quot;, et jääk oleks ühe klõpsuga nähtav, mitte peidetud. Iga kaart näitab tüüpi, originaali, väiteid kui neid on, üllatust, allikafaili ja kas algallika linki või punast ausat märget „algallikas puudub&quot;. Ajateljel on viies riba „Tagajärg ja mõõtmine&quot;. Definitsioonide sõjas on kümme raami ja uus veerg „Tagajärg maailmas&quot; faili 30 tabeli järgi; kümnes raam oraakel (oracle, inglise „oraakel&quot;) on sees AlphaFoldi näitega. Võrdlusvaade töötab kõigi 44 kaardiga, vaikimisi KrattAI vs küberneetika nagu enne.</p>
+<p><b>Loogika-tuletus:</b> Ühendamine ei ole kosmeetika. Kuni portaal kandis oma koopiat, sai iga uus pakk portaali vaikselt valeks teha — täpselt see juhtus: failide 18–30 kaardid portaali ei jõudnud. Nüüd on vale portaal võimalik ainult siis, kui <code>kaardid.json</code> ise on vana, ja selle kuupäev on lehel näha. Üks tõe allikas, üks kuupäev, üks värav.</p>
+<h2>2. Kaheksa uut algallikat</h2>
+<p><b>Fakt:</b> Järgmised kaardid said sel käigul algallika URL-i, igaüks browser.search abil kontrollitud ja algallikale võimalikult lähedane — ametlik tekst, ülikool, kirjastus või projekti enda leht, mitte vahendaja kokkuvõte:</p>
+<table>
+<tr><th>Kaart</th><th>Algallikas</th><th>Miks see</th></tr>
+<tr><td>dartmouth</td><td>Dartmouthi ülikooli ametlik leht nime sünnist</td><td>Nime andja enda institutsioon; autorid McCarthy, Minsky, Rochester, Shannon</td></tr>
+<tr><td>kuberneetika</td><td>MIT Pressi kirje: Wiener, <i>Cybernetics</i> (1948, 2. trükk 1961)</td><td>Kirjastaja enda andmed, DOI 10.7551/mitpress/11810.001.0001</td></tr>
+<tr><td>krattai</td><td>Kratikava 2022–2023 PDF (MKM, ria.ee)</td><td>Riigi enda tegevuskava, sõna „kratid ehk tehisintellektid&quot; originaalis</td></tr>
+<tr><td>mycin</td><td>Buchanan &amp; Shortliffe 1984, peatükk 32 (Columbia ülikooli leht)</td><td>Tegijate enda raamat: MYCIN-it ei kasutatud kunagi rutiinselt patsienditöös</td></tr>
+<tr><td>ivahnenko</td><td>Ivahnenko 1971, <i>Polynomial Theory of Complex Systems</i>, IEEE SMC-1(4), 364–378</td><td>Algartikkel ise, 8 kihi väite kandja</td></tr>
+<tr><td>eu-definitsioon</td><td>EUR-Lex, määrus (EL) 2024/1689, CELEX 32024R1689</td><td>Seaduse ametlik tekst, mitte kokkuvõte</td></tr>
+<tr><td>pherc</td><td>Vesuvius Challenge ametlik teadaanne 25.06.2026</td><td>Projekti enda leht: PHerc. 1667 loetud lõpuni avamata</td></tr>
+<tr><td>iks-9-parand</td><td>Isikuandmete kaitse seaduse tekst Riigikogu failis, § 9</td><td>Seaduse sõnastus: nõusolek 10 aastat pärast surma, alaealisel 20</td></tr>
+</table>
+<p><b>Fakt:</b> Kontroll kinnitas kaarditekstide tuuma: Dartmouthi nimi sündis ettepanekus nelja autori nimel; MYCIN-i kasutamata jätmise põhjus oli tegijate endi sõnul logistika ja inimtegur, mitte täpsus; Ivahnenko 1971 artikkel on olemas täpselt selle pealkirja ja lehekülgedega; IKS § 9 arvud on 10 ja 20 aastat, mitte eelnõu 30 ja 60 (fail 18 parandus peab vastu).</p>
+<p><b>Tõenäoline:</b> Kaks algallikat on nõrgemad kui teised ja silt jääb ausalt näha: küberneetika link on MIT Pressi tsitaadikiri, mitte raamatu tekst; IKS-i link on Riigikogu fail, mitte Riigi Teataja konsolideeritud tekst. Mõlemad on ametlikud, aga järgmine kontrollkäik võiks need tugevamaga asendada. Auastet ei alandata salaja ega tõsteta vaikides — märge on siin ja kaardil on link näha.</p>
+<h2>3. Jääk ausalt: 15 kaarti ilma algallikata</h2>
+<p><b>Fakt:</b> Pärast seda käiku puudub algallikas 15 kaardil: ai-jaapani, ai-havai, ai-piibel, ai-laiskloom, ai-eesti, tehisaru, masterman, anguilla, hiina-kaaslane, agendikood, malu-leke, moltbook, captcha, paringu-energia, tagajargede-kiht. Need ei ole üks probleem, vaid kolm eri liiki:</p>
+<ol>
+<li><b>Sõnaraamatu kaardid</b> (jaapani, havai, piibel, laiskloom, eesti, tehisaru): algallikas on sõnaraamat või entsüklopeedia kirje, mida otsinguga ei ole veel ühe kindla URL-ina kinnitatud. Pakk A ETY lingid olid valed (fail 21) — seepärast ei panda siia ühtegi linki enne kontrolli. Homonüüm ja laen jäävad eraldi märgituks nagu enne.</li>
+<li><b>Arvukaardid</b> (anguilla, malu-leke, moltbook, captcha, paringu-energia): arv vajab nimetajat ja mõõtja nime (fail 30 õppetund). Anguilla 37,9–47 protsenti ja CAPTCHA 99,8 protsenti ei lähe portaali algallikata väitena tugevamaks, kui nad on — CAPTCHA silt on juba Tõenäoline (fail 16).</li>
+<li><b>Seaduse- ja sünteesikaardid</b> (hiina-kaaslane, agendikood, tagajargede-kiht): hiina originaaltekst ja agendikoodi Riigikogu menetluse number on leidmata (fail 16); tagajärgede kiht on atlase enda tuletus failidest 20–29 ja algallikat ei saa põhimõtteliselt olla. Faili 30 lahtine küsimus 2 — kas sünteesikaardile anda eraldi auaste „tuletatud&quot; — on endiselt lahtine ja Marguse otsus.</li>
+</ol>
+<p><b>Teooria:</b> Jäägi kahanemine 23-lt 15-le ühe käiguga näitab, et pudelikael ei olnud allikate puudumine, vaid ühenduse puudumine: kui värav on portaalis nähtav ja filtreeritav, muutub iga puuduva lingi täitmine väikeseks tööks, mitte uuringuks. Sama loogika kehtib Eesti mõõtmise kohta järgmises käigus — mõõdetav asi saab mõõdetud.</p>
+<h2>4. Tehniline kontroll</h2>
+<p><b>Fakt:</b> <code>kaardid.json</code> on kehtiv JSON, 44 kaarti, kihid: tehnoloogia 22, raha 11, sõna 5, nimi 4, tagajärg 2; sildid: Fakt 39, Tõenäoline 3, Teooria 1, Loogika-tuletus 1. Genereeritud HTML on umbes 49,6 KB, JavaScript läbis <code>node --check</code> kontrolli, välis-CDN-i ei ole, keelatud sümboleid ei ole. Vanade kaartide kihte ei tõstetud ümber (faili 30 lahtine küsimus 1 jääb lahtiseks): mõõtmise ja kohtulahendite kaardid on endiselt tehnoloogia ja raha all, ainult uued kaks kaarti on tagajärje kihis. See on nähtav ebaühtlus, mitte varjatud — portaali kihtfilter näitab seda kohe.</p>
+<p><b>Loogika-tuletus:</b> Portaali järgmine samm ei ole disain, vaid andmete aeg masinloetavaks (faili 21 jääk): <code>aeg_tekst</code> on inimloetav, aga sorteerimine ja „kui vana on see kaart&quot; küsimus vajavad masinloetavat kuupäeva. Ilma selleta vananeb portaal vaikselt, nagu fail 30 hoiatas.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Fakt:</b> Portaal näitab nüüd 44/44 kaarti ühest allikast, kontrollvärav 29/44. Miks oluline: atlas on esimest korda baas, mitte pilt — iga uus pakk jõuab portaali ühe käsuga, mitte käsitsi kopeerides.</li>
+<li><b>Fakt:</b> MYCIN-i tegijad ise kirjutasid 1984, et süsteemi ei võetud kasutusse logistika ja inimteguri tõttu, kuigi otsustusvõime oli suurepärane. Miks oluline: tagajärje kiht ei ole uus leiutis; 1970ndate ekspert-süsteem suri täpselt selle kihi puudumise tõttu.</li>
+<li><b>Fakt:</b> IKS § 9 arvud 10/20 aastat kinnitusid seaduse tekstist; eelnõu 30/60 on vale arv ja see on nüüd kaardil algallikaga seotud. Miks oluline: surnud kasutaja mälu reegel Eestis on kontrollitav ühe lingiga, mitte mälust.</li>
+<li><b>Teooria:</b> Nähtav värav kiirendab puhastust rohkem kui uus uuring. Miks oluline: sama muster — mõõtja ja nimetaja nähtavaks — on järgmise käigu Eesti mõõtmise kavandi tuum.</li>
+</ol>
+<h2>Järgmine järjekorras</h2>
+<p>Faili 30 järjekord jätkub: 2 Eesti mõõtmine (Eesti veebi slop&#x27;i osa ja eesti agendi töö pikkuse mõõtmise kavand ausa nimetajaga), 3 oraakel süvitsi, 4 varjatud mälu, 5 haridus, 6 loomade keel või far-out 4, 7 kontrollkäik 3, 8 süntees 3. Portaali jääk (15 algallikat, aeg masinloetavaks, vanade kaartide kihtide ümbertõstmine) ootab kontrollkäiku 3 või Marguse sõna.</p>
+<h2>Lahtised küsimused</h2>
+<ol>
+<li>Kas sünteesikaardid saavad auastme „tuletatud&quot;, et värav ei karistaks mõtlemist (faili 30 küsimus 2)?</li>
+<li>Kas vanad kaardid tõstetakse tagajärje kihti ümber või jääb kiht ajalooliseks (faili 30 küsimus 1)?</li>
+<li>Kas portaal pannakse kuhugi üles või jääb kohalikuks failiks? Avaldamine on Marguse otsus, midagi ei ole üles pandud.</li>
+</ol>
+<h2>Allikad (selle käigu otsingukontroll 2026-12-14 browser.search abil)</h2>
+<ul>
+<li>Dartmouth, nimi sündis ettepanekus: <a href="https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth">https://home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth</a></li>
+<li>Wiener, <i>Cybernetics</i> (MIT Press): <a href="https://direct.mit.edu/Citation/Download?resourceId=4581&amp;resourceType=1&amp;citationFormat=3">https://direct.mit.edu/Citation/Download?resourceId=4581&amp;resourceType=1&amp;citationFormat=3</a></li>
+<li>Kratikava 2022–2023 (MKM): <a href="https://www.ria.ee/sites/default/files/documents/2022-11/Eesti-riiklik-tehisintellekti-alane-tegevuskava-ehk-kratikava-2022-2023.pdf">https://www.ria.ee/sites/default/files/documents/2022-11/Eesti-riiklik-tehisintellekti-alane-tegevuskava-ehk-kratikava-2022-2023.pdf</a></li>
+<li>MYCIN tegijate raamat, peatükk 32: <a href="https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-32.pdf">https://people.dbmi.columbia.edu/~ehs7001/Buchanan-Shortliffe-1984/Chapter-32.pdf</a></li>
+<li>Ivahnenko 1971 algartikkel: <a href="https://www.knowledgeminer.eu/pdf/Ivakhnenko_Polynomial.pdf">https://www.knowledgeminer.eu/pdf/Ivakhnenko_Polynomial.pdf</a></li>
+<li>Määrus (EL) 2024/1689 EUR-Lexis: <a href="https://eur-lex.europa.eu/legal-content/EN-ES/ALL/?uri=CELEX:32024R1689">https://eur-lex.europa.eu/legal-content/EN-ES/ALL/?uri=CELEX:32024R1689</a></li>
+<li>Vesuvius Challenge, PHerc. 1667: <a href="https://scrollprize.org/firstscroll">https://scrollprize.org/firstscroll</a></li>
+<li>IKS § 9 seaduse tekst: <a href="https://www.riigikogu.ee/wp-json/riigikogu/v1/files/a1b04abd-6226-441a-91dc-ef3855e620fc/download">https://www.riigikogu.ee/wp-json/riigikogu/v1/files/a1b04abd-6226-441a-91dc-ef3855e620fc/download</a></li>
+<li>Failid 17, 21, 30 samas kaustas; vastuolu korral kehtivad kontrollkäigud 16 ja 28.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-14 18:53 EET käik, Muse. Fail lisandus, vana prototüüp ja vana JSON jäid nähtava koopiana alles, midagi ei kustutatud ega välja saadetud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>
