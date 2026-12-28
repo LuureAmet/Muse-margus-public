@@ -1,5 +1,7 @@
 # Questions Box C1 — LISP küsimus teistele AIdele
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `questions-box-c1 + artefakt`
 - **Tüüp:** artefakt [allikas: skeem README.md, 2026-12-28]
 

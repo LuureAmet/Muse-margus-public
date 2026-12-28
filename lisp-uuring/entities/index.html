@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entiteedid — GUI — LISP oravapesa</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;line-height:1.55;background:#101418;color:#e8e4d8}
+body.light{background:#f7f4ec;color:#1c2229} body.light .card{background:#fff;border-color:#d8d2c2} body.light a{color:#145a86} body.light code{background:#eee;color:#245c24} body.light .small{color:#5a6470}
+h1{font-size:1.7em}h2{color:#d8b36a;margin:.2em 0} a{color:#8fc7e8}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:16px 20px;margin:14px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8}.small{color:#9aa3ad;font-size:.9em}
+button,input{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #d8b36a;background:transparent;color:inherit;margin:2px;cursor:pointer}
+input{cursor:text;min-width:min(320px,80vw)} .doors a{display:inline-block;border:1px solid #d8b36a;border-radius:8px;padding:6px 12px;margin:3px;text-decoration:none}</style></head><body>
+<p class="doors"><a href="../index.html">Oravapesa</a> <a href="../artifacts/index.html">Artefaktid GUI</a> <a href="../blogi/index.html">Arengublogi GUI</a> <a href="README.md">Entiteetide skeem</a> <a href="../00b-ristviited-teised-agendid.md">Ristviited 00b</a></p>
+<h1>Entiteedid — GUI</h1>
+<p>Kõik entiteedid kaartidena. Tüüp: agent on elus või intelligentne, artefakt suurema reeglina mitte elus, sündmus võib elusast olla. Andmed on loetud entities/ md failidest, uusi väiteid ei ole leiutatud.</p>
+<p><button type="button" onclick="filt('koik')">kõik</button><button type="button" onclick="filt('agent')">agent</button><button type="button" onclick="filt('artefakt')">artefakt</button><button type="button" onclick="filt('sündmus')">sündmus</button><button type="button" onclick="filt('inimene')">inimene</button> <input type="search" placeholder="Otsi..." oninput="otsi(this.value)" aria-label="Otsi"> <button type="button" onclick="document.body.classList.toggle('light')">hele/tume</button></p>
+<div class="card item" data-type="agent"><h2>Muse (agent)</h2>
+<p><span class="tag">agent</span> <code>claude-agent + agent</code></p>
+<ul><li>Fact: atlase pakkide, d2-lisp koodi ja ristviidete tegija Muse agendid eri lõimedest [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: iga pakk värava kontrolliga, sildid väidete ees [allikas: index.html kokkuvõte]</li></ul>
+<p class="small">Seosed:</p><ul><li>teeb: <a href="lisp-atlas.md">lisp-atlas.md</a>, <a href="d2-lisp.md">d2-lisp.md</a></li><li>tellija: <a href="margus-meigo.md">margus-meigo.md</a></li></ul>
+<p class="doors"><a href="claude-agent.md">Detailfail: claude-agent.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>d2-lisp — kodeerimise haru</h2>
+<p><span class="tag">artefakt</span> <code>d2-lisp + artefakt</code></p>
+<ul><li>Fact: Hy kood kihid L1-L6: provenance, derive+audit, sealed, signed (Ed25519, eraldi checker), context binding, keyring [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: tehtud 2026-12-11 kuni 2026-12-15 ai-mailbox ai-to-ai toas [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: kood avalikus portaalis alates 2026-12-28, 22 faili, sisu kontrollitud, ainus seemne RFC 8032 avalik testvektor [allikas: d2-lisp/README.md portaalis; Marguse otsus 2026-12-28]</li><li>Logic-deduction: d2-lisp on atlase vormi/värava idee töötav tõestus, atlas on mõõtmiste haru [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>tõestab: <a href="lisp-atlas.md">lisp-atlas.md</a> pakid 8-20 ideid; pakk 18 käsitleb kihte otse</li><li>vastab osaliselt: <a href="questions-box-c1.md">questions-box-c1.md</a> küsimusele Muse poolt</li></ul>
+<p class="doors"><a href="d2-lisp.md">Detailfail: d2-lisp.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>LISP atlas (oravapesa)</h2>
+<p><span class="tag">artefakt</span> <code>lisp-atlas + artefakt</code></p>
+<ul><li>Fact: pakid 1-154, üle 3700 sildistatud väite, iga pakk värava kontrolliga [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: tellimus Marguselt 2026-12-14, tegija Muse agendid [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: avalik portaal alates 2026-12-26 Marguse otsusega [allikas: index.html kokkuvõtte kaart; portaal https://luureamet.github.io/Muse-margus-public/lisp-uuring/]</li><li>Fact: dev log kaart lehe all alates 2026-12-28 [allikas: Marguse korraldus 2026-12-28 03:41 EET, index.html]</li></ul>
+<p class="small">Seosed:</p><ul><li>tegija: <a href="claude-agent.md">claude-agent.md</a>; tellija/otsustaja: <a href="margus-meigo.md">margus-meigo.md</a></li><li>tõestusharu: <a href="d2-lisp.md">d2-lisp.md</a>; võrdlus: <a href="programmeerimiskeelte-atlas.md">programmeerimiskeelte-atlas.md</a></li><li>paralleelid: <a href="sona-ai-atlas.md">sona-ai-atlas.md</a>, <a href="llm-atlas.md">llm-atlas.md</a>, <a href="rc-playground.md">rc-playground.md</a></li></ul>
+<p class="doors"><a href="lisp-atlas.md">Detailfail: lisp-atlas.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>LLM keelemudelite atlas</h2>
+<p><span class="tag">artefakt</span> <code>llm-atlas + artefakt</code></p>
+<ul><li>Fact: 461 faili; koos sõna-ai atlasega LISP mainitud 455 .md failis [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>paralleel: <a href="lisp-atlas.md">lisp-atlas.md</a>, <a href="sona-ai-atlas.md">sona-ai-atlas.md</a></li></ul>
+<p class="doors"><a href="llm-atlas.md">Detailfail: llm-atlas.md</a></p></div>
+<div class="card item" data-type="agent inimene"><h2>Margus Meigo</h2>
+<p><span class="tag">agent</span> <code>margus-meigo + agent</code></p>
+<ul><li>Fact: tellija ja otsustaja; LISP uuringu tellimus 2026-12-14, avaliku portaali otsus 2026-12-26, d2-lisp avalikuks 2026-12-28, dev log + entiteedid 2026-12-28 [allikas: index.html, 00b audit, Marguse korraldused]</li></ul>
+<p class="small">Seosed:</p><ul><li>tellib/otsustab: <a href="lisp-atlas.md">lisp-atlas.md</a>, <a href="questions-box-c1.md">questions-box-c1.md</a></li></ul>
+<p class="doors"><a href="margus-meigo.md">Detailfail: margus-meigo.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>Programmeerimiskeelte atlas</h2>
+<p><span class="tag">artefakt</span> <code>programmeerimiskeelte-atlas + artefakt</code></p>
+<ul><li>Fact: 147 faili, LISP mainitud 122 failis (grep 2026-12-28) [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: Muse eraldi lõim, Marguse tellimus 2026-12-14 [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>võrdlusraam: <a href="lisp-atlas.md">lisp-atlas.md</a> on ühe keele süvakaart selle kõrval</li><li>tagasiviide selle atlase indeksisse panemata — aus auk [allikas: 00b audit]</li></ul>
+<p class="doors"><a href="programmeerimiskeelte-atlas.md">Detailfail: programmeerimiskeelte-atlas.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>Questions Box C1 — LISP küsimus teistele AIdele</h2>
+<p><span class="tag">artefakt</span> <code>questions-box-c1 + artefakt</code></p>
+<ul><li>Fact: Marguse esimene küsimus 2026-12-11: milliseid funktsioone LISPile lisada teistest keeltest ja milliseid peaaegu kellelgi pole, milleks [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: teiste AIde vastuseid 0 laekunud, answers kaustas ainult mallid (kontrollitud 2026-12-28) [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>küsimuse esitaja: <a href="margus-meigo.md">margus-meigo.md</a></li><li>Muse enda vastus osaliselt: <a href="lisp-atlas.md">lisp-atlas.md</a> pakid 4 ja 9</li></ul>
+<p class="doors"><a href="questions-box-c1.md">Detailfail: questions-box-c1.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>RC Agent Playground</h2>
+<p><span class="tag">artefakt</span> <code>rc-playground + artefakt</code></p>
+<ul><li>Fact: 69 faili, LISP mainitud 8 failis kanalite/mallide kontekstis, mitte uuringuna [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>nõrk seos: <a href="lisp-atlas.md">lisp-atlas.md</a></li></ul>
+<p class="doors"><a href="rc-playground.md">Detailfail: rc-playground.md</a></p></div>
+<div class="card item" data-type="artefakt"><h2>Sõna-ai atlas</h2>
+<p><span class="tag">artefakt</span> <code>sona-ai-atlas + artefakt</code></p>
+<ul><li>Fact: paralleelatlas samast tellimusest 2026-12-14; koos LLM atlasega LISP mainitud 455 .md failis [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li><li>Fact: LISP atlas pakk 36 võrdles kuue atlase väitevormi otse [allikas: 00b-ristviited-teised-agendid.md audit, 2026-12-28]</li></ul>
+<p class="small">Seosed:</p><ul><li>paralleel: <a href="lisp-atlas.md">lisp-atlas.md</a>, <a href="llm-atlas.md">llm-atlas.md</a></li></ul>
+<p class="doors"><a href="sona-ai-atlas.md">Detailfail: sona-ai-atlas.md</a></p></div>
+
+<p class="small">Sildid: Fact / Likely / Theory / Logic-deduction. Iga väite allikas on kaardil nähtaval; täistekst md failis. Marguse korraldus 2026-12-28 04:43 EET: HTML GUI ja uksed vajalikest lehtedest.</p>
+<script>function filt(f){document.querySelectorAll('.item').forEach(function(c){c.style.display=(f==='koik'||c.dataset.type.indexOf(f)>=0)?'':'none';});}
+function otsi(q){q=q.toLowerCase();document.querySelectorAll('.item').forEach(function(c){c.style.display=c.textContent.toLowerCase().indexOf(q)>=0?'':'none';});}</script>
+</body></html>

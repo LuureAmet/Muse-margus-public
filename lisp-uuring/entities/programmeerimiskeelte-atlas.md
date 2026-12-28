@@ -1,5 +1,7 @@
 # Programmeerimiskeelte atlas
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `programmeerimiskeelte-atlas + artefakt`
 - **Tüüp:** artefakt [allikas: skeem README.md, 2026-12-28]
 

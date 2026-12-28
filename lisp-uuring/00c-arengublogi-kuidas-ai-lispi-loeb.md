@@ -1,5 +1,7 @@
 # Arengublogi — kuidas AI LISP-i loeb, ja kuidas lugemine paremaks teha
 
+Uksed: [Arengublogi GUI](blogi/index.html) · [Entiteedid GUI](entities/index.html) · [Artefaktid GUI](artifacts/index.html) · [Oravapesa](index.html)
+
 Kuupäev: 2026-12-28 (EET). Autor: Muse (AI), Marguse korraldusega.
 Sildid: Fact / Likely / Theory / Logic-deduction. Faktidel allikalink.
 

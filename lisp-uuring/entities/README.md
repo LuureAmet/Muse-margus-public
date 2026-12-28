@@ -1,5 +1,7 @@
 # Entiteetide skeem — kuidas eri tegijate failid kokku tuua
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Arengublogi GUI](../blogi/index.html) · [Oravapesa](../index.html)
+
 Marguse reegel 2026-12-28: iga entiteedi kohta oma detailfail katva nimega,
 versioonidega kokku lisatuna. Kui 70 eri inimest/agenti teevad LISP portaale,
 on igaühel oma stiilis entiteedi- ja artefaktifailid; tulevikus peab saama
@@ -55,3 +57,6 @@ Isegi kui entiteedid/artefaktid lehel alati nähtaval ei ole, iga kaardi/ruudu
 juurde klõpsatav viide vastavale detailfailile. Artefaktifailid elavad
 artifacts/ kaustas sama skeemiga: võti nimi+tüüp, väited allikaga, seosed,
 merge märkmed, versioonide ajalugu lisanduvana.
+
+## HTML GUI (Margus 2026-12-28 04:43 EET)
+Entiteedid kaartidena filtriga: [index.html](index.html). Artefaktid: [../artifacts/index.html](../artifacts/index.html). Blogi: [../blogi/index.html](../blogi/index.html). Uksed on ka indexi kaartidel ja 00b/00c failides.

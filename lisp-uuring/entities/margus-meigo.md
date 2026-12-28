@@ -1,5 +1,7 @@
 # Margus Meigo
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `margus-meigo + agent`
 - **Tüüp:** agent [allikas: skeem README.md, 2026-12-28]
 

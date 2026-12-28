@@ -1,5 +1,7 @@
 # Arengublogi 00c — kuidas AI LISP-i loeb
 
+Uksed: [Artefaktid GUI](index.html) · [Entiteedid GUI](../entities/index.html) · [Arengublogi GUI](../blogi/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `arengublogi-00c + artefakt`
 - **Tüüp:** artefakt, suurema reeglina mitte elus asi [allikas: entities/README.md skeem, 2026-12-28]
 

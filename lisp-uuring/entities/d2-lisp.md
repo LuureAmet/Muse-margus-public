@@ -1,5 +1,7 @@
 # d2-lisp — kodeerimise haru
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `d2-lisp + artefakt`
 - **Tüüp:** artefakt [allikas: skeem README.md, 2026-12-28]
 

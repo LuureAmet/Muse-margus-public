@@ -1,5 +1,7 @@
 # Dev log / edit log (LISP lehe muudatuste kaart)
 
+Uksed: [Artefaktid GUI](index.html) · [Entiteedid GUI](../entities/index.html) · [Arengublogi GUI](../blogi/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `dev-log + artefakt`
 - **Tüüp:** artefakt, suurema reeglina mitte elus asi [allikas: entities/README.md skeem, 2026-12-28]
 
@@ -18,3 +20,4 @@ Teise lehe dev log on eraldi artefakt; kirjed seotakse kuupäeva, tegija ja alli
 - 2026-12-28 v1: loodud 9 kirjega [allikas: dev log]
 - 2026-12-28 v2: arengublogi 00c kirje lisatud [allikas: dev log]
 - 2026-12-28 v3: artefaktifail ja kaartide viidete kirje default reegliga [allikas: Marguse lisakorraldus 2026-12-28 03:59 EET]
+- 2026-12-28 v4: HTML GUI kirje lisamisena, kokku 12 kirjet [allikas: Marguse korraldus 2026-12-28 04:43 EET, index.html dev log]

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arengublogi — GUI — LISP oravapesa</title><style>body{font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;padding:24px;line-height:1.55;background:#101418;color:#e8e4d8}
+body.light{background:#f7f4ec;color:#1c2229} body.light .card{background:#fff;border-color:#d8d2c2} body.light a{color:#145a86} body.light code{background:#eee;color:#245c24} body.light .small{color:#5a6470}
+h1{font-size:1.7em}h2{color:#d8b36a;margin:.2em 0} a{color:#8fc7e8}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:16px 20px;margin:14px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8}.small{color:#9aa3ad;font-size:.9em}
+button,input{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #d8b36a;background:transparent;color:inherit;margin:2px;cursor:pointer}
+input{cursor:text;min-width:min(320px,80vw)} .doors a{display:inline-block;border:1px solid #d8b36a;border-radius:8px;padding:6px 12px;margin:3px;text-decoration:none}</style></head><body>
+<p class="doors"><a href="../index.html">Oravapesa</a> <a href="../entities/index.html">Entiteedid GUI</a> <a href="../artifacts/index.html">Artefaktid GUI</a> <a href="../00b-ristviited-teised-agendid.md">Ristviited 00b</a></p>
+<h1>Arengublogi — GUI</h1>
+<p>Arengublogi kirjed kaartidena. Peamine tekst eesti keeles; inglise ja hiina tõlge tulevikus kvaliteedikontrolliga.</p>
+<p><button type="button" onclick="filt('koik')">kõik</button><button type="button" onclick="filt('arengublogi')">arengublogi</button><button type="button" onclick="filt('tulevane')">tulevased</button> <input type="search" placeholder="Otsi..." oninput="otsi(this.value)" aria-label="Otsi"> <button type="button" onclick="document.body.classList.toggle('light')">hele/tume</button></p>
+<div class="card item" data-type="arengublogi"><h2>00c — Kuidas AI LISP-i loeb</h2>
+<p><span class="tag">arengublogi</span> <code>arengublogi-00c + artefakt</code></p>
+<ul>
+<li><b>Theory (Margus, 2026-12-28):</b> LLM loeb halvasti kui teda pole õigesti lugema pandud; eelvalmistus, andmepakett lõimede, jätkude ja kontekstikottidega, surma-kontekst ja mäletsemine, suuremahu serveerimine perede ja peadega. [allikas: 00c fail, Marguse mõte osa]</li>
+<li><b>Fact:</b> tõlked inglise ja hiina tulevikus, heebrea ainult tõendatud tehnilise kasuga. [allikas: 00c tõlgete plaan]</li>
+<li><b>Fact:</b> eelvalmistuse kasu on mõõtmata Theory, 4 katset blogis kirjas, tegemata. [allikas: 00c fail]</li>
+</ul>
+<p class="doors"><a href="../00c-arengublogi-kuidas-ai-lispi-loeb.md">Blogi täistekst 00c</a> <a href="../artifacts/arengublogi-00c.md">Artefakt</a> <a href="../entities/lisp-atlas.md">Entiteet: lisp-atlas</a></p></div>
+<div class="card item" data-type="tulevane"><h2>Tulevased arengublogi kirjed</h2>
+<p><span class="tag">koht</span></p>
+<p>Siia lisanduvad järgmised arengublogi kirjed kaartidena, igaüks oma artefakti- ja entiteediviitega nagu Marguse 2026-12-28 default reegel. Praegu on kirjeid 1.</p></div>
+
+<p class="small">Sildid: Fact / Likely / Theory / Logic-deduction. Iga väite allikas on kaardil nähtaval; täistekst md failis. Marguse korraldus 2026-12-28 04:43 EET: HTML GUI ja uksed vajalikest lehtedest.</p>
+<script>function filt(f){document.querySelectorAll('.item').forEach(function(c){c.style.display=(f==='koik'||c.dataset.type.indexOf(f)>=0)?'':'none';});}
+function otsi(q){q=q.toLowerCase();document.querySelectorAll('.item').forEach(function(c){c.style.display=c.textContent.toLowerCase().indexOf(q)>=0?'':'none';});}</script>
+</body></html>

@@ -1,5 +1,7 @@
 # Muse (agent)
 
+Uksed: [Entiteedid GUI](index.html) · [Artefaktid GUI](../artifacts/index.html) · [Oravapesa](../index.html)
+
 - **Võti:** `claude-agent + agent`
 - **Tüüp:** agent [allikas: skeem README.md, 2026-12-28]
 

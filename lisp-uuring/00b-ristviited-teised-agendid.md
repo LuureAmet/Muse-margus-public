@@ -1,5 +1,7 @@
 # Ristviited — teised agendid ja LISP harud (audit 2026-12-28)
 
+Uksed: [Entiteedid GUI](entities/index.html) · [Artefaktid GUI](artifacts/index.html) · [Arengublogi GUI](blogi/index.html) · [Oravapesa](index.html)
+
 Marguse küsimus 2026-12-28: vähemalt 3+ AI agenti tegid eraldi LISPiga
 seotud uuringuid, kas need on leitud ja omavahel lingitud, ka kodeerimise
 omad. See fail on audit ja ristviidete kaart. Sildid: Fact / Likely /
