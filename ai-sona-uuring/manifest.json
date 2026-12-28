@@ -1,17 +1,17 @@
 {
- "built": "2026-12-28 05:08",
- "packs": 470,
- "max_num": 469,
- "cards": 829,
- "gate": 693,
- "cards_version": "v433",
- "total_words": 790781,
+ "built": "2026-12-28 05:39",
+ "packs": 471,
+ "max_num": 470,
+ "cards": 831,
+ "gate": 695,
+ "cards_version": "v434",
+ "total_words": 792861,
  "kinds": {
   "muu": 30,
   "rapid A-H": 8,
   "süntees": 137,
   "far-out": 135,
-  "kontrollkäik": 160
+  "kontrollkäik": 161
  },
  "files": [
   "00-rapid-plan-ja-perspektiivid.md",
@@ -483,6 +483,7 @@
   "466-far-out-135-vaikimine-valjaspool-oigust-koputaja-hind-moodetuna.md",
   "467-kontrollkaik-161-organid-prantsusmaa-eitc-pew-kaardi-viga.md",
   "468-suntees-137-teine-varavavaht-oeldud-moodetud-unustamine-vaikija-haal.md",
-  "469-far-out-136-teine-varavavaht-uued-valdkonnad-oeldud-moodetud-unustamine-agent.md"
+  "469-far-out-136-teine-varavavaht-uued-valdkonnad-oeldud-moodetud-unustamine-agent.md",
+  "470-kontrollkaik-162-kinnitus-93-97-gallup-dillon-malu-algtekst.md"
  ]
 }
