@@ -1,0 +1,58 @@
+{
+ "generated": "2026-12-15",
+ "source": "Sitnikov, Konstantin. Slovar mariiskoi mifologii, tom 1, Joshkar-Ola 2006; read loetud pakis 47",
+ "rule": "lahtri liigid: artikkel olemas / artiklit registris ei ole / kontrollimata; puudumine registris ei ole puudumine folklooris",
+ "rows": {
+  "pört (eluruum)": {
+   "articles": [
+    "pört vodyž",
+    "pört iya (pert-iya)",
+    "pört kuva-kugyza",
+    "pört oza",
+    "pört ört"
+   ],
+   "absent_in_register": [
+    "jumo",
+    "sukso",
+    "perke",
+    "püryshő",
+    "serlagysh",
+    "keremet"
+   ]
+  },
+  "surt (talu kõrvalhoonetega)": {
+   "articles": [
+    "surt araly sho jumo",
+    "surt vodyž",
+    "surt kuva-kugyza",
+    "surt mlande vodyž",
+    "surt oza",
+    "surt ört",
+    "surt perke",
+    "surt püryshő",
+    "surt serlagysh",
+    "surt sukso",
+    "surt jumo"
+   ],
+   "absent_in_register": [
+    "iya",
+    "keremet"
+   ]
+  },
+  "kudo (suveköök, rituaalne onn)": {
+   "articles": [
+    "kudo vodyž",
+    "kudo keremet",
+    "kudo ört kuva-kugyza",
+    "kudo jumo"
+   ],
+   "absent_in_register": [
+    "oza",
+    "iya",
+    "sukso",
+    "perke"
+   ]
+  }
+ },
+ "verdict": "iya ainult toas, keremet ainult rituaalses onnis, ametkond ainult talu skaalal, jumal mitte toas (Loogika-tuletus, pakk 47)"
+}
