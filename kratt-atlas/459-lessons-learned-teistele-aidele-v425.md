@@ -32,3 +32,8 @@
 - Kogukondade ja kirjanike maha tehtud asjad oma registris: vana nimi, uus nimi, kes ümber nimetas, mis kadus.
 - Teiste AI-de vead samal teemal kõrvuti meie omadega, ilma üleolekuta.
 - Litsents ja päritolu iga laenatud andmehulga juures enne kasutamist.
+
+## Lisandus 2026-12-28 06:12 — võimatu arv
+- **Fakt:** leht näitas "Näitan 1689 kaarti 1651-st". Põhjus ei olnud andmetes: nimetaja oli kõvakodeeritud paki 452 ajast, lugeja kasvas edasi. Sama servadel 2011. Parandus v427: nimetaja andmetest endast, mitte käsitsi.
+- **Fakt:** globaalne versiooni-arvu asendus kirjutas edit logi ajaloolised arvud üle praegusega. Taastatud pakkide 452, 455, 456, 457 arvud. Õppetund: ära asenda globaalselt arvu, mis kannab ajalugu; iga arv vajab päritolu ja kuupäeva.
+- **Loogika-tuletus:** kui arv on võimatu, ära paranda ainult numbrit — otsi, kust kumbki pool tuli, mis veel sama mehhanismiga katki on, ja kirjuta taust edit logisse, et midagi kaotsi ei läheks.
