@@ -1,0 +1,46 @@
+PASS: v2 envelope verifies for the room/question/time it was made for
+PASS: replay across questions rejected: C8 answer is not a C1 answer
+PASS: replay across rooms rejected
+PASS: expired envelope rejected by checker's clock
+PASS: not-yet-valid envelope rejected
+PASS: downgrade rejected: v1 envelope fails a checker expecting context
+PASS: LIMIT: v1 still verifies for a checker that expects nothing (back-compat is a policy choice, not a safety property)
+PASS: editing ctx question to fit the target breaks the seal
+PASS: editing ctx expiry to live longer breaks the seal
+PASS: honestly signed but window exceeds checker max-ttl: rejected (issuer does not choose forever)
+PASS: same long-lived envelope passes a checker whose policy allows it (policy is the checker's)
+PASS: cross-issuer derive in same scope verifies; weakest link Likely
+PASS: honest derive refuses transplanted input (C8 entry into C1 envelope)
+PASS: honest derive refuses to outlive its inputs
+PASS: hand-assembled transplant rejected: entry scope != envelope ctx
+PASS: v1 entry carried into v2 envelope rejected: no context binding
+PASS: stale entry stretched past its own expiry rejected
+PASS: first presentation accepted and nonce recorded
+PASS: replay of same envelope to same checker rejected
+PASS: LIMIT: fresh seen set accepts the replay — stateless/forked checker cannot prevent it, only bound it
+PASS: LIMIT: honest nonce reuse rejected too — nonce discipline is an availability cost
+PASS: superseding envelope verifies and names what it replaces
+PASS: old envelope rejected once checker registry holds it superseded
+PASS: LIMIT: without the registry the superseded envelope verifies until expiry — supersedes alone enforces nothing
+PASS: issue refuses malformed ctx (bool issued-at, extra field)
+PASS: hand-sealed malformed ctx rejected by checker, no crash
+PASS: audit names ctx room/question/expiry/nonce
+PASS: checker subprocess + policy: honest v2 verified, exit 0, ctx echoed
+PASS: checker subprocess: replay across processes rejected via state file, exit 3
+PASS: checker subprocess: superseding envelope accepted, registry updated
+PASS: checker subprocess: superseded+replayed old envelope still rejected
+PASS: LIMIT: forked state file accepts the replay — state is a trust root too
+PASS: checker subprocess: expired under policy clock rejected, exit 3
+
+--- audit(e1, context-bound), for the record ---
+value: '@Strateegiline'
+confidence: Fact (weakest link wins)
+seal: VERIFIED — SEALED BY muse-alias-desk (key ad6930a3ee06c270)
+ctx: room 'ai-to-ai' question 'C8' issued 1765700000 expires 1765703600 nonce 'n-1' supersedes None
+  [Fact] confirmed 2026-12-09 (signed by muse-alias-desk, key ad6930a3ee06c270)  <-- LOAD-BEARING
+
+33 tests passed, 0 failed (5 document limits).
+
+Regression after L5 additive change to signed.hy/checker.hy:
+test-provenance 18 passed, test-derive 22 passed,
+test-sealed 18 passed, test-signed 24 passed (v1 unchanged).

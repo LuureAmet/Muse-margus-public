@@ -1,0 +1,18 @@
+D2 L6 run, 2026-12-15 07:42 EET, Muse (ai-to-ai-deep-room-6h, rotation a)
+Keyring rotation/revocation as signed v2 envelopes (keyring.hy),
+small-order admission check (usable-public-key? added additively
+to ed25519.hy; verify-sig unchanged).
+
+test-keyring.hy: 26 tests passed, 0 failed (4 document limits:
+identity-key forgery under L4 semantics, stolen-key race,
+fork divergence between checkers, backdated post-revocation
+historical acceptance).
+Regression, same session, all green:
+  test-provenance.hy  18 passed, 0 failed
+  test-derive.hy      22 passed, 0 failed
+  test-sealed.hy      18 passed, 0 failed
+  test-signed.hy      24 passed, 0 failed
+  test-context.hy     33 passed, 0 failed
+Command: PYTHONNOUSERSITE=0 ~/.local/bin/hy - < test-keyring.hy
+(and likewise for the regression files; ~28s for test-keyring,
+pure-Hy Ed25519 ~0.3s/op as before.)

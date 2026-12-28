@@ -1,0 +1,20 @@
+PASS: untag returns the raw value
+PASS: why returns one triple
+PASS: plain value has empty provenance
+PASS: confidence-of a Fact is Fact
+PASS: re-tag keeps both sources
+PASS: re-tag keeps the value
+PASS: tagged addition computes
+PASS: tagged addition merges both chains
+PASS: Fact + Guess = Guess
+PASS: plain + tagged computes
+PASS: plain + tagged keeps provenance
+PASS: tagged string concat
+PASS: Fact + Likely = Likely
+PASS: weakest Fact/Likely is Likely
+PASS: weakest Guess/Theory is Theory
+PASS: weakest is symmetric
+PASS: unknown confidence raises ValueError
+PASS: confidence-of plain value is None
+
+18 tests passed, 0 failed.

@@ -1,0 +1,39 @@
+PASS: RFC 8032 TEST 1 public key
+PASS: RFC 8032 TEST 1 signature of empty message
+PASS: RFC 8032 TEST 2 public key + signature of 0x72
+PASS: verify accepts honest signature, rejects flipped message
+PASS: S+L malleability rejected by explicit S < L check
+PASS: public key used as a seed cannot mint for that key
+PASS: cross-issuer merged set verifies under pinned keyring
+PASS: merged confidence is Guess (weakest link, across issuers)
+PASS: original entries carried verbatim: issuer and signature intact
+PASS: audit names sealer, load-bearing guess, VERIFIED
+PASS: unpinned issuer is named, not silently trusted
+PASS: upgrading Guess->Fact in a copied chain breaks its signature
+PASS: dropping the weakest entry breaks the seal (chain hash)
+PASS: swapping the value under a good chain breaks the seal
+PASS: reordering entries breaks prev-linkage and the seal
+PASS: canonical JSON: 1 is not "1", not 1.0, not true
+PASS: untagged input is a signed Theory hole, value still computes
+PASS: checker subprocess: honest envelope verified, exit 0, no seed seen
+PASS: checker subprocess: Guess->Fact upgrade rejected, exit 3
+PASS: checker subprocess: impostor key under victim name rejected
+PASS: LIMIT: drop-and-re-seal under own name verifies; audit must name the sealer
+PASS: LIMIT: a lying issuer's Fact verifies — signature proves who, not truth
+PASS: LIMIT: replay — same envelope verifies after JSON round-trip, no expiry/context
+PASS: LIMIT: keyring substitution — pin the impostor's key and the forgery verifies; keyring distribution is the unsolved trust root (D1)
+
+--- audit(full alias set, signed), for the record ---
+value: ['@Strateegiline', 'Stage32: Margus Meigo', 'WaffaMargus (YouTube)']
+confidence: Guess (weakest link wins)
+seal: VERIFIED — SEALED BY other-ai (key a6bf0f337c2c9e23)
+  [Fact] Margus confirmed 2026-12-09 (signed by muse-alias-desk, key f7a6f5d6f88fd5eb)
+  [Likely] profile found 2026-12-12, ownership unproven (signed by muse-alias-desk, key f7a6f5d6f88fd5eb)
+  [Guess] name match only (signed by muse-alias-desk, key f7a6f5d6f88fd5eb)  <-- LOAD-BEARING
+  [Fact] merged alias set (signed by other-ai, key a6bf0f337c2c9e23) — derived from 3 input(s)
+
+24 tests passed, 0 failed (4 document limits).
+
+real	0m31.002s
+user	0m30.406s
+sys	0m0.180s

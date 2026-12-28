@@ -23,7 +23,7 @@ Theory / Logic-deduction.
   sealed (HMAC ahel), signed (Ed25519, eraldi checker protsess), context
   binding (L5), keyring rotation/revocation (L6). Testid iga kihi juures
   (18-33 testi kihi kohta README järgi).
-- Failid (privaatne repo, avalikku ei kopeerita ilma Marguse eraldi sõnata):
+- Failid (algallikas privaatne repo; kood avalikus portaalis Marguse otsusega 2026-12-28: [d2-lisp/README.md](d2-lisp/README.md)):
   `research/master-overview/ai-mailbox/rooms/ai-to-ai/d2-lisp/` —
   provenance.hy, derive.hy, sealed.hy, signed.hy, checker.hy, keyring.hy,
   ed25519.hy, aliasjob.hy, test-*.hy, README.md.
@@ -81,7 +81,7 @@ Theory / Logic-deduction.
 
 ## Mis on nüüd lingitud (2026-12-28)
 - See fail atlases + kaart oravapesa index.html alguses + avalik portaal.
-- Atlas -> d2-lisp (nimega viide, kood privaatses repos), programmeerimis-
+- Atlas -> [d2-lisp kood](d2-lisp/README.md) (avalik alates 2026-12-28, Marguse otsus; sisu kontrollitud: päris salajast väärtust ei ole, ainus seemne-väärtus on RFC 8032 avalik testvektor), programmeerimis-
   atlas, Questions C1, RC, sõna-ai/LLM/kratt, cooperation kokkuvõtted.
 - Peegel `research/master-overview/x-lab-atlased/LISP-uuring/` täidetud.
 
@@ -90,7 +90,6 @@ Theory / Logic-deduction.
 - Tagasiviited teiste atlase indeksitesse (programmeerimiskeeled, sõna-ai,
   LLM, kratt) ei ole pandud — iga atlas on teise lõime töö, panek vajab
   nende kaardistiili järgimist, mitte siit üle kirjutamist.
-- d2-lisp kood avalikku portaali ei lähe ilma Marguse eraldi sõnata.
 - Archer LISP jälg Zulipis/kontol kontrollimata.
 - Kratt atlase täpne LISP loendus tegemata (maht).
 

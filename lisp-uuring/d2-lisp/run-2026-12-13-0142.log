@@ -1,0 +1,31 @@
+PASS: full alias set verifies
+PASS: full alias set confidence is Guess (WaffaMargus caps it)
+PASS: confirmed-only set is Fact
+PASS: audit names the load-bearing guess
+PASS: plain-tag laundering still fools L1 confidence
+PASS: but verify rejects it: not sealed
+PASS: upgrading Guess->Fact in chain breaks seal
+PASS: dropping the weakest entry breaks seal
+PASS: swapping the value under a good chain breaks seal
+PASS: reordering entries breaks seal
+PASS: forged chain without the key fails
+PASS: unknown registry is named in the report
+PASS: sealed derive computes
+PASS: untagged hole caps at Theory and verifies as a hole
+PASS: cross-registry derive verifies under our keyring
+PASS: endorsement is explicit in the chain note
+PASS: LIMIT: checker key = issuer key (HMAC symmetric) — a checker
+        can mint Fact-grade values; L4 needs asymmetric keys
+PASS: LIMIT: reading reg._key in-process defeats the seal entirely;
+        capability is convention until key lives in another process
+
+--- audit(full alias set), for the record ---
+value: ['@Strateegiline', 'Stage32: Margus Meigo', 'WaffaMargus (YouTube)']
+confidence: Guess (weakest link wins)
+seal: VERIFIED
+  [Fact] Margus confirmed in chat 2026-12-09 (via muse-alias-desk) — his YT or X account
+  [Likely] Stage32 profile check 2026-12-12 (via muse-alias-desk) — 622 connections, ownership unproven
+  [Guess] web search 2026-12-09 (via muse-alias-desk) — guess only, never confirmed  <-- LOAD-BEARING
+  [Fact] public alias set (all candidates) (via muse-alias-desk) — derived from 3 input(s)
+
+18 tests passed, 0 failed (2 document limits).

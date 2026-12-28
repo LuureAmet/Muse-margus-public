@@ -1,0 +1,31 @@
+PASS: derive computes over untagged inputs
+PASS: derive chain = 2 inputs + 1 step
+PASS: Fact inputs + Guess input = Guess
+PASS: step entry is last and labelled
+PASS: Fact inputs + Theory step = Theory
+PASS: same source twice dedups to one entry (+ step = 2)
+PASS: untagged input still computes
+PASS: untagged input caps result at Theory
+PASS: hole is named in the chain
+PASS: load-bearing is exactly the Guess entry
+PASS: load-bearing of untagged is empty
+PASS: audit shows the value
+PASS: audit shows weakest confidence
+PASS: audit marks the load-bearing link
+PASS: audit of untagged says NONE, loudly
+PASS: nested derive computes
+PASS: nested derive keeps Guess cap
+PASS: nested chain keeps original sources
+PASS: failing f propagates, no result fabricated
+PASS: unknown op-confidence raises ValueError
+PASS: dedup is exact-triple only
+PASS: KNOWN HOLE: untag+retag launders Guess to Fact (L3 problem)
+
+--- audit(total), for the record ---
+value: 1495
+confidence: Guess (weakest link wins)
+  [Fact] label count, read directly
+  [Guess] eyeball estimate  <-- LOAD-BEARING
+  [Fact] total messages — derived from 2 input(s)
+
+22 tests passed, 0 failed (1 of them documents a hole).
