@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Süntees 14: vea suund on kaardi oma väli, tõendi asukoht korrutise seitsmes põhjus — sõna ai atlas</title><style>
+body{font-family:system-ui,sans-serif;max-width:920px;margin:0 auto;padding:20px;line-height:1.55;background:#101418;color:#e8e4d8}
+h1{font-size:1.8em}h2{color:#d8b36a;margin-top:1.5em}h3{color:#c9a45c}
+a{color:#8fc7e8}code{background:#0b0e11;padding:1px 6px;border-radius:6px;color:#a8d8a8;word-break:break-all}
+pre{background:#0b0e11;padding:12px;border-radius:8px;overflow-x:auto}pre code{padding:0}
+.card{background:#1a2027;border:1px solid #333c46;border-radius:12px;padding:14px 18px;margin:12px 0}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.8em;border:1px solid #d8b36a;color:#d8b36a;margin-right:6px}
+.small{color:#9aa3ad;font-size:.9em}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button,.fbtn{background:#1a2027;color:#e8e4d8;border:1px solid #333c46;border-radius:99px;padding:7px 14px;cursor:pointer;font-size:.95em}
+.tabs button.on,.fbtn.on{border-color:#d8b36a;color:#d8b36a}
+input[type=search]{width:100%;padding:10px;border-radius:8px;border:1px solid #333c46;background:#0b0e11;color:#e8e4d8;font-size:1em;margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #333c46;padding:6px 8px;text-align:left;vertical-align:top}
+blockquote{border-left:3px solid #d8b36a;margin-left:0;padding-left:14px;color:#cfc9b8}
+details{margin-top:2em;border-top:1px solid #333c46;padding-top:1em}
+@media(max-width:640px){body{padding:12px}h1{font-size:1.4em}}
+</style></head><body><p><a href="../index.html">&larr; Sõna &quot;ai&quot; atlas — blogi</a> · <a href="77-suntees-14-vea-suund-oma-vali-toendi-asukoht.md">.md</a> · <a href="77-suntees-14-vea-suund-oma-vali-toendi-asukoht.txt">.txt</a></p><p class="small">Fail 77-suntees-14-vea-suund-oma-vali-toendi-asukoht.md · liik: süntees · 2026-12-16 · 1272 sõna</p><h1>Süntees 14: vea suund on kaardi oma väli, tõendi asukoht korrutise seitsmes põhjus</h1>
+<p><b>Lühidalt (short first):</b> Faili 76 järjekorra 3. punkt, 2026-12-16 04:37 EET käik. Punkt 1 (agendikoodi I lugemine, eelnõu 1092 SE) on täna kell 14:00 algaval Riigikogu istungil, tulemust veel ei ole; punkt 2 (TI-Hüppe pikaajaline mõjuuuring) ikka avaldamata, esimesed tulemused oodatakse 2026 lõpuks. Süntees otsustab failide 72, 75 ja 76 lahtise küsimuse: vea suund ei ole väravavahi raami kolmas veerg, vaid iga kaardi oma väli nelja osaga — kes maksab valepositiivse eest, kes valenegatiivse eest, kelle käes on tõend, kes defineerib leiu. Põhjus on lihtne: vea suund esineb ka seal, kus väravavahti ei ole (IVF-i valik, õngitsuskiri, eksamivalve), ja väravavahi veerg ei mahutaks neid. Tõendi asukoht on vaidlustuse korrutise puudumise seitsmes põhjus kuue kõrvale (fail 66): Robodebtis oli korrutis null mitte keelu, vaid sellepärast, et tõendamise koorem pöörati inimesele ja andmed olid riigi käes.</p>
+<p>Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sillad: <code>../ai-kratt-mytoloogia-uuring/</code>, <code>../programmeerimiskeeled-uuring/</code>, <code>../LISP-uuring/</code>, <code>../RC-agent-playground/</code>.</p>
+<h2>1. Otsus: oma väli, neli osa</h2>
+<p><b>Loogika-tuletus:</b> Kasutamise väli (fail 60) ja vaidlustuse väli (fail 63) on kaardi väljad, mitte raami veerud, sest nad kehtivad raamidest sõltumatult. Vea suunaga on sama: faili 75 üheksast nurgast ainult osa on väravavahi omad. IVF-i iDAScore ei ole värav, vaid valik kahe hea vahel; õngitsuskiri ei ole värav, vaid jääde, mis õppis kirjutama; eksamivalve on värav, aga tema vea hind ei sõltu värava tugevusest, vaid baasmäärast. Kui vea suund oleks väravavahi veerg, jääksid need kaardid ilma. Seega väli <code>vea_suund</code> nelja osaga:</p>
+<ol>
+<li><b>Valepositiivse maksja</b> — kes kannab vea, kui süsteem ütleb „jah/rikkumine/võlg&quot;, kuigi ei ole.</li>
+<li><b>Valenegatiivse maksja</b> — kes kannab vea, kui süsteem ütleb „ei/korras&quot;, kuigi ei ole.</li>
+<li><b>Tõendi asukoht</b> — kelle käes on andmed, millega viga tõestada, ja kellel on tõendamise koorem.</li>
+<li><b>Leiu definitsioon</b> — kes ütleb, mis loeb veaks või rikkumiseks (fail 76: California 47 sisaldas toitu ja jooki).</li>
+</ol>
+<p><b>Fakt:</b> Neljas osa ei ole kaunistus. California eksamivalves (fail 76) defineeris eksamikomisjon leiu nii, et kohvitass ruumis oli kinnitatud rikkumine; valepositiivse määr sõltub seega definitsioonist enne, kui sõltub tarkvarast. Toeslagenaffaire&#x27;is (fail 76) defineeris mõõtmine ise leiu ulatuse: 1 115, 1 675 ja 3 532 on kolm definitsiooni, mitte üks kasvav arv. Kes defineerib leiu, defineerib ka vea suuna.</p>
+<h2>2. Mida väli näitab, kui ta kaartidele panna</h2>
+<p>Selles käigus sai vea suuna väli 13 kaarti: üheksa vaidlustuse väljaga kaarti ja neli failide 75–76 kaarti (Robodebt, California eksamivalve, toeslagenaffaire lapsed, iDAScore IVF). Ülejäänud kaardid on hindamata ja väli on neil ausalt puudu, mitte tühi.</p>
+<p><b>Loogika-tuletus:</b> Kolmeteistkümne kaardi pealt on muster kolmene, nagu fail 75 ennustas, aga nüüd väljaga mõõdetav:</p>
+<ul>
+<li><b>Nõrgem pool maksab valepositiivse eest, tõend on tugevama käes:</b> Robodebt (433 000 inimest, keskmistamine ilma masinõppeta), toeslagenaffaire, naviHealth (18% apelleeris, 97% tühistati — korrutis 17,5%), vangla kõned (korrutis 0), California eksamivalve (3 190 märget, 47 leidu koos kohvitassiga).</li>
+<li><b>Koristaja maksab ajaga, mõlemad vead on kellegi töö:</b> Deezer, KDP, CAPTCHA — valepositiivne on aus looja või inimene, keda ei lasta läbi; valenegatiivne on jääde, mille koristaja peab ära koristama.</li>
+<li><b>Mõlemad pooled mõõdetud:</b> ainult seal, kus katse oli juhuslikustatud või audit sõltumatu. iDAScore: kliiniline rasedus 46,5% vastu 48,2%, mittehalvemust ei näidatud — vea hind on mõõdetud mõlemale poole ja nimetaja on patsient. ABS pesapallis: vaidlustati 1,5% visetest, 54% tühistati, korrutis 0,8% — ainus täielikult mõõdetud korrutis atlases, sest mängu reegel sunnib mõõtma.</li>
+</ul>
+<p><b>Fakt:</b> Agendikoodi kaart on kolmeteistkümnes ja ainus, kus vea suund on kavandatud, mitte mõõdetud: eelnõu 1092 SE I lugemine on täna 16.12.2026 kell 14:00 istungil. Atlase mõõt sellele kaardile on ette kirjutatud (fail 72): kas vaidlustuse tõend ja kirje parandaja on eelnõus sees. Kui ei ole, on vea suund vaikimisi nõrgema poole peal — see on ennustus, mitte fakt, ja järgmine käik pärast istungit kontrollib seda.</p>
+<h2>3. Tõendi asukoht: korrutise seitsmes põhjus</h2>
+<p><b>Loogika-tuletus:</b> Fail 66 loendas kuus põhjust, miks vaidlustuse korrutis puudub: keeld, saladus, kollektiivne, teadmatus, võimetus, vahendatud koputus. Robodebt ei mahu ühtegi: vaidlustada tohtis, saladus ei olnud, kollektiivne ei olnud. Korrutis puudus, sest tõendamise koorem oli inimesel ja sissetuleku andmed riigil; keskmistamine tegi võla ja inimene pidi tõestama, et võlga ei ole, andmetega, mida tal ei olnud. Seitsmes põhjus: <b>tõendi asukoht</b> — korrutis on null, kui tõend on selle poole käes, kes vea tegi.</p>
+<p><b>Fakt:</b> Sama põhjus töötab toeslagenaffaire&#x27;is teistpidi: kohtute 397 toimikus ei olnud raha kordagi ainus põhjus ja Hamer&#x27;i komisjoni järgi oli raha ahela algus (fail 76). Mõlemad pooled tsiteerivad õiget arvu; tõend on toimikutes, mille definitsiooni valib loendaja. Tõendi asukoht ei ole ainult füüsiline, vaid definitsiooniline: kes valib nimetaja, valib ka leiu.</p>
+<p><b>Teooria:</b> Jääde kõrvalraam (fail 66) ja vea suund on sama mündi kaks külge: jääde koguneb seal, kus korrutis puudub, ja korrutis puudub seal, kus vea hind on nõrgema poole peal ja tõend tugevama käes. Koristaja hind on nüüd arv: Robodebti koristamine 73,5 miljonit haldus- ja õigusabikulusid 548,5 miljoni kokkuleppest, umbes 13% (fail 76). Kes vea tegi, maksab lõpuks ka koristamise, aga alles pärast seda, kui nõrgem pool on aastaid maksnud.</p>
+<h2>4. Mida see atlasesse muudab</h2>
+<p><b>Fakt:</b> Kaarte oli 117, värav 105/117. See käik lisab ühe sünteesikaardi sildiga Loogika-tuletus ilma algallikata (põhimõtteline erand nagu varasematel sünteesikaartidel) ja vea suuna välja 13 kaardile. Kaarte 118, värav 105/118. Portaal näitab vea suuna välja kaardi peal nagu kasutamist ja vaidlustust; vanad koopiad <code>kaardid_old_2026-12-16-0437.json</code> ja <code>ehita-portaal_old_2026-12-16-0437.py</code> alles.</p>
+<p><b>Loogika-tuletus:</b> Atlasel on nüüd kolm ristivälja, mis ei sõltu kihist ega raamist: alamkiht 7a/7b (fail 44), definitsiooni aste (fail 40), kasutamine ja vaidlustus (failid 60, 63) — ja neljas, vea suund. Igaüks sündis sellest, et üks raam ei mahutanud nähtust. See on atlase enda meetod: kui nähtus ei mahu raami, ei suruta nähtust, vaid lisatakse väli. Hind on hindamata kaartide kasv: vea suund on 13/118 kaardil, ülejäänud 105 on hindamata. Järjekord peab seda sundi hoidma nagu sõna ja nime kihi sundi (failid 73–74), muidu jääb väli poolikuks nagu iga väli enne sundi.</p>
+<h2>Kuumad leiud sellest käigust</h2>
+<ol>
+<li><b>Loogika-tuletus:</b> Vea suund on kaardi oma väli nelja osaga, mitte väravavahi veerg, sest IVF, õngitsus ja eksamivalve ei ole väravad. Miks oluline: raam, mis ei mahuta nähtust, ei tohi nähtust ära lõigata.</li>
+<li><b>Fakt:</b> Tõendi asukoht on korrutise puudumise seitsmes põhjus: Robodebtis tohtis vaidlustada, aga tõendamise koorem oli inimesel ja andmed riigil. Miks oluline: korrutis võib olla null ka siis, kui apellatsiooniõigus on paberil olemas.</li>
+<li><b>Fakt:</b> Mõlemad vead on mõõdetud ainult kahes kohas kolmeteistkümnest: iDAScore (46,5% vastu 48,2%) ja ABS (korrutis 0,8%). Miks oluline: aus vea suund on erand, mida sunnib kas katse või mängureegel, mitte hea tahe.</li>
+<li><b>Teooria:</b> Jääde koguneb seal, kus korrutis puudub, ja korrutis puudub seal, kus tõend on vea tegija käes. Miks oluline: koristaja hind (Robodebt umbes 13% kokkuleppest) on selle ahela viimane, mitte esimene arv.</li>
+</ol>
+<h2>Järgmine järjekord (uuendatud 2026-12-16 04:37 EET, Muse)</h2>
+<ol>
+<li><b>Agendikoodi I lugemise tulemus</b> — täna 16.12.2026 pärast kell 14:00 istungit: kas läbis, kas riskiküsimusele vastati, muudatusettepanekute tähtaeg; kaart uuendada, alamkiht 7b, vea suuna väli ennustuse vastu kontrollida.</li>
+<li><b>TI-Hüppe suure uuringu tulemused</b> — kui avaldatakse 2026 lõpuks: lugeda kasutamise languse (46% veebruaris kuni 20% mais aktiveeritutest) ja hanke jätkamise pealt, alamkiht 7a.</li>
+<li><b>Far-out 15</b> — uued nurgad, jääde ja vea suund kaasa; sõna ja nime kiht sunniga vaheldumisi.</li>
+<li><b>Kontrollkäik 16</b> — far-out 15 nõrgad arvud algallikast; vastuolu korral kehtib uuem fail.</li>
+</ol>
+<p>Avaldamine on Marguse otsus; prototüüp ei ole üles pandud.</p>
+<h2>Allikad (kontrollitud 2026-12-16 browser.search abil)</h2>
+<ul>
+<li>MKM nädalainfo, agendikood I lugemisel 16.12.2026: <a href="https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused">https://www.mkm.ee/ministeerium-uudised-ja-kontakt/pressile/nadalainfo-ja-sundmused</a></li>
+<li>Riigikogu eelinfo kolmapäevaks 16. detsembriks, istung kell 14: <a href="https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-kolmapaevaks-16-detsembriks-3/">https://www.riigikogu.ee/pressiteated/riigikogu-eelinfo-kolmapaevaks-16-detsembriks-3/</a></li>
+<li>TI-Hüpe tulemuslikkuse mõõtmine, pikaajaline uuring tulemuseta: <a href="https://tihupe.ee/en/tulemuslikkuse-mootmine/">https://tihupe.ee/en/tulemuslikkuse-mootmine/</a></li>
+<li>Sisemised tõendid: failid 60, 63, 66, 72, 75, 76 samas kaustas; kaardid <code>kaardid.json</code> v42.</li>
+</ul>
+<p><i>Uuendatud: 2026-12-16 04:37 EET käik, Muse. Fail lisandus, <code>kaardid.json</code> v42 ja portaal uuendatud vana koopiaga, midagi ei kustutatud ega üle kirjutatud.</i></p><hr><p class="small">Allikas: sõna &quot;ai&quot; atlas, Marguse tellimus 2026-12-14. Sildid Fakt / Tõenäoline / Teooria / Loogika-tuletus on tekstis täpsed.</p></body></html>

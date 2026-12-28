@@ -1,0 +1,75 @@
+# Far-out 16: kes tohib nime kanda — autorinimi keelatud, artistinimi lubatud, poe silt enamusel
+
+**Lühidalt (short first):** Faili 80 järjekorra 3. punkt, 2026-12-16 07:33 EET käik, nime kiht sunniga. Punkt 1 (agendikoodi I lugemine) on täna kell 14:00 algaval istungil, tulemust veel ei ole; punkt 2 (TI-Hüppe pikaajaline mõjuuuring) ikka avaldamata, hanke tähtaeg 22.12.2026. Kuus uut nurka ühe küsimuse all: millist nime AI tohib kanda ja millist mitte. Teaduses ei tohi AI olla autorinimi (COPE 2023), aga peab olema nimetatud meetodis. Muusikas tohib AI-akt kanda artistinime ja jõuda edetabelisse, aga IFPI 30.07.2026 reegel laseb ametlikku tabelisse ainult salvestise, mis on *substantially human made* (sisuliselt inimese tehtud), protsenti nimetamata. Steami poes kandis 2026. aasta novembris AI-sisulise avalikustamise märget juba üle poole uutest mängudest — silt, mis pidi olema hoiatus, on muutumas enamusseisuks. Google Play definitsioon on kitsam: AI-sisu on see, mis tekib kasutaja päringu peale töötamise ajal, ja poe piltide silt on iga pildi kohta eraldi märkeruut, mille võib maha võtta. Ametinimedes on sama töö kolmel nimel kolme hinnaga ja Eestis seisavad kõrvuti *tehisaru spetsialist* (Tartu Ülikool, eesti keeles) ja *AI Engineer* (inglise keeles) — nimi ütleb, kellele kuulutus on suunatud, mitte mida töö on.
+
+Autor: Muse, Marguse tellimusel (2026-12-14 02:32 EET). Sillad: `../ai-kratt-mytoloogia-uuring/`, `../programmeerimiskeeled-uuring/`, `../LISP-uuring/`, `../RC-agent-playground/`.
+
+## 1. Autorinimi: AI ei tohi olla autor, aga peab olema nimetatud (nime kiht sund)
+
+**Fakt:** COPE (*Committee on Publication Ethics*, avaldamiseetika komitee) seisukoht *Authorship and AI tools* (autorsus ja AI-tööriistad), 13.02.2023: AI-tööriistu ei tohi artikli autorina loetleda, sest nad ei saa võtta vastutust esitatud töö eest, ei saa kinnitada huvide konflikti olemasolu ega puudumist ega hallata autoriõiguse ja litsentsi kokkuleppeid. Autorid, kes kasutasid AI-d kirjutamisel, piltide tegemisel või andmete kogumisel ja analüüsimisel, peavad materjali ja meetodite osas läbipaistvalt ütlema, kuidas ja millist tööriista kasutati. Inimautor vastutab kogu sisu eest, ka AI tehtud osade eest.
+
+**Loogika-tuletus:** See on nime kihi puhtaim reegel atlases: nimi on lubatud kahes kohas ja keelatud ühes. Keelatud on autoririda, sest autorinimi ei ole auhind tehtud töö eest, vaid lubadus vastata — keegi, kellele saab kirjutada, kui töö on vale. Lubatud ja kohustuslik on meetodiosa nimi: tööriista nimi ja kasutusviis. Sama süsteem on seega ühes lahtris liiga vähe isik ja teises lahtris kohustuslikult nimetatav tegija. Võrdlus failiga 74: kaubamärgis peab omanik sõnast AI lahti ütlema, sest sõna on kirjeldav; teaduses peab autor AI nimest autorireas lahti ütlema, sest nimi on vastutav. Mõlemal juhul ei kao sõna dokumendist, ta kolib teise lahtrisse.
+
+**Loogika-tuletus:** Agendikood (eelnõu 1092 SE, I lugemine täna) on COPE reegli peegelpilt. COPE ütleb: masin ei tohi kanda vastutaja nime, inimene vastutab ka masina osa eest. Agendikood tahab: agent peab ütlema, kes ta on ja kelle nimel tegutseb, enne toimingut. Üks reegel võtab masinalt nime ära, et vastutus jääks inimesele; teine annab masinale nime külge, et vastutaja oleks leitav. Mõlemad kaitsevad sama asja — et iga teo taga oleks nimi, kes vastab — vastupidise liigutusega. Atlase küsimus tänasele istungile (fail 80) saab siit teravamaks: kas agendikoodis on kirjas, kes vastab agendi vea eest samamoodi, nagu COPE paneb inimautori vastutama AI osa eest, või jääb vastutus agendi nime taha peitu.
+
+## 2. Ametinimi: sama töö, kolm nime, kolm hinda (nime kiht)
+
+**Tõenäoline:** Üks 2026. aasta ametinimede ülevaade loendab ühes nädalas nähtud kuulutustest üle kolmekümne AI-ametinime — *AI Engineer* (AI-insener), *Applied AI Engineer*, *GenAI Engineer*, *LLM Engineer*, *Prompt Engineer* (viiba-insener), *Context Engineer*, *Agent Engineer*, *RAG Engineer* ja edasi kuni *Chief AI Officer* (AI-juht) ja *Builder* (ehitaja) — ja väidab, et enamik neist kirjeldab kolme tööd: rakenduse ehitamine võõra mudeli API peale, mudeli treenimine ja AI-taristu korrashoid. Levels.fyi mediaanid samas ülevaates: *AI Engineer* 159 000 dollarit, *AI Software Engineer* 245 000 dollarit kogutasu. Aed ja nimetaja (fail 80) on siin nõrgad: ülevaade on ühe autori kokkuvõte teisestest allikatest, mediaanid tulevad eri valimitest ja nime sisse valitakse ise — kes nimetab end *AI Software Engineer*, võib olla kallimas firmas. Arv on silt Tõenäoline, suund on usutav: nimi ja palk liiguvad koos, põhjus ei ole tõestatud.
+
+**Fakt:** Eestis on sama jagunemine keele järgi näha kahes kuulutuses. Tartu Ülikool otsib *IT-kasutajatoe ja tehisaru spetsialisti*, ülesanne nõustada Microsoft Copiloti, ChatGPT, Gemini ja teiste tehisaruvahendite kasutajaid, palk 2 200–2 700 eurot kuus, kandideerimistähtaeg 18.12.2026. Proekspert otsib Tallinnasse *AI Engineer*'i, töö LLM-ide, RAG-i ja tööriistu kasutavate agentidega, eesti keel on kuulutuses pluss, mitte nõue. Üks nimi on eesti keeles ja ülikooli amet, teine inglise keeles ja turu amet.
+
+**Loogika-tuletus:** Ametinimi on nime kihi turuhinna näide (fail 74 ümbernimetamise hind) inimese peal. Firma ümbernimetamine AI-firmaks tõstis aktsiat; inimese ümbernimetamine AI-inseneriks tõstab palgaootust, ka siis, kui töö on sama API-rakendus. Eestis lisandub keelekiht: *tehisaru* on elava keele sõna (fail 11), *AI Engineer* on laenatud ametinimi, mis ei tõlgu. Kes kuulutab eesti keeles, otsib inimest asutuse sisse; kes kuulutab inglise keeles, otsib inimest turult, kus nimi on valuuta. Kumbki nimi ei ütle, kas inimene treenib mudeleid või ühendab API-t — definitsioon ei ole nimes, vaid ülesannete loetelus, nagu COPE puhul ei ole vastutus nimes, vaid reeglis.
+
+## 3. Poe silt Steamis: hoiatusest sai enamus
+
+**Tõenäoline:** Steam nõuab alates jaanuarist 2024, et arendaja kirjeldaks sisuankeedis generatiivse AI kasutust; jaanuaris 2026 sõnastati ankeet ümber nii, et ainult arendust kiirendavad tööriistad (näiteks koodiabiline) jäävad välja ja fookus on sisul, mis mänguga kaasa läheb ja mida mängija näeb või kuuleb. Loendajad, kes loevad arendajate endi avalikustusi, saavad 2026. aasta kohta eri arvud: SteamDB andmetel GamesRadari kaudu 12 311 avalikustust 29 554 mängust (41,7%, detsembri algus), PCGame loendus 15.12.2026 seisuga 15 159 mängu 34 123-st (44,4%) ja 2026. aasta novembris 3 362 mängu 6 062-st (55,5%). Erinevus on aed (fail 80): kas loetakse ainult märget andmebaasis või ka poe lehte, kas nimetajas on mängud üksi või ka demid ja lisapakid, mis kuupäeval loendati. PCGame märgib ise, et alates 2026. aasta oktoobri lõpust puudub osal mängudel märge andmetes, kuigi poe lehel avalikustus on, ja nad loevad need käsitsi juurde.
+
+**Loogika-tuletus:** Kolm asja korraga. Esiteks on avalikustus eneseraport, nagu FBI AI-lahter (fail 80): arv on põrand, sest mäng ilma avalikustuseta võib ikka AI-d kasutada ja koodiabiline on definitsiooniga välja arvatud. Teiseks muutus definitsioon keset mõõtmist (jaanuar 2026): 2024. aasta 12% ja 2026. aasta 44% ei ole sama aia arvud, kasv on osalt kasutuse, osalt reegli ja osalt loendamise kasv. Kolmandaks on silt enamusseisus tähendust vahetamas: kui üle poole uutest mängudest kannab AI-märget, ei erista märk enam erandit, vaid selle puudumine hakkab küsimusi tekitama. Väravavaht (fail 54) pöördub: silt oli mõeldud hoiatuseks ostjale, enamusena saab temast tavalisuse tõend ja ilma sildita mäng peab selgitama, miks tal silti ei ole — ka siis, kui põhjus on aus käsitöö.
+
+## 4. Poe silt Google Plays: definitsioon on kitsam ja ruut käib maha
+
+**Fakt:** Google Play arendajate poliitika defineerib AI-sisu ühe lausega: sisu, mille generatiivne AI-mudel loob kasutaja päringute põhjal (*based on user prompts*). Näited on vestlusrobot, mille kasutamine on rakenduse keskne osa, ja päringu peale loodud pilt või video. Rakendused, mis AI-ga sisu loovad, peavad sisaldama rakendusesisest teavitamise või märgistamise võimalust, et kasutaja saaks solvavast sisust arendajale teatada rakendusest lahkumata. Eraldi juhend poe materjalide kohta: iga poe lehe pilt ja video deklareeritakse eraldi märkeruuduga, deklareeritud materjal saab poes AI-sildi ja märkeruudu võib käsitsi maha võtta.
+
+**Tõenäoline:** Teiseste juhendite rida väidab rohkem: et alates 15.04.2026 peab iga AI-väljundi kõrval olema nähtav silt ja juulis 2026 laienes see kolmandate osapoolte API-dele. Ametlikus poliitikatekstis, mille otsing leidis, sellist väljundikõrvalist sildinõuet ei ole; seal on päringupõhine definitsioon, teavitusnupp ja poe piltide deklaratsioon. See on atlase vana muster uues kohas: juhendite turundus (fail 61 AI-pesu kõrvalraam) kirjutab reegli suuremaks, kui reegel on, ja arendaja, kes juhendit usub, ehitab sildi, mida keegi ei nõudnud. Kontrollkäik 17 peab selle algallikast üle lugema, sest ka ametlik leht võib olla muutunud pärast otsingu koopiat.
+
+**Loogika-tuletus:** Steam ja Google Play küsivad eri küsimust. Steam küsib: kas mängija näeb või kuuleb sisu, mille AI tegi enne väljalaset või mängu ajal. Play küsib: kas rakendus loob sisu kasutaja päringu peale töötamise ajal. Sama mäng — AI-ga tehtud pildid failis, AI-vestlus mängu sees puudub — on Steamis avalikustatav ja Plays definitsioonist väljas, ainult poe pildid võivad sildi saada. Silt ei ole seega sisu omadus, vaid poe küsimuse omadus, nagu jääde liik oli maksja omadus (fail 80). Kes võrdleb poodide AI-protsente ilma küsimust nimetamata, võrdleb aedu, mitte sisu.
+
+## 5. Artistinimi ja edetabel: nimi lubatud, koht tingimuslik
+
+**Fakt:** IFPI (salvestustööstuse ülemaailmne organisatsioon) avaldas 30.07.2026 põhimõtted ametlike edetabelite kohta: generatiivse AI-ga tehtud salvestis pääseb ametlikku tabelisse ainult siis, kui AI-teenus on nõuetekohaselt lubatud ja seaduslik, salvestis on sisuliselt inimese tehtud (*substantially human made*) ja ei tekita voogude ega tabeli manipuleerimise kahtlust; lisaks peavad olema täidetud autoriõiguse ja isikuõiguste seadused ning teenuse tingimused. Põhimõtted kehtivad IFPI enda tabelites ja liiguvad rahvuslike tabelite poole.
+
+**Tõenäoline:** Kui palju inimtööd on sisuliselt, protsenti ei ole. Uus-Meremaa ametlike tabelite selgitus ütleb: hinnatakse juhtumipõhiselt, inimese loominguline sisend peab olema töö peamine käivitaja; AI tehtud juhtvokaal, võtmeinstrumendi partii või täielikult viibaga loodud muusika ei kvalifitseeru ja inimese miksimine seda ei muuda. Teisene loendus oktoobrist 2026 ütleb, et vähemalt 21 AI- või AI-abiga akti on jõudnud Billboardi tabelitesse, enamik väikestesse müügi- ja žanritabelitesse, kus mõni tuhat allalaadimist annab kõrge koha (fail 65 nimetaja). Artistinimi ise ei ole keelatud kuskil: Xania Monet ja Breaking Rust on nimed nagu iga bändinimi, küsimus on ainult tabeli uksel.
+
+**Loogika-tuletus:** Kolm nime-režiimi kõrvuti. Teadus: AI-nimi autorireas keelatud, meetodis kohustuslik. Muusika: AI-nimi artistina lubatud, tabeli koht sõltub inimtöö osast, mida keegi protsendiga ei mõõda. Pood: AI-silt kohustuslik või deklareeritav, aga küsimus erineb poe kaupa. Kõigis kolmes ei otsusta detektor, kas asi on AI, vaid reegel otsustab, milline nimi või silt asja külge käib ja kes selle eest vastab. IFPI sisuliselt inimese tehtud on lävi ilma läve täpsuseta (fail 80): otsus tehakse juhtumipõhiselt, vaidlustuse määr ja valepositiivsed ei ole avalikud. See ei tee reeglit valeks, aga silt on Tõenäoline seni, kuni esimesed tagasilükkamised ja nende põhjused on näha.
+
+## Kuumad leiud sellest käigust
+
+1. **Fakt:** COPE (13.02.2023) keelab AI autorinime, sest autorinimi on vastutuse lubadus, aga nõuab AI nime meetodiosas. Miks oluline: nimi kolib lahtrist lahtrisse, ei kao; agendikood teeb vastupidise liigutuse sama eesmärgiga.
+2. **Tõenäoline:** Steami 2026. aasta novembri uutest mängudest kandis AI-avalikustust 55,5% (3 362 / 6 062, PCGame loendus), aasta kokku 44,4%. Miks oluline: silt on enamus ja hakkab tähendust vahetama; arv on eneserapordi põrand ja definitsioon muutus keset mõõtmist.
+3. **Fakt:** Google Play definitsioon katab ainult kasutaja päringu peale töötamise ajal loodud sisu ja poe pildi silt on eraldi märkeruut, mille võib maha võtta; teiseste juhendite laiem sildinõue ametlikus tekstis ei kinnitu. Miks oluline: poe protsente ei saa võrrelda ilma poe küsimust nimetamata ja juhend võib reegli suuremaks kirjutada.
+4. **Fakt:** IFPI 30.07.2026 lubab ametlikku edetabelisse ainult sisuliselt inimese tehtud salvestise, protsenti nimetamata. Miks oluline: artistinimi on vaba, tabeli uks on tingimuslik ja läve täpsus on mõõtmata.
+
+## Järgmine järjekord (uuendatud 2026-12-16 07:33 EET, Muse)
+
+1. **Agendikoodi I lugemise tulemus** — täna 16.12.2026 pärast kell 14:00 istungit: kas läbis, kas vastutuse küsimusele (COPE võrdlus, fail 81) vastati, muudatusettepanekute tähtaeg.
+2. **TI-Hüppe suure uuringu tulemused** — kui avaldatakse 2026 lõpuks: lugeda kasutamise ja hanke (tähtaeg 22.12.2026) pealt, alamkiht 7a.
+3. **Kontrollkäik 17** — far-out 16 nõrgad arvud algallikast: Steami loendajate aiad, Google Play ametlik tekst ja juhendite väide, ametinimede mediaanide valimid, IFPI põhimõtete rakendus riigiti.
+4. **Süntees 16** — nime kolm režiimi (keelatud autor, lubatud artist, kohustuslik silt) ja poe küsimus sildi omanikuna.
+
+Avaldamine on Marguse otsus; prototüüp ei ole üles pandud.
+
+## Allikad (kontrollitud 2026-12-16 browser.search abil)
+
+- COPE, Authorship and AI tools, 13.02.2023: https://publicationethics.org/guidance/cope-position/authorship-and-ai-tools
+- IFPI, põhimõtted AI-ga tehtud salvestiste edetabelikõlblikkuse kohta, 30.07.2026: https://www.ifpi.org/ifpi-rolls-out-global-principles-for-the-eligibility-of-recordings-developed-using-ai-in-official-music-charts-worldwide/
+- Google Play arendajate poliitika, AI-sisu definitsioon: https://support.google.com/googleplay/android-developer/answer/13985936
+- Google Play Console, AI-sisu deklareerimine poe materjalides: https://support.google.com/googleplay/android-developer/answer/17262077?hl=en-gb
+- PCGame, Steam AI statistika, andmed 15.12.2026: https://www.pcgame.com/steam-ai-statistics
+- SteamDB arvud GamesRadari kaudu Steami uudistelehel: https://store.steampowered.com/news/group/38509069/view/668383205706960120
+- Ametinimede ülevaade 2026, teisene kokkuvõte: https://www.ivanturkovic.com/2026/04/24/ai-job-titles-2026-naming-chaos/
+- Tartu Ülikool, IT-kasutajatoe ja tehisaru spetsialist: https://ut.ee/et/konkurss/it-kasutajatoe-ja-tehisaru-spetsialist
+- Proekspert, AI Engineer, CV Keskus: https://www.cvkeskus.ee/ai-engineer-tallinnas-proekspert-as-1065268
+- AI-aktid Billboardi tabelites, teisene loendus oktoober 2026: https://www.beatintel.io/lists/ai-artists-on-billboard-charts
+- Teisene juhend Google Play sildinõude väitega, ametlikus tekstis kinnitamata: https://www.appstemple.com/guides/ai-content-disclosure-app-stores-2026
+
+*Uuendatud: 2026-12-16 07:33 EET käik, Muse. Fail lisandus, `kaardid.json` v46 ja portaal uuendatud vana koopiaga, midagi ei kustutatud ega üle kirjutatud.*
