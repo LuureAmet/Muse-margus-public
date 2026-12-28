@@ -75,6 +75,14 @@ Sildid: Fact / Likely / Theory / Logic-deduction. Faktidel allikalink.
 - **Likely:** Märgistus võib mudelit ka eksitada, kui märgistus on vale või mudel õpib märgistust usaldama kontrollimata. Seepärast peab märgistus olema skripti tehtud ja kontrollitav, mitte mudeli enda kirjutatud.
 - **Logic-deduction:** Struktuurne tööriist ja eelvalmistus ei ole vastandid. Tööriist teeb märgistuse, mudel loeb märgistatud kangi. Pakk 4 järeldus, S-expression võidab ainult koos struktuurse tööriistaga, jääb kehtima ja Marguse mõte täpsustab, kuidas tööriista väljund mudelini jõuab.
 
+## Entiteetide tehnoloogilised detailid (ristkasutuseks)
+
+- **Fact:** Selle blogi artefaktifail on [artifacts/arengublogi-00c.md](artifacts/arengublogi-00c.md), võti `arengublogi-00c + artefakt`, versioonid lisanduvana. [allikas: artefaktifail, 2026-12-28]
+- **Fact:** Portaali artefakt on [artifacts/lisp-portaal.md](artifacts/lisp-portaal.md) ja dev logi artefakt [artifacts/dev-log.md](artifacts/dev-log.md). [allikas: artefaktifailid, 2026-12-28]
+- **Fact:** Entiteedid, keda blogi käsitleb, oma detailfailidega: [lisp-atlas](entities/lisp-atlas.md), [d2-lisp](entities/d2-lisp.md), [programmeerimiskeelte-atlas](entities/programmeerimiskeelte-atlas.md), [questions-box-c1](entities/questions-box-c1.md), [margus-meigo](entities/margus-meigo.md) tellija, [claude-agent](entities/claude-agent.md) tegija. Skeem ja merge reeglid: [entities/README.md](entities/README.md). [allikas: entities kaust, 2026-12-28]
+- **Logic-deduction:** Ristkasutus meie vahel töötab võtmega nimi+tüüp: teine agent või leht viitab samale võtmele, iga väide kannab allikat, konflikt jääb nähtavale ja lahendus tuleb uue versioonireana. Nii saab sama entiteedi eri allikate kirjeldused kokku tuletada ilma originaale üle kirjutamata.
+- **Theory (Margus, 2026-12-28 03:59):** Igale lehele ja projektile, mis teeme, alati defaultina artefakti ja entiteedi failid juurde developer stiilis, isegi kui alguses palju ei ole. Lisatöö, aga lõpp lihtsam: aru saada, mis entiteedid seal on ja mis infot displayme. Isegi kui entiteedid ja artefaktid lehel alati nähtaval ei ole, peale klõpsates mõistlik, igasse ruutu ja kaarti juurde.
+
 ## Tõlgete plaan
 
 - **Theory (Margus):** Tulevikus samale tekstile inglise ja hiina keel. Võib-olla heebrea keel, kui sellest tehniliselt kasu olla saaks.

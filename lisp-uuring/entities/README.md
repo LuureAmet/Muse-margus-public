@@ -47,3 +47,11 @@ jääb versiooniloosse koos põhjuse ja allikaga (edit log reegel 2026-12-28).
 - [llm-atlas.md](llm-atlas.md) — artefakt
 - [margus-meigo.md](margus-meigo.md) — agent, tellija ja otsustaja
 - [claude-agent.md](claude-agent.md) — agent, tegija
+## Default reegel igale lehele ja projektile (Margus 2026-12-28 03:59 EET)
+Igale lehele/projektile, mis teeme, alati defaultina artefakti ja entiteedi
+failid juurde developer stiilis, isegi kui alguses palju ei ole. Lisatöö,
+aga lõpp lihtsam: aru saada, mis entiteedid seal on ja mis infot displayme.
+Isegi kui entiteedid/artefaktid lehel alati nähtaval ei ole, iga kaardi/ruudu
+juurde klõpsatav viide vastavale detailfailile. Artefaktifailid elavad
+artifacts/ kaustas sama skeemiga: võti nimi+tüüp, väited allikaga, seosed,
+merge märkmed, versioonide ajalugu lisanduvana.
