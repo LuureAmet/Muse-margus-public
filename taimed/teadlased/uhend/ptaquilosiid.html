@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="et" data-theme="navy"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ptaquilosiid</title><style>
+:root{--bg:#0a1628;--fg:#d7e6f5;--link:#7fc4e8;--card:#10233c;--border:#274a6e;--muted:#9db8d2;--code:#16293f;--acc:#ffb066}
+[data-theme="hele"]{--bg:#f7f5ee;--fg:#1d2419;--link:#7a1f1f;--card:#fff;--border:#d8d2c0;--muted:#555;--code:#eee;--acc:#7a1f1f}
+[data-theme="oranz"]{--bg:#14100c;--fg:#ffb066;--link:#ff8c1a;--card:#1f1811;--border:#5a3a1a;--muted:#d99a5b;--code:#2a1e12;--acc:#ff8c1a}
+[data-theme="roheline"]{--bg:#071a12;--fg:#c9ecd9;--link:#5fd68f;--card:#0d2a1c;--border:#1f5a3a;--muted:#93bfa6;--code:#123524;--acc:#5fd68f}
+body{font-family:Georgia,serif;max-width:62rem;margin:0 auto;padding:1rem;line-height:1.6;background:var(--bg);color:var(--fg)}
+a{color:var(--link)}h1,h2,h3{font-family:Helvetica,Arial,sans-serif;line-height:1.25}
+nav,.teemad{font-family:Helvetica,Arial,sans-serif;font-size:.92rem;margin:.4rem 0 1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:.6rem;padding:.8rem 1rem;margin:.6rem 0}
+input,select{background:var(--card);color:var(--fg);border:1px solid var(--border);padding:.6rem;border-radius:.5rem;font-size:1rem;margin:.2rem .2rem .2rem 0}
+button{background:var(--card);color:var(--fg);border:1px solid var(--border);border-radius:1rem;padding:.3rem .8rem;margin-right:.4rem;cursor:pointer}
+table{border-collapse:collapse;display:block;overflow-x:auto}td,th{border:1px solid var(--border);padding:.35rem .6rem}
+code{background:var(--code);padding:.1rem .3rem}.meta{color:var(--muted);font-size:.92rem}
+.tag{display:inline-block;border:1px solid var(--border);border-radius:1rem;padding:.05rem .55rem;margin:.1rem;font-size:.85rem;font-family:Helvetica,Arial,sans-serif}
+.hoiatus{border:2px solid var(--acc);border-radius:.6rem;padding:1rem;background:var(--card)}
+.devlog{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;background:var(--card);border:1px solid var(--border);border-radius:.6rem;padding:.8rem 1rem}
+.valem{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.15rem;color:var(--acc)}
+</style><script>try{var t=localStorage.getItem('taimed-teema');if(t)document.documentElement.dataset.theme=t}catch(e){}
+function teema(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('taimed-teema',t)}catch(e){}}
+function ava(){if(document.getElementById('pw').value=='salajane'){sessionStorage.setItem('taimed-teadlased','1');naita()}
+else document.getElementById('viga').textContent='Vale parool.'}
+function naita(){var h=document.getElementById('hoiatus'),k=document.getElementById('sisu');
+if(h)h.style.display='none';if(k)k.style.display=''}
+window.addEventListener('DOMContentLoaded',function(){if(sessionStorage.getItem('taimed-teadlased')=='1')naita()});
+</script></head><body><nav><a href="../../index.html">Taimede portaal</a> · <a href="../index.html">Teadlaste profi portaal v3</a> · <a href="../uhendid.html">Ühendid</a> · <a href="../teadlased.html">Teadlased</a> · <a href="../artiklid.html">Artiklid</a> · <a href="../ajatelg.html">Ajatelg</a> · <a href="../../teadlased.html">v2 lihtne kataloog</a> · <a href="../../entities/index.html">Entiteedid</a></nav><div class="teemad">Teema: <button onclick="teema('navy')">Navy tume</button><button onclick="teema('oranz')">tume-oranž</button><button onclick="teema('roheline')">tume-roheline</button><button onclick="teema('hele')">hele</button></div><h1>Ptaquilosiid <span class="meta">(ptaquiloside)</span></h1>
+<div class="hoiatus" id="hoiatus">
+<p><strong>Hoiatus ja protokoll.</strong> See on teadlaste süvaportaal, mitte tavalugejale.
+Elementaarne hoolivus: kääre ei jäeta lastele lauale, kaitsekiht käib ümber.
+Siin on keemiaprofiilid, mehhanismid, ajalugu, teadlased ja allikad OSINT loogikaga.
+Valmistamisjuhiseid, koguseid ega annuseid siin ei ole.</p>
+<p class="meta">Ajalooline viide irooniaga, sildiga: see ei ole midagi võrreldes Laboratory 1 ja
+Biopreparat tasemetega. Värav on kliendipoolne kaitsekiht, mitte krüpteerimine.</p>
+<p><input id="pw" type="password" placeholder="parool" onkeydown="if(event.key=='Enter')ava()">
+<button onclick="ava()">Ava</button></p><p class="meta" id="viga"></p></div><div id="sisu" style="display:none">
+<p class="valem">C20H30O8</p>
+<table>
+<tr><th>Keemiaperekond</th><td>norseskviterpeenglükosiidid</td></tr>
+<tr><th>Looduslik allikas</th><td>kilpjalg (Pteridium aquilinum)</td></tr>
+<tr><th>Mehhanism / lukk</th><td>avaneb ise, alküleerib DNA-d; tiaminaas kõrval</td></tr>
+<tr><th>Tugevusklass</th><td>aeglane kumulatiivne klass (kvalitatiivne, koguseid ei ole)</td></tr>
+<tr><th>Ajalugu</th><td>Fact: kilpjalg kolm relva ühes taimes (pakk 25).</td></tr>
+<tr><th>Seotud teadlased</th><td>registris eraldi profiili ei ole, ausalt kirjas</td></tr>
+<tr><th>Silt ja vastuolud</th><td>Fact</td></tr>
+</table>
+<p><span class="tag">mehhanism:dna</span><span class="tag">perekond:glükosiid</span><span class="tag">oht:kõrge</span><span class="tag">piirkond:eesti+maailm</span></p>
+<h2>Allikaahel</h2>
+<ul>
+<li>Meie pakk: <a href="../../pakid/25-kilpjalg-ptaquilosiid-tiaminaas-kolm-relva-2026-12-19.html">25-kilpjalg-ptaquilosiid-tiaminaas-kolm-relva-2026-12-19</a> (otsiterminid ja meetod paki lõpus)</li>
+<li>Entiteedid: <a href="../../entities/index.html">entiteetide register</a></li>
+</ul>
+<h2>Välisviited (wiki-portaalid)</h2>
+<ul><li><a href="https://en.wikipedia.org/wiki/ptaquiloside">Wikipedia</a></li><li><a href="https://www.wikidata.org/w/index.php?search=ptaquiloside">Wikidata otsing</a></li><li><a href="https://pubchem.ncbi.nlm.nih.gov/#query=ptaquiloside">PubChem otsing</a></li><li><a href="https://www.ebi.ac.uk/chembl/g/#search_results/all/query=ptaquiloside">ChEMBL otsing</a></li><li><a href="https://www.gbif.org/species/search?q=Pteridium%20aquilinum">GBIF taim</a></li><li><a href="https://powo.science.kew.org/results?q=Pteridium%20aquilinum">POWO taim</a></li></ul>
+<p class="meta">Välislingid on otsingu- ja artiklimustrid, mitte leiutatud ID-d. Valim kontrollitud
+2026-12-28: PubChem avanes, GBIF ja POWO andsid automaatsele kontrollile 403, brauseris on need tavalised
+otsingulehed. Tagasitee: välisportaalist meie juurde jõuab otsinguga
+<code>luureamet.github.io Muse-margus-public taimed ptaquiloside</code> või portaali esilehe kaudu.
+Teiste lehti me ei muuda, backlink on juhis, mitte muudatus.</p>
+<h2>OSINT märkmed</h2>
+<p class="meta">Sildid Fact / Likely / Theory / Logic-deduction on iga väite juures. Mis on kontrollimata,
+on kirjas siltide ja vastuolude väljal. Uus leid lisandub versioonina, vana ei kao.</p>
+</div><hr><p class="meta">Teadlaste profi kiht v3, Marguse korraldus 2026-12-28. Teaduslik ülevaade: valem, klass, mehhanism, ajalugu, allikad. Valmistamis-, ekstraheerimis- ega sünteesijuhiseid, täpseid annuseid ega koguseid siin ei ole. Paroolivärav on kaitsekiht, mitte krüpteerimine.</p></body></html>
