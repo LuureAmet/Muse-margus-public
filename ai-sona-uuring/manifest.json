@@ -1,16 +1,16 @@
 {
- "built": "2026-12-29 05:05",
- "packs": 478,
- "max_num": 477,
- "cards": 845,
- "gate": 706,
- "cards_version": "v441",
- "total_words": 806271,
+ "built": "2026-12-29 10:59",
+ "packs": 479,
+ "max_num": 478,
+ "cards": 847,
+ "gate": 708,
+ "cards_version": "v442",
+ "total_words": 809164,
  "kinds": {
   "muu": 30,
   "rapid A-H": 8,
   "süntees": 140,
-  "far-out": 137,
+  "far-out": 138,
   "kontrollkäik": 163
  },
  "files": [
@@ -491,6 +491,7 @@
   "474-suntees-139-neli-alamkuju-nimetaja-omanik.md",
   "475-far-out-138-alamkujud-uutes-valdkondades.md",
   "476-kontrollkaik-164-utz-donotpay-dratsch-han-nature-salesforce.md",
-  "477-suntees-140-nimetaja-omaniku-neli-tegu-silt-ilma-masinata-postkasti-kolm-valuutat.md"
+  "477-suntees-140-nimetaja-omaniku-neli-tegu-silt-ilma-masinata-postkasti-kolm-valuutat.md",
+  "478-far-out-139-omaniku-teod-silt-postkast-uutes-valdkondades.md"
  ]
 }
