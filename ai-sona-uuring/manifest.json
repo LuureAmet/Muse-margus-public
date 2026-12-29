@@ -1,17 +1,17 @@
 {
- "built": "2026-12-28 06:20",
- "packs": 472,
- "max_num": 471,
- "cards": 833,
- "gate": 696,
- "cards_version": "v435",
- "total_words": 794530,
+ "built": "2026-12-29 03:38",
+ "packs": 477,
+ "max_num": 476,
+ "cards": 843,
+ "gate": 705,
+ "cards_version": "v440",
+ "total_words": 804289,
  "kinds": {
   "muu": 30,
   "rapid A-H": 8,
-  "süntees": 138,
-  "far-out": 135,
-  "kontrollkäik": 161
+  "süntees": 139,
+  "far-out": 137,
+  "kontrollkäik": 163
  },
  "files": [
   "00-rapid-plan-ja-perspektiivid.md",
@@ -485,6 +485,11 @@
   "468-suntees-137-teine-varavavaht-oeldud-moodetud-unustamine-vaikija-haal.md",
   "469-far-out-136-teine-varavavaht-uued-valdkonnad-oeldud-moodetud-unustamine-agent.md",
   "470-kontrollkaik-162-kinnitus-93-97-gallup-dillon-malu-algtekst.md",
-  "471-suntees-138-neli-valja-korraga-haale-pool-varavavaht-pohjus-vana-vaartus.md"
+  "471-suntees-138-neli-valja-korraga-haale-pool-varavavaht-pohjus-vana-vaartus.md",
+  "472-far-out-137-teine-uks-usaldus-ahel-haridus.md",
+  "473-kontrollkaik-163-kff-macpac-ecr-eef-log4j-meta.md",
+  "474-suntees-139-neli-alamkuju-nimetaja-omanik.md",
+  "475-far-out-138-alamkujud-uutes-valdkondades.md",
+  "476-kontrollkaik-164-utz-donotpay-dratsch-han-nature-salesforce.md"
  ]
 }
