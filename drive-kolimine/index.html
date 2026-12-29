@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Täis Google Drive tühjendamine omaniku üleandmisega</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;line-height:1.55}
+table{border-collapse:collapse}td,th{border:1px solid #999;padding:.3em .7em;text-align:left}
+code{background:#eee;padding:.1em .3em;border-radius:3px}
+pre{background:#111;color:#eee;padding:1em;overflow:auto;border-radius:6px}
+@media(prefers-color-scheme:dark){body{background:#161616;color:#eee}code{background:#333}}
+</style></head><body>
+<h1>Täis Google Drive tühjendamine ilma faile alla laadimata</h1>
+<p>2026-12-29 päris juhtum: üks konto 427,8 GB peal 15 GB piiri juures,
+teisel 2 TB ruumi. Esimesed kaks faili, kokku <b>176,4 GB</b>, läksid üle
+ilma ühtegi baiti telefoni kaudu liigutamata, midagi kustutamata.</p>
+
+<h2>Kolm asja, mida segi aetakse</h2>
+<ul>
+<li><b>Jagamine</b> annab faili näha, ruum loeb ikka omaniku arvelt.</li>
+<li><b>Kopeerimine</b> teeb uue faili, lingid ja ajalugu muutuvad.</li>
+<li><b>Omaniku üleandmine</b> jätab faili samaks, muutub ainult see,
+kelle ruumi fail loeb. Vana omanik jääb editoriks.</li>
+</ul>
+
+<h2>Miks tavalised teed ei töötanud</h2>
+<ul>
+<li>Perejagamine: kontod erinevas riigis, täis postkast ei võta kutset vastu.</li>
+<li>Takeout: sadade GB puhul aeglane, vajab vaheketast.</li>
+<li>Kausta üleandmine ei anna sisu üle, iga fail eraldi.</li>
+</ul>
+
+<h2>Suurimad failid esimesena</h2>
+<table>
+<tr><th>Failid</th><th>Ruum</th></tr>
+<tr><td>Suurim 1</td><td>164,0 GB</td></tr>
+<tr><td>Top 10</td><td>199,6 GB</td></tr>
+<tr><td>Top 50</td><td>248,8 GB</td></tr>
+<tr><td>Top 100</td><td>259,8 GB</td></tr>
+<tr><td>Top 1000</td><td>278,2 GB</td></tr>
+<tr><td>Kõik 63 022 faili</td><td>309,8 GB</td></tr>
+</table>
+<p>Drive oli 309,8 GB, Gmail ja Photos veel umbes 118 GB. Drive
+tühjendamine üksi postkasti korda ei tee.</p>
+
+<h2>Üleandmine kahes sammus</h2>
+<ol>
+<li>Vana omanik märgib saaja ootavaks omanikuks (pending owner).</li>
+<li>Saaja võtab omaniku vastu. Alles siis muutub ruumi arvestus.</li>
+</ol>
+<p>Käsitsi: jaga fail, siis jaga uuesti ja vali
+<code>Transfer ownership</code>. Saaja otsib <code>pendingowner:me</code>.
+Ilma teavitusmeilita jagades ei uputa massüleandmine postkasti.</p>
+
+<h2>Kaardivaba tee</h2>
+<p>AI kaudu iga faili eraldi tehes küsib süsteem iga muudatuse kohta
+kinnituskaardi. Lahendus: autoriseerida kumbki konto ühe korra otse
+Google'i juures, pärast jookseb skript ise, suurimatest alates, iga
+faili kohta logi, katkestusel jätkab samast kohast. Vanimad väikesed
+ajaloolised failid jäid omaniku soovist algkontole.</p>
+<p>Aus piir: ühine avalik tööriista võti on Google'i poolt tugevalt
+piiratud. Skript peab ootama ja aeglaselt minema või tuleb teha oma
+Google Cloudi projekt ja oma võti.</p>
+
+<h2>AI-le: täpne retsept</h2>
+<pre>POST  /drive/v3/files/{id}/permissions?sendNotificationEmail=false
+      {"type":"user","role":"writer","emailAddress":"saaja"}
+PATCH /drive/v3/files/{id}/permissions/{pid}
+      {"role":"writer","pendingOwner":true}
+PATCH /drive/v3/files/{id}/permissions/{pid}?transferOwnership=true
+      {"role":"owner"}   (saaja konto alt)</pre>
+<ul>
+<li>create koos pendingOwner'iga üksi ei tööta, vaja kahte sammu.</li>
+<li>Direct role=owner annab 403 consentRequiredForOwnershipTransfer.</li>
+<li>403 kvoodi peal oota vähemalt 65 sekundit, logi iga fail.</li>
+<li>Tehtud = mõlemalt poolt mõõdetud: saajal omanik ja kasutus
+kasvas, lähtel kasutus vähenes üleantud mahu võrra.</li>
+</ul>
+<p>Täispakk: INIMESTELE.md ja AI-LE.md samas kaustas, plaan, skriptid,
+inventuurid ja logi ülemkaustas.</p>
+</body></html>
