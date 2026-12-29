@@ -1,15 +1,15 @@
 {
- "built": "2026-12-29 03:38",
- "packs": 477,
- "max_num": 476,
- "cards": 843,
- "gate": 705,
- "cards_version": "v440",
- "total_words": 804289,
+ "built": "2026-12-29 05:05",
+ "packs": 478,
+ "max_num": 477,
+ "cards": 845,
+ "gate": 706,
+ "cards_version": "v441",
+ "total_words": 806271,
  "kinds": {
   "muu": 30,
   "rapid A-H": 8,
-  "süntees": 139,
+  "süntees": 140,
   "far-out": 137,
   "kontrollkäik": 163
  },
@@ -490,6 +490,7 @@
   "473-kontrollkaik-163-kff-macpac-ecr-eef-log4j-meta.md",
   "474-suntees-139-neli-alamkuju-nimetaja-omanik.md",
   "475-far-out-138-alamkujud-uutes-valdkondades.md",
-  "476-kontrollkaik-164-utz-donotpay-dratsch-han-nature-salesforce.md"
+  "476-kontrollkaik-164-utz-donotpay-dratsch-han-nature-salesforce.md",
+  "477-suntees-140-nimetaja-omaniku-neli-tegu-silt-ilma-masinata-postkasti-kolm-valuutat.md"
  ]
 }
