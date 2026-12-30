@@ -1,0 +1,84 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K81 otsing — kogu materjal</title>
+<style>body{font-family:Georgia,serif;max-width:900px;margin:1.5rem auto;padding:0 1rem;background:#f4f1e8;color:#111;line-height:1.5}
+input{width:100%;font-size:1.2rem;padding:.6rem;box-sizing:border-box}
+button{margin:.2rem;padding:.35rem .7rem;font-size:1rem;cursor:pointer}
+.hit{background:#fff;border:1px solid #ccc;padding:.6rem .8rem;margin:.5rem 0}
+.ctx{white-space:pre-wrap;font-family:monospace;font-size:.85rem}
+mark{background:#ffe58a}
+small{color:#555}
+button.vaike{font-size:.85rem;padding:.15rem .5rem}
+.ristviide{background:#fff;border:1px solid #a00;padding:.5rem .8rem}</style><style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head><body>
+<p style="font-size:1.2rem"><a href="/K81/">⌂ K81 kodu</a> · <a href="/K81-SORM-MASTER/">Master</a> · <a href="/">kriminaalpolitsei.ee</a></p>
+<h1>K81 otsing — kogu materjal</h1>
+<p class="ristviide">See on vana lihtne otsing. <a id="rist" href="otsi-v2.html" onclick="this.href='otsi-v2.html'+(document.getElementById('s').value.trim()?'?q='+encodeURIComponent(document.getElementById('s').value.trim()):'')">Uus otsing beta v2 →</a> — fail avaneb paremal paneelis, näita HTML linnuke, failitüübi filter, kerimisnupud. Mõlemad otsivad samast indeksist.</p>
+<p id="seis">Indeks laeb…</p>
+<p>Eelfiltrid:<br><button onclick="q('Igor')">Igor</button><button onclick="q('SORM')">SORM</button><button onclick="q('Protei')">Protei</button><button onclick="q('СОРМ')">СОРМ</button><button onclick="q('Citadel')">Citadel</button><button onclick="q('korteriühistu')">korteriühistu</button><button onclick="q('Kopli')">Kopli</button><button onclick="q('Eesti')">Eesti</button><button onclick="q('Telia')">Telia</button><button onclick="q('sanktsioon')">sanktsioon</button><br><button onclick="q('VAS')">VAS</button><button onclick="q('Nexign')">Nexign</button><button onclick="q('Norsi')">Norsi</button><button onclick="q('Searchinform')">Searchinform</button><button onclick="q('Silat')">Silat</button><button onclick="q('Datys')">Datys</button><button onclick="q('Neos')">Neos</button><button onclick="q('Comunitat')">Comunitat</button><button onclick="q('Iran')">Iran</button><button onclick="q('Kazakhstan')">Kazakhstan</button><button onclick="q('Cuba')">Cuba</button><button onclick="q('FSB')">FSB</button><button onclick="q('Zersetzung')">Zersetzung</button><br>
+<button onclick="document.getElementById('more').style.display=document.getElementById('more').style.display=='none'?'':'none'">more / expand</button>
+<span id="more" style="display:none"><button onclick="q('KAPO')">KAPO</button><button onclick="q('Välisluure')">Välisluure</button><button onclick="q('Rostelecom')">Rostelecom</button><button onclick="q('MTS')">MTS</button><button onclick="q('Beeline')">Beeline</button><button onclick="q('Megafon')">Megafon</button><button onclick="q('Yota')">Yota</button><button onclick="q('Sberbank')">Sberbank</button><button onclick="q('Gazprom')">Gazprom</button><button onclick="q('Lukoil')">Lukoil</button><button onclick="q('Rosneft')">Rosneft</button><button onclick="q('NtechLab')">NtechLab</button><button onclick="q('VisionLabs')">VisionLabs</button><button onclick="q('Argus')">Argus</button><button onclick="q('Kaisant')">Kaisant</button><button onclick="q('Bastion')">Bastion</button><button onclick="q('Aloe')">Aloe</button><button onclick="q('Tenet')">Tenet</button><button onclick="q('Andorra')">Andorra</button><button onclick="q('Belize')">Belize</button><button onclick="q('Tallinn')">Tallinn</button><button onclick="q('Narva')">Narva</button><button onclick="q('Tartu')">Tartu</button><button onclick="q('Helsinki')">Helsinki</button><button onclick="q('Stockholm')">Stockholm</button><button onclick="q('Riga')">Riga</button><button onclick="q('Vilnius')">Vilnius</button><button onclick="q('Minsk')">Minsk</button><button onclick="q('Kyiv')">Kyiv</button><button onclick="q('Moscow')">Moscow</button><button onclick="q('patent')">patent</button><button onclick="q('hange')">hange</button><button onclick="q('kohus')">kohus</button><button onclick="q('eksport')">eksport</button><button onclick="q('pealtkuulamine')">pealtkuulamine</button><button onclick="q('DPI')">DPI</button><button onclick="q('DNS')">DNS</button><button onclick="q('.ru')">.ru</button><button onclick="q('MX')">MX</button><button onclick="q('NS')">NS</button><button onclick="q('ASN')">ASN</button><button onclick="q('subdomain')">subdomain</button><button onclick="q('crt.sh')">crt.sh</button><button onclick="q('Wayback')">Wayback</button><button onclick="q('LI')">LI</button><button onclick="q('ETSI')">ETSI</button><button onclick="q('3GPP')">3GPP</button><button onclick="q('CALEA')">CALEA</button><button onclick="q('Zakharov')">Zakharov</button><button onclick="q('Snowden')">Snowden</button><button onclick="q('Pegasus')">Pegasus</button><button onclick="q('NSO')">NSO</button><button onclick="q('Hacking Team')">Hacking Team</button><button onclick="q('Gamma')">Gamma</button><button onclick="q('FinFisher')">FinFisher</button></span></p>
+<input id="s" placeholder="Otsi sõna kogu materjalist…" oninput="otsi()">
+<p id="kokku"></p><div id="tulemus"></div>
+<script>
+let docs=[];
+fetch('otsi-indeks.json.gz').then(r=>r.body.pipeThrough(new DecompressionStream('gzip'))).then(s=>new Response(s).text()).then(t=>{
+ docs=JSON.parse(t);const q0=new URLSearchParams(location.search).get('q');if(q0){document.getElementById('s').value=q0;otsi();}document.getElementById('seis').textContent=docs.length+' faili indeksis. Otsing näitab iga leiu koos ridadega üleval ja all.';
+});
+function q(w){document.getElementById('s').value=w;otsi();}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+let voldiLoendur=0;
+function voldi(nupp,id){
+ const el=document.getElementById(id), avatud=el.style.display!=='none';
+ el.style.display=avatud?'none':'';
+ nupp.textContent=avatud?(nupp.dataset.ava||'näita rohkem'):'näita vähem';
+}
+// Üks kontekst: pikk rida/tekst kokku voldituna, algus näha.
+function ctxPlokk(ctx,w){
+ const re=new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+ const mark=s=>esc(s).replace(re,'<mark>$1</mark>');
+ if(ctx.length<=900) return '<div class="ctx">'+mark(ctx)+'</div><hr>';
+ const id='v'+(++voldiLoendur);
+ return '<div class="ctx">'+mark(ctx.slice(0,900))
+  +'<span id="'+id+'" style="display:none">'+mark(ctx.slice(900))+'</span> '
+  +'<button class="vaike" onclick="voldi(this,\''+id+'\')">näita rohkem</button></div><hr>';
+}
+function otsi(){
+ const w=document.getElementById('s').value.trim().toLowerCase();
+ const out=document.getElementById('tulemus');out.innerHTML='';voldiLoendur=0;
+ if(w.length<2){document.getElementById('kokku').textContent='';return;}
+ let files=0,hits=0,html='';
+ for(const d of docs){
+  const lines=d.x.split('\n');const plokid=[];
+  for(let i=0;i<lines.length;i++){
+   if(lines[i].toLowerCase().includes(w)){
+    hits++;
+    plokid.push(ctxPlokk(lines.slice(Math.max(0,i-2),i+3).join('\n'),w));
+    if(hits>400)break;
+   }
+  }
+  if(plokid.length){
+   files++;
+   // Paigal näita kuni 25 rida (5 leidu x 5 rida), ülejäänu expand menüü taga,
+   // ka siis kui otsisõna korduvalt pikas tekstis on.
+   let fh=plokid.slice(0,5).join('');
+   if(plokid.length>5){
+    const id='v'+(++voldiLoendur),lisaks=plokid.length-5;
+    fh+='<div id="'+id+'" style="display:none">'+plokid.slice(5).join('')+'</div>'
+      +'<button class="vaike" data-ava="expand: näita rohkem ('+lisaks+' leidu veel sellest failist)" '
+      +'onclick="voldi(this,\''+id+'\')">expand: näita rohkem ('+lisaks+' leidu veel sellest failist)</button>';
+   }
+   html+='<div class="hit"><a href="'+d.u+'">'+esc(d.t)+'</a> <small>'+esc(d.u)+' · '+plokid.length+' leidu</small>'+fh+'</div>';
+  }
+  if(hits>400)break;
+ }
+ document.getElementById('kokku').textContent=files+' faili, '+hits+' leidu'+(hits>400?' (esimesed 400)':'');
+ out.innerHTML=html||'<p>Ei leitud. Proovi teist sõna või kirjapilti.</p>';
+}
+</script>
+<img src="log.php?p=otsi" width="1" height="1" alt="">
+<script src="entity-popup.js" defer></script>
+
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fotsi.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body></html>

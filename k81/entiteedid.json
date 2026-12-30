@@ -1,0 +1,788 @@
+{
+ "versioon": "2026-12-23",
+ "entiteedid": [
+  {
+   "id": "e0",
+   "nimi": "Protei Europa OÜ",
+   "alias": [
+    "Protei Europa OÜ",
+    "Protei Europa",
+    "PROTEI EUROPA",
+    "Protei Europa OU",
+    "Protei Europa OÜ (14162440)"
+   ],
+   "tyyp": "firma, Eesti",
+   "kirjeldus": "Fact: reg 14162440, asutatud 2016 emafirma nimega, LEI 25490086V0SF48H8GM67 (registreering LAPSED), 2025 käive 0, 2 töötajat. Theory: vaikimine selle ümber on strateegiline. Oma SORM müük Eestis tõestamata, kontekstiline seos samal turul olemas.",
+   "fail": "entities/direct/protei-europa-ou.md",
+   "ametlikud": [
+    {
+     "nimi": "Äriregister",
+     "url": "https://ariregister.rik.ee/eng/company/14162440"
+    },
+    {
+     "nimi": "GLEIF LEI",
+     "url": "https://www.gleif.org/en/lei/25490086V0SF48H8GM67"
+    }
+   ],
+   "otsing": "Protei Europa OÜ",
+   "logo": "https://www.google.com/s2/favicons?domain=protei.ru&sz=128"
+  },
+  {
+   "id": "e1",
+   "nimi": "NTC Protei",
+   "alias": [
+    "NTC Protei",
+    "НТЦ Протей",
+    "Protei",
+    "STC Protei",
+    "NTC"
+   ],
+   "tyyp": "firma, Venemaa, emafirma",
+   "kirjeldus": "Fact: INN 7825483961, ainult Ukraina sanktsioonides, EL/OFAC rida puudub meie bulk-otsingus. NEOS 49%, Rostelecom/T2 tuumik. Theory: klastri keskne sõlm.",
+   "fail": "entities/direct/ntc-protei.md",
+   "ametlikud": [
+    {
+     "nimi": "protei.ru",
+     "url": "https://protei.ru/"
+    }
+   ],
+   "otsing": "NTC Protei",
+   "logo": "https://www.google.com/s2/favicons?domain=protei.ru&sz=128"
+  },
+  {
+   "id": "e2",
+   "nimi": "NEOS LLC",
+   "alias": [
+    "NEOS LLC",
+    "NEOS"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: pühendunud SORM entiteet, sanktsiooninimekirjades ei ole meie otsingus, NTC 49%.",
+   "fail": "entities/direct/neos-llc.md",
+   "ametlikud": [],
+   "otsing": "NEOS LLC",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e3",
+   "nimi": "Protey Spetstekhnika",
+   "alias": [
+    "Protey Spetstekhnika",
+    "Protei ST",
+    "Протей Спецтехника",
+    "Protey ST",
+    "Protei Spetstekhnika"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: riigi/kaitseministeeriumi haru, OFAC/EU/SECO/Taiwan/UA nimekirjades, 9 andmestikku OpenSanctions bulkis. Oma SORM toode tõestamata.",
+   "fail": "entities/direct/protey-spetstekhnika.md",
+   "ametlikud": [],
+   "otsing": "Protey Spetstekhnika",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e4",
+   "nimi": "Comunitat de la Generacio el Segle XXI, SL",
+   "alias": [
+    "Comunitat de la Generacio",
+    "Comunitat",
+    "comunitat.tech"
+   ],
+   "tyyp": "firma, Andorra, omanik",
+   "kirjeldus": "Fact: Protei Europa 100% omanik, kasusaaja 2022-05-24, register 2023-09-01. Theory: holding-sõiduk. Andorra register sisselogimise taga.",
+   "fail": "entities/upper-managers/comunitat-tech-andorra.md",
+   "ametlikud": [
+    {
+     "nimi": "comunitat.tech",
+     "url": "https://comunitat.tech/"
+    }
+   ],
+   "otsing": "Comunitat de la Generacio",
+   "logo": "https://www.google.com/s2/favicons?domain=comunitat.tech&sz=128"
+  },
+  {
+   "id": "e5",
+   "nimi": "Citadel",
+   "alias": [
+    "Citadel",
+    "Цитадель",
+    "ctdl.ru",
+    "Citadel Group",
+    "GK Citadel",
+    "ГК Цитадель",
+    "MFI Soft"
+   ],
+   "tyyp": "firma, Venemaa, SORM müüja",
+   "kirjeldus": "Fact: tõestatud SORM tegija, EL nimekirjas 2026-07-13 SORM põhjendusega. Proteiga otsest seost ei leitud, kontekstiline seos samal turul.",
+   "fail": "entities/similar-tech/citadel.md",
+   "ametlikud": [
+    {
+     "nimi": "ctdl.ru",
+     "url": "https://ctdl.ru/"
+    }
+   ],
+   "otsing": "Citadel",
+   "logo": "https://www.google.com/s2/favicons?domain=ctdl.ru&sz=128"
+  },
+  {
+   "id": "e6",
+   "nimi": "VAS Experts",
+   "alias": [
+    "VAS Experts",
+    "ВАС Экспертс",
+    "VAS"
+   ],
+   "tyyp": "firma, Venemaa, DPI/SORM",
+   "kirjeldus": "Fact: INN 7841476577, SKAT/Stingray DPI, EL entiteet 5, Gachko ja ITGLOBAL.COM seos. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/vas-experts.md",
+   "ametlikud": [
+    {
+     "nimi": "vasexperts.ru",
+     "url": "https://vasexperts.ru/"
+    }
+   ],
+   "otsing": "VAS Experts",
+   "logo": "https://www.google.com/s2/favicons?domain=vasexperts.ru&sz=128"
+  },
+  {
+   "id": "e7",
+   "nimi": "Norsi-Trans",
+   "alias": [
+    "Norsi-Trans",
+    "Норси-Транс",
+    "Norsi",
+    "Норси Транс"
+   ],
+   "tyyp": "firma, Venemaa, SORM müüja",
+   "kirjeldus": "Fact: INN 7705051215, EL entiteet 6, OFAC 2023, Ovchinnikov 90%. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/norsi-trans.md",
+   "ametlikud": [],
+   "otsing": "Norsi-Trans",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e8",
+   "nimi": "Nexign",
+   "alias": [
+    "Nexign",
+    "Peter-Service",
+    "Петер-Сервис",
+    "Peter Service",
+    "Петер Сервис"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: endine Peter-Service, Spy Files Russia ainus, süüdistus ja eitamine. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/nexign.md",
+   "ametlikud": [
+    {
+     "nimi": "nexign.com",
+     "url": "https://nexign.com/"
+    }
+   ],
+   "otsing": "Nexign",
+   "logo": "https://www.google.com/s2/favicons?domain=nexign.com&sz=128"
+  },
+  {
+   "id": "e9",
+   "nimi": "NtechLab",
+   "alias": [
+    "NtechLab"
+   ],
+   "tyyp": "firma, Venemaa, näotuvastus",
+   "kirjeldus": "Fact: näokiht, mitte SORM, EU/BIS/Canada sanktsioonid. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/ntechlab-visionlabs.md",
+   "ametlikud": [],
+   "otsing": "NtechLab",
+   "logo": "https://www.google.com/s2/favicons?domain=ntechlab.ru&sz=128"
+  },
+  {
+   "id": "e10",
+   "nimi": "VisionLabs",
+   "alias": [
+    "VisionLabs"
+   ],
+   "tyyp": "firma, Venemaa, näotuvastus",
+   "kirjeldus": "Fact: BIS nimekirjas, MTS onshoring 2023-12-27. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/ntechlab-visionlabs.md",
+   "ametlikud": [],
+   "otsing": "VisionLabs",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e11",
+   "nimi": "SearchInform",
+   "alias": [
+    "SearchInform",
+    "СёрчИнформ",
+    "Search Inform",
+    "СерчИнформ"
+   ],
+   "tyyp": "firma, Venemaa, DLP",
+   "kirjeldus": "Fact: 41 riigi partnerkaart, Balti partnerit ei leitud, UK kest 2010-2016. Proteiga otsest seost ei leitud.",
+   "fail": "entities/similar-tech/searchinform.md",
+   "ametlikud": [
+    {
+     "nimi": "searchinform.com",
+     "url": "https://searchinform.com/"
+    }
+   ],
+   "otsing": "SearchInform",
+   "logo": "https://www.google.com/s2/favicons?domain=searchinform.com&sz=128"
+  },
+  {
+   "id": "e12",
+   "nimi": "Bastion",
+   "alias": [
+    "Bastion",
+    "LLC Bastion",
+    "Garda"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: INN 9701115327, OFAC 2023, Citadel/IKS õde, Garda grupp. Oma SORM toode tõestamata.",
+   "fail": "entities/partners/bastion.md",
+   "ametlikud": [],
+   "otsing": "Bastion",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e13",
+   "nimi": "Silat",
+   "alias": [
+    "Silat",
+    "Silat Tech",
+    "Silat Solutions",
+    "Silat Solutions FZE"
+   ],
+   "tyyp": "firma, Jordaania/DE",
+   "kirjeldus": "Fact: endine Protei MENA haru nimi 2013-2017, nüüd Amman ja Lewes DE. Praegune õiguslik seos tõestamata.",
+   "fail": "entities/partners/silat.md",
+   "ametlikud": [],
+   "otsing": "Silat",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e14",
+   "nimi": "DATYS",
+   "alias": [
+    "DATYS"
+   ],
+   "tyyp": "firma, Kuuba",
+   "kirjeldus": "Fact: NtechLab koostööleping müüja teatel, Kuuba ID/krüpto IT firma. Protei seost ei leitud.",
+   "fail": "entities/partners/datys-cuba.md",
+   "ametlikud": [],
+   "otsing": "DATYS",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e15",
+   "nimi": "ALOE Systems",
+   "alias": [
+    "ALOE Systems",
+    "ALOE",
+    "MERA Systems"
+   ],
+   "tyyp": "firma, Kanada",
+   "kirjeldus": "Fact: endine MERA Systems, Citadel/MFI Soft välisuks 2010-13, NetBeholder pealtkuulamistoode ühe ahela teatel.",
+   "fail": "entities/partners/aloe-systems.md",
+   "ametlikud": [],
+   "otsing": "ALOE Systems",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e16",
+   "nimi": "ITGLOBAL.COM",
+   "alias": [
+    "ITGLOBAL.COM",
+    "ITGLOBAL",
+    "IT-Grad"
+   ],
+   "tyyp": "firma, grupp",
+   "kirjeldus": "Fact: VAS Experts rahastusgrupp ja ekspordi turustaja, NL B.V., USA CORP Claymont, Dubai DMCC. Protei seost ei leitud.",
+   "fail": "entities/partners/itglobalcom.md",
+   "ametlikud": [],
+   "otsing": "ITGLOBAL.COM",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e17",
+   "nimi": "TENET",
+   "alias": [
+    "TENET",
+    "OOO TENET"
+   ],
+   "tyyp": "firma, Kazan",
+   "kirjeldus": "Fact: RBS-100 LTE tugijaam testitud NTC Protei tuumikul 2021, MTS välikatse 2020. SORM toode tõestamata.",
+   "fail": "entities/partners/tenet.md",
+   "ametlikud": [],
+   "otsing": "TENET",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e18",
+   "nimi": "Clementvale Baltic OÜ",
+   "alias": [
+    "Clementvale Baltic",
+    "Clementvale",
+    "Balt-forvard",
+    "Bubbletone"
+   ],
+   "tyyp": "firma, Eesti, kustutatud",
+   "kirjeldus": "Fact: reg 12910090, Nexign eksklusiiv Ventura Digital kaudu 2018, kustutatud 2024-03-01. Protei seost ei leitud.",
+   "fail": "entities/partners/clementvale-baltic.md",
+   "ametlikud": [],
+   "otsing": "Clementvale Baltic",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e19",
+   "nimi": "Argus-M",
+   "alias": [
+    "Argus-M",
+    "Argus"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: EU22 entiteedid 1991 ja 1994 üks grupp koos Kaisantiga, drooni-side/satelliit naaber. SORM/Protei seost ei leitud.",
+   "fail": "entities/similar-tech/argus-m-kaisant.md",
+   "ametlikud": [],
+   "otsing": "Argus-M",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e20",
+   "nimi": "NPO Kaisant",
+   "alias": [
+    "NPO Kaisant",
+    "Kaisant"
+   ],
+   "tyyp": "firma, Venemaa",
+   "kirjeldus": "Fact: INN 7733393203, OFAC SDN 2026-12-09 seisuga. SORM/Protei seost ei leitud.",
+   "fail": "entities/similar-tech/argus-m-kaisant.md",
+   "ametlikud": [],
+   "otsing": "NPO Kaisant",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e21",
+   "nimi": "Global Voice Group",
+   "alias": [
+    "Global Voice Group",
+    "GVG"
+   ],
+   "tyyp": "firma, rahvusvaheline",
+   "kirjeldus": "Fact: Haiti/Seychelles/Cape Town/BVI ahel, Zimbabwe TTMS töötab 2022. Protei seost ei leitud.",
+   "fail": "entities/similar-tech/global-voice-group-gvg.md",
+   "ametlikud": [],
+   "otsing": "Global Voice Group",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e22",
+   "nimi": "VoiceGrid",
+   "alias": [
+    "VoiceGrid",
+    "SpeechPro",
+    "STC TsRT",
+    "ЦРТ"
+   ],
+   "tyyp": "tehnoloogia, STC/SpeechPro",
+   "kirjeldus": "Fact: kõneleja otsing seadusliku pealtkuulamise voogudele, Spy Files 2011. Müüja STC TsRT, mitte STC Protei.",
+   "fail": "entities/hardware-tech/voicegrid.md",
+   "ametlikud": [],
+   "otsing": "VoiceGrid",
+   "logo": "",
+   "logo_marge": "mõiste/koht, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e23",
+   "nimi": "Nursat",
+   "alias": [
+    "Nursat",
+    "Нурсат"
+   ],
+   "tyyp": "operaator, Kasahstan, likvideeritud 2019",
+   "kirjeldus": "Fact: ajalooline, teatatud tarnimine Kasahstanis. Üks kahest dokumenteeritud Protei jälgimis/DPI riigist.",
+   "fail": "entities/counterparties/nursat-kazakhstan.md",
+   "ametlikud": [],
+   "otsing": "Nursat",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e24",
+   "nimi": "ETECSA",
+   "alias": [
+    "ETECSA"
+   ],
+   "tyyp": "operaator, Kuuba",
+   "kirjeldus": "Fact: kontakt tõestatud, SORM tarnimine tõestamata. Theory: Kuuba suund.",
+   "fail": "entities/counterparties/etecsa-cuba.md",
+   "ametlikud": [],
+   "otsing": "ETECSA",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e25",
+   "nimi": "Seligdar Gold",
+   "alias": [
+    "Seligdar",
+    "Seligdar Gold"
+   ],
+   "tyyp": "firma, Sahha",
+   "kirjeldus": "Fact: MTS pLTE 2023 NTC Protei tuumikul, tsiviil, SORM dokumenteerimata.",
+   "fail": "entities/counterparties/seligdar-gold.md",
+   "ametlikud": [],
+   "otsing": "Seligdar",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e26",
+   "nimi": "Rostelecom",
+   "alias": [
+    "Rostelecom",
+    "Ростелеком"
+   ],
+   "tyyp": "operaator, Venemaa",
+   "kirjeldus": "Fact: LEI registreering LAPSED meie GLEIF otsingus, NTC Protei JV/T2 tuumik seos.",
+   "fail": "entities/direct/ntc-protei.md",
+   "ametlikud": [],
+   "otsing": "Rostelecom",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rostelecom_logo_English_2018.svg/250px-Rostelecom_logo_English_2018.svg.png"
+  },
+  {
+   "id": "e27",
+   "nimi": "Telia",
+   "alias": [
+    "Telia",
+    "Telia Eesti",
+    "Telia Eesti AS"
+   ],
+   "tyyp": "operaator, Eesti",
+   "kirjeldus": "Fact: Telia läbipaistvusaruanne ütleb otse, et Eestis on otsese ligipääsu süsteem; kuni 2018 oli operaatoril täielik nähtavus ja logid operaatori juures, 2019 kadus nähtavus ilma seadusemuudatuseta. Likely: mehhanism on määruse nr 56 raamistik; Theory: selle rakendamine Telia puhul. Tarnijaid nimepidi avalikult ei nimetata. Theory: tarnija ahel küsimus.",
+   "fail": "seo/sorm-pealtkuulamine.html",
+   "ametlikud": [
+    {
+     "nimi": "telia.ee",
+     "url": "https://www.telia.ee/"
+    }
+   ],
+   "otsing": "Telia",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Telia_Company_logo_2022.svg/250px-Telia_Company_logo_2022.svg.png"
+  },
+  {
+   "id": "e28",
+   "nimi": "Elion",
+   "alias": [
+    "Elion",
+    "Elioni poisid"
+   ],
+   "tyyp": "operaator, Eesti, ajalooline",
+   "kirjeldus": "Theory, Marguse hinnang: Elioni poistega muudetud ruuterid ja lisaseadmed asutustesse on tavaline teema, küsimus kontrollis.",
+   "fail": "v8-worst-case.html",
+   "ametlikud": [],
+   "otsing": "Elion",
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  {
+   "id": "e29",
+   "nimi": "KAPO",
+   "alias": [
+    "KAPO",
+    "Kaitsepolitseiamet",
+    "Kaitsepolitsei"
+   ],
+   "tyyp": "asutus, Eesti",
+   "kirjeldus": "Fact: kontakt kataloogis kapo@kapo.ee. Theory, Marguse hinnang: vaikimise vastutus osakondadel.",
+   "fail": "11-asutused-kontaktid-kataloog.html",
+   "ametlikud": [
+    {
+     "nimi": "kapo.ee",
+     "url": "https://kapo.ee/"
+    }
+   ],
+   "otsing": "KAPO",
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Estonian_Security_Police_logo.svg/250px-Estonian_Security_Police_logo.svg.png"
+  },
+  {
+   "id": "e30",
+   "nimi": "Välisluureamet",
+   "alias": [
+    "Välisluureamet",
+    "Välisluure"
+   ],
+   "tyyp": "asutus, Eesti",
+   "kirjeldus": "Fact: kontaktid info@ ja press@valisluureamet.ee kataloogis. Theory, Marguse hinnang: vaikimise vastutus.",
+   "fail": "11-asutused-kontaktid-kataloog.html",
+   "ametlikud": [
+    {
+     "nimi": "valisluureamet.ee",
+     "url": "https://www.valisluureamet.ee/"
+    }
+   ],
+   "otsing": "Välisluureamet",
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Valisluureamet-logo-color-est_RGB.png/330px-Valisluureamet-logo-color-est_RGB.png"
+  },
+  {
+   "id": "e31",
+   "nimi": "RIA",
+   "alias": [
+    "Riigi Infosüsteemi Amet",
+    "RIA"
+   ],
+   "tyyp": "asutus, Eesti",
+   "kirjeldus": "Fact: info@ria.ee kataloogis, küberturbe ja infosüsteemide amet.",
+   "fail": "11-asutused-kontaktid-kataloog.html",
+   "ametlikud": [
+    {
+     "nimi": "ria.ee",
+     "url": "https://www.ria.ee/"
+    }
+   ],
+   "otsing": "Riigi Infosüsteemi Amet",
+   "logo": "https://www.google.com/s2/favicons?domain=ria.ee&sz=128"
+  },
+  {
+   "id": "e32",
+   "nimi": "TTJA",
+   "alias": [
+    "TTJA",
+    "Tarbijakaitse ja Tehnilise Järelevalve Amet"
+   ],
+   "tyyp": "asutus, Eesti",
+   "kirjeldus": "Fact: info@ttja.ee kataloogis, side järelevalve pool.",
+   "fail": "11-asutused-kontaktid-kataloog.html",
+   "ametlikud": [
+    {
+     "nimi": "ttja.ee",
+     "url": "https://www.ttja.ee/"
+    }
+   ],
+   "otsing": "TTJA",
+   "logo": "https://www.google.com/s2/favicons?domain=ttja.ee&sz=128"
+  },
+  {
+   "id": "e33",
+   "nimi": "SORM",
+   "alias": [
+    "SORM",
+    "СОРМ"
+   ],
+   "tyyp": "süsteem, pealtkuulamine",
+   "kirjeldus": "Fact: Venemaa seadusliku pealtkuulamise mudel, FSB kontrollib otse, operaator tellimust ei näe, kontrollpunkt väljaspool. EL mudelis operaator näeb tellimust, kontrollpunkt sees.",
+   "fail": "seo/sorm-pealtkuulamine.html",
+   "ametlikud": [],
+   "otsing": "SORM",
+   "logo": "",
+   "logo_marge": "mõiste/koht, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e34",
+   "nimi": "Kopli 81",
+   "alias": [
+    "Kopli 81",
+    "Kopli tn 81",
+    "korteriühistu"
+   ],
+   "tyyp": "koht, Tallinn",
+   "kirjeldus": "Fact: PROTEI EUROPA OÜ registreeritud aadress e-äriregistris on Kopli tn 81-11, Tallinn, sama aadress asutamisest 02.12.2016 kuni kehtiva kirjeni (allikas: https://ariregister.rik.ee/est/company/14162440). Aadress tõestab ainult juriidilist aadressi, mitte tegevust ega seadmeid; sisuline tegevus aadressil ja SORM pakkumine Eestis on avalikult tõestamata (Theory).",
+   "fail": "registrid-ja-seosed/kopli-tn-81.md",
+   "ametlikud": [],
+   "otsing": "Kopli 81",
+   "logo": "",
+   "logo_marge": "mõiste/koht, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e35",
+   "nimi": "Anton Pinchuk",
+   "alias": [
+    "Anton Pinchuk",
+    "Pinchuk"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: NEOS 6% alates 2022-08-25, teatatud NTC/STC 28.56%, tarkvara-autorite tuumik 2020-2024.",
+   "fail": "entities/people-deal-time/anton-pinchuk.md",
+   "ametlikud": [],
+   "otsing": "Anton Pinchuk",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e36",
+   "nimi": "Andrey Fetisov",
+   "alias": [
+    "Andrey Fetisov",
+    "Fetisov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: endine FSB NTS juht 2010/2011, Bastion nõuniku väide ühe ahela teatel.",
+   "fail": "entities/people-deal-time/andrey-fetisov.md",
+   "ametlikud": [],
+   "otsing": "Andrey Fetisov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e37",
+   "nimi": "Alexander Khanin",
+   "alias": [
+    "Alexander Khanin",
+    "Khanin"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: VisionLabs kaasasutaja/CEO 2021 MTS müügi ajal, nüüd Polynome Dubai. Protei seost ei leitud.",
+   "fail": "entities/people-deal-time/alexander-khanin.md",
+   "ametlikud": [],
+   "otsing": "Alexander Khanin",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e38",
+   "nimi": "Dmitry Markov",
+   "alias": [
+    "Dmitry Markov",
+    "Markov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: VisionLabs tegevjuht alates 2020-01-21, Sistema/MTS orbiit. Protei seost ei leitud.",
+   "fail": "entities/people-deal-time/dmitry-markov.md",
+   "ametlikud": [],
+   "otsing": "Dmitry Markov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e39",
+   "nimi": "Alexey Khitrov",
+   "alias": [
+    "Alexey Khitrov",
+    "Khitrov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: SpeechPro USA president 2009-2015, ID R&D kaasasutaja. Protei seost ei leitud.",
+   "fail": "entities/people-deal-time/alexey-khitrov.md",
+   "ametlikud": [],
+   "otsing": "Alexey Khitrov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e40",
+   "nimi": "Daria Obukhova",
+   "alias": [
+    "Daria Obukhova",
+    "Obukhova"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: Protei Aafrika suuna International BD Manager GITEX Africa 2023 ja 2025. LI toode tõestamata.",
+   "fail": "entities/people-deal-time/daria-obukhova.md",
+   "ametlikud": [],
+   "otsing": "Daria Obukhova",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e41",
+   "nimi": "Alexander Ivanov",
+   "alias": [
+    "Alexander Anatolyevich Ivanov",
+    "Alexander Ivanov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: Citadel grupi president 2016-2022, MFI Soft president 2007, suri 2024-10-25. Protei seost ei leitud.",
+   "fail": "entities/people-deal-time/alexander-anatolyevich-ivanov.md",
+   "ametlikud": [],
+   "otsing": "Alexander Anatolyevich Ivanov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e42",
+   "nimi": "Viktor Shlyapobersky",
+   "alias": [
+    "Viktor Shlyapobersky",
+    "Shlyapobersky"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: SORM sertifitseerimise testlabori juht, FGUP TsNIIS Leningradi haru 2013.",
+   "fail": "entities/people-deal-time/viktor-shlyapobersky.md",
+   "ametlikud": [],
+   "otsing": "Viktor Shlyapobersky",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e43",
+   "nimi": "Kabanov",
+   "alias": [
+    "Kabanov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: EL sanktsioonide isik 2903 Protey Spetstekhnika kõrval, OpenSanctions bulkis INN vaste.",
+   "fail": "08-opensanctions-icij-grep-pakk.md",
+   "ametlikud": [],
+   "otsing": "Kabanov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e44",
+   "nimi": "Gachko",
+   "alias": [
+    "Gachko"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: EL isik 89 VAS Experts kõrval 2026-07-13 nimekirjas.",
+   "fail": "entities/similar-tech/vas-experts.md",
+   "ametlikud": [],
+   "otsing": "Gachko",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e45",
+   "nimi": "Ovchinnikov",
+   "alias": [
+    "Ovchinnikov"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: EL isik 90, Norsi-Trans 90%, sünnikuupäeva konflikt lahti.",
+   "fail": "entities/similar-tech/norsi-trans.md",
+   "ametlikud": [],
+   "otsing": "Ovchinnikov",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  },
+  {
+   "id": "e46",
+   "nimi": "Fomin",
+   "alias": [
+    "Fomin"
+   ],
+   "tyyp": "isik",
+   "kirjeldus": "Fact: EL isik 91 Citadel/VAS/Norsi 2026-07-13 nimekirjas.",
+   "fail": "08-opensanctions-icij-grep-pakk.md",
+   "ametlikud": [],
+   "otsing": "Fomin",
+   "logo": "",
+   "logo_marge": "isik, logo ei ole kohaldatav"
+  }
+ ],
+ "kirjeldus": "Entiteetide miniprofiilide baasfail. Uuenda siin korraga: nimi, alias (synonyymid ja vanad/uued nimed, iga alias avab sama miniprofiili), tyyp, kirjeldus siltidega Fact/Theory, fail, ametlikud lingid, otsing. Pop-up entity-popup.js loeb seda faili. logo: pildi aadress kus avalikult leitav, muidu tühi ja logo_marge selgitab."
+}

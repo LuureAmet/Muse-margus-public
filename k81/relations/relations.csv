@@ -1,0 +1,145 @@
+from,to,relation,confidence,date,source
+protei-europa-ou,comunitat-tech-andorra,owner,conf:medium,2023-09-01,sorm-data.md
+nursat-kazakhstan,ntc-protei,customer,conf:strong,2025-01-07,Insikt via sorm-data.md
+nursat-kazakhstan,kazakhtelecom,owner-liquidator,conf:strong,2019-03-07,Academy.kz/Profit.kz via rapid-4 side-doc
+nursat-kazakhstan,jsc-arna,co-named-customer,conf:strong,2025-01-07,Insikt via sorm-data.md
+etecsa-cuba,ntc-protei,customer,conf:medium,2025-01-07,Insikt via sorm-data.md (SORM vs other tech unclear)
+etecsa-cuba,ntc-protei,public-contact-panel,conf:medium,2022-03,etecsa.cu Informática 2022 via rapid-4 side-doc
+etecsa-cuba,rostelecom-solar,cooperation-mou,conf:medium,2025-06-06,Cubadebate via rapid-4 side-doc (not Protei)
+nexign,citadel,sister-company-under-iks-holding,conf:similar,2019/2022,sorm-data.md 2026-12-13 Citadel entry
+nexign,vas-experts,creators-ex-peter-service-people-bridge,conf:similar,2019-04-22,ComNews via sorm-data.md 2026-12-12
+nexign,megafon,owner,conf:similar,2023-01-17,TAdviser via sorm-data.md 2026-12-13
+nexign,usm-telecom,sanctioned-linked-to-owner,conf:similar,2023-04-12,OFAC via sorm-data.md 2026-12-13
+citadel,iks-holding,owner-holding-disputed-form,conf:direct,2018-12,sorm-data.md 2026-12-11/13 (withdrawal tension open)
+citadel,nexign,sister-company-under-iks-holding,conf:direct,2019/2022,sorm-data.md 2026-12-13
+citadel,mfi-soft,cluster-company-do-not-merge,conf:direct,2019,sorm-data.md 2026-12-11
+citadel,vas-experts,eu-trio-co-listed-no-corporate-link,conf:direct,2026-07-13,EU Reg 2026/1708 via sorm-data.md
+citadel,norsi-trans,eu-trio-co-listed-no-corporate-link,conf:direct,2026-07-13,EU Reg 2026/1708 via sorm-data.md
+neos-llc,ntc-protei,owner-49pct-ongoing,conf:direct,2019-12-16,EGRUL via sorm-data.md 2026-12-12
+neos-llc,protey-it-engineering,sibling-same-address-bogdanova-veliev-holders,conf:direct,2022-09-15,EGRUL sibling map via sorm-data.md 2026-12-12
+neos-llc,protey-technologies,sibling-same-address,conf:direct,2026-12-12,EGRUL sibling map via sorm-data.md
+neos-llc,protey-spetstekhnika,sibling-unlisted-vs-listed-sorm-arm,conf:direct,2026-12-12,sorm-data.md sanctions closure
+protey-spetstekhnika,ntc-protei,owner-100pct-ended,conf:strong,2009/2025-12-31,EGRUL via sorm-data.md 2026-12-12
+protey-spetstekhnika,maksim-kabanov,general-director,conf:strong,2021-12-08,EGRUL via sorm-data.md 2026-12-12
+protey-spetstekhnika,russian-ministry-of-defence,goz-head-executor-customer,conf:strong,2016,1C case via sorm-data.md 2026-12-12
+protey-spetstekhnika,ofac,sanctioned-by-sdn,conf:strong,2024-05-01,Treasury jy2318 via sorm-data.md
+protey-spetstekhnika,eu-council,sanctioned-by-asset-freeze,conf:strong,2026-10-12,Reg (EU) 2026/2281 entity 1370 via sorm-data.md
+protey-spetstekhnika,neos-llc,sibling-listed-state-arm-vs-unlisted-sorm-arm,conf:strong,2026-12-14,sorm-data.md sanctions closure
+ntc-protei,neos-llc,owner-49pct-ongoing,conf:direct,2019-12-16,EGRUL via sorm-data.md 2026-12-12
+ntc-protei,protey-spetstekhnika,owner-100pct-ended,conf:direct,2009/2025-12-31,EGRUL via sorm-data.md 2026-12-12
+ntc-protei,protei-europa-ou,former-shareholder-exhibition-face,conf:direct,2023-02,ComNews MWC-23 snippet via sorm-data.md 2026-12-12 (Reported)
+ntc-protei,rostelecom,jv-rtk-protei-51pct-rostelecom,conf:direct,2024-01,Interfax 2026-05-18 via sorm-data.md
+ntc-protei,ukraine-nsdc,sanctioned-by,conf:direct,2018-05-14/2034-06-24,NSDC Annex2 pos752 via sorm-data.md 2026-12-13
+protei-europa-ou,ntc-protei,owner-100pct-ended,conf:strong,2016/2022,RIK annual reports via sorm-data.md 2026-12-10
+protei-europa-ou,comunitat-tech-andorra,owner-100pct,conf:strong,2022-05-24/2023-09-01,RIK via sorm-data.md (beneficial vs registry dates)
+protei-europa-ou,tarmin-eesti-trade,procedural-documents-receiver-shared-board,conf:weak,2017-10-05,inforegister via sorm-data.md 2026-12-10
+ntechlab,mkao-ntkh,owner-holding,conf:similar,2026-12-13,GUR via sorm-data.md
+ntechlab,eu-council,sanctioned-by-asset-freeze,conf:similar,2023-07-20,Reg (EU) 2023/1495 via sorm-data.md
+ntechlab,us-bis,sanctioned-by-entity-list,conf:similar,2024-12-11,sorm-data.md 2026-12-11 correction (not OFAC)
+ntechlab,canada,sanctioned-by-sema,conf:similar,2026-02-19,SOR/2026-30 via sorm-data.md
+visionlabs,mts-pjsc,ultimate-owner-via-mws-ai,conf:similar,2021-12-13/2022-03,sorm-data.md 2026-12-13/14
+visionlabs,us-bis,sanctioned-by-entity-list-only,conf:similar,2023-02-24,sorm-data.md 2026-12-13 (no EU/UK/OFAC found)
+comunitat-tech-andorra,protei-europa-ou,owner-100pct,conf:strong,2022-05-24/2023-09-01,RIK via sorm-data.md 2026-12-10/12 (beneficial vs registry dates)
+comunitat-tech-andorra,smartcity-services,linked-project-one-way-operator-unnamed,conf:strong,2026-12-12,comunitat.tech + smartcity.services read live via sorm-data.md
+severin-tarasov,protei-europa-ou,indirect-beneficial-owner-board,conf:strong,2022-05-24,RIK via sorm-data.md 2026-12-10
+ella-perepechina,protei-europa-ou,indirect-beneficial-owner-board,conf:strong,2022-05-24,RIK via sorm-data.md 2026-12-10
+maksim-kabanov,eu-council,sanctioned-by-asset-freeze,conf:strong,2026-10-12,Reg (EU) 2026/2281 person 2903 via sorm-data.md
+eu-sanctions-spetstekhnika-2026-10-12,protey-spetstekhnika,event-lists-entity,conf:strong,2026-10-12,Reg (EU) 2026/2281 entity 1370 via sorm-data.md
+protey-spetstekhnika,seco-switzerland,sanctioned-by-eu-alignment,conf:strong,2026-12-08,official texts via sorm-data.md 2026-12-12
+eu-sanctions-citadel-vas-norsi-2026-07-13,vas-experts,event-lists-entity-5,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+eu-sanctions-citadel-vas-norsi-2026-07-13,norsi-trans,event-lists-entity-6,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+eu-sanctions-citadel-vas-norsi-2026-07-13,citadel,event-lists-entity-7,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+dmitry-gachko,eu-council,sanctioned-by-asset-freeze-person-89,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+sergey-ovchinnikov,eu-council,sanctioned-by-asset-freeze-person-90-dob-conflict,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+mikhail-fomin,eu-council,sanctioned-by-asset-freeze-person-91,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+vas-experts,eu-council,sanctioned-by-asset-freeze-sorm-named,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+norsi-trans,eu-council,sanctioned-by-asset-freeze-sorm-named,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+citadel,eu-council,sanctioned-by-asset-freeze-sorm-named,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+andorra-shareholder-entry-2023-09-01,protei-europa-ou,event-shareholder-change-registry-display,conf:strong,2023-09-01,RIK + register reform via sorm-data.md 2026-12-11 (migration date not transfer)
+andorra-shareholder-entry-2023-09-01,comunitat-tech-andorra,event-entering-100pct-owner,conf:strong,2022-05-24/2023-09-01,RIK via sorm-data.md (beneficial vs registry dates)
+andorra-shareholder-entry-2023-09-01,ntc-protei,event-exiting-100pct-owner,conf:strong,2016/2022,RIK annual reports via sorm-data.md 2026-12-10
+vas-experts,dmitry-gachko,general-director-ultimate-owner-eu-vs-30pct-registry,conf:direct,2013-01-11,EU Reg 2026/1708 person 89 + registry via sorm-data.md
+vas-experts,itglobalcom,financing-group-current-export-distributor,conf:direct,2019-04-22,ComNews + vasexperts.com Q1 2026 via sorm-data.md
+vas-experts,nexign,creators-ex-peter-service-people-bridge-only,conf:direct,2019-04-22,ComNews via sorm-data.md (no current corporate tie found)
+vas-experts,citadel,eu-trio-co-listed-no-corporate-link,conf:direct,2026-07-13,EU Reg 2026/1708 via sorm-data.md
+vas-experts,norsi-trans,eu-trio-co-listed-no-corporate-link,conf:direct,2026-07-13,EU Reg 2026/1708 via sorm-data.md
+vas-experts,eu-council,sanctioned-by-asset-freeze-sorm-named-entity-5,conf:direct,2026-07-13,Reg (EU) 2026/1708 via sorm-data.md
+norsi-trans,sergey-ovchinnikov,exec-director-ultimate-owner-eu-gd-since-2006,conf:direct,2006-06-20,EU Reg 2026/1708 person 90 + registry via sorm-data.md
+norsi-trans,ofac,sanctioned-by-sdn-entity-and-director,conf:direct,2023-02-24,OFAC/State Dept via sorm-data.md
+norsi-trans,rosstorage,co-founder-with-aerodisk-storage-consortium,conf:direct,2020-02-19,TAdviser/EGRUL via sorm-data.md (not SORM proof)
+norsi-trans,citadel,eu-trio-co-listed-no-corporate-link,conf:direct,2026-07-13,EU Reg 2026/1708 via sorm-data.md
+bastion,citadel,capital-entry-2018-sister-under-iks,conf:medium,2018/2019,TAdviser+SPARK/BBC via sorm-data.md 2026-12-16
+bastion,iks-holding,parent-holding,conf:medium,2025-10-21,TAdviser B2G text via sorm-data.md 2026-12-16
+bastion,garda-group,merged-into-garda-holding,conf:medium,2023-08-08,TAdviser via sorm-data.md 2026-12-16
+bastion,boris-korolev,founder-25pct-2019-exit-claimed,conf:medium,2018/2019,TAdviser+Dec2025 investigation via sorm-data.md 2026-12-16 (exit Reported single mirrored source)
+bastion,ofac,sanctioned-by-sdn-uid-41119,conf:medium,2023-02-24,OFAC-derived mirror+TAdviser via sorm-data.md 2026-12-16
+andrey-fetisov,bastion,adviser-to-ceo-claimed-single-chain,conf:weak,2023,PoraValit 2026-04-28 summary of Novaya-Europe via sorm-data.md 2026-12-16 (original unread)
+andrey-fetisov,fsb-nts,head-of-service-end-date-unknown,conf:weak,2010/2011,RU Wikipedia FSB leadership table via sorm-data.md 2026-12-16 (stale crawl)
+eu-dual-use-reg-2021-821,protei-europa-ou,legal-frame-eu-export-vs-service-gap-no-use-proven,conf:strong,2021/2026-12-17,EUR-Lex Arts 4-9 via sorm-data.md 2026-12-17 01:00 run
+eu-dual-use-reg-2021-821,strateegilise-kauba-seadus,national-implementation-layer-partial-read,conf:strong,2025-10-01,Riigi Teataja extract via sorm-data.md 2026-12-17 (full act unread)
+estonia-strategic-goods-act-s2-11,eu-dual-use-reg-2021-821,national-layer-discretionary-door-closes-art8-gap,conf:strong,2025-10-01,Riigi Teataja rev via sorm-data.md 2026-12-17 06:00+07:00 runs
+estonia-strategic-goods-act-s2-11,protei-europa-ou,legal-frame-ee-vendor-no-deeming-or-use-proven,conf:strong,2026-12-17,sorm-data.md 2026-12-17 06:00 run (structure only)
+anton-pinchuk,neos-llc,co-owner-6pct-since-2022-08-25,conf:strong,2022-08-25,EGRUL via sorm-data.md 2026-12-12
+anton-pinchuk,ntc-protei,reported-largest-owner-28-56pct-and-software-co-author-2020-2024,conf:strong,2020/2024,Kommersant 2024 via Global Voices + Rospatent mirror via sorm-data.md 2026-12-17 10:00 (stake Reported single-chain)
+anton-pinchuk,tarmin-eesti-trade,same-name-utility-model-author-identity-unproven-do-not-merge,conf:weak,2020-01-24,EE Utility Model Gazette 11/2020 U202000004 via sorm-data.md 2026-12-17 08:00
+eu-22nd-package-2026-12-17,ntc-protei,event-cluster-not-listed-primary-checked,conf:strong,2026-12-17,Decision 2026/2827 + Regulation 2026/2846 via sorm-data.md 2026-12-17 17:00
+eu-22nd-package-2026-12-17,citadel,event-cluster-not-listed-primary-checked,conf:strong,2026-12-17,Decision 2026/2827 + Regulation 2026/2846 via sorm-data.md 2026-12-17 17:00
+eu-22nd-package-2026-12-17,bureau-1440,closest-comms-entity-listed-1988-no-sorm-reason,conf:strong,2026-12-17,Decision 2026/2827 entity 1988 via sorm-data.md 2026-12-17 17:00
+tenet,ntc-protei,joint-lab-interoperability-test-rbs100-on-protei-core,conf:medium,2021-04-30,Habr 555122 + ComNews 2021-05-27 via sorm-data.md 2026-12-17 (no deal/ownership/SORM supply proven)
+tenet,mts,field-test-host-commercial-network-end-2020,conf:medium,2020,Habr 555122 via sorm-data.md 2026-12-17 (separate from Oct 2026 Sakha pLTE MTS link, do not merge)
+voicegrid,speech-technology-center,vendor-product-lawful-intercept-speaker-search,conf:similar,2011,WikiLeaks Spy Files 2011 leaflet via sorm-data.md 2026-12-18 07:00 (STC TsRT SpeechPro NOT STC Protei)
+voicegrid,avis,likely-successor-line-lineage-unproven-primary,conf:similar,2025-09-12,sorm-strengthening.md Inkin entry via sorm-data.md 2026-12-18 07:00 (do not merge product names)
+seligdar-gold,ntc-protei,customer-core-and-mcptt-via-mts-fifth-project,conf:strong,2023-04-25,TAdviser/MTS announcement + ComNews map 2026 via sorm-data.md 2026-12-18 05:00 (civilian pLTE, no SORM documented)
+seligdar-gold,mts,customer-dedicated-lte-built-by-operator,conf:strong,2023-04-25,TAdviser/MTS announcement via sorm-data.md 2026-12-18 05:00
+seligdar-gold,unnamed-sakha-oct2026,not-proven-same-site-do-not-merge,conf:strong,2026-12-18,sorm-data.md 2026-12-18 00:00+05:00 runs (NDA-unnamed customer, identity unknown)
+itglobalcom,vas-experts,financing-group-current-export-distributor-integrator,conf:strong,2019-04-22,ComNews + vasexperts.com Q1 2026 via sorm-data.md 2026-12-18 (supersedes direction of 2026-12-16 vas-experts row, both kept)
+itglobalcom,starnet-moldova,stingray-integrator-lawful-interception-option-licensed-use-unproven,conf:strong,2018-10,vasexperts.com + itglobal.com cases via sorm-data.md 2026-12-18 04:00
+itglobalcom,noor-albidaya,stingray-integrator-via-bitbyte-local-partner,conf:strong,2024,eu.itglobal.com case single chain via sorm-data.md 2026-12-18 04:00 (date circa Likely)
+itglobalcom,german-leontyev,nl-bv-ceo-detained-2026-09-15,conf:strong,2026-09-15,The Insider 2026-09-22 via sorm-data.md
+daria-obukhova,ntc-protei,exhibition-voice-africa-2023-2025-employer-entity-unnamed,conf:medium,2023-06-20,TechAfrica News GITEX/AfricaCom chain via sorm-data.md 2026-12-18 (link only, employing entity not proven NTC Protei)
+daria-obukhova,gitex-africa,deployed-core-8-country-vendor-claim-speaker,conf:medium,2023-06-20,TechAfrica News via sorm-data.md 2026-12-18 19:00 (Namibia/Gambia/Equatorial Guinea/DRC/Sierra Leone/Uganda/Mauritania/Niger, vendor self-report)
+argus-m-kaisant,eu-22nd-package-2026-12-17,listed-parent-plus-member-entries-1991-1994,conf:similar,2026-12-17,Decision 2026/2827 via sorm-data.md 2026-12-19 00:00 (group identity company-stated)
+argus-m-kaisant,ofac,kaisant-sdn-by-2026-12-09-argus-m-not-found-by-method,conf:similar,2026-12-09,OFAC detail id 50741 primary via sorm-data.md 2026-12-19 05:00 (designation date not on page)
+argus-m-kaisant,ntc-protei,no-relation-documented-searched-ru-en,conf:similar,2026-12-19,sorm-data.md 2026-12-19 00:00 run (documented silence not absence, adjacency only)
+alexey-khitrov,speech-technology-center,president-us-subsidiary-speechpro,conf:medium,2009/2015,SpeechTechMag + Biometric Update 2014-01 via sorm-data.md 2026-12-19 13:00 (STC similar-tech voice pole, no Protei link)
+alexey-khitrov,mikhail-khitrov,same-surname-founder-relation-unstated-guess-only-do-not-merge,conf:weak,2026-12-19,sorm-data.md 2026-12-19 13:00 (no source states relation)
+protei-afghanistan-4g-core-2024,ntc-protei,reported-core-deployment-4-provinces-entity-unresolved,conf:strong,2024,AnewZ 2025-06-06 citing Vedomosti via sorm-data.md 2026-12-19 02:00 (Protey legal entity not resolved in chain, no SORM function documented)
+protei-afghanistan-4g-core-2024,rostelecom,ozp-core-co-developed-domestic-customer-speaker-mamchur,conf:strong,2024,ComNews 2025-07-28 + AnewZ 2025-06-06 via sorm-data.md 2026-12-18 17:00 (Rostelecom is customer/state side, not owner of NTC Protei)
+protei-afghanistan-4g-core-2024,unnamed-afghan-operator,customer-not-named-in-any-chain-do-not-guess,conf:strong,2024,sorm-data.md 2026-12-19 02:00 (Roshan/Etisalat/AWCC/ATOMA/Salaam market frame only, none documented as customer)
+dmitry-markov,ntechlab-visionlabs,gm-visionlabs-llc-since-2020-01-21-through-mts-acquisition-and-onshoring,conf:similar,2020-01-21,registry aggregator via sorm-data.md 2026-12-19 21:00 (similar-tech face pole, no Protei link)
+dmitry-markov,vl-solutions,gm-since-2020-09-02-mutual-1pct-loop-one-management-unit,conf:similar,2020-09-02,registry aggregator via sorm-data.md 2026-12-19 21:00 (INN 9709061627, FSTEC licences 2025-09-18)
+dmitry-markov,nis-glonass,ceo-from-2014-11-era-glonass-state-telematics-adjacency-only,conf:similar,2014-11,TAdviser person page via sorm-data.md 2026-12-19 23:00 (end-date unsourced, no SORM link shown)
+clementvale-baltic,nexign,exclusive-partner-via-subsidiary-ventura-digital-solutions-2018,conf:weak,2018-08-13,Light Reading + SAMENA via sorm-data.md 2026-12-20 06:00 (second-order, Nexign conf:similar, no Protei link)
+clementvale-baltic,yury-morozov,sole-shareholder-and-board-deleted-2024-03-01,conf:weak,2018-05-09,RIK reg 12910090 live-read via sorm-data.md 2026-12-20 07:00
+clementvale-baltic,itu-t,associate-plus883-310-mcc-mnc-901-70-assigned-2020-reclaimed-2022-arrears-13100-94,conf:weak,2020-04-03,ITU primary via sorm-data.md 2026-12-20 06:00+07:00
+protei-movitel-cuba-agreement-2024-03,movitel-cuba,private-network-systems-agreement-reported,conf:medium,2024-03,Insikt TA-RU-2025-0107 citing protei.ru primary not retrieved via sorm-data.md 2026-12-20 08:00 (no SORM product named)
+protei-movitel-cuba-agreement-2024-03,etecsa-cuba,other-cuban-door-panel-2022-customer-list-do-not-merge,conf:medium,2022-03-21,etecsa.cu Informática 2022 primary via sorm-data.md 2026-12-20 08:00
+protei-movitel-cuba-agreement-2024-03,cn-cepla,reported-latam-sales-channel-tie-to-deal-unproven,conf:medium,2022-11,INSS Nov 2022 + Farah Sep 2024 via Insikt sorm-data.md 2026-12-20 08:00 (date = INSS assessment circa)
+t2-volga-voice-protei-core-2026-11,ntc-protei,packet-voice-core-vendor-volga-11-regions-5-7m-subscribers,conf:strong,2026-11,iXBT 2026-11-23 + IT Russia 2026-12-01 via sorm-data.md 2026-12-20 18:00 (Reported two-chain, no SORM module documented)
+t2-volga-voice-protei-core-2026-11,t2,customer-operator-volga-voice-migration-data-first-2025,conf:strong,2026-11,iXBT 2026-11-23 + IT Russia 2026-12-01 via sorm-data.md 2026-12-20 18:00 (T2 primary press page not retrieved)
+t2-volga-voice-protei-core-2026-11,alexey-dmitriev-t2,deal-time-deputy-dg-technical-infrastructure-quoted-2026-11-23,conf:strong,2026-11-23,IT Russia 2026-12-01 + sorm-data.md 2026-12-20 19:00 (patronymic/DOB not found RU+EN, namesakes fenced)
+silat,protei-jordan,former-mena-regional-branch-operating-name-2013-2017-current-legal-relation-unproven,conf:strong,2013,employee CVs + 2022 vendor profile via sorm-data.md 2026-12-20 22:00 (product catalogue mirror primary-read both pages)
+silat,spectre-pcef,dpi-platform-regulator-blacklist-autodownload-clickstream-no-named-customer,conf:strong,2025-02,silattech.com/services + PCEF PDFs via sorm-data.md 2026-12-21 00:00+01:00 (vendor claims, throughput unverified)
+silat,mwc-barcelona,exhibitor-debut-2025-stand-2b3-return-2026-stand-2a22,conf:strong,2025-02-27,silattech.com primary via sorm-data.md 2026-12-20 22:00
+datys-cuba,ntechlab-visionlabs,cooperation-agreement-partner-vendor-announced-undated-no-deployment-named,conf:similar,2026-12-21,ntechlab.com own site primary-read via sorm-data.md 2026-12-21 05:00 (date = read date, agreement date unstated, Palamarchuk quoted)
+datys-cuba,robert-mustelier-martin,director-general-deal-time-management,conf:similar,2026-12-21,ES sources via sorm-data.md 2026-12-21 05:00 (tenure/DOB not in material read)
+datys-cuba,etecsa-cuba,separate-cuban-door-no-connection-documented-do-not-merge,conf:similar,2026-12-21,sorm-data.md 2026-12-21 05:00 (Movitel likewise separate, GAESA link not documented)
+global-voice-group-gvg,laurent-lamothe,co-founder-1998-claimed-exit-2011-pandora-bvi-beneficial-owner-ca-us-sanctioned,conf:similar,1998,Intelwatch 2026-12-21 + Commsrisk via sorm-data.md 2026-12-21 13:00 (denies wrongdoing)
+global-voice-group-gvg,lca-lesotho,c-mart-7yr-deal-2020-never-switched-on-courts-upheld-2025-2026,conf:similar,2020-12,Intelwatch court papers primary via sorm-data.md 2026-12-21 13:00 (CDR+mobile-money, clause 5.3/7.2)
+global-voice-group-gvg,potraz-zimbabwe,ttms-live-2022-06-bot-40pct-revenue-54mo-visio-device-handset-id,conf:similar,2022-06,Intelwatch primary via sorm-data.md 2026-12-21 13:00 (no Protei link, capability not documented use)
+searchinform,lev-leo-matveev,founder-88pct-owner-oct-2026-uk-shell-first-director-2010,conf:similar,2026-10-06,TAdviser Reported + Companies House 07207261 primary via sorm-data.md 2026-12-21 18:00 (Lev/Leo identity Likely)
+searchinform,cyberix-cameroon,named-partner-douala-41-country-map-no-baltic-partner,conf:similar,2026-12-21,searchinform.com partners page primary-read via sorm-data.md 2026-12-21 17:00+18:00 (EU doors Hafs FR CIPS IT Metrix ES Aspire Tech Brooklyn)
+searchinform,ntc-protei,no-cluster-link-found-ru-adjacent-dlp-not-sorm-do-not-merge,conf:similar,2026-12-21,sorm-data.md 2026-12-21 18:00 (FSB licence + OFAC/EU designation ei-leitud web-search mode only)
+alexander-anatolyevich-ivanov,citadel,group-president-2016-2022-ex-mfi-soft-president-from-2007,conf:strong,2016,TASS/Kommersant/AiF obituaries via RU Wikipedia primary-read via sorm-data.md 2026-12-22 01:00 (NOT ex-head of Rossvyaz - 1999 State Committee for Telecommunications, correction)
+alexander-anatolyevich-ivanov,mfi-soft,president-from-early-2007,conf:strong,2007,sorm-data.md 2026-12-22 01:00 (MFI Soft no own file yet, do not merge with Citadel LLC)
+citadel,sergey-efremov-eduard-ostroum-skobelev,presidium-names-tadviser-single-source-exact-search-negative-ru-en,conf:weak,2026-12-22,sorm-data.md 2026-12-22 01:00 (ei-leitud-selle-moodusega, namesakes fenced, presidium no second source)
+viktor-shlyapobersky,fgup-tsniis-leningrad,head-of-sorm-certification-testing-laboratory-2013,conf:medium,2013-02-22,Agentura/Citizen Lab/Privacy International joint investigation RU mirror via sorm-data.md 2026-12-22 06:00 (Reported single chain, EN original ei-leitud)
+viktor-shlyapobersky,boris-goldstein,co-author-sorm-testing-2005-and-sorm-interfaces-handbook-2006,conf:medium,2006,Vestnik svyazi 2005 No.11 + BHV handbook ISBN 5-9775-0002-5 via sorm-data.md 2026-12-14 (identity V.E.=Viktor Likely-strong, patronymic ei-leitud)
+viktor-shlyapobersky,ntc-protei,no-named-product-certification-documented-structural-gate-only-do-not-claim,conf:medium,2026-12-22,sorm-data.md 2026-12-22 06:00 (Theory labelled, Kryukov/Khegay co-authors still unidentified ei-leitud-selle-moodusega RU+EN)
+
+alexander-khanin,ntechlab-visionlabs,co-founder-ceo-seller-side-mts-acquisition-dec-2021,conf:similar,2021-12-13,SEC 6-K 2020-10-23 + deal releases via sorm-data.md 2026-12-22 11:00 (board-chairman plan 2021 intention, current seat not primary-proven)
+alexander-khanin,polynome,founder-director-dubai-agentic-camera-ai-mastercard-lighthouse-uae-2026,conf:similar,2023-03,LinkedIn+Crunchbase+Gulf Business 2026 via sorm-data.md 2026-12-22 11:00 (start date aggregator-medium, no VisionLabs/MTS corporate link documented)
+alexander-khanin,ntc-protei,no-cluster-link-found-gulf-talent-migration-pattern-only-do-not-merge,conf:similar,2026-12-22,sorm-data.md 2026-12-22 11:00 (EN+RU negative this mode, sanctions consolidated-list check owed)
+aloe-systems,citadel,foreign-door-2010-13-ex-mera-systems-markham-toronto-ownership-not-primary-proven,conf:medium,2010-08,own press 2010-11 + Access Now 2013 via sorm-data.md 2026-12-22 14:00 (NetBeholder Reported single Topwar/Wired chain)
+aloe-systems,nursat-kazakhstan,named-mfi-via-aloe-customer-list-2013-deployment-not-proven,conf:medium,2013,Access Now 2013 via sorm-data.md 2026-12-22 14:00 (CEPA country list fenced by Insikt Jan 2025)
+aloe-systems,ntc-protei,no-cluster-link-found-en-ru-silence-after-2011-registry-owed-do-not-merge,conf:medium,2026-12-22,sorm-data.md 2026-12-22 14:00+16:00 (documented silence EN only, ET Baltic unsearched, weekly recheck 2026-12-29)

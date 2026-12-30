@@ -1,0 +1,293 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K81 otsing beta v2 — kogu materjal</title>
+<style>
+body{font-family:Georgia,serif;max-width:900px;margin:1.5rem auto;padding:0 1rem;background:#f4f1e8;color:#111;line-height:1.5}
+input{width:100%;font-size:1.2rem;padding:.6rem;box-sizing:border-box}
+button{margin:.2rem;padding:.35rem .7rem;font-size:1rem;cursor:pointer}
+.hit{background:#fff;border:1px solid #ccc;padding:.6rem .8rem;margin:.5rem 0}
+.hit a.pealkiri{font-size:1.05rem}
+.ctx{white-space:pre-wrap;font-family:monospace;font-size:.85rem;word-break:break-word}
+mark{background:#ffe58a}
+small{color:#555}
+#pilv{margin:.8rem 0;line-height:2}
+#pilv button{background:#fff;border:1px solid #999;border-radius:1rem}
+#paneel{position:fixed;top:0;right:0;height:100%;width:min(640px,55vw);background:#fffdf6;
+ border-left:3px solid #a00;box-shadow:-6px 0 24px rgba(0,0,0,.25);z-index:50;
+ transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column}
+#paneel.avatud{transform:translateX(0)}
+#paneel-pais{padding:.7rem 1rem;border-bottom:1px solid #ccc;background:#f4f1e8}
+#paneel-pais .nupud{float:right}
+#paneel-sisu{overflow:auto;padding:1rem;white-space:pre-wrap;font-family:monospace;font-size:.88rem;word-break:break-word;flex:1}
+#paneel-sisu a{color:#0645ad}
+@media (max-width:700px){#paneel{width:100vw}}
+.silt{background:#a00;color:#fff;border-radius:.3rem;padding:.05rem .4rem;font-size:.75rem;font-family:monospace}
+button.vaike{font-size:.85rem;padding:.15rem .5rem}
+#seaded{margin:.6rem 0;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+#seaded label{cursor:pointer}
+.ristviide{background:#fff;border:1px solid #a00;padding:.5rem .8rem}
+#seaded select{font-size:1rem;padding:.3rem}
+#keri{position:fixed;right:12px;bottom:90px;z-index:60;display:flex;flex-direction:column;gap:8px}
+#keri button{width:48px;height:48px;border-radius:50%;border:2px solid #a00;background:#fffdf6;color:#a00;
+ font-size:1.25rem;line-height:1;box-shadow:0 2px 10px rgba(0,0,0,.3);cursor:pointer;margin:0;padding:0}
+#keri button:hover{background:#a00;color:#fff}
+@media (max-width:700px){#keri{right:8px;bottom:70px}#keri button{width:44px;height:44px}}
+
+</style><style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head><body>
+<p style="font-size:1.2rem"><a href="/K81/">⌂ K81 kodu</a> · <a href="/K81-SORM-MASTER/">Master</a> · <a href="/">kriminaalpolitsei.ee</a></p>
+<h1>K81 otsing beta v2 — kogu materjal</h1>
+<p class="ristviide">See on uus otsing beta v2. <a href="otsi.html" onclick="this.href='otsi.html'+(document.getElementById('s').value.trim()?'?q='+encodeURIComponent(document.getElementById('s').value.trim()):'')">← Vana lihtne otsing</a> — sama indeks, tulemused lihtsa loendina. Kui v2 midagi katki teeb, vana töötab edasi.</p>
+<p id="seis">Indeks laeb…</p>
+<p>Eelfiltrid:<br><button onclick="q('Igor')">Igor</button><button onclick="q('SORM')">SORM</button><button onclick="q('Protei')">Protei</button><button onclick="q('СОРМ')">СОРМ</button><button onclick="q('Citadel')">Citadel</button><button onclick="q('korteriühistu')">korteriühistu</button><button onclick="q('Kopli')">Kopli</button><button onclick="q('Eesti')">Eesti</button><button onclick="q('Telia')">Telia</button><button onclick="q('sanktsioon')">sanktsioon</button><br><button onclick="q('VAS')">VAS</button><button onclick="q('Nexign')">Nexign</button><button onclick="q('Norsi')">Norsi</button><button onclick="q('Searchinform')">Searchinform</button><button onclick="q('Silat')">Silat</button><button onclick="q('Datys')">Datys</button><button onclick="q('Neos')">Neos</button><button onclick="q('Comunitat')">Comunitat</button><button onclick="q('Iran')">Iran</button><button onclick="q('Kazakhstan')">Kazakhstan</button><button onclick="q('Cuba')">Cuba</button><button onclick="q('FSB')">FSB</button><button onclick="q('Zersetzung')">Zersetzung</button><br>
+<button onclick="document.getElementById('more').style.display=document.getElementById('more').style.display=='none'?'':'none'">more / expand</button>
+<span id="more" style="display:none"><button onclick="q('KAPO')">KAPO</button><button onclick="q('Välisluure')">Välisluure</button><button onclick="q('Rostelecom')">Rostelecom</button><button onclick="q('MTS')">MTS</button><button onclick="q('Beeline')">Beeline</button><button onclick="q('Megafon')">Megafon</button><button onclick="q('Yota')">Yota</button><button onclick="q('Sberbank')">Sberbank</button><button onclick="q('Gazprom')">Gazprom</button><button onclick="q('Lukoil')">Lukoil</button><button onclick="q('Rosneft')">Rosneft</button><button onclick="q('NtechLab')">NtechLab</button><button onclick="q('VisionLabs')">VisionLabs</button><button onclick="q('Argus')">Argus</button><button onclick="q('Kaisant')">Kaisant</button><button onclick="q('Bastion')">Bastion</button><button onclick="q('Aloe')">Aloe</button><button onclick="q('Tenet')">Tenet</button><button onclick="q('Andorra')">Andorra</button><button onclick="q('Belize')">Belize</button><button onclick="q('Tallinn')">Tallinn</button><button onclick="q('Narva')">Narva</button><button onclick="q('Tartu')">Tartu</button><button onclick="q('Helsinki')">Helsinki</button><button onclick="q('Stockholm')">Stockholm</button><button onclick="q('Riga')">Riga</button><button onclick="q('Vilnius')">Vilnius</button><button onclick="q('Minsk')">Minsk</button><button onclick="q('Kyiv')">Kyiv</button><button onclick="q('Moscow')">Moscow</button><button onclick="q('patent')">patent</button><button onclick="q('hange')">hange</button><button onclick="q('kohus')">kohus</button><button onclick="q('eksport')">eksport</button><button onclick="q('pealtkuulamine')">pealtkuulamine</button><button onclick="q('DPI')">DPI</button><button onclick="q('DNS')">DNS</button><button onclick="q('.ru')">.ru</button><button onclick="q('MX')">MX</button><button onclick="q('NS')">NS</button><button onclick="q('ASN')">ASN</button><button onclick="q('subdomain')">subdomain</button><button onclick="q('crt.sh')">crt.sh</button><button onclick="q('Wayback')">Wayback</button><button onclick="q('LI')">LI</button><button onclick="q('ETSI')">ETSI</button><button onclick="q('3GPP')">3GPP</button><button onclick="q('CALEA')">CALEA</button><button onclick="q('Zakharov')">Zakharov</button><button onclick="q('Snowden')">Snowden</button><button onclick="q('Pegasus')">Pegasus</button><button onclick="q('NSO')">NSO</button><button onclick="q('Hacking Team')">Hacking Team</button><button onclick="q('Gamma')">Gamma</button><button onclick="q('FinFisher')">FinFisher</button></span></p>
+<input id="s" placeholder="Otsi sõna kogu materjalist…" oninput="otsi()">
+<div id="seaded">
+<label><input type="checkbox" id="naita-html" onchange="otsi()"> näita HTML (renderda HTML-lehed; muidu nähtav tekst)</label>
+<label>Failitüüp: <select id="tuup" onchange="otsi()">
+<option value="koik">kõik</option><option value="html">HTML</option>
+<option value="md">md</option><option value="txt">txt/csv</option><option value="muu">muu</option>
+</select></label>
+<label>Järjestus: <select id="jarg" onchange="otsi()">
+<option value="leiud">leidude arv</option><option value="nimi">nimi</option><option value="tee">tee</option>
+</select></label>
+</div>
+<div id="pilv"></div>
+<p id="kokku"></p><div id="tulemus"></div>
+
+<nav id="keri" aria-label="Kerimine">
+<button title="Hüppa lehe kaupa üles (85%)" onclick="hupa(-1)">↑</button>
+<button title="Hüppa lehe kaupa alla (85%)" onclick="hupa(1)">↓</button>
+<button id="aeglane-nupp" title="Aeglane automaatkerimine sisse/välja" onclick="aeglane()">▶</button>
+</nav>
+<aside id="paneel" aria-hidden="true">
+ <div id="paneel-pais">
+  <span class="nupud">
+   <a id="paneel-algne" href="#" target="_blank" rel="noopener">algne fail</a>
+   <button onclick="sulgePaneel()">Sulge ✕</button>
+  </span>
+  <b id="paneel-pealkiri"></b><br><small id="paneel-url"></small>
+ </div>
+ <div id="paneel-sisu"></div>
+</aside>
+
+<script>
+let docs=[], praeguneQ='', aeglaneTimer=null, voldiLoendur=0;
+const STOP=new Set(('ja on ei et see kui ka aga või siis nii mis kes kus kes see need seda selle sellele sellest '+
+'the and for with from that this are was were has have not but all can their its into than then them they '+
+'2026 2025 2024 2023 fail faili failid leht link https http www com org html').split(' '));
+fetch('otsi-indeks.json.gz').then(r=>r.body.pipeThrough(new DecompressionStream('gzip')))
+ .then(s=>new Response(s).text()).then(t=>{
+  docs=JSON.parse(t);
+  document.getElementById('seis').textContent=docs.length+' faili indeksis. Kliki tulemusel — fail avaneb paremal paneelis, back viib tagasi.';
+  const p=new URLSearchParams(location.search);
+  if(p.get('q')){document.getElementById('s').value=p.get('q');otsi();}
+  if(p.get('f'))avaPaneel(p.get('f'),false);
+ });
+function q(w){document.getElementById('s').value=w;otsi();}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function regexEsc(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+function onHtml(d){return /\.html?$/i.test(d.u);}
+// HTML-lehe nähtav tekst: skriptid/stiilid välja, sildid maha, tühjad read kokku.
+function htmlTekstiks(d){
+ if(d._txt!==undefined) return d._txt;
+ let t=d.x.replace(/<script[\s\S]*?<\/script>/gi,' ').replace(/<style[\s\S]*?<\/style>/gi,' ')
+   .replace(/<!--[\s\S]*?-->/g,' ')
+   .replace(/<\/(p|div|li|h[1-6]|tr|section|article|header|footer)>/gi,'\n')
+   .replace(/<br\s*\/?>/gi,'\n').replace(/<[^>]+>/g,' ');
+ const ta=document.createElement('textarea'); ta.innerHTML=t; t=ta.value;
+ d._txt=t.split('\n').map(r=>r.replace(/\s+/g,' ').trim()).filter(r=>r).join('\n');
+ return d._txt;
+}
+function naitaHtml(){return document.getElementById('naita-html').checked;}
+// Muuda tekstis olevad lingid klikitavaks: HTML <a href>, markdown [tekst](url), paljad URL-id.
+function lingista(escaped){
+ let h=escaped;
+ h=h.replace(/&lt;a\s+[^&]*?href=&quot;([^&]+?)&quot;[^&]*?&gt;([\s\S]*?)&lt;\/a&gt;/gi,
+   (m,u,t)=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>');
+ h=h.replace(/\[([^\]]{1,120})\]\((https?:[^)\s]+|\/[^)\s]+)\)/g,
+   (m,t,u)=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>');
+ h=h.replace(/(^|[\s(])(https?:\/\/[^\s<)"']+)/g,
+   (m,a,u)=>a+'<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>');
+ return h;
+}
+function esile(tekst,w){
+ let h=lingista(esc(tekst));
+ if(w) h=h.replace(new RegExp('('+regexEsc(esc(w))+')','gi'),'<mark>$1</mark>');
+ return h;
+}
+// Pikk kontekst kokku voldituna: algus näha, ülejäänu nupu taga.
+function ctxPlokk(ctx,w){
+ if(ctx.length<=900) return '<div class="ctx">'+esile(ctx,w)+'</div><hr>';
+ const id='v'+(++voldiLoendur);
+ return '<div class="ctx">'+esile(ctx.slice(0,900),w)
+  +'<span id="'+id+'" style="display:none">'+esile(ctx.slice(900),w)+'</span> '
+  +'<button class="vaike" onclick="voldi(this,\''+id+'\')">näita rohkem</button></div><hr>';
+}
+function voldi(nupp,id){
+ const el=document.getElementById(id), avatud=el.style.display!=='none';
+ el.style.display=avatud?'none':'';
+ nupp.textContent=avatud?(nupp.dataset.ava||'näita rohkem'):'näita vähem';
+}
+function voldiKoik(ava){
+ document.querySelectorAll('.peidetud').forEach(el=>el.style.display=ava?'':'none');
+ document.querySelectorAll('button[data-ava]').forEach(n=>n.textContent=ava?'näita vähem':n.dataset.ava);
+}
+function tuubiSobilik(d){
+ const t=document.getElementById('tuup').value;
+ if(t==='koik') return true;
+ if(t==='html') return onHtml(d);
+ if(t==='md') return /\.md$/i.test(d.u);
+ if(t==='txt') return /\.(txt|csv)$/i.test(d.u);
+ return !onHtml(d)&&!/\.md$/i.test(d.u)&&!/\.(txt|csv)$/i.test(d.u);
+}
+function otsi(){
+ const w=document.getElementById('s').value.trim();
+ praeguneQ=w; voldiLoendur=0;
+ const wl=w.toLowerCase(), out=document.getElementById('tulemus');
+ out.innerHTML=''; document.getElementById('pilv').innerHTML='';
+ if(w.length<2){document.getElementById('kokku').textContent='';return;}
+ let hits=0; const sonad={}, tulemused=[];
+ for(const d of docs){
+  if(!tuubiSobilik(d)) continue;
+  // HTML-leht: vaikimisi otsi ja näita nähtavat teksti, mitte toorkoodi.
+  const allikas=(onHtml(d)&&!naitaHtml())?htmlTekstiks(d):d.x;
+  const lines=allikas.split('\n'); const plokid=[]; let failiLeiud=0;
+  for(let i=0;i<lines.length;i++){
+   if(lines[i].toLowerCase().includes(wl)){
+    hits++; failiLeiud++;
+    const ctx=lines.slice(Math.max(0,i-2),i+3).join('\n');
+    plokid.push(ctxPlokk(ctx,w));
+    for(const m of ctx.matchAll(/[A-ZÄÖÜÕА-Я][\p{L}0-9-]{2,}/gu)){
+      const s=m[0]; if(!STOP.has(s.toLowerCase())&&s.toLowerCase()!==wl) sonad[s]=(sonad[s]||0)+1;
+    }
+    if(hits>400)break;
+   }
+  }
+  if(plokid.length) tulemused.push({d:d,plokid:plokid,leiud:failiLeiud});
+  if(hits>400)break;
+ }
+ const jarg=document.getElementById('jarg').value;
+ if(jarg==='leiud') tulemused.sort((a,b)=>b.leiud-a.leiud);
+ else if(jarg==='nimi') tulemused.sort((a,b)=>a.d.t.localeCompare(b.d.t,'et'));
+ else tulemused.sort((a,b)=>a.d.u.localeCompare(b.d.u,'et'));
+ let html='';
+ for(const t of tulemused){
+  const d=t.d; let fh=t.plokid.slice(0,3).join('');
+  if(t.plokid.length>3){
+   const id='v'+(++voldiLoendur), lisaks=t.plokid.length-3;
+   fh+='<div class="peidetud" id="'+id+'" style="display:none">'+t.plokid.slice(3).join('')+'</div>'
+     +'<button class="vaike" data-ava="näita rohkem ('+lisaks+' leidu veel)" '
+     +'onclick="voldi(this,\''+id+'\')">näita rohkem ('+lisaks+' leidu veel)</button>';
+  }
+  html+='<div class="hit"><a class="pealkiri" href="'+esc(d.u)+'" data-url="'+esc(d.u)+'" onclick="return klikiTulemus(event,this)">'
+    +esc(d.t)+'</a> '+(onHtml(d)?'<span class="silt">HTML</span> ':'')
+    +'<small>'+esc(d.u)+' · '+t.leiud+' leidu</small>'+fh+'</div>';
+ }
+ document.getElementById('kokku').innerHTML=tulemused.length+' faili, '+hits+' leidu'
+  +(hits>400?' (esimesed 400)':'')
+  +(tulemused.length?' · <button class="vaike" onclick="voldiKoik(true)">ava kõik</button>'
+    +' <button class="vaike" onclick="voldiKoik(false)">voldi kõik kokku</button>':'');
+ out.innerHTML=html||'<p>Ei leitud. Proovi teist sõna või kirjapilti.</p>';
+ const top=Object.entries(sonad).sort((a,b)=>b[1]-a[1]).slice(0,28);
+ if(top.length){
+  document.getElementById('pilv').innerHTML='<b>Seotud märksõnad ja entiteedid:</b><br>'+
+   top.map(([s,n])=>'<button style="font-size:'+(0.85+Math.min(n,20)/28)+'rem" onclick="q(this.dataset.s)" data-s="'+esc(s)+'">'
+     +esc(s)+' <small>'+n+'</small></button>').join(' ');
+ }
+}
+function klikiTulemus(ev,a){
+ if(ev.metaKey||ev.ctrlKey||ev.shiftKey) return true;
+ ev.preventDefault(); avaPaneel(a.dataset.url,true); return false;
+}
+function avaPaneel(url,lisaAjalugu){
+ const d=docs.find(x=>x.u===url); if(!d) return;
+ document.getElementById('paneel-pealkiri').textContent=d.t;
+ document.getElementById('paneel-url').textContent=d.u;
+ document.getElementById('paneel-algne').href=d.u;
+ const sisu=document.getElementById('paneel-sisu');
+ if(onHtml(d)&&naitaHtml()){
+  // Renderdatud HTML-leht ise, algse aadressi pealt, et lingid ja stiilid töötaksid.
+  sisu.style.whiteSpace='normal'; sisu.style.fontFamily='Georgia,serif'; sisu.style.padding='0';
+  sisu.innerHTML='<iframe src="'+esc(d.u)+'" sandbox="allow-same-origin allow-scripts" '
+   +'style="width:100%;height:100%;border:0;display:block" title="'+esc(d.t)+'"></iframe>';
+ }else{
+  sisu.style.whiteSpace='pre-wrap'; sisu.style.fontFamily='monospace'; sisu.style.padding='1rem';
+  const tekst=onHtml(d)?htmlTekstiks(d):d.x, read=tekst.split('\n');
+  if(read.length<=30){
+   sisu.innerHTML=esile(tekst,praeguneQ);
+  }else{
+   // Meetreid pikk fail: paigal 25 rida esimese leiu ümber, algus ja lõpp expand menüü taga.
+   const wl=praeguneQ.toLowerCase();
+   let leiuRida=wl?read.findIndex(r=>r.toLowerCase().includes(wl)):-1;
+   let algus=leiuRida>=0?Math.max(0,Math.min(leiuRida-10,read.length-25)):0;
+   const lopp=Math.min(read.length,algus+25);
+   let h='';
+   if(algus>0){
+    const id='v'+(++voldiLoendur);
+    h+='<button class="vaike" data-ava="expand: näita algust ('+algus+' rida enne)" onclick="voldi(this,\''+id+'\')">expand: näita algust ('+algus+' rida enne)</button>'
+      +'<span id="'+id+'" style="display:none">'+esile(read.slice(0,algus).join('\n'),praeguneQ)+'\n</span>\n';
+   }
+   h+=esile(read.slice(algus,lopp).join('\n'),praeguneQ);
+   if(lopp<read.length){
+    const id='v'+(++voldiLoendur),lisaks=read.length-lopp;
+    h+='\n<span id="'+id+'" style="display:none">'+esile(read.slice(lopp).join('\n'),praeguneQ)+'\n</span>'
+      +'<button class="vaike" data-ava="expand: näita ülejäänut ('+lisaks+' rida veel)" onclick="voldi(this,\''+id+'\')">expand: näita ülejäänut ('+lisaks+' rida veel)</button>';
+   }
+   sisu.innerHTML=h;
+  }
+  const esimene=sisu.querySelector('mark');
+  if(esimene) esimene.scrollIntoView({block:'center'}); else sisu.scrollTop=0;
+ }
+ const paneel=document.getElementById('paneel');
+ paneel.classList.add('avatud'); paneel.setAttribute('aria-hidden','false');
+ if(lisaAjalugu){
+  const p=new URLSearchParams(); if(praeguneQ)p.set('q',praeguneQ); p.set('f',url);
+  history.pushState({f:url,q:praeguneQ},'',location.pathname+'?'+p.toString());
+ }
+}
+function peidaPaneel(){
+ const paneel=document.getElementById('paneel');
+ paneel.classList.remove('avatud'); paneel.setAttribute('aria-hidden','true');
+ peataAeglane();
+}
+function sulgePaneel(){
+ if(history.state&&history.state.f) history.back(); else peidaPaneel();
+}
+window.addEventListener('popstate',e=>{
+ if(e.state&&e.state.f) avaPaneel(e.state.f,false); else peidaPaneel();
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')sulgePaneel();});
+// Kerimine: paneel avatud -> keri paneeli, muidu lehte. Hüpe = 85% nähtavast kõrgusest.
+function keriSiht(){
+ return document.getElementById('paneel').classList.contains('avatud')
+  ? document.getElementById('paneel-sisu') : null;
+}
+function hupa(suund){
+ const siht=keriSiht(), samm=window.innerHeight*0.85*suund;
+ if(siht) siht.scrollBy({top:samm,behavior:'smooth'});
+ else window.scrollBy({top:samm,behavior:'smooth'});
+}
+function peataAeglane(){
+ if(aeglaneTimer){clearInterval(aeglaneTimer);aeglaneTimer=null;}
+ const n=document.getElementById('aeglane-nupp'); if(n)n.textContent='▶';
+}
+function aeglane(){
+ if(aeglaneTimer){peataAeglane();return;}
+ document.getElementById('aeglane-nupp').textContent='⏸';
+ aeglaneTimer=setInterval(()=>{
+  const siht=keriSiht();
+  if(siht){siht.scrollTop+=2;
+   if(siht.scrollTop+siht.clientHeight>=siht.scrollHeight-2)peataAeglane();}
+  else{window.scrollBy(0,2);
+   if(window.innerHeight+window.scrollY>=document.body.scrollHeight-2)peataAeglane();}
+ },30);
+}
+</script>
+<img src="log.php?p=otsi-v2" width="1" height="1" alt="">
+<script src="entity-popup.js" defer></script>
+
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fotsi-v2.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body></html>

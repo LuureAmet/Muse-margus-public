@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triaaži register — SORM / K81 kaardistus 2026-12-22</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; background:#e8e6e0; color:#111; font-family: Georgia, "Times New Roman", serif; }
+  .sheet { max-width:1180px; margin:24px auto; background:#fff; border:1px solid #111; outline:3px double #111; outline-offset:-9px; padding:34px 38px 28px; position:relative; }
+  .stamp { position:absolute; top:26px; right:34px; transform:rotate(-6deg); border:3px double #8a1a1a; color:#8a1a1a;
+           font-family:"Courier New",monospace; font-weight:bold; letter-spacing:3px; padding:5px 14px 4px; font-size:15px; }
+  .kicker { font-family:"Courier New",monospace; font-size:11px; letter-spacing:2px; text-transform:uppercase; }
+  h1 { font-size:30px; margin:6px 0 2px; font-variant:small-caps; letter-spacing:1px; }
+  .sub { font-style:italic; font-size:14px; margin:0 0 4px; }
+  .meta { font-family:"Courier New",monospace; font-size:11.5px; border-top:3px double #111; border-bottom:1px solid #111; padding:7px 0; margin:14px 0 16px; }
+  .meta b { font-weight:bold; }
+  .controls { display:flex; flex-wrap:wrap; gap:18px 26px; align-items:center; margin-bottom:14px; font-family:"Courier New",monospace; font-size:12px; }
+  .controls .grp span { text-transform:uppercase; letter-spacing:1px; margin-right:6px; }
+  button { font-family:"Courier New",monospace; font-size:12px; background:#fff; color:#111; border:1px solid #111; border-radius:0; padding:4px 10px; cursor:pointer; }
+  button:hover { background:#eee; }
+  button.on { background:#111; color:#fff; }
+  input[type=search] { font-family:"Courier New",monospace; font-size:12px; border:1px solid #111; border-radius:0; padding:4px 8px; width:220px; background:#fff; color:#111; }
+  table { width:100%; border-collapse:collapse; font-size:13.5px; }
+  th { font-family:"Courier New",monospace; font-size:10.5px; letter-spacing:1px; text-transform:uppercase; text-align:left;
+       border-top:2px solid #111; border-bottom:2px solid #111; padding:6px 7px; }
+  td { border-bottom:1px solid #bbb; padding:7px; vertical-align:top; }
+  tr:hover td { background:#f4f2ec; }
+  td.nr { font-family:"Courier New",monospace; text-align:right; width:34px; }
+  td.kiht, td.pri, td.tegija, td.allikas { font-family:"Courier New",monospace; font-size:11.5px; white-space:nowrap; }
+  .p1 { font-weight:bold; }
+  .p1::before { content:""; }
+  tr[data-kiht="praht"] td.ots { color:#555; }
+  tr[data-kiht="tera"] td.kiht { font-style:italic; }
+  .count { font-family:"Courier New",monospace; font-size:11.5px; margin-top:12px; border-top:3px double #111; padding-top:8px; }
+  .foot { font-size:12px; font-style:italic; margin-top:6px; }
+  @media print { body{background:#fff} .sheet{margin:0; outline:none; border:none} .controls{display:none} }
+  @media (max-width:760px){ .sheet{padding:22px 14px} th:nth-child(7),td.allikas{display:none} .stamp{position:static; display:inline-block; margin-bottom:10px} }
+<style>.kontekst{background:#fff8e6;border-left:4px solid #a00;padding:.8rem 1rem;margin:1rem 0;line-height:1.6}.kontekst h2{margin-top:0}</style></style>
+<style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head>
+<body>
+<div class="sheet">
+  <div class="stamp">PRIVAATNE</div>
+  <div class="kicker">SORM / Protei / K81 &middot; kaardistus 2026-12-22 &middot; vaade V4</div>
+  <h1>Triaaži register</h1>
+<div class="kontekst"><h2>Mida register näitab</h2><p>Triaaži register on uurimise järjekord: kõik lahtised otsad ühes tabelis, igaühel kiht, prioriteet ja tegija. See näitab, et materjal ei ole juhuslik kogum, vaid süsteemne töö — iga küsimus on kirjas, igaühel on järgmine samm. Rida, kus otsustav dokument on veel leidmata, kaudne tõend on kirjas, ei tähenda tühja kohta: selle juures on kirjas, milline dokument oleks otsustav, kust seda otsida ja mida senine kaudne tõend juba ütleb. Ajaloolasele on register kaart sellest, mida 2026. aasta lõpus teati, mida kahtlustati ja mida veel otsiti.</p></div>
+  <p class="sub">Lahtised otsad, terad ja kaudne/praht ühes ametlikus registris. Midagi ei ole kustutatud; praht on märgistatud, mitte eemaldatud.</p>
+  <div class="meta">
+    <b>Kokku kaardistatud:</b> ~111 lahtist otsa &middot; ~120 tera &middot; ~45 kaudne/praht &nbsp;|&nbsp;
+    <b>Siin registris:</b> top 28 &nbsp;|&nbsp; <b>Allikad:</b> 00&ndash;06 kaardistusfailid &nbsp;|&nbsp; <b>Seis:</b> 2026-12-22 õhtu
+  </div>
+
+  <div class="controls">
+    <div class="grp" id="f-kiht"><span>Kiht</span>
+      <button data-v="koik" class="on">Kõik</button><button data-v="lahtine">Lahtine</button><button data-v="tera">Tera</button><button data-v="praht">Praht</button>
+    </div>
+    <div class="grp" id="f-tegija"><span>Tegija</span>
+      <button data-v="koik" class="on">Kõik</button><button data-v="ai">AI</button><button data-v="margus">Margus</button>
+    </div>
+    <div class="grp"><span>Otsing</span><input type="search" id="q" placeholder="sõna registrist..."></div>
+  </div>
+
+  <table id="reg">
+    <thead><tr>
+      <th>Nr</th><th>Ots</th><th>Kiht</th><th>Prioriteet</th><th>Kes saab teha</th><th>Järgmine samm</th><th>Allikas</th>
+    </tr></thead>
+    <tbody>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">1</td><td class="ots"><b>Protei TL / Apatit SORM</b> — ComNews väidab SORM-paigaldust PhosAgro/Apatiti juures; teine allikas, TL INN ja direktor puuduvad</td><td class="kiht">lahtine</td><td class="pri p1">P1 kuum</td><td class="tegija">AI</td><td>Teine allikas RU; EGRUL/INN mõlemale nimele; tl.protei.ru primary-read</td><td class="allikas">01 A1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="margus"><td class="nr">2</td><td class="ots"><b>K81 ühikute 11/12 omanik</b> — ainus samm, mis võib K81&harr;Protei nulljäreldust muuta</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">Margus</td><td>Kinnistusraamatu väljavõte, ID-autentimine</td><td class="allikas">03 L-1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">3</td><td class="ots"><b>Eesti klient 2019, &euro;193 230</b> — ostja nimetamata, Top Connect kandidaat; 2011 MVNO liin</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Operaatorite 2011/2019 aruanded, TTJA/press ET-keeles</td><td class="allikas">01 A3</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai margus"><td class="nr">4</td><td class="ots"><b>Protei Europa registrikaart</b> — kolmas juhatuse liige ja 2022 omandiülemineku täpne kuupäev</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">Margus + AI</td><td>RIK registrikaart (tasu/ID); Lisa 9 PDF visuaal</td><td class="allikas">01 A2</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">5</td><td class="ots"><b>DPI &bdquo;internal source with daily updates&ldquo; tarnija</b> — kui riigiregistri voog, siis otsene operatiivseos; otsustav dokument on veel leidmata, kaudne tõend on kirjas</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Primaardokument või tarnija kinnitus</td><td class="allikas">01 F1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">6</td><td class="ots"><b>Sanktsioonivormi kontroll pakina</b> — 7 inimest + NEOS jt; enne seda &bdquo;unlisted&ldquo; kirjutada ei tohi</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>OFAC/EU FSF/UK/BIS konsolideeritud grep, üks töö sulgeb 8+ otsa</td><td class="allikas">00 / 05</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">7</td><td class="ots"><b>Spetstekhnika omanik pärast 2025-12-31</b> — võtmefakt, kordub 3 failis</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>EGRUL otsene vorm + protei-st.ru lugemine</td><td class="allikas">00 / 02</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">8</td><td class="ots"><b>K81 lugemata P1 tekstid</b> — Post_nr23o_SORM.txt (43 KB) ja SORM_findings sünteesid</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Loe remote'ist, võrdle sorm-data-ga, side-doc</td><td class="allikas">03 L-2/L-3</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">9</td><td class="ots"><b>TarMin Eesti Trade OÜ roll</b> — menetlusdokumentide vastuvõtja alates 2017, &euro;0 käive, &euro;1,29M bilanss</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Vanemad aruanded, EE leiutiste DB, RIK isikuotsing</td><td class="allikas">01 A5</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">10</td><td class="ots"><b>Aafrika live cell-broadcast riik</b> — üks elav paigaldus väidetud, riik nimetamata</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Operaatori/riigi tuvastamine, kontroll 24.12</td><td class="allikas">01 C1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">11</td><td class="ots"><b>Silat / SPECTRE</b> — endine Protei MENA nimi, praegune juriidiline seos tõestamata</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Registri- ja klienditõend, kontroll 24.12</td><td class="allikas">01 C4</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">12</td><td class="ots"><b>Rostelecom JV ja NTC finantsid</b> — ühisettevõtte seis ja raha liikumine</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>JV lõpuleviimise tõend, aruanded</td><td class="allikas">01 B1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">13</td><td class="ots"><b>DDoSecrets leke ~182 GB</b> — sisu SORM seisukohalt läbi käimata</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Inventuur ja sihitud grep, mitte masslaadimine</td><td class="allikas">01 B2</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">14</td><td class="ots"><b>Private LTE SORM kohustus</b> — kas eravõrkudel on sama pealtkuulamisnõue</td><td class="kiht">lahtine</td><td class="pri p1">P1</td><td class="tegija">AI</td><td>Primaarnorm ja praktika näited</td><td class="allikas">01 F2</td></tr>
+      <tr data-kiht="lahtine" data-tegija="margus"><td class="nr">15</td><td class="ots"><b>K81 113 MB binaaride hoiustamisotsus</b> — post_nr23 + SORM_findings remote-only</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">Margus</td><td>Otsus: tuua siia, arhiiv mujale või remote nimekiri+hashid</td><td class="allikas">03 L-7</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">16</td><td class="ots"><b>EN keelesweep tegemata</b> — rotatsioon jõudis fr-ni; EN on kiht, kus jälgimisnägu elab</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">AI</td><td>en-en.md, 8&ndash;10 rida primaar/sekundaar märgiga</td><td class="allikas">04 &sect;1.1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">17</td><td class="ots"><b>Sünonüümikaart koondamata</b> — andmed 11 keelefailis olemas, ühtset tabelit ei ole</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">AI</td><td>Tabel: keel &times; termin &times; seadus &times; lubaja &times; kes maksab</td><td class="allikas">04 &sect;1.1</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">18</td><td class="ots"><b>Otsingulogi korduslaine 2026-12-24</b> — 144/233 real kordus lubatud, 69 tühja järgmist sammu</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">AI</td><td>Triaaž enne 24. detsembrit</td><td class="allikas">04 &sect;1.3</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">19</td><td class="ots"><b>Uurimiskohtade atlas on koostamisel, kohad ja meetod on kirjas</b> — sites-and-bases ainult 15 rida seed; 204/233 logirida &bdquo;veebiotsing&ldquo; ilma mootorita</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">AI</td><td>Tabel: mida annab / tasuta-tasuline / ligipääs / viimati testitud</td><td class="allikas">05</td></tr>
+      <tr data-kiht="lahtine" data-tegija="ai"><td class="nr">20</td><td class="ots"><b>Teine entiteedirink sünkroonist väljas</b> — entities/companies/ STC, VisionLabs, Nexign, Argus-M, ~20 lahtist küsimust</td><td class="kiht">lahtine</td><td class="pri">P2</td><td class="tegija">AI</td><td>Ringide võrdlus ja ühtlustamine, STC fail sorm/ alla</td><td class="allikas">06</td></tr>
+
+      <tr data-kiht="tera" data-tegija="ai"><td class="nr">21</td><td class="ots"><b>Vaikimise muster on ise leid</b> — kõigis 11 keeles kohalik seadus ei ütle, kes tehniliselt pealt kuulab</td><td class="kiht">tera</td><td class="pri">vb oluline</td><td class="tegija">AI</td><td>Teine ring teise nurgaga teeb vaikimise kõvaks</td><td class="allikas">04 kiht 2</td></tr>
+      <tr data-kiht="tera" data-tegija="ai"><td class="nr">22</td><td class="ots"><b>Komputerra 2006</b> — NTC Protei kasvas LONIIS-ist; varane SORM-makeri nimetamine</td><td class="kiht">tera</td><td class="pri">vb oluline</td><td class="tegija">AI</td><td>Primaartekst ja ajalooline ahel</td><td class="allikas">04 kiht 2</td></tr>
+      <tr data-kiht="tera" data-tegija="ai"><td class="nr">23</td><td class="ots"><b>Kishi Core</b> — Ariantel tarnib Kishi saare mobiilivõrgu; tarnija fa hankes nimetamata</td><td class="kiht">tera</td><td class="pri">vb oluline</td><td class="tegija">AI</td><td>fa otsene saidiotsing</td><td class="allikas">04 kiht 2</td></tr>
+      <tr data-kiht="tera" data-tegija="ai"><td class="nr">24</td><td class="ots"><b>60 &bdquo;faili veel pole&ldquo; nime</b> aliases-failis — terad, millest osa võib entiteediks saada</td><td class="kiht">tera</td><td class="pri">vb oluline</td><td class="tegija">AI</td><td>Sihitud kontroll, do-not-merge hoiatused alles</td><td class="allikas">02</td></tr>
+      <tr data-kiht="tera" data-tegija="ai"><td class="nr">25</td><td class="ots"><b>Marguse 13 vana postitust</b> (2023&ndash;2026) SORM mainimistega — täielikult lugemata</td><td class="kiht">tera</td><td class="pri">vb oluline</td><td class="tegija">AI</td><td>Lugemine ja terade väljavõte previous-mentions kõrvale</td><td class="allikas">06</td></tr>
+
+      <tr data-kiht="praht" data-tegija="ai"><td class="nr">26</td><td class="ots"><b>k81-subnotes kordused</b> — 2 498 reast sisuline ~46, ülejäänu 613 verification-kordust</td><td class="kiht">praht</td><td class="pri">alles</td><td class="tegija">AI</td><td>Ei kustuta; põhitöö ei pea sellest läbi ujuma</td><td class="allikas">03 P-10</td></tr>
+      <tr data-kiht="praht" data-tegija="ai"><td class="nr">27</td><td class="ots"><b>&bdquo;No new Margus files&ldquo; ~360 kordust</b> sorm-data/strengthening logides</td><td class="kiht">praht</td><td class="pri">alles</td><td class="tegija">AI</td><td>Alles märgistatult; uued jooksud lühidalt</td><td class="allikas">01 kiht 3</td></tr>
+      <tr data-kiht="praht" data-tegija="ai"><td class="nr">28</td><td class="ots"><b>11 _old_ koopiat ja aegunud alias-read</b> entiteetide all; korduvad küsimused mitmes failis</td><td class="kiht">praht</td><td class="pri">alles</td><td class="tegija">AI</td><td>Pakina sulgemine on kiirem kui üksikult</td><td class="allikas">02 kiht 3</td></tr>
+    </tbody>
+  </table>
+
+  <div class="count" id="count"></div>
+  <p class="foot">Register on vaade, mitte allikas. Tõde elab kaardistusfailides 00&ndash;06 ja põhifailides gitis. Privaatne, mitte avalikuks levitamiseks.</p>
+</div>
+
+<script>
+(function(){
+  var kiht="koik", tegija="koik", q="";
+  var rows=[].slice.call(document.querySelectorAll("#reg tbody tr"));
+  function apply(){
+    var n=0;
+    rows.forEach(function(r){
+      var ok=(kiht==="koik"||r.dataset.kiht===kiht)
+          && (tegija==="koik"||(" "+r.dataset.tegija+" ").indexOf(" "+tegija+" ")>-1)
+          && (q===""||r.textContent.toLowerCase().indexOf(q)>-1);
+      r.style.display=ok?"":"none"; if(ok)n++;
+    });
+    document.getElementById("count").textContent="Näidatud "+n+" / "+rows.length+" kirjet registris.";
+  }
+  function wire(id,set){
+    var box=document.getElementById(id);
+    box.addEventListener("click",function(e){
+      if(e.target.tagName!=="BUTTON")return;
+      [].forEach.call(box.querySelectorAll("button"),function(b){b.classList.remove("on")});
+      e.target.classList.add("on"); set(e.target.dataset.v); apply();
+    });
+  }
+  wire("f-kiht",function(v){kiht=v});
+  wire("f-tegija",function(v){tegija=v});
+  document.getElementById("q").addEventListener("input",function(e){q=e.target.value.trim().toLowerCase();apply()});
+  apply();
+})();
+</script>
+<script src="entity-popup.js" defer></script>
+<script src="lisainfo.js" defer></script>
+<img src="log.php?leht=v4-triaaz-register.html" width="1" height="1" alt="">
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fv4-triaaz-register.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body>
+</html>

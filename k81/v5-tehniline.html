@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V5 Tehniline — SORM/K81 — AVALIK</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#141414;font-family:"Courier New",ui-monospace,monospace;
+background:#e9e9e2;background-image:linear-gradient(#dcdcd2 1px,transparent 1px),linear-gradient(90deg,#dcdcd2 1px,transparent 1px);background-size:20px 20px}
+.sheet{max-width:1440px;margin:0 auto;background:rgba(247,247,241,.96);border-left:2px solid #141414;border-right:2px solid #141414}
+header{display:flex;justify-content:space-between;align-items:stretch;border-bottom:3px double #141414}
+h1{font-size:22px;margin:0;padding:16px 20px 4px;letter-spacing:1px}
+.sub{padding:0 20px 14px;font-size:12px;line-height:1.5}
+.stamp{border-left:2px solid #141414;color:#a00;font-weight:bold;font-size:20px;padding:18px 22px;letter-spacing:3px;text-align:center}
+.stamp small{display:block;color:#141414;font-size:10px;letter-spacing:1px;margin-top:4px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.cols>section{padding:16px 20px 20px;font-size:12.5px;line-height:1.55}
+.cols>section:first-child{border-right:3px double #141414}
+h2{font-size:14px;letter-spacing:2px;border:2px solid #141414;padding:6px 10px;margin:0 0 14px;background:#fff}
+h3{font-size:12.5px;letter-spacing:1.5px;border-bottom:1px solid #141414;padding-bottom:4px;margin:18px 0 8px}
+table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px dotted #999;padding:4px 6px 4px 2px;vertical-align:top;text-align:left}
+th{border-bottom:1px solid #141414;font-size:11px;letter-spacing:1px}
+.flow{display:flex;align-items:stretch;gap:0;margin:10px 0;flex-wrap:wrap}
+.box{border:1.6px solid #141414;background:#fff;padding:8px 10px;flex:1;min-width:120px;text-align:center}
+.box b{display:block;font-size:13px}
+.box.dark{background:#141414;color:#fff}
+.box.dash{border-style:dashed;background:transparent}
+.arrow{align-self:center;padding:0 5px;font-weight:bold}
+.fact{font-weight:bold}
+.likely{color:#7a5200;font-weight:bold}
+.red{color:#b00;font-weight:bold}
+.note{border:1px solid #141414;background:#fff;padding:8px 12px;margin:12px 0}
+a{color:#141414}
+footer{border-top:3px double #141414;padding:10px 20px;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.cols>section:first-child{border-right:none;border-bottom:3px double #141414}}
+<style>.kontekst{background:#fff8e6;border-left:4px solid #a00;padding:.8rem 1rem;margin:1rem 0;line-height:1.6}.kontekst h2{margin-top:0}</style></style><style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head><body><div class="sheet">
+
+<header><div>
+<h1>JOONIS V5 — TEHNILINE LEHT: KAKS POOLT</h1>
+<div class="kontekst"><h2>Mida tehniline leht näitab</h2><p>Tehniline leht võrdleb kahte poolt: vasakul, mida SORM-i ja Protei tehnoloogiast teada on — patendid, protokollid, domeenid, DNS-jäljed — ja paremal meie enda tehniline pool, tööriistad ja andmebaasid, millega seda uuritakse. Tehniline jälg räägib sageli seal, kus register vaikib: domeeni registreerimine, sertifikaatide logi või lõpetamata veebimall näitavad ettevõtte tegelikku tegevust ka siis, kui ametlik käive on null. Kui SORM-i patenti ei leitud, tähendab see, et tootja hoiab oma pealtkuulamistehnoloogia patendiregistrist väljas — mis on selle turu puhul tavaline ja iseenesest kõnekas.</p></div>
+<div class="sub">Vasakul: tehniline sisu, mis teada on. Paremal: meie enda tehniline pool — leitud domeenid, subdomeenid, DNS, tööriistad subinfo jaoks.<br>
+Allikad: <a href="../00-kokkuvote-ja-top-ulesanded.md">kaardistus 2026-12-22</a> ·
+<a href="../../protei-entities/side-docs/2026-12-12-rapid-1-dns-reverse-ip.md">rapid-1 DNS</a> ·
+<a href="../../protei-entities/side-docs/2026-12-12-rapid-7-hardware-papers.md">rapid-7 riistvara</a> ·
+<a href="../../protei-entities/side-docs/2026-12-12-rapid-8-network-callback.md">rapid-8 võrk</a> ·
+tehniline kaust: <a href="05-otsimootorid-andmebaasid-uurimiskohad.md">K81-SORM-MASTER/06-tehniline/</a><br>
+Ainult firmad/tehnika, inimeste nimesid ja e-maile ei ole. Fact / Likely märgised täpselt.</div></div>
+<div class="stamp">AVALIK<small>MITTE AVALIK · 2026-12-22</small></div></header>
+
+<div class="cols">
+
+<section>
+<h2>A · TEHNILINE SISU TEADA</h2>
+
+<h3>A1. SORM ei ole üks karp</h3>
+<p><span class="fact">Fact</span> (rapid-7): kohustuslik liides + seadmete pere operaatori võrgus.
+Operaator paneb seadmed, juhtpunkt ei ole operaatori käes.</p>
+<div class="flow">
+<div class="box"><b>KOOPIAPUNKT / SOND</b>operaatori võrgus, liiklus kopeeritakse</div><div class="arrow">-&gt;</div>
+<div class="box"><b>SELEKTOR / FILTER</b>kes/mis välja võtta</div><div class="arrow">-&gt;</div>
+<div class="box"><b>SALVESTUS</b>ИС СОРМ, pikk säilitus</div><div class="arrow">-&gt;</div>
+<div class="box dark"><b>JUHTPUNKT (ПУ)</b>agentuur juhib, operaator mitte</div>
+</div>
+<table>
+<tr><th>Põlvkond</th><th>Mida katab</th></tr>
+<tr><td><b>SORM-1</b></td><td>telefoniside</td></tr>
+<tr><td><b>SORM-2</b></td><td>internet; sondid serverites, 2014 laiendus sotsiaalvõrgud/foorumid</td></tr>
+<tr><td><b>SORM-3</b></td><td>selektorid + DPI + pikk salvestus / abonentide andmebaasid</td></tr>
+</table>
+<p>Selektorid (määruse nimekiri): IP ja võrk+mask, kasutaja-ID metamärkidega,
+e-post POP3/SMTP/IMAP4, veebipost nimetatud loendist, telefoninumber,
+IMSI, IMEI, MAC, ICQ UIN — viimane näitab spetsifikatsiooni vanust,
+mitte praegust võimekust.</p>
+
+<h3>A2. DPI ja TSPU — sama pere, eri omanik</h3>
+<table>
+<tr><td><b>DPI</b></td><td>tehnika: pakettide klassifitseerimine sisu/protokolli järgi</td></tr>
+<tr><td><b>TSPU</b></td><td>eraldi inline-kiht blokeerimiseks/aeglustamiseks, 2019 suveräänse interneti seadus, regulaatori juhitud</td></tr>
+<tr><td><b>Lahtine ots</b></td><td>DPI "internal source with daily updates" tarnija teadmata — <span class="likely">kui riigiregistri voog, siis otsene operatiivseos</span>; otsustav dokument on veel leidmata, kaudne tõend on kirjas (kaardistus 01)</td></tr>
+</table>
+
+<h3>A3. ETSI LI — sama probleem, vastupidine juhtimine</h3>
+<div class="flow">
+<div class="box"><b>OPERAATOR</b>vahendab</div><div class="arrow">-&gt;</div>
+<div class="box"><b>HI1</b>haldus</div><div class="arrow">+</div>
+<div class="box"><b>HI2</b>metaandmed</div><div class="arrow">+</div>
+<div class="box"><b>HI3</b>sisu</div><div class="arrow">-&gt;</div>
+<div class="box dash"><b>AGENTUUR</b>saab kätte</div>
+</div>
+<p>Euroopa mudelis operaator vahendab ja annab üle; SORM kirjeldustes
+juhib hankimist agentuuri juhtpunkt. See erinevus on tehniline tuum,
+mitte sõnastus.</p>
+
+<h3>A4. VoiceGrid — kõneotsing pealtkuulatud voos</h3>
+<p><span class="fact">Fact</span> (müüja 2011 voldik): pealtkuulatud helivoog
+võrreldakse jälgitavate häälte nimekirjaga, kaks kõnelejat eraldatakse
+automaatselt; standardkujundus kuni 10 000 salvestust päevas kuni 100
+sihtmärgihääle vastu, keele- ja tekstisõltumatu.
+Selektor pöördub ümber: hääl esimesena, number teisena.
+<span class="red">Seost Proteiga ei ole tõestatud</span> — similar-tech,
+mitte tuum. Sama lühendi lõks: STC (kõnetehnoloogia) ei ole NTC Protei.</p>
+
+<h3>A5. Seotud firmad tehnika järgi</h3>
+<table>
+<tr><th>Firma</th><th>Tehniline roll / seis</th></tr>
+<tr><td><b>NEOS</b></td><td>eraldi SORM-entiteet, NTC Protei 49%</td></tr>
+<tr><td><b>Protey Spetstekhnika</b></td><td>EL nimekirjas 2026-10-12; omanik pärast 2025-12-31 lahtine</td></tr>
+<tr><td><b>NTC Protei</b></td><td>tuum, patendid RU2651186C1 / RU2766437C1; SORM/LI patent on registrist väljas hoitud, otsitud RU ja EN — selle turu tavaline vaikimine</td></tr>
+<tr><td><b>Citadel, VAS Experts, Norsi-Trans</b></td><td>EL nimekirjas 2026-07-13; <span class="red">Protei omandiseost ei leitud, kontekstiline seos samal turul olemas</span></td></tr>
+<tr><td><b>Nexign</b></td><td>SORM-väide = süüdistus + eitus; partneriväide tõenäoline segadus</td></tr>
+<tr><td><b>STC / SpeechPro</b></td><td>VoiceGrid, kõnebiomeetria; similar-tech</td></tr>
+<tr><td><b>Silat</b></td><td>endine MENA haru nimi 2013–2017; juriidiline seos tõestamata</td></tr>
+<tr><td><b>Protei TL / Apatit</b></td><td>ComNews väidab SORM-paigaldust PhosAgro/Apatiti juures; teine sõltumatu allikas on veel leidmata, väide ise ja selle turukontekst on kirjas</td></tr>
+</table>
+<div class="note">Kuumim tehniline ots: DPI igapäevaste uuenduste voog ja
+Protei TL/Apatit teine allikas. Mõlemad on dokumendipuudused, mitte
+tõlgendusvaidlused.</div>
+</section>
+
+<section>
+<h2>B · MEIE TEHNILINE POOL</h2>
+
+<h3>B1. Leitud domeenid — seis 2026-12-12 (rapid-1/8)</h3>
+<table>
+<tr><th>Domeen</th><th>Leid</th></tr>
+<tr><td><b>protei.ee</b></td><td><span class="fact">Fact:</span> kadunud (NXDOMAIN); 2019–2024 istus Peterburi grupi IP-l 149.255.118.65, sama IP täna protei-st.ru all. <span class="likely">Likely:</span> "Eesti" sait tuli samast taristust, mitte eraldi Tallinna hostist. <span class="fact">Fact:</span> SORM ja lawful interception olid protei.ee sisus olemas, kuigi URL-ides mitte: uudiste lehel 2018 SORM 5 korda, Kasahstani Arna ja NURSAT 2012, tootelehtedel 2019 lawful interception omadusena, eraldi tootelehte ei olnud. Domeeni kasutas PROTEI EUROPA OÜ, contacts Kopli 81, 11-12 Tallinn, eestikeelset versiooni ei olnud, Eesti operaatorit klientide seas ei olnud (Archer 2026-12-24).</td></tr>
+<tr><td><b>comunitat.tech</b></td><td><span class="fact">Fact:</span> Andorra omaniku sait on majutatud Tallinnas (Loginet, jagatud EE hosting, NS loginet.ee). <span class="likely">Likely:</span> Tallinna-poolne operaator; majutus üksi kontrolli ei tõesta</td></tr>
+<tr><td><b>smartcity.services</b></td><td>GoDaddy DNS + Host Europe (Saksamaa jagatud); www puudub, kuigi CT näitab admin/api/main/cpanel/webmail nimesid; posti callback katki avalikus DNS-is — mall lõpetamata</td></tr>
+<tr><td><b>protei.me</b></td><td>Sucuri WAF-i taga, post Microsofti peal, DNS InMotion; CT alates 2016, ~780 rida: blog, cloud, fw, portfolio, support, voip, xmlgate jm</td></tr>
+<tr><td><b>protei.ru / .com / -st.ru / sm.protei.ru</b></td><td>üks ise-hallatud DNS/posti pere, Peterburi Elitel (AS56689), IPv4-only; sm = delegeeritud teenusetsoon, veebileht ei ole</td></tr>
+<tr><td><b>protei.info</b></td><td><span class="likely">Likely</span> grupi kanooniline postiidentiteet: PTR-id nimetavad postiserverid selle järgi ka siis, kui MX nimi on sm.protei.ru oma</td></tr>
+<tr><td><b>protei-lab.com / .ru, gsma.*, st.*</b></td><td>uued grupinimed naabrite kaudu leitud; nimed üksi kasutust ei tõesta</td></tr>
+<tr><td><b>rbtxml.net</b></td><td>täielikult DNS-ist kadunud; CT kaasnimesid (sh operaatorinimi) ainult ajaloona</td></tr>
+</table>
+
+<h3>B2. Subdomeenid — mida CT jalajälg ütleb</h3>
+<p><span class="fact">Fact:</span> protei.ru all üle 100 kehtiva nime
+(Cert Spotter): dev/qa/test/tl hostid, b2b, cloud, crm, git, gitlab,
+lk, mail, office, vpn, webmail; viimane sertifikaat nähtud 2026-12-06 —
+aktiivselt väljastatakse. <span class="likely">Guess:</span> nimetamine
+sobib suurele majasisesele arendusorganisatsioonile; nimed üksi
+toodete kohta midagi ei tõesta.</p>
+<p>Posti kaitse jagab pere kolmeks: RU grupp ise-hallatud DMARC
+quarantine + SPF -all, kahe ASN-i redundants (Elitel + MTS);
+protei.me ainult jälgimisrežiim; smartcity/comunitat teenusepakkuja
+vaikimisi või üldse mitte. <span class="likely">Likely:</span> eri
+postihaldurid, kooskõlas eraldi DNS-peredega.</p>
+
+<h3>B3. Tööriistad subinfo jaoks — mis töötas, mis mitte</h3>
+<table>
+<tr><th>Tööriist</th><th>Mida andis / seis</th></tr>
+<tr><td><b>Google Public DNS (DoH)</b></td><td>kehtivad kirjed + PTR, põhitööriist; kohalik dig oli kinni püütud, tõendina ei kasutatud</td></tr>
+<tr><td><b>crt.sh / Cert Spotter</b></td><td>sertifikaatide läbipaistvus: subdomeenid, kuupäevad, kaasnimed; aeg-ajalt timeout/429 — puudumine ei ole tõend</td></tr>
+<tr><td><b>Mnemonic passive DNS</b></td><td>A/CNAME ajalugu, firstSeen/lastSeen; andmed kohati vananenud, mitte autoritatiivsed</td></tr>
+<tr><td><b>RIPEstat</b></td><td>ASN, prefiksid, PTR; kahe-ASN posti redundants sealt</td></tr>
+<tr><td><b>HackerTarget reverse-IP</b></td><td>jagatud hostingu naabrid; grupi IP-d pühendatud, comunitat/smartcity väikesed üürnikud</td></tr>
+<tr><td><b>Wayback Machine</b></td><td>veebiajalugu (rapid-2); vanad lehed, kadunud domeenide sisu</td></tr>
+<tr><td><b>ipinfo.io</b></td><td>ASN/organisatsioon kuvatuna, RIR whois-is eraldi kontrollimata</td></tr>
+<tr><td><span class="red">Blokeeritud</span></td><td>robtex, dns.ninja, viewdns, securitytrails, dnshistory — Cloudflare/browser kontrolli taga; endisi NS/MX väärtusi ei saadud</td></tr>
+</table>
+<p>Reegel: ainult avalikud kirjed. Ei skannimist, ei proovimist, ei
+sisselogimisi. Igal IP-l/hostil kuupäev + allikas.</p>
+
+<h3>B4. Meie pool — lahtised tehnilised otsad</h3>
+<table>
+<tr><td>1</td><td>protei.ee täpne kadumiskuupäev tõestamata (viimane CT 2024-11, viimane passiivne A 2024-02)</td></tr>
+<tr><td>2</td><td>Endised NS/MX väärtused saamata — blokeeritud allikad, teine marsruut vaja</td></tr>
+<tr><td>3</td><td>rbtxml kaasnimede sertifikaadi täis-SAN lugemata — teooria kinnitamata</td></tr>
+<tr><td>4</td><td>DKIM selektor RU grupil leidmata — tavaliste nimede puudumine tõestab ainult seda</td></tr>
+<tr><td>5</td><td>Uurimiskohtade atlas on koostamisel, kohad ja meetod on kirjas; otsingulogis 204/233 ilma mootori nimeta (kaardistus 05)</td></tr>
+</table>
+<div class="note">Tehnilised failid ja jätk: <a href="05-otsimootorid-andmebaasid-uurimiskohad.md">K81-SORM-MASTER/06-tehniline/</a> ·
+<a href="../05-otsimootorid-andmebaasid-uurimiskohad.md">05 otsimootorid/andmebaasid</a> ·
+<a href="index.html">disainide indeks</a></div>
+</section>
+</div>
+
+<footer>
+<span>JOONIS V5 · SORM/K81 tehniline leht · 2026-12-22</span>
+<span>Alus: kaardistus 00, rapid-1/7/8 (2026-12-12) · AVALIK, mitte avalik</span>
+</footer>
+</div><script src="entity-popup.js" defer></script>
+<script src="lisainfo.js" defer></script>
+<img src="log.php?leht=v5-tehniline.html" width="1" height="1" alt="">
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fv5-tehniline.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body></html>

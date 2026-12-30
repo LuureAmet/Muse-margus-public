@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uurija sein — SORM / K81 kaardistus 2026-12-22</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #14120e;
+    color: #e8e0cc;
+    font-family: "Courier New", Courier, monospace;
+    padding: 28px 22px 40px;
+  }
+  /* ---------- päis ---------- */
+  header {
+    border: 3px double #8a7a52;
+    padding: 18px 22px 14px;
+    margin-bottom: 18px;
+    background: #1c1913;
+    position: relative;
+  }
+  header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px; letter-spacing: 4px; font-weight: normal;
+    text-transform: uppercase;
+  }
+  header .sub { font-size: 13px; color: #b8a97e; margin-top: 6px; letter-spacing: 1px; }
+  .private {
+    position: absolute; top: 16px; right: 20px;
+    border: 2px solid #a33b2e; color: #d96a58;
+    padding: 5px 12px; font-size: 13px; letter-spacing: 3px;
+    transform: rotate(2deg);
+    text-transform: uppercase;
+  }
+  /* ---------- legend + arvud ---------- */
+  .strip {
+    display: flex; flex-wrap: wrap; gap: 0;
+    border: 1px solid #55482c; margin-bottom: 20px; background: #1c1913;
+  }
+  .strip > div { padding: 10px 16px; border-right: 1px solid #55482c; font-size: 13px; }
+  .strip > div:last-child { border-right: none; }
+  .strip b { font-size: 22px; color: #f0e6c8; display: block; }
+  .stamp {
+    display: inline-block; padding: 1px 7px; font-size: 11px;
+    letter-spacing: 2px; border: 2px solid; text-transform: uppercase;
+    transform: rotate(-1.5deg); background: transparent;
+  }
+  .fact   { color: #7fae6d; border-color: #7fae6d; }
+  .likely { color: #d9a441; border-color: #d9a441; }
+  .theory { color: #7d9db5; border-color: #7d9db5; }
+  .logic  { color: #a58fc0; border-color: #a58fc0; }
+  /* ---------- sein ---------- */
+  .board {
+    position: relative;
+    background: #211c14;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ccircle cx='2' cy='2' r='1' fill='%232e2718'/%3E%3C/svg%3E");
+    border: 10px solid #3a2f1c;
+    outline: 2px solid #17130c;
+    padding: 30px 26px 26px;
+  }
+  .board h2 {
+    font-family: Georgia, serif; font-weight: normal; letter-spacing: 3px;
+    font-size: 17px; text-transform: uppercase; color: #cbbd8f;
+    border-bottom: 1px solid #55482c; padding-bottom: 8px; margin-bottom: 22px;
+  }
+  svg.threads {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    pointer-events: none; z-index: 1;
+  }
+  .grid {
+    position: relative; z-index: 2;
+    display: grid; gap: 26px 30px;
+    grid-template-columns: 230px 1fr 1fr 230px;
+    grid-template-areas:
+      "grain1 hot1 hot2 grain2"
+      "grain3 hot3 hot4 grain4"
+      "grain5 hot5 hot6 grain6";
+  }
+  /* ---------- kaardid ---------- */
+  .card {
+    background: #efe6cf; color: #26221a;
+    padding: 26px 16px 14px;
+    position: relative;
+    box-shadow: 4px 6px 0 rgba(0,0,0,.55);
+    font-size: 13px; line-height: 1.5;
+  }
+  .card::before { /* nõel */
+    content: ""; position: absolute; top: 8px; left: 50%;
+    width: 13px; height: 13px; margin-left: -7px;
+    background: #a33b2e; border: 2px solid #6e241b;
+    box-shadow: 1px 2px 0 rgba(0,0,0,.5);
+  }
+  .card::after { /* teip */
+    content: ""; position: absolute; top: -8px; left: 14px;
+    width: 64px; height: 18px; background: rgba(216,199,150,.55);
+    transform: rotate(-4deg);
+  }
+  .card h3 {
+    font-family: Georgia, serif; font-size: 17px; line-height: 1.3;
+    margin: 6px 0 8px; font-weight: bold;
+  }
+  .card .no { font-size: 11px; letter-spacing: 2px; color: #7a6a44; }
+  .card .next { margin-top: 10px; border-top: 1px dashed #a5936a; padding-top: 8px; font-size: 12px; }
+  .card .next b { text-transform: uppercase; letter-spacing: 1px; font-size: 11px; }
+  .card a { color: #6e241b; }
+  .hot { transform: rotate(-.6deg); }
+  .hot:nth-child(even) { transform: rotate(.7deg); }
+  .hot h3 { font-size: 20px; }
+  /* terad: väiksemad, servas, tuhmim paber */
+  .grain {
+    background: #ddd2b2; font-size: 11.5px; padding: 22px 12px 10px;
+    transform: rotate(1.2deg);
+  }
+  .grain::before { background: #8a7a52; border-color: #5c4f31; width: 10px; height: 10px; }
+  .grain h3 { font-size: 13px; margin: 4px 0 5px; }
+  /* ---------- prahi riba ---------- */
+  .trash {
+    margin-top: 26px; position: relative; z-index: 2;
+    border-top: 3px solid #55482c; padding-top: 16px;
+  }
+  .trash h2 { border: none; margin-bottom: 12px; }
+  .trash-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .trash .card {
+    background: #2a251b; color: #b3a67f; box-shadow: 3px 4px 0 rgba(0,0,0,.6);
+    font-size: 12px; transform: rotate(-.4deg);
+  }
+  .trash .card::before { background: #55482c; border-color: #332b18; }
+  .trash .card::after { display: none; }
+  .trash .card h3 { color: #d8cba0; font-size: 14px; }
+  .trash .card a { color: #cbbd8f; }
+  /* ---------- jalus ---------- */
+  footer {
+    margin-top: 20px; font-size: 12px; color: #8a7a52;
+    display: flex; flex-wrap: wrap; gap: 8px 26px;
+  }
+  footer a { color: #cbbd8f; }
+  @media (max-width: 980px) {
+    .grid { grid-template-columns: 1fr 1fr; grid-template-areas: "hot1 hot2" "hot3 hot4" "hot5 hot6" "grain1 grain2" "grain3 grain4" "grain5 grain6"; }
+    .trash-row { grid-template-columns: 1fr 1fr; }
+    .private { position: static; display: inline-block; margin-top: 10px; }
+  }
+  @media (max-width: 560px) {
+    .grid, .trash-row { grid-template-columns: 1fr; grid-template-areas: "hot1" "hot2" "hot3" "hot4" "hot5" "hot6" "grain1" "grain2" "grain3" "grain4" "grain5" "grain6"; }
+  }
+<style>.kontekst{background:#fff8e6;border-left:4px solid #a00;padding:.8rem 1rem;margin:1rem 0;line-height:1.6}.kontekst h2{margin-top:0}</style></style>
+<style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head>
+<body>
+
+<header>
+  <h1>Uurija sein</h1>
+<div class="kontekst"><h2>Mida see sein näitab</h2><p>Uurija sein on uurimise töölaud: iga kaart on üks tõend, väide või lahtine ots, niidid kaartide vahel on seosed — omand, raha, tehnoloogia, aadress, aeg. Kuumimad kaardid keskel on need, kus mitu seost kokku saavad; servas on terad, üksikud leiud, mis võivad saada uueks niidiks; all on praht, kaudsed ja eksitavad jäljed, mis on alles jäetud selleks, et sama viga uuesti ei tehtaks. Kui kaardil seisab, et teine sõltumatu allikas on veel leidmata, väide ise ja selle turukontekst on kirjas, tähendab see: väide on olemas ühes kohas, turuloogika toetab seda, aga sõltumatu kinnitus on veel leidmata — mitte seda, et väidet ei oleks uuritud.</p></div>
+  <div class="sub">SORM / PROTEI / K81 — KAARDISTUS 2026-12-22 &middot; LAHTISED OTSAD, TERAD, KAUDNE/PRAHT &middot; MIDAGI EI KUSTUTATA</div>
+  <div class="private">Privaatne — mitte avalik</div>
+</header>
+
+<div class="strip">
+  <div><b>~111</b>lahtist otsa</div>
+  <div><b>~120</b>tera (vb oluline)</div>
+  <div><b>~45</b>kaudne / praht kirjet</div>
+  <div><b>41</b>entiteeti, kõigil lahtised küsimused</div>
+  <div><b>201</b>mainimisega faili väljaspool sorm/</div>
+  <div>
+    <span class="stamp fact">Fact</span>
+    <span class="stamp likely">Likely</span>
+    <span class="stamp theory">Theory</span>
+    <span class="stamp logic">Logic</span>
+  </div>
+</div>
+
+<div class="board">
+  <!-- niidid kaartide vahel -->
+  <svg class="threads" viewBox="0 0 1200 820" preserveAspectRatio="none" aria-hidden="true">
+    <g stroke="#a33b2e" stroke-width="2" opacity="0.75">
+      <line x1="470" y1="150" x2="730" y2="150"/>
+      <line x1="470" y1="150" x2="470" y2="410"/>
+      <line x1="730" y1="150" x2="730" y2="410"/>
+      <line x1="470" y1="410" x2="730" y2="410"/>
+      <line x1="470" y1="410" x2="600" y2="660"/>
+      <line x1="730" y1="410" x2="600" y2="660"/>
+      <line x1="140" y1="150" x2="470" y2="150"/>
+      <line x1="1060" y1="150" x2="730" y2="150"/>
+      <line x1="140" y1="410" x2="470" y2="410"/>
+      <line x1="1060" y1="660" x2="730" y2="660"/>
+      <line x1="140" y1="660" x2="470" y2="660"/>
+    </g>
+    <g fill="#a33b2e">
+      <circle cx="470" cy="150" r="4"/><circle cx="730" cy="150" r="4"/>
+      <circle cx="470" cy="410" r="4"/><circle cx="730" cy="410" r="4"/>
+      <circle cx="600" cy="660" r="4"/>
+    </g>
+  </svg>
+
+  <h2>Kuumimad otsad keskel &middot; terad servas</h2>
+
+  <div class="grid">
+    <!-- TERAD VASAKUL -->
+    <article class="card grain" style="grid-area:grain1">
+      <div class="no">TERA &middot; 02</div>
+      <h3>60 nime ilma failita</h3>
+      <p>Alias-failis 60 &bdquo;no file yet&ldquo; nime teradena. Do-not-merge hoiatused kaasas.</p>
+    </article>
+    <article class="card grain" style="grid-area:grain3">
+      <div class="no">TERA &middot; 04</div>
+      <h3>Vaikimised on andmed</h3>
+      <p>11 keelefaili, 96 rida. Dokumenteeritud vaikimine loeb, kui meetod on kirjas.</p>
+    </article>
+    <article class="card grain" style="grid-area:grain5">
+      <div class="no">TERA &middot; 06</div>
+      <h3>13 vana postitust lugemata</h3>
+      <p>2023&ndash;2026 postitused SORM/K81 mainimistega. Terad võivad sees olla.</p>
+    </article>
+
+    <!-- KUUMAD KESKEL -->
+    <article class="card hot" style="grid-area:hot1">
+      <div class="no">OTS 01 &middot; SORM PÕHI</div>
+      <span class="stamp likely">Likely</span>
+      <h3>Protei TL / Apatit SORM</h3>
+      <p>Kaubanduspress väidab SORM-paigaldust tööstuskliendi juures. Teine sõltumatu allikas on veel leidmata, väide ise ja selle turukontekst on kirjas, TL registriandmed puuduvad.</p>
+      <p class="next"><b>Järgmine samm:</b> teine sõltumatu allikas + registrikontroll. <a href="../01-sorm-pohi-lahtised-otsad.md">01 fail</a></p>
+    </article>
+    <article class="card hot" style="grid-area:hot2">
+      <div class="no">OTS 02 &middot; EESTI</div>
+      <span class="stamp theory">Theory</span>
+      <h3>2019 klient 193 230 &euro;</h3>
+      <p>Ostja nimetamata, üks kandidaat olemas. Registrikaart on ainult omaniku samm.</p>
+      <p class="next"><b>Järgmine samm:</b> kandidaadi kontroll registrist ja aruannetest.</p>
+    </article>
+    <article class="card hot" style="grid-area:hot3">
+      <div class="no">OTS 03 &middot; TEHNIKA</div>
+      <span class="stamp logic">Logic</span>
+      <h3>DPI &bdquo;daily updates&ldquo; tarnija</h3>
+      <p>Kui voog tuleb riigiregistrist, on see otsene operatiivseos. Otsustav dokument on veel leidmata, kaudne tõend on kirjas.</p>
+      <p class="next"><b>Järgmine samm:</b> algdokument või tarnija nimi ükskõik millisest keelest.</p>
+    </article>
+    <article class="card hot" style="grid-area:hot4">
+      <div class="no">OTS 04&ndash;05 &middot; ENTITEEDID</div>
+      <span class="stamp fact">Fact</span>
+      <h3>Sanktsioonikontroll pakina</h3>
+      <p>Üks töö sulgeb 8+ otsa. Enne seda &bdquo;unlisted&ldquo; kirjutada ei tohi. Kõrval: Spetstekhnika omanik pärast 2025-12-31, võtmefakt 3 failis.</p>
+      <p class="next"><b>Järgmine samm:</b> konsolideeritud nimekirjade grep. <a href="../02-entiteedid-lungad-ja-terad.md">02 fail</a></p>
+    </article>
+    <article class="card hot" style="grid-area:hot5">
+      <div class="no">OTS 06&ndash;07 &middot; K81</div>
+      <span class="stamp fact">Fact</span>
+      <h3>Kopli 81 ühikud 11/12</h3>
+      <p>Omanik on ainus samm, mis võib K81&harr;Protei nulljäreldust muuta. Ainult omaniku ID-samm. P1 tekstid siiani lugemata.</p>
+      <p class="next"><b>Järgmine samm:</b> kinnistusraamat + P1 lugemine. <a href="../03-k81-lahtised-otsad-ja-terad.md">03 fail</a></p>
+    </article>
+    <article class="card hot" style="grid-area:hot6">
+      <div class="no">OTS 08&ndash;10 &middot; KEELED / LOGI</div>
+      <span class="stamp likely">Likely</span>
+      <h3>EN sweep + sünonüümikaart</h3>
+      <p>Rotatsioon jõudis fr-ni, en tegemata. Sünonüümide andmed olemas, tabel puudu. Otsingulogi triaaž enne 24.12 korduslainet: 144/233 real kordus lubatud.</p>
+      <p class="next"><b>Järgmine samm:</b> en sweep, tabeli koondamine. <a href="../04-keeled-otsingulogi-kaudne-praht.md">04 fail</a></p>
+    </article>
+
+    <!-- TERAD PAREMAL -->
+    <article class="card grain" style="grid-area:grain2">
+      <div class="no">TERA &middot; 06</div>
+      <h3>4 entiteeti teises ringis</h3>
+      <p>STC, VisionLabs, Nexign, Argus-M — ~20 lahtist küsimust, ringid sünkroonist väljas.</p>
+    </article>
+    <article class="card grain" style="grid-area:grain4">
+      <div class="no">TERA &middot; 05</div>
+      <h3>21 puuduvat uurimiskohta</h3>
+      <p>Atlas on koostamisel, kohad ja meetod on kirjas, RU registrid poolikud. Iga koha juures: mida annab, tasuta/tasuline.</p>
+    </article>
+    <article class="card grain" style="grid-area:grain6">
+      <div class="no">TERA &middot; 03</div>
+      <h3>113 MB binaarid</h3>
+      <p>Originaalpakk remote-only. Hoiustamisotsus omanikult, seni alles märgistatult.</p>
+    </article>
+  </div>
+
+  <!-- PRAHT ALL -->
+  <section class="trash">
+    <h2>Kaudne / praht — alles, märgistatud, mitte kustutatud</h2>
+    <div class="trash-row">
+      <article class="card">
+        <div class="no">PRAHT &middot; 03</div>
+        <h3>613 kordust</h3>
+        <p>k81-subnotes 2 498 reast sisuline ~46, ülejäänu verification-kordused.</p>
+      </article>
+      <article class="card">
+        <div class="no">PRAHT &middot; 01</div>
+        <h3>~360 sama rida</h3>
+        <p>&bdquo;No new files&ldquo; kordused ja vastatud Open read põhiandmetes.</p>
+      </article>
+      <article class="card">
+        <div class="no">PRAHT &middot; 02</div>
+        <h3>11 _old_ koopiat</h3>
+        <p>Aegunud alias-read, korduvad küsimused mitmes failis. Pakina sulgemine kiirem.</p>
+      </article>
+      <article class="card">
+        <div class="no">PRAHT &middot; 04/05</div>
+        <h3>204 &bdquo;veebiotsing&ldquo;</h3>
+        <p>233 logireast 204 ilma mootori nimeta. Negatiivsed tulemused seega nõrgad.</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span>Allikad:</span>
+  <a href="../00-kokkuvote-ja-top-ulesanded.md">00 kokkuvõte</a>
+  <a href="../01-sorm-pohi-lahtised-otsad.md">01 SORM põhi</a>
+  <a href="../02-entiteedid-lungad-ja-terad.md">02 entiteedid</a>
+  <a href="../03-k81-lahtised-otsad-ja-terad.md">03 K81</a>
+  <a href="../04-keeled-otsingulogi-kaudne-praht.md">04 keeled/logi</a>
+  <a href="../05-otsimootorid-andmebaasid-uurimiskohad.md">05 uurimiskohad</a>
+  <a href="../06-kogu-git-ingest-audit.md">06 ingest-audit</a>
+  <a href="../README.md">README</a>
+  <span>Vaade v1 / 4 &middot; 2026-12-22</span>
+</footer>
+
+<script src="entity-popup.js" defer></script>
+<script src="lisainfo.js" defer></script>
+<img src="log.php?leht=v1-uurija-sein.html" width="1" height="1" alt="">
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fv1-uurija-sein.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body>
+</html>

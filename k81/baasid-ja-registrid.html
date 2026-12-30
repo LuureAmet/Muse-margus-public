@@ -1,0 +1,144 @@
+<!doctype html><html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baasid ja registrid — K81 / SORM</title>
+<style>body{font-family:Georgia,serif;max-width:1000px;margin:1.5rem auto;padding:0 1rem;background:#f4f1e8;color:#111;line-height:1.5}
+details.kaart{background:#fff;border:1px solid #999;border-left:4px solid #a00;padding:.7rem 1rem;margin:.7rem 0}
+details.kaart summary{cursor:pointer;font-size:1.2rem;font-weight:bold}
+table{border-collapse:collapse;width:100%;font-size:.92rem}td,th{border:1px solid #ccc;padding:.35rem .45rem;vertical-align:top;text-align:left}
+a{color:#0645ad}</style><style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head><body>
+<p style="font-size:1.2rem"><a href="/K81/">⌂ K81 kodu</a> · <a href="/K81-SORM-MASTER/">Master</a> · <a href="/">kriminaalpolitsei.ee</a></p>
+<p><a href="index.html">K81 esik</a> · <a href="otsi.html">Otsi kogu materjalist</a> · <a href="17-registrite-kaart.md">Registrite kaart (md)</a></p>
+<h1>Baasid ja registrid</h1>
+<p>Kõik otsimootorid, arhiivibaasid ja registrid, mida SORM/K81 uurimises on kasutatud või kasutada saab, ühe lehena avanevate kaartidena. Iga kirje: nimi ja link, mida sealt saab, tasuta või tasuline, kas konto on vaja, prioriteet P1 kohe / P2 järgmisena / P3 taust. Sildid <b>Fact</b> tõendatud, <b>Likely</b> tõenäoline kontrollimata, <b>Theory</b> oletus. Allikad: kaardistusfailid 05, 07, 08, 09, 10 ja 17 samas kaustas.</p>
+<p><b>Logic-deduction:</b> ükski register üksi ei tõenda SORM kasutamist. Tõend tekib ahelast: register näitab ettevõtte ja omaniku, hankeregister ostja, kohturegister partnerid, sertifikaat toote otstarbe, operaatori aruanne süsteemi olemasolu. Äriregister on ahela esimene lüli, mitte ainuke koht.</p>
+
+<details class="kaart" open><summary>1. Otsimootorid ja otsingu API-d</summary>
+<p>Hinnad ja piirangud kontrollitud 2026-12-22, fail 07. Suurim tasuta võit ei ole uus üldotsing, vaid masinloetavad bulk/API teed registrite kaartides allpool.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://api-dashboard.search.brave.com">Brave Search API</a></td><td>Veebiotsing API kaudu, oma indeks</td><td>Tasuline $5/1000; $5 krediiti/kuu, kaart nõutud</td><td>Konto + kaart</td><td>P2</td><td>Fact (22.12.2026): tingimused keelavad tulemuste salvestamise üle transientse kasutuse — logisse ainult URL+kuupäev</td></tr>
+<tr><td><a href="https://kagi.com">Kagi</a></td><td>Kvaliteetne otsing, API</td><td>Tasuline: tarbija $5/$10/$25 kuu; API $12/1000, tasuta osa ei ole</td><td>Konto</td><td>P3</td><td>Fact: kalleim siin, väärtus kvaliteet mitte RU indeks</td></tr>
+<tr><td><a href="https://www.mojeek.com">Mojeek</a></td><td>Oma indeks >9 miljardit lehte, API</td><td>API £2–3/1000; ühekordne krediit, kaart nõutud</td><td>Konto + kaart</td><td>P3</td><td>Fact</td></tr>
+<tr><td><a href="https://search.marginalia.nu">Marginalia</a></td><td>Mitteäriline väike veeb, blogid/foorumid, AGPL</td><td>Tasuta; API võti tasuta e-postiga, proovimiseks public võti</td><td>API jaoks võti</td><td>P1</td><td>Fact (test 22.12.2026): veeb töötab, EN hea, Protei SORM ja СОРМ 0 tulemust, public API timeout — EN täiendusmootor, RU jaoks ei sobi</td></tr>
+<tr><td><a href="https://yandex.com">Yandex</a></td><td>RU veebiotsing, kirillitsa, RU registri-/uudisteindeks</td><td>Veeb tasuta (captcha); ametlik Search API v2 tasuline Yandex Cloud kaudu</td><td>Veeb ilma, API konto</td><td>P1</td><td>Fact: SearXNG yandex engine scrape'ib ja saab captcha blokeeringuid</td></tr>
+<tr><td><a href="https://searxng.org">SearXNG</a></td><td>Metaotsing, ise hostimine, AGPL, JSON API</td><td>Tasuta tarkvara; avalikud instantsid veebis</td><td>Oma instants API jaoks</td><td>P1</td><td>Fact: enamik avalikke instantse keelab JSON (403); oma instants + search.formats [html, json]</td></tr>
+<tr><td><a href="https://exa.ai">Exa</a></td><td>Semantiline otsing oma indeksis</td><td>Lite $4/1000, auto $7/1000, deep $12–15/1000; $10 krediiti/kuu</td><td>Konto</td><td>P3</td><td>Fact</td></tr>
+<tr><td><a href="https://tavily.com">Tavily</a></td><td>Üks võti: search+extract+map+crawl</td><td>1000 krediiti/kuu tasuta, kaarti ei vaja; basic $8/1000, advanced $16/1000</td><td>Konto (e-post/GitHub)</td><td>P1</td><td>Fact: indeks avalikustamata; konto loomine ootab Marguse sõna</td></tr>
+<tr><td><a href="https://www.perplexity.ai">Perplexity Search API</a></td><td>Masinotsing API</td><td>Standard $5/1000, fast $1/1000; tasuta osa ei ole märgitud</td><td>Konto</td><td>P3</td><td>Fact: odavaim masinotsing siin</td></tr>
+<tr><td><a href="https://datasetsearch.research.google.com">Google Dataset Search</a></td><td>Andmestikud schema.org/DCAT järgi</td><td>Tasuta, avalikku API-t ei ole</td><td>Ei</td><td>P3</td><td>Fact: loeb ainult omaniku kirjeldust, mitte faili sisu</td></tr>
+<tr><td><a href="https://datacommons.org">Data Commons</a></td><td>Statistika graafina, riigi/telekomituru kontekst</td><td>Tasuta API + MCP</td><td>Ei</td><td>P3</td><td>Fact: nõrk RU firmaandmetes</td></tr>
+<tr><td><a href="https://db.nomics.world">DBnomics</a></td><td>Üks API ~94 statistikaallikale</td><td>Tasuta, bulk võtit ei vaja</td><td>Ei</td><td>P3</td><td>Fact: ainult makrostatistika</td></tr>
+<tr><td><a href="https://www.kaggle.com/datasets">Kaggle Datasets</a></td><td>>500 000 andmestikku, sanktsiooni-/patendidumpid</td><td>Sirvimine tasuta, API tokeniga</td><td>API jaoks token</td><td>P3</td><td>Fact: kvaliteet ebaühtlane</td></tr>
+<tr><td><a href="https://huggingface.co/datasets">Hugging Face Datasets</a></td><td>Tekstikorpused, lekete/veebikorpuste peeglid</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Fact: peamiselt ML-andmed</td></tr>
+<tr><td><a href="https://zenodo.org">Zenodo</a></td><td>DOI-ga uurimisandmed, 2M+ kirjet, REST</td><td>Tasuta, otsing võtit ei vaja</td><td>Ei</td><td>P3</td><td>Fact</td></tr>
+</table></details>
+
+<details class="kaart"><summary>2. Arhiivibaasid</summary>
+<p>Kolm arhiivi korraga: Wayback CDX, Common Crawl CDX masinloetavalt, Arquivo.pt täistekst kustutatud lehtedelt.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://index.commoncrawl.org">Common Crawl</a></td><td>Kuine crawl >300 miljardit lehte, CDX JSON domeeni kaupa</td><td>Tasuta, võtmeta</td><td>Ei</td><td>P1</td><td>Fact: renderdatud vaadet ei ole; 22.12.2026 õhtu indeks suures osas maas (504), 11 domeeni kontrollimata — kordamine võlgu</td></tr>
+<tr><td><a href="https://arquivo.pt">Arquivo.pt</a></td><td>Täistekstiotsing arhiivitud lehtede sees, ~23 miljardit faili alates 1996</td><td>Tasuta veeb + API</td><td>Ei</td><td>P1</td><td>Fact (22.12.2026): СОРМ+Protei ~9, Citadel+СОРМ 17 sh ctdl.ru tööpakkumine 2024, Protei Europa 5</td></tr>
+<tr><td><a href="https://web.archive.org">Wayback Machine / CDX</a></td><td>Saidi ajaloo kuupäevad, CDX masinloetavalt</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Fact: CDX andis 22.12.2026 ka 403, osaliselt blokeeritud</td></tr>
+<tr><td><a href="https://archive.today">archive.today</a></td><td>Nõudmisel snapshot, renderdab JS-i, eirab robots.txt</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>HOIATUS Fact: jaan 2026 käivitas külastajate brauserites koodi blogi ründamiseks, inglise Wikipedia lõpetas linkimise — ainult ettevaatlikult lugemiseks, üksiku lehe päästmiseks</td></tr>
+<tr><td><a href="https://www.webarchive.org.uk">UK Web Archive</a></td><td>.uk arhiiv alates 2004</td><td>Osa tasuta</td><td>Ei</td><td>P3</td><td>Fact: offline alates 2023 British Library küberründest; asendus webarchive.nationalarchives.gov.uk</td></tr>
+<tr><td><a href="https://conifer.rhizome.org">Conifer / Browsertrix</a></td><td>Interaktiivsed salvestused, WACZ ise hostimine</td><td>Vaatamine tasuta</td><td>Ei</td><td>P3</td><td>Fact: Conifer lõpetab, capture lõpeb mai 2026, juunist read-only</td></tr>
+<tr><td><a href="https://perma.cc">Perma.cc</a></td><td>Püsilingid, miljonid kirjeid, avalik API lookup'iks</td><td>Tasuta lookup</td><td>Ei</td><td>P3</td><td>Fact: URL-i järgi otsingut ei ole</td></tr>
+<tr><td>Memento Time Travel</td><td>Oli mitme arhiivi metaotsing</td><td>—</td><td>—</td><td>—</td><td>Fact: suletud 2025 lõpus, plaani ei pane</td></tr>
+</table></details>
+
+<details class="kaart"><summary>3. Firma- ja sanktsiooniregistrid</summary>
+<p>Juba kasutatud ja tulemused kirjas failides 08 ja 09.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://www.opensanctions.org">OpenSanctions</a></td><td>478 allikandmestikku: sanktsioonid, PEP, kuritegu; bulk masinloetavalt</td><td>Bulk tasuta CC BY-NC ilma kontota; hostitud API 2000 tasuta krediiti ärimeiliga, siis €50/500; ajakirjanikele/NGO tasuta võti taotlusega</td><td>Bulk ei, API jah</td><td>P1</td><td>Fact (22.12.2026 bulk 76 503 rida): NTC Protei ainult UA NSDC, EL/OFAC rida puudub; NEOS, Protei Europa, Comunitat failis puuduvad; default andmestik veel grepimata</td></tr>
+<tr><td><a href="https://offshoreleaks.icij.org">ICIJ Offshore Leaks</a></td><td>>810 000 entiteeti, kogu baas CSV-na, reconcile API</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Fact (22.12.2026, 6 CSV-d): kinnitatud tabamusi ei ole; Theory: Protey Group Ltd Belize / Faribay Ltd BVI, Vilmsi 47 Tallinn 2014, seos tõestamata; disclaimer iga tabamuse juurde</td></tr>
+<tr><td><a href="https://api.gleif.org">GLEIF API</a></td><td>LEI, emafirmad, ISIN↔LEI, CC0</td><td>Tasuta, võtit ei vaja, ~60 req/min</td><td>Ei</td><td>P1</td><td>Fact: PROTEI EUROPA OÜ LEI 25490086V0SF48H8GM67, üksus ACTIVE, LEI LAPSED, uuendatud 2026-12-14, omandiahelat ei näidata; negatiivne = LEI puudub, mitte firmat ei ole</td></tr>
+<tr><td><a href="https://find-and-update.company-information.service.gov.uk">Companies House API (UK)</a></td><td>UK ettevõtted, direktorid, PSC kasusaajad, aruanded</td><td>Tasuta võtmega 600 päringut/5 min; veebiotsing tasuta</td><td>API võti</td><td>P1</td><td>Fact: SEARCHINFORM LIMITED 07207261 kustutatud 24.05.2016; kandidaadid ALOE SYSTEMS 03733226, ITGLOBAL.US 12386873</td></tr>
+<tr><td><a href="https://opencorporates.com">OpenCorporates</a></td><td>200M+ ettevõtet paljudest riikidest ühes otsingus</td><td>Veeb tasuta isiklikuks; API alates £225/kuu, avaliku kasu projektidele tasuta võti taotlusega</td><td>API võti</td><td>P2</td><td>Fact: meie test API 401 ilma võtmeta</td></tr>
+<tr><td><a href="https://aleph.occrp.org">OCCRP Aleph</a></td><td>>230 allikat, FollowTheMoney graaf, lekete/registrite koondotsing</td><td>Vastuoluline: FAQ tasuta, toolkit hoiatab taotluse nõudest</td><td>Konto + autentikaator</td><td>P2</td><td>Fact: API ilma võtmeta 401 (19.11.2026); ligipääs enne plaani kontrollida, taotlus Marguse otsus</td></tr>
+<tr><td><a href="https://www.sanctionsmap.eu">EU Sanctions Map / FSF</a></td><td>EL sanktsioonide masinloetav JSON, kannete põhjendused</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Fact: JSON tee teada, süstemaatiline väljavõte tegemata</td></tr>
+<tr><td><a href="https://query.wikidata.org">Wikidata SPARQL</a></td><td>Välis-ID-d (LEI, registrikoodid) ühe päringuga, seosed</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Fact: nõrk allikas, hea ristkontroll, kontrolli primary vastu</td></tr>
+<tr><td>OFAC / UK FCDO / BIS Entity List</td><td>Sanktsioonikannete täistekst ja põhjendus algallikast</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Fact seni: Protei/Nexign ei ole sanktsioneeritud SORM põhjendusel — iga nimekirja põhjendusest üle kontrollida</td></tr>
+<tr><td><a href="https://ariregister.rik.ee">Eesti äriregister (RIK)</a></td><td>Registrikaart, juhatus, osanikud, aruanded, kasusaajad</td><td>Põhivaade tasuta; detail tasuline/kontoga</td><td>Detail kontoga</td><td>P1</td><td>Fact: PROTEI EUROPA OÜ 14162440, asutatud 2016, 2 töötajat, 2025 käive 0; register näitab kesta, mitte tegevust</td></tr>
+</table></details>
+
+<details class="kaart"><summary>4. Teadusbaasid</summary>
+<p>LI/DPI/SORM tehnikaartiklid, autorid inimestena entiteetidesse, viidete graaf.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://api.openalex.org">OpenAlex</a></td><td>320M+ tööd, CC0, semantiline otsing, autorid ja viidete graaf</td><td>Alates 24.02.2026 mõõdetud: võtmeta $0.10/päev IP kohta, tasuta võtmega $1/päev (~1000 otsingut)</td><td>Tasuta võti soovitatav</td><td>P1</td><td>Fact (test 22.12.2026): võtmeta 429, jagatud IP eelarve otsas; töötee tasuta isiklik võti, konto Marguse sõnaga</td></tr>
+<tr><td><a href="https://www.semanticscholar.org">Semantic Scholar</a></td><td>214M artiklit, TLDR, snippet-otsing</td><td>Võti taotluse peale (1 req/s); keyless pool praktikas täis</td><td>Võti taotlusega</td><td>P2</td><td>Fact: 03.11.2026 testis 3/3 päringut 429</td></tr>
+<tr><td><a href="https://api.core.ac.uk">CORE</a></td><td>431–452M OA kirjet, täistekst</td><td>Ilma võtmeta 100 tokenit/päev, tasuta võti 1000/päev</td><td>Tasuta võti</td><td>P2</td><td>Fact</td></tr>
+<tr><td><a href="https://www.base-search.net">BASE</a></td><td>400M+ dokumenti, ~60% avatud, tasuta API</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Likely: RU/ET katvus nõrgem kui OpenAlexil</td></tr>
+<tr><td><a href="https://cyberleninka.ru">CyberLeninka</a></td><td>Venekeelne akadeemiline kirjandus, täistekst</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Fact olemasolu; Archeri soovitus</td></tr>
+<tr><td><a href="https://www.elibrary.ru">eLibrary.ru</a></td><td>Venekeelne teaduskirjandus, RINC</td><td>Osaliselt tasuta</td><td>Osaliselt konto</td><td>P2</td><td>Fact olemasolu; Archeri soovitus</td></tr>
+<tr><td><a href="https://www.lens.org">Lens.org</a></td><td>Patendid + teadus ühes graafis</td><td>Likely: API hind kinnitamata</td><td>Konto</td><td>P3</td><td>Likely: kontroll enne kasutamist</td></tr>
+</table></details>
+
+<details class="kaart"><summary>5. Eesti registrid</summary>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://riigihanked.riik.ee">Riigihangete register</a></td><td>Hanked, pakkujad, võitjad, lepingud</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Küsimus: kas Protei Europa või seotud isikud pakkusid Eesti riigile telekomi/IT/turvatehnikat</td></tr>
+<tr><td><a href="https://www.riigiteataja.ee/kohtulahendid">Kohtulahendid / e-toimik avalik osa</a></td><td>Jõustunud lahendid, menetluste avalikud andmed</td><td>Tasuta; e-toimiku detail sisselogimisega</td><td>Detail jah</td><td>P1</td><td>Küsimus: kas klaster esineb Eesti kohtuasjades</td></tr>
+<tr><td><a href="https://www.emta.ee">Maksuameti võlglased</a></td><td>Maksuvõlg, käibe/töötajate koondandmed</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Küsimus: kas 2025 käive 0 klapib, kas kest on uinuv</td></tr>
+<tr><td>Majandustegevuse register (MTR) / tegevusload</td><td>Tegevusalad, load reguleeritud aladel</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Küsimus: side-/turva-/strateegilise kauba load</td></tr>
+<tr><td>Kaubamärgiregister / Patendiamet (EE)</td><td>Kaubamärgid, patendid, omanikud</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Küsimus: kelle nimel Protei kaubamärk Eestis</td></tr>
+<tr><td>Kinnistusraamat</td><td>Kinnisvara omanikud, hüpoteegid</td><td>Osaliselt tasuline, tuvastamine</td><td>Jah</td><td>P2</td><td>Küsimus: Vilmsi 47 omanik; tasuline, Marguse otsus</td></tr>
+<tr><td>Ehitisregister</td><td>Hooned, kasutusload, omanikud</td><td>Tasuta põhivaade</td><td>Ei</td><td>P3</td><td>Küsimus: tehnilised rajatised seotud aadressidel</td></tr>
+<tr><td>Liiklusregister</td><td>Sõidukite omanikud</td><td>Tasuline päring, tuvastamine</td><td>Jah</td><td>P3</td><td>Nõrk signaal tegevusest</td></tr>
+<tr><td>Strateegilise kauba / ekspordiload</td><td>Ekspordilubade statistika, üksikload mitteavalikud</td><td>Avalik osa tasuta</td><td>Ei</td><td>P2</td><td>Theory: Eesti ettevõte võis olla ekspordikanal</td></tr>
+<tr><td>RAB / sanktsioonide rakendamise teated</td><td>Külmutatud varad, sanktsioonimenetlused</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Küsimus: kas Eestis on klastri varasid külmutatud</td></tr>
+</table></details>
+
+<details class="kaart"><summary>6. Euroopa Liidu registrid</summary>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://ted.europa.eu">TED (Tenders Electronic Daily)</a></td><td>EL riigihanked üle 143 000 €</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Küsimus: klastri hanked EL-is, Andorra/Clementvale/Comunitat kontekst</td></tr>
+<tr><td><a href="https://euipo.europa.eu">EUIPO</a></td><td>EL kaubamärgid, omanikud, esindajad</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Küsimus: kelle nimel Protei kaubamärk EL-is, millised klassid</td></tr>
+<tr><td><a href="https://worldwide.espacenet.com">EPO Espacenet</a></td><td>Euroopa patendid, taotlejad, staatus</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Küsimus: klastri Euroopa patentitaotlused</td></tr>
+<tr><td><a href="https://www.sanctionsmap.eu">EU Sanctions Map / FSF JSON</a></td><td>Sanktsioonikannete sõnastus ja põhjendus</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Põhjendus on tsiteeritav tõend</td></tr>
+<tr><td>BO registrid (kasusaajad)</td><td>Kasusaajad riigiti, ligipääs piiratud pärast 2022 kohtuotsust</td><td>Segamini, konto sageli</td><td>Sageli</td><td>P2</td><td>Küsimus: Comunitat Tech ja Clementvale kasusaajad</td></tr>
+<tr><td>BRIS äriregistrite ühendotsing</td><td>Liikmesriikide registrid</td><td>Põhiandmed tasuta</td><td>Ei</td><td>P2</td><td>Küsimus: tütar-/sõsarettevõtted teistes EL riikides</td></tr>
+</table></details>
+
+<details class="kaart"><summary>7. Venemaa registrid</summary>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://egrul.nalog.ru">EGRUL (FNS register)</a></td><td>Registrikaart, asutajad, direktor, aadress, tegevusalad</td><td>Tasuta väljavõte veebis, täisvorm piirangutega</td><td>Ei</td><td>P1</td><td>Suurim üksik võlg: materjalis korduvalt EGRUL form owed</td></tr>
+<tr><td>FNS avatud andmed / võlglased</td><td>Maksuvõlad, töötajad, tulud</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Küsimus: kes on aktiivne, kes kest</td></tr>
+<tr><td>kad.arbitr.ru / sudact / GAS</td><td>Arbitraaž- ja üldkohtuasjad, pooled, summad</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Kohtuasja pooled = klientide ja partnerite kaart</td></tr>
+<tr><td>zakupki.gov.ru (EIS)</td><td>Riigihanked, võitjad, lepingud, hinnad</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>SORM paigalduste otsene jälg: kes ostis, mis hinnaga</td></tr>
+<tr><td>Rospatent / FIPS</td><td>Patendid, kaubamärgid, tarkvararegistreeringud</td><td>Põhiotsing tasuta</td><td>Ei</td><td>P2</td><td>Fact: SORM/LI patenti ei leitud RU+EN; tarkvararegister annab tootenimed ja autorid</td></tr>
+<tr><td>Roskomnadzor / sideameti sertifikaadid</td><td>Seadmete sertifikaadid, Yarovaya nimekirjad</td><td>Osaliselt avalik</td><td>Ei</td><td>P2</td><td>Sertifikaat seob toote ja tootja ametlikult</td></tr>
+<tr><td>RU agregaatorid: Checko, Rusprofile, List-Org, SBIS, SPARK</td><td>Finantsid, seosed, kohtuasjad ühe INN kaardil</td><td>Osaliselt tasuline</td><td>Osaliselt</td><td>P2</td><td>Fact: üks live-lugemine tõendatud (Checko INN 7825483961); süsteemset võrdlust EGRUL algallikaga ei ole</td></tr>
+</table></details>
+
+<details class="kaart"><summary>8. Teiste AIde soovitused — Archer</summary>
+<p>Archer on Tehno Loogia Muse, soovitused antud 2026-12-22, fail 07.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td><a href="https://www.sec.gov/edgar">SEC EDGAR</a></td><td>Börsiettevõtete aruanded, riskid, omandisuhted</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Allikas: Archer 22.12.2026</td></tr>
+<tr><td><a href="https://ted.europa.eu">EU TED hanked</a></td><td>EL hanked</td><td>Tasuta</td><td>Ei</td><td>P1</td><td>Allikas: Archer</td></tr>
+<tr><td>ETSI TC LI / 3GPP / ITU / IETF arhiivid</td><td>LI standardid, SORM võrdlus ETSI/CALEA vastu, liikmed</td><td>Liikmete nimekiri avalik</td><td>Ei</td><td>P2</td><td>Allikas: Archer; Theory (Archer): arhiiv + register + infrastruktuur koos annavad kontrollitava ahela, ükski üksi ei tõenda SORM kasutust</td></tr>
+<tr><td>GitHub koodiotsing / grep.app / Sourcegraph</td><td>Avalik kood ja konfiguratsioonid</td><td>Tasuta põhivaade</td><td>Osaliselt konto</td><td>P2</td><td>Allikas: Archer</td></tr>
+<tr><td>GDELT / Media Cloud / Common Crawl News</td><td>Uudiste ajaline jaotus</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Allikas: Archer</td></tr>
+<tr><td>CyberLeninka / eLibrary.ru</td><td>Venekeelne akadeemiline kirjandus</td><td>Tasuta/osaliselt</td><td>Osaliselt</td><td>P2</td><td>Allikas: Archer</td></tr>
+<tr><td>FSTEC BDU / NVD / Exploit-DB</td><td>Haavatavused</td><td>Tasuta</td><td>Ei</td><td>P3</td><td>Allikas: Archer</td></tr>
+<tr><td>crt.sh / urlscan.io / SecurityTrails / RIPEstat</td><td>DNS/BGP ajalugu, sertifikaadid, alamdomeenid</td><td>Tasuta/osaliselt tasuline</td><td>Ei</td><td>P2</td><td>Allikas: Archer; ainult passiivne, skaneerimist ei tee</td></tr>
+<tr><td>Shodan / Censys / ZoomEye / FOFA</td><td>Võrgus nähtavad seadmed, passiivne indeks</td><td>Osaliselt tasuline</td><td>Konto</td><td>P3</td><td>Allikas: Archer; tasuline osa Marguse otsus, skaneerimist ei tee</td></tr>
+<tr><td>TGStat / Telemetr</td><td>Telegrami kanalite ajalugu</td><td>Osaliselt tasuta</td><td>Osaliselt</td><td>P3</td><td>Allikas: Archer, Likely kasulikkus</td></tr>
+<tr><td>WikiLeaks Spy Files</td><td>SORM tarnijate dokumendid</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Allikas: Archer</td></tr>
+</table></details>
+
+<details class="kaart"><summary>9. Teiste AIde leiud — ChatGPT, look-deep, K81 september</summary>
+<p>Iga kirje juures allikas, kust leid pärit on. Look-deep ja K81 september materjal on nimekirja- ja testitasemel, kanooniline viide failis 10.</p>
+<table><tr><th>Nimi</th><th>Mida saab</th><th>Tasuta / tasuline</th><th>Konto</th><th>Prioriteet</th><th>Silt ja märkus</th></tr>
+<tr><td>SearXNG kohalik instants 127.0.0.1:8888</td><td>Metaotsing JSON-formaadiga, mida avalikud instantsid keelavad</td><td>Tasuta tarkvara, oma masin</td><td>Ei</td><td>P1</td><td>Fact: töötas 2026-09-06 HTTP 200 (K81 september arhiiv, allikad-elusus-20260906.md, teise AI test); saatus teadmata, masina teab Margus</td></tr>
+<tr><td>Look-deep nimekirjad: SubQ Savant / OpenCode</td><td>SearXNG, Marginalia, Common Crawl WARC/cdx_toolkit, Wayback + Save Page Now, OpenSanctions, BASE/Semantic Scholar</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Allikas: look-deep võõrad 2026-12-16; nimekirja-tase, mitte testitud kaart</td></tr>
+<tr><td>Look-deep: DeepSeek</td><td>Linkide elususkontroll (searxng.org 200), Common Crawl, Wayback, Archive-It, Webrecorder, Browsertrix, Aleph/OCCRP, DocumentCloud</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Allikas: look-deep 2026-12-16</td></tr>
+<tr><td>Look-deep: Hy4</td><td>OSINT: SearXNG, OpenAlex, Crossref, Semantic Scholar; arhiiv: SingleFile, ArchiveBox, Browsertrix/WARC, waybackpy, Perma.cc, Kiwix</td><td>Tasuta</td><td>Ei</td><td>P2</td><td>Allikas: look-deep hy4 investigation</td></tr>
+<tr><td>K81 september: registrite max-meetod (Claude juku-78)</td><td>ssb.ee rikkalikuim tasuta vaade, äriregister ametlik, e-krediidiinfo võlg/kasusaajad; kontrolli kõiki kolme</td><td>Tasuta/osaliselt</td><td>Ei</td><td>P1</td><td>Fact: elususkontroll 2026-09-06 — Äriregister HTML 200/API 500, deal.ee 200, ssb.ee 403, e-krediidiinfo 301, EMTA 200, OpenCorporates API 401, ICIJ 202, OpenSanctions 200</td></tr>
+<tr><td>ChatGPT ja teised AI-d: otsimootorid/seadmed materjalist</td><td>Septemberi deep_research ringid ja agentide ring 2026-09-06: ICIJ, SearXNG, registrite tööriistad</td><td>Tasuta/osaliselt</td><td>Ei</td><td>P2</td><td>Allikas: K81 september arhiiv deep_research_20260909/0910 ja AGENTIDE_RING_2026-09-06; uurimiskohtade osa eraldi läbi käimata</td></tr>
+<tr><td><a href="https://alexandria.firecrawl.dev">Firecrawl Alexandria</a></td><td>Wayback + veebiotsing/kraapimine MCP kaudu</td><td>Tasuline, iga kutse krediit</td><td>Konto</td><td>P3</td><td>Fact: tasuta CDX on olemas, otsus Margusel</td></tr>
+</table></details>
+
+<p>Prioriteetide järjekord: P1 tasuta kohe tehtavad — Eesti hanked/kohtud/võlglased/MTR, TED, EUIPO, EU Sanctions Map JSON, EGRUL, kad.arbitr, zakupki, sanktsioonipõhjenduste täistekstid, operaatorite aruanded. Tasulised kohad on Marguse otsus.</p>
+<img src="log.php?p=baasid" width="1" height="1" alt="">
+
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fbaasid-ja-registrid.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body></html>

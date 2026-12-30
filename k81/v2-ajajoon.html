@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SORM / K81 — ajajoon 1992–2026 · PRIVAATNE</title>
+<style>
+  :root{
+    --paper:#f6f1e6; --paper2:#efe7d6; --ink:#1c1811; --muted:#6b6252;
+    --rule:#1c1811; --thin:#b9ad94;
+    --law:#7a1f1f; --firm:#1f3a5f; --ee:#2e5a34; --our:#6b4a12;
+  }
+  *{box-sizing:border-box}
+  html{background:#ddd3bd}
+  body{margin:0;color:var(--ink);background:var(--paper);
+    font-family:Georgia,"Times New Roman",Times,serif;font-size:17px;line-height:1.5}
+  .sheet{max-width:980px;margin:0 auto;background:var(--paper);
+    border-left:1px solid var(--thin);border-right:1px solid var(--thin);
+    padding:28px 44px 64px}
+  /* masthead */
+  .topline{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+    font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+    border-bottom:1px solid var(--rule);padding-bottom:6px}
+  .private{color:var(--law);font-weight:700}
+  h1{font-size:52px;line-height:1.02;margin:18px 0 6px;font-weight:900;letter-spacing:-.01em}
+  .standfirst{font-size:19px;font-style:italic;color:#3d362a;max-width:44em;margin:0 0 4px}
+  .rule-double{border-top:4px solid var(--rule);border-bottom:1px solid var(--rule);height:5px;margin:16px 0}
+  .meta{display:flex;gap:28px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+  .meta b{color:var(--ink)}
+  /* layer filter */
+  .filters{display:flex;gap:0;flex-wrap:wrap;margin:22px 0 6px;border:1px solid var(--rule)}
+  .filters button{flex:1 1 auto;background:transparent;border:0;border-right:1px solid var(--thin);
+    font-family:inherit;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+    padding:9px 10px;cursor:pointer;color:var(--ink)}
+  .filters button:last-child{border-right:0}
+  .filters button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+  .filters button:focus-visible{outline:2px solid var(--law);outline-offset:-2px}
+  .legend{font-size:13px;color:var(--muted);margin:8px 0 0}
+  .legend .sw{display:inline-block;width:22px;height:0;border-top:4px solid;vertical-align:middle;margin:0 5px 2px 14px}
+  .legend .sw:first-child{margin-left:0}
+  /* timeline */
+  .era{margin:38px 0 0;border-top:4px solid var(--rule);padding-top:8px;
+    display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+  .era h2{font-size:30px;margin:0;font-weight:900}
+  .era span{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:right}
+  ol.timeline{list-style:none;margin:10px 0 0;padding:0;position:relative}
+  ol.timeline::before{content:"";position:absolute;left:158px;top:0;bottom:0;
+    border-left:1px solid var(--rule)}
+  li.event{display:grid;grid-template-columns:142px 1fr;gap:32px;
+    padding:13px 0;border-bottom:1px solid var(--thin);position:relative}
+  li.event::after{content:"";position:absolute;left:154px;top:22px;width:9px;height:9px;
+    background:var(--paper);border:2px solid var(--ink)}
+  li.event[data-layer="law"]::after{border-color:var(--law)}
+  li.event[data-layer="firm"]::after{border-color:var(--firm)}
+  li.event[data-layer="ee"]::after{border-color:var(--ee)}
+  li.event[data-layer="our"]::after{border-color:var(--our);background:var(--our)}
+  .date{text-align:right;font-family:ui-monospace,Menlo,Consolas,monospace;
+    font-size:13.5px;font-weight:700;padding-top:3px;white-space:nowrap}
+  .date small{display:block;font-weight:400;color:var(--muted);font-size:11px;white-space:normal}
+  .body h3{margin:0 0 3px;font-size:19px;line-height:1.25}
+  .body p{margin:0;max-width:42em;color:#2e291f}
+  .tag{display:inline-block;font-family:ui-monospace,Menlo,Consolas,monospace;
+    font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;
+    border:1px solid currentColor;padding:1px 6px;margin:0 6px 5px 0;vertical-align:2px}
+  .tag.law{color:var(--law)} .tag.firm{color:var(--firm)}
+  .tag.ee{color:var(--ee)} .tag.our{color:var(--our)}
+  .conf{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:10.5px;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .conf b{color:var(--ink)}
+  .open{border-left:4px solid var(--law);background:var(--paper2);padding:8px 12px;margin-top:8px;max-width:42em}
+  .open p{font-size:15px}
+  a{color:var(--firm);text-underline-offset:2px}
+  li.event[hidden]{display:none}
+  /* footer index */
+  .colophon{margin-top:44px;border-top:4px solid var(--rule);padding-top:12px;
+    display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:14.5px}
+  .colophon h2{font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 8px}
+  .colophon ul{margin:0;padding-left:18px}
+  .note{font-size:13.5px;color:var(--muted);font-style:italic}
+  @media (max-width:680px){
+    .sheet{padding:20px 18px 48px} h1{font-size:36px}
+    ol.timeline::before{left:7px}
+    li.event{grid-template-columns:1fr;gap:4px;padding-left:26px}
+    li.event::after{left:3px}
+    .date{text-align:left}
+    .colophon{grid-template-columns:1fr}
+  }
+  @media print{
+    html{background:#fff} .filters{display:none}
+    .sheet{border:0;max-width:none}
+    li.event{break-inside:avoid}
+  }
+<style>.kontekst{background:#fff8e6;border-left:4px solid #a00;padding:.8rem 1rem;margin:1rem 0;line-height:1.6}.kontekst h2{margin-top:0}</style></style>
+<style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head>
+<body>
+<div class="sheet">
+
+  <div class="topline">
+    <span>SORM · Protei · K81 — uurimisarhiiv</span>
+    <span>Vaade V2 · Ajajoon</span>
+    <span class="private">Privaatne — mitte avalik</span>
+  </div>
+
+  <h1>Kolmkümmend neli aastat<br>ühe süsteemi jälgedes</h1>
+<div class="kontekst"><h2>Mida ajajoon näitab</h2><p>Ajajoon paneb SORM-i loo 1992–2026 ühte ritta: Venemaa seadusandlus ja FSB kontrolli tugevnemine, tootjate tõus ja sanktsioonide lained, Protei grupi laienemine ja Eesti ettevõtte asutamine 2016, eksport Iraani, Kasahstani ja Kuubale, ning lõpuks meie uurimise enda käik. Aeg on siin tõend: kui ettevõte asutatakse enne sanktsioone ja käive langeb nulli pärast neid, räägib see turust rohkem kui ükski üksik dokument. Vaiksed aastad ajajoonel ei tähenda, et midagi ei toimunud — need tähendavad, et avalik register sel perioodil ei räägi, ja see vaikimine on samuti märgitud.</p></div>
+  <p class="standfirst">Kronoloogia 1992. aasta korraldusest 2026. aasta detsembri
+  kaardistuseni: seadus ja sanktsioonid, firmad, Eesti ja Kopli tn 81 ning meie
+  enda uurimine. Iga kirje kannab oma kindlusmärgist — fakt ei ole arvamus ja
+  lahtine ots ei ole suletud.</p>
+
+  <div class="rule-double"></div>
+  <div class="meta">
+    <span>Seis: <b>2026-12-22</b></span>
+    <span>Allikad: <b>kaardistus 2026-12-22</b> · <b>protei-entities INDEX</b></span>
+    <span>Lahtisi otsi kokku: <b>~111</b></span>
+    <span>Terad: <b>~120</b></span>
+  </div>
+
+  <nav class="filters" aria-label="Kihi filter">
+    <button type="button" data-filter="all" aria-pressed="true">Kõik kihid</button>
+    <button type="button" data-filter="law" aria-pressed="false">Seadus / sanktsioonid</button>
+    <button type="button" data-filter="firm" aria-pressed="false">Firmad</button>
+    <button type="button" data-filter="ee" aria-pressed="false">Eesti / Kopli 81</button>
+    <button type="button" data-filter="our" aria-pressed="false">Meie uurimine</button>
+  </nav>
+  <p class="legend">
+    <span class="sw" style="border-color:var(--law)"></span>seadus / sanktsioonid
+    <span class="sw" style="border-color:var(--firm)"></span>firmad
+    <span class="sw" style="border-color:var(--ee)"></span>Eesti / Kopli 81
+    <span class="sw" style="border-color:var(--our)"></span>meie uurimine
+  </p>
+
+  <!-- ============ ERA 1 ============ -->
+  <div class="era"><h2>1992–2012 · Alus</h2><span>Süsteem enne firmasid</span></div>
+  <ol class="timeline">
+    <li class="event" data-layer="law">
+      <div class="date">1992-06-24<small>Order 226</small></div>
+      <div class="body">
+        <span class="tag law">Seadus</span><span class="conf"><b>Fact</b> · järjepidevus <b>Likely</b></span>
+        <h3>Korraldus 226 — pealtkuulamissüsteemi õiguslik algus</h3>
+        <p>SORM-i eelajalugu: korraldus, millest hilisem SORM-1/2/3 liin välja
+        kasvab. Otsene järjepidevus tänaste tootjateni on tõenäoline, mitte
+        dokumentaalselt suletud — kaardistus hoiab selle lahti.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2011<small>Spy Files</small></div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · järglane <b>Likely</b>, tõestamata</span>
+        <h3>VoiceGridi leht: kõneotsing pealtkuulamisvoos</h3>
+        <p>2011. aasta tooteleht pakub kõneleja otsingut seadusliku
+        pealtkuulamise voogudele — 10 000 salvestust päevas 100 sihtmärgi
+        nimekirja vastu. Tarnija on STC TsRT, <em>mitte</em> STC Protei;
+        kahe samanimelise segamine on kaardistuses eraldi hoiatus.</p>
+      </div>
+    </li>
+  </ol>
+
+  <!-- ============ ERA 2 ============ -->
+  <div class="era"><h2>2013–2019 · Firmad ja Eesti jälg</h2><span>Laienemine, tütarfirma, nimetamata klient</span></div>
+  <ol class="timeline">
+    <li class="event" data-layer="firm">
+      <div class="date">2013–2017</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · praegune õiguslik seos tõestamata</span>
+        <h3>Silat — Protei endine MENA haru nimi</h3>
+        <p>Silat oli aastatel 2013–2017 Protei Lähis-Ida haru nimi; täna
+        esineb eraldi näoga. Kas õiguslik seos kestab, on lahtine ots —
+        nimetatud klienti dokumenteeritud ei ole.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="ee">
+      <div class="date">2016–2022</div>
+      <div class="body">
+        <span class="tag ee">Eesti / Kopli 81</span><span class="conf"><b>Fact</b> · conf:strong</span>
+        <h3>Protei Europa OÜ — NTC tütarfirma Tallinnas</h3>
+        <p>Eesti firma oli aastatel 2016–2022 NTC Protei tütarfirma.
+        Tema enda SORM-müüki tõestatud ei ole — see lause jääb ajajoonele
+        täpselt nii, nagu register seda kannab.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2018–2034<small>Ukraina</small></div>
+      <div class="body">
+        <span class="tag law">Sanktsioonid</span><span class="conf"><b>Fact</b></span>
+        <h3>NTC Protei Ukraina sanktsioonide all</h3>
+        <p>Emfirma on Ukraina nimekirjas perioodiks 2018–2034. Lääne
+        nimekirjades teda samal kujul ei ole — asümmeetria, mis läbib
+        kogu hilisemat sanktsioonikihti.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2019</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · tarne <b>Reported</b></span>
+        <h3>Nursat likvideeritud — Kasahstani jälg sulgub ajas</h3>
+        <p>Operaator, kellele SORM-tarnet on teatatud, likvideeriti 2019.
+        Tarne peab seega eelnema likvideerimisele või lehekülje tekst
+        elas firmast kauem — mõlemad variandid on kirjas, kumbki pole
+        valitud.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="ee">
+      <div class="date">2019<small>€193 230</small></div>
+      <div class="body">
+        <span class="tag ee">Eesti / Kopli 81</span><span class="conf"><b>Fact</b> · ostja nimetamata</span>
+        <h3>Eesti klient, kelle nime ei ole</h3>
+        <p>2019. aasta käibes on 193 230 eurot kliendilt, keda materjal
+        ei nimeta; kandidaat on kirjas hüpoteesina, mitte faktina.</p>
+        <div class="open"><p><b>Lahtine ots:</b> kes ostis ja mida. Üks
+        kuumimaid Eesti otsi kaardistuses.</p></div>
+      </div>
+    </li>
+  </ol>
+
+  <!-- ============ ERA 3 ============ -->
+  <div class="era"><h2>2020–2024 · Võrgud, omanikud, vaikimine</h2><span>Tehnika liigub, paber jääb maha</span></div>
+  <ol class="timeline">
+    <li class="event" data-layer="firm">
+      <div class="date">2020 lõpp –<br>2021-04</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · identiteet <b>Likely</b></span>
+        <h3>TENETi tugijaam testitakse Protei tuuma peal</h3>
+        <p>RBS-100 LTE tugijaam läbib laboritesti NTC Protei tuuma peal
+        hiljemalt 2021. aasta aprilliks; välitest operaatori juures
+        2020. aasta lõpus. Sertifitseerimise tulemust leitud ei ole.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2021<small>Reg. 2021/821</small></div>
+      <div class="body">
+        <span class="tag law">Seadus</span><span class="conf"><b>Fact</b> · järeldus märgistatud</span>
+        <h3>EL kahesuguse kasutusega määrus — tehnilise abi auk</h3>
+        <p>Ekspordikontroll katab repressiooniriski, kuid tehnilise abi
+        keeld käivitub ainult massihävitus- ja sõjalise kasutusega.
+        Eesti strateegilise kauba seaduse §2(11) annab komisjonile
+        kaalutlusukse; nimetatud firma kasutust tõestatud ei ole.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="ee">
+      <div class="date">2022-05-24<small>kasusaaja</small></div>
+      <div class="body">
+        <span class="tag ee">Eesti / Kopli 81</span><span class="conf"><b>Fact</b> · ülemineku kuupäev ebakindel</span>
+        <h3>Andorra omanik Protei Europa taga</h3>
+        <p>Comunitat.tech on Protei Europa 100% omanik, kasusaajana
+        kirjas alates 2022-05-24. Registrisse jõudmise kuupäev
+        2023-09-01 on registrireformi migratsioonikuupäev, mitte
+        ülemineku kuupäev — täpne üleminek ja põhjus on teadmata.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2023-02-24<small>OFAC</small></div>
+      <div class="body">
+        <span class="tag law">Sanktsioonid</span><span class="conf"><b>Fact</b> · conf:medium</span>
+        <h3>Bastion OFAC nimekirjas</h3>
+        <p>Citadeli/IKS õde Garda grupis kantakse USA nimekirja.
+        Tema enda SORM-toodet ei ole; Protei seost ei ole — naaber,
+        mitte haru.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2023-12-27</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b></span>
+        <h3>VisionLabs liigub MTS-i sisse</h3>
+        <p>Näotuvastuskiht — mitte SORM — koondub operaatori juurde.
+        NtechLab on EL/BIS/Kanada nimekirjades, VisionLabs ainult
+        BIS-i omas; Protei seost ei ole.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2024-03<small>Kuuba</small></div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Reported</b> · üks ahel</span>
+        <h3>Protei–Movitel leping Kuubas</h3>
+        <p>Erasevõrgusüsteemide leping on teatatud ühe allikaahela
+        kaudu; tootja enda lehte kätte saadud ei ole. SORM-toodet
+        nimetatud ei ole. Kuuba uksi on materjalis kolm ja need on
+        eraldi hoitud.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2024</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · conf:strong</span>
+        <h3>Protey 4G tuum Afganistanis</h3>
+        <p>Tuuma paigaldus katab 4 provintsi 34-st, kuni kümme miljonit
+        inimest; kliendist operaator on nimetamata ja SORM-funktsiooni
+        dokumenteeritud ei ole.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="ee">
+      <div class="date">2024-03-01</div>
+      <div class="body">
+        <span class="tag ee">Eesti / Kopli 81</span><span class="conf"><b>Fact</b> · seos <b>conf:weak</b></span>
+        <h3>Clementvale Baltic kustutatakse registrist</h3>
+        <p>Endine Balt-forvard, Nexigni eksklusiivsus teise firma kaudu
+        2018, kustutatud 2024-03-01 võlgadega. Väide Protei–Nexign
+        seosest ei pea oma viidete peal — kaardistus ütleb nii otse.</p>
+      </div>
+    </li>
+  </ol>
+
+  <!-- ============ ERA 4 ============ -->
+  <div class="era"><h2>2025–2026 · Sanktsioonid ja nullkäive</h2><span>Nimekirjad täituvad, üks nimi on nimekirjast teadlikult väljas — see ongi leid</span></div>
+  <ol class="timeline">
+    <li class="event" data-layer="ee">
+      <div class="date">2025<small>käive €0</small></div>
+      <div class="body">
+        <span class="tag ee">Eesti / Kopli 81</span><span class="conf"><b>Fact</b></span>
+        <h3>Protei Europa käive langeb nulli</h3>
+        <p>Firma on registris alles, kauplemine on sisuliselt
+        peatunud. Aadress jääb — ja koos aadressiga küsimus, kelle
+        oma on ruum selle taga.</p>
+        <div class="open"><p><b>Lahtine ots:</b> Kopli tn 81 ühikute
+        11/12 omanik. Ainus samm, mis võib K81 ja Protei
+        nulljäreldust muuta; vajab omaniku enda ID-sammu.</p></div>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2025-12-31</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · järglane teadmata</span>
+        <h3>NTC omand Spetstekhnikas lõpeb</h3>
+        <p>Riigi- ja kaitseministeeriumi tellimuste haru omanik pärast
+        2025-12-31 on võtmefakt, mis kordub kolmes failis ja mida
+        ükski neist ei tea.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2026-07-13<small>EL</small></div>
+      <div class="body">
+        <span class="tag law">Sanktsioonid</span><span class="conf"><b>Fact</b> · conf:direct</span>
+        <h3>Citadel, VAS Experts ja Norsi-Trans EL nimekirjas</h3>
+        <p>Kolm tõestatud SORM/DPI tootjat kantakse nimekirja
+        põhjendustega, kus SORM on täies mahus nimetatud. Ühelgi
+        neist Protei seost ei ole — kaardistus kordab seda iga
+        kirje juures, sest segamine on siin kõige kallim viga.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2026-10-12<small>EL</small></div>
+      <div class="body">
+        <span class="tag law">Sanktsioonid</span><span class="conf"><b>Fact</b> · conf:strong</span>
+        <h3>Protey Spetstekhnika EL nimekirjas — SORM-i nimetamata</h3>
+        <p>Kirje põhineb sõjatööstuse valemile; 948-leheküljelises
+        lisas on ainult Protej-nimed ja SORM-i sõna ei esine.
+        Šveits joondub 2026-12-08. Nimekiri ütleb vähem, kui
+        uurimine teab — ja uurimine ütleb seda ausalt.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="firm">
+      <div class="date">2026-11</div>
+      <div class="body">
+        <span class="tag firm">Firmad</span><span class="conf"><b>Fact</b> · conf:strong</span>
+        <h3>T2 Volga kõneliiklus liigub Protei tuuma peale</h3>
+        <p>Üksteist Volga piirkonda, üle 5,7 miljoni abonendi,
+        VoLTE ja VoWiFi. SORM-moodulit dokumenteeritud ei ole;
+        teine makropiirkond on nimetamata.</p>
+      </div>
+    </li>
+  </ol>
+
+  <!-- ============ ERA 5 ============ -->
+  <div class="era"><h2>2026-12 · Meie uurimine</h2><span>Kaksteist päeva, ~111 lahtist otsa</span></div>
+  <ol class="timeline">
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-10</div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Fact</b></span>
+        <h3>SORM kaust ja süvauuring sünnivad</h3>
+        <p>Eraldi privaatne kaust, elav andmefail ja tunnitöö algus.
+        Esimene pilt: Eesti firma nullkäibega, ema Ukraina
+        nimekirjas, naabrid EL nimekirjas.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-12</div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Fact</b></span>
+        <h3>Entiteedieraldaja v1.1 — 41 entiteeti, üks indeks</h3>
+        <p>Direct, partnerid, similar-tech, inimesed, sündmused,
+        seadused: igaühel kindlus ja seosemärgis. Keeleallikate
+        ring algab; rotatsioon jõuab detsembri lõpuks prantsuse
+        keelini, inglise sweep on tegemata.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-13</div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Fact</b> · negatiivne tulemus</span>
+        <h3>K81 ülevaatus: Protei Europa registreeritud aadress Kopli tn 81-11 alates asutamisest 2016 (Fact), sisuline tegevus aadressil tõestamata (Theory)</h3>
+        <p>Kopli tn 81 materjal loetakse läbi kaheksa etapiga.
+        Fact: PROTEI EUROPA OÜ registreeritud aadress e-äriregistris on Kopli tn 81-11, Tallinn, sama aadress asutamisest 02.12.2016 kuni kehtiva kirjeni (allikas: https://ariregister.rik.ee/est/company/14162440). Aadress tõestab ainult juriidilist aadressi, mitte tegevust ega seadmeid; sisuline tegevus aadressil ja SORM pakkumine Eestis on avalikult tõestamata (Theory). Vead leitakse ka — fabritseeritud-laadsed
+        andmed vanades iteratsioonides, agregaatori müra — ja
+        pannakse meetodiõppetundidena kirja, kustutamata.</p>
+        <div class="open"><p><b>Lahtised otsad:</b> lugemata P1
+        tekstid, 113 MB binaaride hoiustamisotsus, registrikontrollid.</p></div>
+      </div>
+    </li>
+    <li class="event" data-layer="law">
+      <div class="date">2026-12-17<small>EL 22. pakett</small></div>
+      <div class="body">
+        <span class="tag law">Sanktsioonid</span><span class="conf"><b>Fact</b> · esmaallikas loetud</span>
+        <h3>22. sanktsioonipakett — klaster ei ole nimekirjas</h3>
+        <p>Protei, Citadel, Nexign, NtechLab, VisionLabs ja STC
+        paketis ei esine. Vaikimine on siin dokumenteeritud
+        negatiivne tõend, mitte tõend puudumisest — kaardistus
+        hoiab need kaks lauset lahus.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-22<small>22:05</small></div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Fact</b></span>
+        <h3>Kaardistus: lahtised otsad, terad, kaudne ja praht</h3>
+        <p>Neli deep workerit käivad materjali üle kolme kihina,
+        midagi kustutamata: ~111 lahtist otsa, ~120 tera,
+        ~45 kaudne/praht kirjet. Kuumim ots: väidetav SORM-paigaldus
+        tööstuskliendi juures, millele teine sõltumatu allikas on veel leidmata, väide ise ja selle turukontekst on kirjas.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-22<small>22:08</small></div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Fact</b> · aus „ei“</span>
+        <h3>Kontrollküsimus: kas kõik vana sai läbi käidud?</h3>
+        <p>Vastus on ei, mitte täielikult — ja see kirjutatakse üles.
+        Väljaspool põhikausta on 201 päris mainimisega faili, neli
+        entiteeti teises ringis sünkroonist väljas, originaalpakk
+        ainult remote'is. Otsimootorite ja andmebaaside atlas
+        puudub; 21 puuduvat kohta saab plaani.</p>
+      </div>
+    </li>
+    <li class="event" data-layer="our">
+      <div class="date">2026-12-24<small>planeeritud</small></div>
+      <div class="body">
+        <span class="tag our">Meie uurimine</span><span class="conf"><b>Planeeritud</b> · veel tegemata</span>
+        <h3>Otsingulogi korduslaine — triaaž enne seda</h3>
+        <p>233 otsingureast 144 lubab kordust 2026-12-24. Ilma
+        triaažita kordab masin sama tööd sama nurga alt; õpetus
+        ütleb: kordus ainult erineva nurga alt või uuenemise pärast.</p>
+      </div>
+    </li>
+  </ol>
+
+  <div class="colophon">
+    <div>
+      <h2>Allikad selles vaates</h2>
+      <ul>
+        <li><a href="../00-kokkuvote-ja-top-ulesanded.md">Kaardistuse kokkuvõte ja top ülesanded</a></li>
+        <li><a href="../../protei-entities/INDEX.md">Entiteetide ja sündmuste indeks</a></li>
+        <li><a href="../01-sorm-pohi-lahtised-otsad.md">01 · SORM põhi — lahtised otsad</a></li>
+        <li><a href="../03-k81-lahtised-otsad-ja-terad.md">03 · K81 — lahtised otsad ja terad</a></li>
+        <li><a href="../05-otsimootorid-andmebaasid-uurimiskohad.md">05 · Otsimootorid ja andmebaasid</a></li>
+        <li><a href="../06-kogu-git-ingest-audit.md">06 · Kogu git ingest-audit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Lugemise reeglid</h2>
+      <p class="note">Fact / Likely / Theory / Logic-deduction on iga kirje
+      juures täpselt nii, nagu allikas neid kannab. „Ei leitud“ ei ole
+      lõppvastus. Kuupäev, mis on ebakindel, on märgitud ebakindlaks.
+      Isikunimesid, e-maile ja kontakte selles vaates ei ole.
+      See leht on privaatne uurimisvaade, mitte avalik kokkuvõte.</p>
+    </div>
+  </div>
+
+</div>
+<script>
+  (function(){
+    var buttons=document.querySelectorAll(".filters button");
+    var events=document.querySelectorAll("li.event");
+    buttons.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        buttons.forEach(function(b){b.setAttribute("aria-pressed","false")});
+        btn.setAttribute("aria-pressed","true");
+        var f=btn.getAttribute("data-filter");
+        events.forEach(function(ev){
+          ev.hidden = !(f==="all" || ev.getAttribute("data-layer")===f);
+        });
+      });
+    });
+  })();
+</script>
+<script src="entity-popup.js" defer></script>
+<script src="lisainfo.js" defer></script>
+<img src="log.php?leht=v2-ajajoon.html" width="1" height="1" alt="">
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fv2-ajajoon.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body>
+</html>

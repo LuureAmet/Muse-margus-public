@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>V3 Võrgustik — SORM/K81 — PRIVAATNE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e9e9e2;color:#141414;font-family:"Courier New",ui-monospace,monospace}
+.sheet{max-width:1440px;margin:0 auto;background:#f7f7f1;border-left:2px solid #141414;border-right:2px solid #141414}
+header{display:flex;justify-content:space-between;align-items:stretch;border-bottom:3px double #141414}
+h1{font-size:22px;margin:0;padding:16px 20px 4px;letter-spacing:1px}
+.sub{padding:0 20px 14px;font-size:12px}
+.stamp{border-left:2px solid #141414;color:#a00;font-weight:bold;font-size:20px;padding:18px 22px;letter-spacing:3px;text-align:center}
+.stamp small{display:block;color:#141414;font-size:10px;letter-spacing:1px;margin-top:4px}
+svg{width:100%;height:auto;display:block;border-bottom:2px solid #141414}
+.zone{font:700 12px "Courier New",monospace;fill:#666;text-anchor:middle;letter-spacing:2px}
+.node rect{fill:#fff;stroke:#141414;stroke-width:1.6}
+.node.core rect{stroke-width:2.6}
+.node.big rect{fill:#141414}
+.node.big .ntitle{fill:#fff} .node.big .nsub{fill:#ccc}
+.node.similar rect{fill:#efefea;stroke:#555}
+.node.building rect{fill:none;stroke-dasharray:7 5;stroke-width:2}
+.ntitle{font:700 14px "Courier New",monospace;fill:#141414;text-anchor:middle}
+.nsub{font:11px "Courier New",monospace;fill:#444;text-anchor:middle}
+.e-solid{stroke:#141414;stroke-width:2.2}
+.e-dash{stroke:#141414;stroke-width:1.6;stroke-dasharray:8 6}
+.e-red{stroke:#b00;stroke-width:1.2;stroke-dasharray:2 5}
+.e-grey{stroke:#888;stroke-width:1.2;stroke-dasharray:3 4}
+.xmark line{stroke:#b00;stroke-width:2.4}
+.elabel{font:10.5px "Courier New",monospace;fill:#333;text-anchor:middle;paint-order:stroke;stroke:#f7f7f1;stroke-width:3}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+.cols>div{padding:16px 20px;border-right:1px solid #141414;font-size:12.5px;line-height:1.55}
+.cols>div:last-child{border-right:none}
+h2{font-size:13px;letter-spacing:2px;border-bottom:1px solid #141414;padding-bottom:5px;margin:0 0 10px}
+table{border-collapse:collapse;width:100%} td{border-bottom:1px dotted #999;padding:4px 2px;vertical-align:top}
+.sw{display:inline-block;width:34px;border-top:3px solid #141414;vertical-align:middle;margin-right:8px}
+.sw.d{border-top-style:dashed} .sw.r{border-top:2px dotted #b00} .sw.g{border-top:2px dashed #888}
+.red{color:#b00;font-weight:bold}
+footer{border-top:3px double #141414;padding:10px 20px;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.cols>div{border-right:none;border-bottom:1px solid #141414}}
+<style>.kontekst{background:#fff8e6;border-left:4px solid #a00;padding:.8rem 1rem;margin:1rem 0;line-height:1.6}.kontekst h2{margin-top:0}</style></style><style>a{color:#7a0d0d}a:visited{color:#5a0808}a:hover{color:#a00}</style></head><body><div class="sheet">
+<header><div><h1>JOONIS V3 — VÕRGUSTIK: PROTEI / SORM / K81</h1>
+<div class="kontekst"><h2>Mida võrgustik näitab</h2><p>Võrgustik näitab, kes kellega seotud on: ettevõtted, inimesed, riigid ja tehnoloogiad ühe pildina. Pidev joon on dokumenteeritud seos, katkendjoon tõenäoline või teoreetiline seos turu ja konteksti põhjal, punane rist tähendab, et seost otsiti registritest ja arhiividest ning otsest linki ei leitud. Punane rist ei ole lõppotsus: sama klassi tootjad nagu Citadel, Nexign ja VAS Experts tegutsevad samal turul, müüvad samadele klientidele ja satuvad samadesse sanktsiooninimekirjadesse — see kontekstiline seos on olemas ka ilma omandilinkita, ja pilt näitab mõlemat ausalt eristatuna.</p></div>
+<div class="sub">Sõlmed ja seosed tõenduse järgi · allikas: sorm/protei-entities/INDEX.md, kaardistus 2026-12-22 · ainult firmad/organisatsioonid, inimeste nimesid ei ole</div></div>
+<div class="stamp">PRIVAATNE<small>MITTE AVALIK · 2026-12-22</small></div></header>
+<svg viewBox="0 0 1400 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SORM vorgustik">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#d8d8d0" stroke-width="0.5"/></pattern></defs>
+<rect x="0" y="0" width="1400" height="900" fill="url(#grid)"/>
+<text x="660" y="60" class="zone">TUUM</text>
+<text x="360" y="60" class="zone">EE / AD</text>
+<text x="1210" y="60" class="zone">SIMILAR-TECH — EI OLE PROTEI</text>
+<text x="430" y="860" class="zone">VASTASPOOLED</text>
+<text x="135" y="340" class="zone">HOONE</text>
+<line x1="360" y1="105" x2="360" y2="255" class="e-solid"/>
+<text x="360" y="170" class="elabel">100%</text>
+<line x1="660" y1="400" x2="360" y2="255" class="e-dash"/>
+<text x="510" y="317" class="elabel">tütar 2016-2022, nüüd?</text>
+<line x1="660" y1="400" x2="940" y2="235" class="e-solid"/>
+<text x="800" y="307" class="elabel">49%</text>
+<line x1="660" y1="400" x2="950" y2="435" class="e-dash"/>
+<text x="805" y="407" class="elabel">omand lõppes 2025-12-31?</text>
+<line x1="660" y1="400" x2="360" y2="520" class="e-dash"/>
+<text x="510" y="450" class="elabel">juriidiline seos tõestamata</text>
+<line x1="660" y1="400" x2="660" y2="625" class="e-solid"/>
+<text x="660" y="502" class="elabel">lab-test 2021</text>
+<line x1="660" y1="400" x2="320" y2="730" class="e-dash"/>
+<text x="490" y="555" class="elabel">SORM tarne tõestamata</text>
+<line x1="660" y1="400" x2="600" y2="790" class="e-solid"/>
+<text x="630" y="585" class="elabel">tarne Reported, enne 2019</text>
+<line x1="135" y1="430" x2="360" y2="255" class="e-dash"/>
+<text x="247" y="332" class="elabel">aadress FAKT / omanik LAHTINE</text>
+<line x1="660" y1="400" x2="1210" y2="140" class="e-red"/>
+<g class="xmark"><line x1="928" y1="263" x2="942" y2="277"/><line x1="928" y1="277" x2="942" y2="263"/></g>
+<text x="935" y="260" class="elabel">otsene link puudub, turuseos olemas</text>
+<line x1="660" y1="400" x2="1210" y2="285" class="e-red"/>
+<g class="xmark"><line x1="928" y1="335" x2="942" y2="349"/><line x1="928" y1="349" x2="942" y2="335"/></g>
+<text x="935" y="332" class="elabel">otsene link puudub, turuseos olemas</text>
+<line x1="660" y1="400" x2="1210" y2="430" class="e-red"/>
+<g class="xmark"><line x1="928" y1="408" x2="942" y2="422"/><line x1="928" y1="422" x2="942" y2="408"/></g>
+<text x="935" y="405" class="elabel">otsene link puudub, turuseos olemas</text>
+<line x1="660" y1="400" x2="1210" y2="575" class="e-red"/>
+<g class="xmark"><line x1="928" y1="480" x2="942" y2="494"/><line x1="928" y1="494" x2="942" y2="480"/></g>
+<text x="935" y="477" class="elabel">otsene link puudub, turuseos olemas</text>
+<line x1="660" y1="400" x2="1210" y2="720" class="e-red"/>
+<g class="xmark"><line x1="928" y1="553" x2="942" y2="567"/><line x1="928" y1="567" x2="942" y2="553"/></g>
+<text x="935" y="550" class="elabel">otsene link puudub, turuseos olemas</text>
+<line x1="940" y1="660" x2="1210" y2="575" class="e-solid"/>
+<line x1="940" y1="660" x2="660" y2="400" class="e-red"/>
+<g class="xmark"><line x1="793" y1="523" x2="807" y2="537"/><line x1="793" y1="537" x2="807" y2="523"/></g>
+<line x1="1210" y1="140" x2="1210" y2="575" class="e-grey"/>
+<text x="1210" y="347" class="elabel">EU trio 2026-07-13</text>
+<line x1="1210" y1="575" x2="1210" y2="720" class="e-grey"/>
+<text x="1210" y="637" class="elabel">koos loetletud</text>
+<line x1="1210" y1="285" x2="1210" y2="575" class="e-grey"/>
+<text x="1210" y="420" class="elabel">inimeste sild</text>
+<g class="node owner"><rect x="235" y="78" width="250" height="54"/>
+<text x="360" y="99" class="ntitle">COMUNITAT.TECH (AD)</text>
+<text x="360" y="117" class="nsub">100% omanik, al. 2022/2023</text>
+</g>
+<g class="node core"><rect x="235" y="225" width="250" height="60"/>
+<text x="360" y="249" class="ntitle">PROTEI EUROPA OÜ (EE)</text>
+<text x="360" y="267" class="nsub">reg 14162440 · käive 0 (2025)</text>
+</g>
+<g class="node core big"><rect x="525" y="364" width="270" height="72"/>
+<text x="660" y="394" class="ntitle">NTC PROTEI (RU)</text>
+<text x="660" y="412" class="nsub">emaettevõte · INN 7825483961</text>
+</g>
+<g class="node core"><rect x="825" y="205" width="230" height="60"/>
+<text x="940" y="229" class="ntitle">NEOS LLC (RU)</text>
+<text x="940" y="247" class="nsub">pühendatud SORM üksus</text>
+</g>
+<g class="node core"><rect x="825" y="405" width="250" height="60"/>
+<text x="950" y="429" class="ntitle">PROTEY SPETSTEHNIKA</text>
+<text x="950" y="447" class="nsub">riigi/MoD haru · OFAC+EU</text>
+</g>
+<g class="node partner"><rect x="235" y="493" width="250" height="54"/>
+<text x="360" y="514" class="ntitle">SILAT (JO/DE)</text>
+<text x="360" y="532" class="nsub">end. MENA nimi 2013-2017</text>
+</g>
+<g class="node partner"><rect x="545" y="598" width="230" height="54"/>
+<text x="660" y="619" class="ntitle">TENET (Kazan)</text>
+<text x="660" y="637" class="nsub">RBS-100 test Protei tuumal</text>
+</g>
+<g class="node counter"><rect x="205" y="703" width="230" height="54"/>
+<text x="320" y="724" class="ntitle">ETECSA (CU)</text>
+<text x="320" y="742" class="nsub">kontakt tõestatud</text>
+</g>
+<g class="node counter"><rect x="475" y="763" width="250" height="54"/>
+<text x="600" y="784" class="ntitle">NURSAT (KZ) †2019</text>
+<text x="600" y="802" class="nsub">ajalooline klient, Reported</text>
+</g>
+<g class="node building"><rect x="40" y="375" width="190" height="110"/>
+<text x="135" y="424" class="ntitle">KOPLI TN 81</text>
+<text x="135" y="442" class="nsub">hoone, Tallinn</text>
+<text x="135" y="455" class="nsub">ühikud 11/12 =</text>
+<text x="135" y="468" class="nsub">Protei Europa aadress</text>
+<text x="135" y="481" class="nsub">omanik: LAHTINE</text>
+</g>
+<g class="node similar"><rect x="1090" y="113" width="240" height="54"/>
+<text x="1210" y="134" class="ntitle">CITADEL</text>
+<text x="1210" y="152" class="nsub">SORM tegija, EU+OFAC</text>
+</g>
+<g class="node similar"><rect x="1090" y="258" width="240" height="54"/>
+<text x="1210" y="279" class="ntitle">NEXIGN</text>
+<text x="1210" y="297" class="nsub">ex Peter-Service, OFAC</text>
+</g>
+<g class="node similar"><rect x="1090" y="403" width="240" height="54"/>
+<text x="1210" y="424" class="ntitle">NTECHLAB / VISIONLABS</text>
+<text x="1210" y="442" class="nsub">näotuvastus, mitte SORM</text>
+</g>
+<g class="node similar"><rect x="1090" y="548" width="240" height="54"/>
+<text x="1210" y="569" class="ntitle">VAS EXPERTS</text>
+<text x="1210" y="587" class="nsub">DPI SKAT, EU entity 5</text>
+</g>
+<g class="node similar"><rect x="1090" y="693" width="240" height="54"/>
+<text x="1210" y="714" class="ntitle">NORSI-TRANS</text>
+<text x="1210" y="732" class="nsub">SORM tegija, EU entity 6</text>
+</g>
+<g class="node partner"><rect x="825" y="633" width="230" height="54"/>
+<text x="940" y="654" class="ntitle">ITGLOBAL.COM</text>
+<text x="940" y="672" class="nsub">VAS rahastus/edasimüük</text>
+</g>
+</svg>
+<div class="cols">
+<div><h2>LEGEND</h2>
+<p><span class="sw"></span><b>Tugev joon</b> — tõestatud seos (register/dokument).</p>
+<p><span class="sw d"></span><b>Katkendjoon</b> — Likely / tõestamata / ajalooline, vajab kinnitust.</p>
+<p><span class="sw r"></span><span class="red">X</span> <b>Punane</b> — seost otsitud registritest ja arhiividest, otsest linki ei leitud, kontekstiline seos samal turul on olemas. Aus tulemus koos meetodiga, mitte suletud küsimus.</p>
+<p><span class="sw g"></span><b>Hall</b> — koos loetletud / inimeste sild, mitte omandiseos.</p>
+<p>Katkendkast = hoone, mitte firma. † = likvideeritud.</p></div>
+<div><h2>MIDA JOONIS ÜTLEB</h2>
+<table>
+<tr><td>Tuum</td><td>NTC Protei keskel; NEOS 49% on ainus puhas SORM-üksus; Spetstekhnika omandi lõpp 2025-12-31 on lahtine võtmefakt.</td></tr>
+<tr><td>Eesti ots</td><td>Protei Europa omanik on Andorra firma, käive 0 (2025), oma SORM müük tõestamata. Fact: PROTEI EUROPA OÜ registreeritud aadress e-äriregistris on Kopli tn 81-11, Tallinn, sama aadress asutamisest 02.12.2016 kuni kehtiva kirjeni (allikas: https://ariregister.rik.ee/est/company/14162440). Aadress tõestab ainult juriidilist aadressi, mitte tegevust ega seadmeid; sisuline tegevus aadressil ja SORM pakkumine Eestis on avalikult tõestamata (Theory). Hoone omanik lahtine.</td></tr>
+<tr><td>Similar-tech</td><td>Citadel/Nexign/NtechLab/VAS/Norsi on sama klassi tegijad, <b>mitte Protei</b> — omandiseost ei leitud, kontekstiline seos samal turul olemas. Neid ei ühendata tuumaga.</td></tr>
+<tr><td>Kliendid</td><td>Nursat ajalooline (Reported), ETECSA kontakt tõestatud, tarne mitte.</td></tr>
+</table></div>
+<div><h2>LAHTISED OTSAD JOONISELT</h2>
+<table>
+<tr><td>1</td><td>Spetstekhnika omanik pärast 2025-12-31</td></tr>
+<tr><td>2</td><td>Kopli 81 ühikute 11/12 omanik (ainult Marguse ID-samm)</td></tr>
+<tr><td>3</td><td>Silat juriidiline seos Proteiga</td></tr>
+<tr><td>4</td><td>Protei Europa praegune seos NTC-ga</td></tr>
+<tr><td>5</td><td>ETECSA SORM tarne jah/ei</td></tr>
+<tr><td>6</td><td>Sanktsioonivormi kontroll pakina — enne seda "unlisted" ei kirjutata</td></tr>
+</table>
+<p>~111 lahtist otsa kokku: kaardistus-2026-12-22/00-kokkuvote.</p></div>
+</div>
+<footer><span>JOONIS V3/4 · VÕRGUSTIK · TEHNILINE VAADE</span><span>FACT / LIKELY / THEORY ERALDI · EI OLE ≠ EI OLE OLEMAS</span><span>PRIVAATNE — AVALIKUSTAMINE MARGUSE OTSUS</span></footer>
+</div><script src="entity-popup.js" defer></script>
+<script src="lisainfo.js" defer></script>
+<img src="log.php?leht=v3-vorgustik.html" width="1" height="1" alt="">
+<!-- suhtlus-vidin 2026-12-23: holjuv nupp vasakul, kiht peale, all link varuteeks -->
+<p style="text-align:center;margin:24px"><a href="/suhtlus.php?leht=%2FK81%2Fv3-vorgustik.html">Kommenteeri / saada materjale</a></p>
+<script src="/suhtlus-nupp.js"></script>
+</body></html>

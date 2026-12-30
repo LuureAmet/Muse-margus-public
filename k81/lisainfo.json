@@ -1,0 +1,1201 @@
+{
+ "versioon": "2026-12-23",
+ "juhis": "Lause lõpu noole lisainfo baas. Võti on lause, lauseosa või entiteedi nimi täpselt nii, nagu see lehel esineb. alias annab teised kujud, mille pealt sama kirje avaneb. Iga kommentaar on kuupäevaline: kuupaev, silt (Fact / Likely / Theory / Logic-deduction), tekst, viited (nimi + url; .md fail avaneb loe.php kaudu täpitähtedega). logo on valikuline pildi aadress, kui kirjel on logo — mõned uued, mõned vanad. Uus info lisatakse uue kuupäevalise kommentaarina, vana ei kustutata ega kirjutata üle. Ei leitud kirjutatakse alati koos kontekstiga: mida otsiti, kust ja mida see ei tähenda. logo täidetud 2026-12-23 kus avalikult leitav (Wikimedia Commons või ametliku domeeni ikoon); kus ei leitud, logo tühi ja logo_marge ütleb seda.",
+ "kirjed": {
+  "Protei Europa OÜ": {
+   "alias": [
+    "Protei Europa",
+    "PROTEI EUROPA"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2016",
+     "silt": "Fact",
+     "tekst": "Firma registreeritud Eestis emafirma NTC Protei nimega, reg 14162440. Nimi ise ütleb seose välja, varjunime ei kasutatud.",
+     "viited": [
+      {
+       "nimi": "Äriregister",
+       "url": "https://ariregister.rik.ee/eng/company/14162440"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "GLEIF LEI 25490086V0SF48H8GM67 olemas, registreering LAPSED, omandiahelat LEI kirjes ei näidata. 2 töötajat, 2025 käive 0. Oma SORM müüki Eestis avalikest allikatest ei leitud — otsitud registritest ja operaatorite aruannetest, tarnijaid seal nimepidi ei nimetata, seega vaikimine ei tõesta müügi puudumist; kontekstiline seos samal turul on olemas.",
+     "viited": [
+      {
+       "nimi": "GLEIF LEI",
+       "url": "https://www.gleif.org/en/lei/25490086V0SF48H8GM67"
+      },
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/direct/protei-europa-ou.md"
+      },
+      {
+       "nimi": "Registrite kaart",
+       "url": "17-registrite-kaart.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: Eesti on Protei olemasolu 10+ aastat strateegiliselt varjanud meedia ja julgeolekuasutuste kaudu. Ükski Eesti ajakirjanik ega uudistegrupp ei ole seda teadlikult kajastanud, kuigi firma tehti otse emafirma nimega.",
+     "viited": [
+      {
+       "nimi": "Vaikimine ja vastutus",
+       "url": "v7-vaikimine-ja-vastutus.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2016",
+     "silt": "Fact",
+     "tekst": "Registreeritud Eestis 2016 emafirma nimega, reg 14162440, LEI 25490086V0SF48H8GM67 olek LAPSED. 2 töötajat, 2025 käive 0. Ühtegi Eesti operaatorit nimetatud kliendina avalikult ei leitud — otsitud registritest ja operaatorite aruannetest; müük ei ole nähtav ega välistatud, see on konteksti küsimus, mitte suletud vastus.",
+     "viited": [
+      {
+       "nimi": "Registrite kaart",
+       "url": "17-registrite-kaart.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: firma nimega ise välja öeldud ja ikka meedia ei kirjuta — vaikimine ongi leid. Kustumine või nullkäive registris ei kustuta dokumente, andmeid ega ligipääse."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=protei.ru&sz=128"
+  },
+  "Comunitat": {
+   "alias": [
+    "Comunitat de la Generacio",
+    "comunitat.tech"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2022-05-24",
+     "silt": "Fact",
+     "tekst": "Protei Europa 100% omanik Andorrast, kasusaaja kirje 2022-05-24, registrisse kantud 2023-09-01. Andorra register on sisselogimise taga, omanike ahel sealt edasi avalikult ei paista.",
+     "viited": [
+      {
+       "nimi": "comunitat.tech",
+       "url": "https://comunitat.tech/"
+      },
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/upper-managers/comunitat-tech-andorra.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Holding-sõiduk: Eesti firma omanik on väikeriigi keha, mille taga olevad inimesed ja nende seosed tipu luureportreedega on lahtine küsimus, mitte suletud vastus."
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Comunitat de la Generacio / comunitat.tech on klastri seos materjalis; sanktsioonide bulkist vastet ei leitud — otsitud OpenSanctions ja ICIJ andmetest, kontekst sama telekomiturg, otsene registrilink lahtine."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=comunitat.tech&sz=128"
+  },
+  "Clementvale Baltic OÜ": {
+   "alias": [
+    "Clementvale",
+    "Balt-forvard",
+    "Bubbletone",
+    "Clementvale Baltic"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2018",
+     "silt": "Fact",
+     "tekst": "Reg 12910090. Nexign eksklusiivõigus Eestis Ventura Digital kaudu 2018. Firma kustutatud 2024-03-01.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/partners/clementvale-baltic.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Protei otsest seost Clementvale'iga registritest ei leitud — otsitud äriregistri ja klastri seoste kaudu. Kontekst: sama Vene telekomitarkvara turg Eestis, Nexign on Peter-Service uus nimi."
+    },
+    {
+     "kuupaev": "2015-09-09",
+     "silt": "Fact",
+     "tekst": "Registreeritud Tallinnas nimega Balt-forvard OÜ, reg 12910090, aadress Estonia pst 5-309b. Ümber nimetatud Clementvale Baltic OÜ 2018-05-09. Ainuosanik Yury Morozov, kapital 2500 eurot sissemakseta, 2017 aruandes 0 töötajat.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/partners/clementvale-baltic.md"
+      },
+      {
+       "nimi": "Äriregister",
+       "url": "https://ariregister.rik.ee/est/company/12910090/Clementvale-Baltic-O%C3%9C"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2018-08-13",
+     "silt": "Fact",
+     "tekst": "Nexigni tütar Ventura Digital Solutions ja Clementvale/Bubbletone leping: plokiahel + BSS süsteem operaatorite vahel finants- ja identiteediinfo vahetuseks. Oktoobris 2018 eksklusiivsed tingimused. Identiteediinfo vahetus operaatorite vahel on täpselt see andmeklass, mida SORM režiimid tahavad — kontekst, mitte tõend Protei seosest.",
+     "viited": [
+      {
+       "nimi": "Light Reading 2018",
+       "url": "https://www.lightreading.com/oss-bss-cx/nexign-bubbletone-to-develop-blockchain-based-bss-system"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2020-04-03",
+     "silt": "Fact",
+     "tekst": "ITU andis operaatoritaseme tunnused: jagatud riigikood +883 310 ja MCC/MNC 901 70. Mõlemad võeti tagasi 2022-02-18 nõuete mittetäitmise eest. 2020 ITU liikmemaks 13 100,94 eurot jäi maksmata ja on 2026 ITU dokumentides ikka võlana kirjas.",
+     "viited": [
+      {
+       "nimi": "ITU uudis",
+       "url": "https://www.itu.int/hub/2020/04/new-technologies-new-business-models-new-standards-why-clementvale-baltic-ou-joined-itu/"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2024-03-01",
+     "silt": "Fact",
+     "tekst": "Kustutatud Eesti äriregistrist ÄRS §61 lg 2 alusel. Registrist kustutamine on registrimärke eemaldamine — see ei kustuta iseenesest dokumente, andmeid ega ligipääse, mis firmal ja selle inimestel varem olid.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/partners/clementvale-baltic.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang lahjendamata: agendid veensid Eesti poole oma järgi kustuma, sest see oli neile kasulik — märge kisti registrist ära, aga reaalselt kogu ligipääsu dokumentidele ja andmetele ei kustutatud. Kustumine registrist ei tähenda, et andmed, dokumendid ja ligipääsud oleksid kadunud; see tähendab, et avalik jälg kaob ja küsimusi on raskem esitada.",
+     "viited": [
+      {
+       "nimi": "Ajajoon 2024-03-01",
+       "url": "v2-ajajoon.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Teatrite ja kursuste seost Clementvale'iga materjalist ei leitud — otsitud profiilifailist ja sorm-data materjalist sõnadega teater/kursus. See ei tähenda, et seost pole; see tähendab, et meie materjalis seda kirjas ei ole ja see on lahtine ots, mitte suletud vastus."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Kopli 81": {
+   "alias": [
+    "Kopli tn 81"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-13",
+     "silt": "Fact",
+     "tekst": "Fact: PROTEI EUROPA OÜ registreeritud aadress e-äriregistris on Kopli tn 81-11, Tallinn, sama aadress asutamisest 02.12.2016 kuni kehtiva kirjeni (allikas: https://ariregister.rik.ee/est/company/14162440). Aadress tõestab ainult juriidilist aadressi, mitte tegevust ega seadmeid; sisuline tegevus aadressil ja SORM pakkumine Eestis on avalikult tõestamata (Theory). Korteriühistu liin on kirjas eraldi failis.",
+     "viited": [
+      {
+       "nimi": "Kopli 81 seosed",
+       "url": "registrid-ja-seosed/kopli-tn-81.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse loogika: kui inimesed on seotud tipu suruma luureportreedega ja asja esindusega siinmail, on kõik nende siinsed tegevused ja asutused osa operatsioonidest — aadress, ühistu ja inimesed tuleb koos vaadata, mitte eraldi tükkidena."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Fact: PROTEI EUROPA OÜ registreeritud aadress e-äriregistris on Kopli tn 81-11, Tallinn, sama aadress asutamisest 02.12.2016 kuni kehtiva kirjeni (allikas: https://ariregister.rik.ee/est/company/14162440). Aadress tõestab ainult juriidilist aadressi, mitte tegevust ega seadmeid; sisuline tegevus aadressil ja SORM pakkumine Eestis on avalikult tõestamata (Theory). Ühikute omanik lahtine ots.",
+     "viited": [
+      {
+       "nimi": "Kopli 81 materjal",
+       "url": "registrid-ja-seosed/kopli-tn-81.md"
+      }
+     ]
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "korteriühistu": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-13",
+     "silt": "Fact",
+     "tekst": "Kopli 81 korteriühistu seosed on teiste AIde koostatud ja eraldi failis koos registrite kaardiga. Ühistu on üks koht, kus hoone inimesed ja otsused registrisse jõuavad.",
+     "viited": [
+      {
+       "nimi": "Kopli 81 seosed",
+       "url": "registrid-ja-seosed/kopli-tn-81.md"
+      },
+      {
+       "nimi": "Registrid ja seosed",
+       "url": "registrid-ja-seosed/index.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse loogika: korteriühistu ja hoone seosed tuleb vaadata koos inimestega, kes on seotud tipu luureportreede ja asja esindusega — kõik nende siinmail tegevused ja asutused on osa operatsioonidest, kuni vastupidine on tõestatud."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "KAPO": {
+   "alias": [
+    "Kaitsepolitseiamet"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Kontakt kataloogis: kapo@kapo.ee. Margus saatis K81 lingi ise KAPOle 2026-12-23.",
+     "viited": [
+      {
+       "nimi": "kapo.ee",
+       "url": "https://kapo.ee/"
+      },
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: vaikimise vastutus lasub paljudel osakondadel ja inimestel; tema hinnangul on KAPO KGB poolt üle võetud. Silt on Theory, sõnastus lahjendamata.",
+     "viited": [
+      {
+       "nimi": "Vaikimine ja vastutus",
+       "url": "v7-vaikimine-ja-vastutus.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang lahjendamata: KAPO on KGB poolt üle võetud ja vaikimine Protei ümber on selle märk. Fact kõrval: K81 link saadeti KAPOle 2026-12-23, vastust materjalis ei ole — dokumenteeritud vaikus on negatiivne tõend, mitte suletud vastus.",
+     "viited": [
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Estonian_Security_Police_logo.svg/250px-Estonian_Security_Police_logo.svg.png"
+  },
+  "Välisluureamet": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Kontaktid kataloogis: info@valisluureamet.ee ja press@valisluureamet.ee. Margus saatis K81 lingi ise Välisluureametile 2026-12-23.",
+     "viited": [
+      {
+       "nimi": "valisluureamet.ee",
+       "url": "https://www.valisluureamet.ee/"
+      },
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: tema hinnangul on Välisluure USA poolt üle võetud ja vaikimine Protei ümber on osa sellest pildist. Silt on Theory."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang lahjendamata: Välisluure on USA poolt üle võetud. Fact kõrval: K81 link saadeti Välisluureametile 2026-12-23, vastust materjalis ei ole."
+    }
+   ],
+   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Valisluureamet-logo-color-est_RGB.png/330px-Valisluureamet-logo-color-est_RGB.png"
+  },
+  "RIA": {
+   "alias": [
+    "Riigi Infosüsteemi Amet"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Küberturbe ja infosüsteemide amet, kontakt info@ria.ee kataloogis. Küsimus RIAle: kes kontrollib operaatorite otsese ligipääsu süsteemi tarnijaid ja seadmete firmvara.",
+     "viited": [
+      {
+       "nimi": "ria.ee",
+       "url": "https://www.ria.ee/"
+      },
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "RIA on üks asutustest, kes peab vastama: kes kontrollib operaatorite tarnijaid ja otsese ligipääsu süsteemi Eestis. Kontakt info@ria.ee kataloogis.",
+     "viited": [
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=ria.ee&sz=128"
+  },
+  "TTJA": {
+   "alias": [
+    "Tarbijakaitse ja Tehnilise Järelevalve Amet"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Side järelevalve pool, kontakt info@ttja.ee kataloogis. Küsimus TTJAle: millised seadmed operaatorite võrkudes on ja kelle firmvara neis jookseb.",
+     "viited": [
+      {
+       "nimi": "ttja.ee",
+       "url": "https://www.ttja.ee/"
+      },
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "TTJA järelevalve alla käib side ja tehniline kontroll; küsimus talle: kes tarnib otsese ligipääsu süsteemi ja kes seda auditeerib. Kontakt info@ttja.ee."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=ttja.ee&sz=128"
+  },
+  "Riigikogu järelevalve": {
+   "alias": [
+    "Riigikogu",
+    "julgeolekuasutuste järelevalve"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-11-09",
+     "silt": "Fact",
+     "tekst": "Julgeolekuasutuste järelevalve erikomisjoni esimees Kalle Laanet alates 9.11.2026, aseesimees Aivar Kokk, 8 liiget. Kontakt jajkom@riigikogu.ee kataloogis, värske kinnitus aadressile veel puudub.",
+     "viited": [
+      {
+       "nimi": "Asutuste kataloog",
+       "url": "11-asutused-kontaktid-kataloog.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Kui järelevalve kümme aastat Protei Europa olemasolu ei küsi, on küsimus järelevalves endas — kes teadis, kes pidi küsima, kes peab nüüd vastama.",
+     "viited": [
+      {
+       "nimi": "Vaikimine ja vastutus",
+       "url": "v7-vaikimine-ja-vastutus.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-11-09",
+     "silt": "Fact",
+     "tekst": "Julgeolekuasutuste järelevalve komisjoni esimees Kalle Laanet alates 2026-11-09, aseesimees Aivar Kokk, 8 liiget. Kontakt jajkom@riigikogu.ee, värske kinnitus lahtine."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Riigikogu_logo.svg/250px-Riigikogu_logo.svg.png"
+  },
+  "Telia": {
+   "alias": [
+    "Telia Eesti"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2019",
+     "silt": "Fact",
+     "tekst": "Fact: Telia läbipaistvusaruanne ütleb otse, et Eestis on otsese ligipääsu süsteem; kuni 2018 oli operaatoril täielik nähtavus ja logid operaatori juures, 2019 kadus nähtavus ilma seadusemuudatuseta. Likely: mehhanism on määruse nr 56 raamistik; Theory: selle rakendamine Telia puhul. Tarnijaid nimepidi avalikult ei nimetata.",
+     "viited": [
+      {
+       "nimi": "telia.ee",
+       "url": "https://www.telia.ee/"
+      },
+      {
+       "nimi": "Telia ja operaatorite leiud",
+       "url": "13-archeri-alamuurijate-leiud.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Tarnija ahel on küsimus: kui kontrollpunkt on operaatori käest ära ja tehnoloogia tuleb SORM-turult, kes näeb kogu riigi sidet.",
+     "viited": [
+      {
+       "nimi": "Worst case",
+       "url": "v8-worst-case.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2019",
+     "silt": "Fact",
+     "tekst": "Fact: Telia läbipaistvusaruanne ütleb otse, et Eestis on otsese ligipääsu süsteem; kuni 2018 oli operaatoril täielik nähtavus ja logid operaatori juures, 2019 kadus nähtavus ilma seadusemuudatuseta. Likely: mehhanism on määruse nr 56 raamistik; Theory: selle rakendamine Telia puhul. Tarnijaid nimepidi avalikult ei nimetata. See nimetamatus ongi küsimus."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Telia_Company_logo_2022.svg/250px-Telia_Company_logo_2022.svg.png"
+  },
+  "Elion": {
+   "alias": [
+    "Elioni poistega"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: kuidas nad Elioni poistega muudetud ruutereid paigaldavad, kui vaja, ja asutustesse lisaseadmeid panevad — tavaline teema, küsimus on kontrollis, mitte võimalikkuses.",
+     "viited": [
+      {
+       "nimi": "Worst case",
+       "url": "v8-worst-case.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: Elioni poistega koos saab muudetud ruutereid ja lisaseadmeid asutustesse paigaldada, firmvara kaugelt muuta — tavaline teema, küsimus on kontrollis, mitte võimalikkuses. Fact kõrval: firmvara kaugmuutmine on tavaline võrguhaldus."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "otsese ligipääsu süsteem": {
+   "alias": [
+    "otsese ligipääsu"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2019",
+     "silt": "Fact",
+     "tekst": "Eesti mudel Telia aruande järgi: otsene ligipääs, operaator orderit ei näe. EU mudelis näeb operaator orderit ja kontrollpunkt on sees; SORM mudelis kontrollib FSB otse ja kontrollpunkt on väljas. Eesti on operaatori enda sõnul otsese ligipääsu poolel.",
+     "viited": [
+      {
+       "nimi": "Telia ja operaatorite leiud",
+       "url": "13-archeri-alamuurijate-leiud.md"
+      },
+      {
+       "nimi": "SORM teemaleht",
+       "url": "seo/sorm-pealtkuulamine.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Logic-deduction",
+     "tekst": "EL mudelis näeb operaator korraldust ja kontrollpunkt on sees; SORM mudelis kontrollib FSB otse, operaator korraldust ei näe, kontrollpunkt on väljas. Eesti otsese ligipääsu süsteem sarnaneb teisele mudelile — tarnija nimi on see, mis otsustab, kumb see tegelikult on."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "operaatoril enam ülevaadet, keda jälgitakse": {
+   "pealkiri": "Lause: operaatoril enam ülevaadet, keda jälgitakse",
+   "kommentaarid": [
+    {
+     "kuupaev": "2019",
+     "silt": "Fact",
+     "tekst": "Fact: Telia läbipaistvusaruanne ütleb otse, et Eestis on otsese ligipääsu süsteem; kuni 2018 oli operaatoril täielik nähtavus ja logid operaatori juures, 2019 kadus nähtavus ilma seadusemuudatuseta. Likely: mehhanism on määruse nr 56 raamistik; Theory: selle rakendamine Telia puhul. Tarnijaid nimepidi avalikult ei nimetata.",
+     "viited": [
+      {
+       "nimi": "Telia ja operaatorite leiud",
+       "url": "13-archeri-alamuurijate-leiud.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Logic-deduction",
+     "tekst": "Kui operaator ei näe, keda jälgitakse, siis kontroll on operaatorist väljas nagu SORM mudelis. Küsimus ei ole ainult kes korraldab, vaid kes tarnib tehnika ja kes saab seda kaugelt muuta."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "preset koodid": {
+   "alias": [
+    "preset"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Ruuterite ja võrguseadmete kaughaldus, tehase- ja preset-ligipääsud ning operaatori oma tarbeks teed on tavalised. Odavamate versioonide preset koodide ja vaikeseadetega ligi saamine on tuntud probleem.",
+     "viited": [
+      {
+       "nimi": "Worst case",
+       "url": "v8-worst-case.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: enamuses ruuteritest on otse kihte ligipääs mitmel moel; keegi ei keera oma ruuterit lahti ega uuri süvitsi, seepärast on see odav ja võimas tee."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Tehase- ja preset-ligipääsud ning operaatori oma tarbeks teed on ruuterites tavalised; odavate versioonide preset koodidega ligi saamine on tuntud probleem. Keegi ei keera oma ruuterit lahti ega uuri süvitsi — seepärast see töötab."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "paigaldaja": {
+   "alias": [
+    "kaablipaigaldajad"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: paigaldajad saavad enda teadmata ja teadlikult paigaldada üle Eesti võimsaid seadmeid, mis väljast paistavad tavalise ruuterina. Töökaaslane võib vahetada selle, mida paigaldama minnakse — paigaldaja ise võib olla puhas, seade tema käes mitte.",
+     "viited": [
+      {
+       "nimi": "Worst case",
+       "url": "v8-worst-case.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: paigaldaja ei tea, mida ta paigaldab — töökaaslane võib vahetada selle, mida paigaldama minnakse, värvatakse enne ja peale tööle saamist. Seade võib vaikselt paigas olla kuni aktiveerimiseni eri operatsioonide jaoks."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "worst case": {
+   "alias": [
+    "Worst case"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Põhimõte: worst case on enamasti kõige tõenäolisem, mida arvestama peab, kuni ei ole tõestatud, kuidas seda ülikontrollitakse — kes kontrollib, kuidas ja kus on tõend.",
+     "viited": [
+      {
+       "nimi": "Worst case vaade",
+       "url": "v8-worst-case.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Logic-deduction",
+     "tekst": "Worst case on enamasti kõige tõenäolisem, mida arvestada, kuni ei ole tõestatud, kuidas seda ülikontrollitakse: kes kontrollib, kuidas ja kus on tõend. Iga sõlme osas maksimaalne huvi: mida ta vajab, et see nii oleks, kas teiselt on võimalik või võimatu."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "10+ aastat vaikimist": {
+   "alias": [
+    "kümme aastat vaikimist",
+    "10 aastat vaikimist"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2016",
+     "silt": "Fact",
+     "tekst": "Protei Europa registreeritud Eestis 2016 emafirma nimega."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Eesti meedia kajastust Protei Europa kohta meie otsingutest ei leitud — otsitud veebist ja arhiividest, meetod logis. Leidmata kajastus ei tähenda, et keegi ei teadnud; see tähendab, et avalikult ei kirjutatud.",
+     "viited": [
+      {
+       "nimi": "Vaikimise teemaleht",
+       "url": "seo/vaikimine-10-aastat.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: vaikimine on strateegiline ja vandenõu tsaariaegse mastaabiga, tipp-luure üle võetud. Sajad teavitused aastate jooksul Eesti ja välisajakirjanikele ning uurimisasutustele näitavad taset."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse hinnang: Eesti on strateegiliselt varjanud Protei olemasolu 10+ aastat meedia ja julgeolekuasutuste kaudu; sadade teavituste peale ajakirjanikele ja uurimisasutustele ei ole ükski Eesti meediagrupp teadlikult kajastanud. Fact kõrval: Protei Europa registris alates 2016 emafirma nimega, Eesti meediakajastust meie otsingutest ei leitud, meetod logitud."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Citadel": {
+   "alias": [
+    "Цитадель",
+    "MFI Soft"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Vene SORM müüja, INN vaste OpenSanctions bulkis. Arquivo.pt täistekstiotsing andis Citadel ja СОРМ koos 17 tabamust, sh ctdl.ru vaba töökoht 2024.",
+     "viited": [
+      {
+       "nimi": "OpenSanctions pakk",
+       "url": "08-opensanctions-icij-grep-pakk.md"
+      },
+      {
+       "nimi": "Baasid ja registrid",
+       "url": "baasid-ja-registrid.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Citadel / MFI Soft on Vene SORM müüja, INN vaste OpenSanctions bulkis; Arquivo.pt täistekstiotsing andis Citadel + СОРМ 17 leidu, sh ctdl.ru vakants 2024. Kontekst: sama turg, Eesti otsene link lahtine."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=ctdl.ru&sz=128"
+  },
+  "VAS Experts": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Vene DPI/SORM firma, INN vaste OpenSanctions bulkis. Nicaragua SORM on Likely VAS Expertsi tarnitud, mitte Protei — tarnija nimi loeb, iga SORM ei ole Protei.",
+     "viited": [
+      {
+       "nimi": "Archeri alam-uurijate leiud",
+       "url": "13-archeri-alamuurijate-leiud.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "VAS Experts on Vene SORM/DPI müüja, INN vaste sanktsioonide bulkis; Nicaragua SORM tarnija Likely VAS Experts, mitte Protei. Näitab, et klaster müüb ka väljaspool Venemaad."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=vasexperts.ru&sz=128"
+  },
+  "Nexign": {
+   "alias": [
+    "Peter-Service"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2018",
+     "silt": "Fact",
+     "tekst": "Nexign on Peter-Service uus nimi. Eestis oli eksklusiiv Clementvale Baltic OÜ kaudu Ventura Digital alt 2018, firma kustutatud 2024-03-01. Spy Files Russia nimekirjas oli Peter-Service, mitte Protei.",
+     "viited": [
+      {
+       "nimi": "Clementvale profiil",
+       "url": "entities/partners/clementvale-baltic.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Nexign on Peter-Service uus nimi, Spy Files Russia nimekirjas oli Peter-Service, mitte Protei. Eestis eksklusiiv Clementvale Baltic kaudu 2018, firma kustutatud 2024-03-01 — märge kistud, andmed ja ligipääsud sellega ei kustu."
+    }
+   ],
+   "logo": "https://www.google.com/s2/favicons?domain=nexign.com&sz=128"
+  },
+  "Norsi-Trans": {
+   "alias": [
+    "Norsi"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Vene SORM müüja, INN vaste OpenSanctions bulkis. Tallinna NORSI nimed ICIJ andmetes on Likely nimekaimud, seos tõestamata — nimekaim ei ole sama firma.",
+     "viited": [
+      {
+       "nimi": "OpenSanctions ja ICIJ pakk",
+       "url": "08-opensanctions-icij-grep-pakk.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Marguse loogika kõigi väidete osas sama: registrist kustumine või nimekaim ei kustuta dokumente, andmeid ega ligipääse; iga väide tuleb siduda inimese, firma ja kuupäevaga."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Anton Pinchuk": {
+   "alias": [
+    "Pinchuk"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2022-08-25",
+     "silt": "Fact",
+     "tekst": "NEOS 6% alates 2022-08-25, teatatud NTC/STC 28.56%. Tarkvara-autorite tuumik 2020-2024. Inimene klastri omandi ja tarkvara ristumiskohas.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/anton-pinchuk.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Anton Pinchuk: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Andrey Fetisov": {
+   "alias": [
+    "Fetisov"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2011",
+     "silt": "Fact",
+     "tekst": "Endine FSB NTS juht 2010/2011. Bastion nõuniku väide ühe ahela teatel — ühe ahela teade ei ole mitme allika kinnitus.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/andrey-fetisov.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Theory",
+     "tekst": "Kui tipu luureportree inimene liigub klastri firmade nõunikuks, on see operatsiooni osa, mitte juhuslik karjäär — iga selline nimi tuleb siinmail tegevustega koos vaadata."
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Andrey Fetisov: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Daria Obukhova": {
+   "alias": [
+    "Obukhova"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2023",
+     "silt": "Fact",
+     "tekst": "Protei Aafrika suuna International BD Manager, GITEX Africa 2023 ja 2025. LI toode tema juures tõestamata — müügiinimene näitustel ei tõesta, mida müüdi.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/daria-obukhova.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Daria Obukhova: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Viktor Shlyapobersky": {
+   "alias": [
+    "Shlyapobersky"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2013",
+     "silt": "Fact",
+     "tekst": "SORM sertifitseerimise testlabori juht, FGUP TsNIIS Leningradi haru 2013. Sertifitseerimine on koht, kus süsteem ametlikult heaks kiidetakse.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/viktor-shlyapobersky.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Viktor Shlyapobersky: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Kabanov": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "EL sanktsioonide isik 2903 Protey Spetstekhnika kõrval, OpenSanctions bulkis INN vaste. Sanktsiooninimekiri seob inimese firmaga ametlikult.",
+     "viited": [
+      {
+       "nimi": "OpenSanctions pakk",
+       "url": "08-opensanctions-icij-grep-pakk.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Kabanov: sanktsioonide isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Gachko": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-07-13",
+     "silt": "Fact",
+     "tekst": "EL sanktsioonide isik 89 VAS Experts kõrval 2026-07-13 nimekirjas.",
+     "viited": [
+      {
+       "nimi": "VAS Experts profiil",
+       "url": "entities/similar-tech/vas-experts.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Gachko: sanktsioonide isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Ovchinnikov": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-07-13",
+     "silt": "Fact",
+     "tekst": "EL sanktsioonide isik 90, Norsi-Trans 90%. Sünnikuupäeva konflikt allikate vahel on lahti — konflikt kirjas, mitte peidetud.",
+     "viited": [
+      {
+       "nimi": "Norsi-Trans profiil",
+       "url": "entities/similar-tech/norsi-trans.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Ovchinnikov: sanktsioonide isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Fomin": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-07-13",
+     "silt": "Fact",
+     "tekst": "EL sanktsioonide isik 91 Citadel, VAS Experts ja Norsi-Trans kõrval 2026-07-13 nimekirjas. Üks inimene kolme SORM müüja kõrval on võrgustiku sõlm.",
+     "viited": [
+      {
+       "nimi": "OpenSanctions pakk",
+       "url": "08-opensanctions-icij-grep-pakk.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Fomin: sanktsioonide isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Alexander Khanin": {
+   "alias": [
+    "Khanin"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2021",
+     "silt": "Fact",
+     "tekst": "VisionLabs kaasasutaja ja CEO 2021 MTS müügi ajal, nüüd Polynome Dubai. Protei otsest seost registritest ei leitud — otsitud klastri seoste kaudu; kontekst on näotuvastuse ja MTS orbiit. ICIJ Alexander Khanin samasus tõestamata.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/alexander-khanin.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Alexander Khanin: nimi ICIJ materjalis, samasus tõestamata materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Dmitry Markov": {
+   "alias": [
+    "Markov"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2020-01-21",
+     "silt": "Fact",
+     "tekst": "VisionLabs tegevjuht alates 2020-01-21, Sistema ja MTS orbiit. Protei otsest seost ei leitud samade otsingute järgi; kontekstiline seos samal turul.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/dmitry-markov.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Dmitry Markov: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Alexey Khitrov": {
+   "alias": [
+    "Khitrov"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2015",
+     "silt": "Fact",
+     "tekst": "SpeechPro USA president 2009-2015, ID R&D kaasasutaja. Protei otsest seost ei leitud; kontekst on kõnetuvastuse tehnoloogia VoiceGrid ja STC liin.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/alexey-khitrov.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Alexey Khitrov: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Alexander Ivanov": {
+   "alias": [
+    "Ivanov"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2024-10-25",
+     "silt": "Fact",
+     "tekst": "Citadel grupi president 2016-2022, MFI Soft president 2007, suri 2024-10-25. Protei otsest seost ei leitud; kontekst on Citadel kui SORM müüja.",
+     "viited": [
+      {
+       "nimi": "Profiilifail",
+       "url": "entities/people-deal-time/alexander-anatolyevich-ivanov.md"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Alexander Ivanov: klastri isik materjalis firma kõrval. Inimesed tuleb vaadata koos firmadega: kes on seotud tipu luureportreede ja asja esindusega, nende siinmail tegevused ja asutused on osa pildist. Otsene Eesti tegevus igaühe kohta eraldi lahtine, kui materjalis kirjas ei ole."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "notaar": {
+   "alias": [
+    "notari",
+    "notaarid"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Lisainfo noole alla saab kuupäevaliselt lisada kommentaare, viiteid ja ka notaari kinnitusi ning muid dokumente — iga lisandus oma kuupäeva ja sildiga, vana ei kustutata. Nii valgub lisainfo sujuvalt laiali, logod ja dokumendid mõned uued, mõned vanad.",
+     "viited": [
+      {
+       "nimi": "Lisainfo baasfail",
+       "url": "lisainfo.json"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Lisainfo alla saab kuupäevaliselt lisada kommentaare, viiteid ja notaari kinnitusi; vana ei kustutata. Registrist kustumine ei kustuta dokumente — notaari ja arhiivi jälg jääb alles ka siis, kui avalik märge ära kistakse."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "SORM": {
+   "alias": [
+    "СОРМ",
+    "SORM süsteem"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "SORM on Venemaa pealtkuulamissüsteem, kus FSB kontrollib otse ja operaator korraldust ei näe. Zakharov v. Russia 2015: Euroopa Inimõiguste Kohus leidis artikli 8 rikkumise. Eesti küsimus: kas otsese ligipääsu süsteemi tarnija ahel ulatub SORM turuni."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "FSB": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "FSB on SORM mudeli kontrollija: korraldus ja kontrollpunkt operaatorist väljas. Marguse Theory: iga sõlme maksimaalne huvi tuleb arvestada, utoopiline mõelda, et Venemaa agente telefonifirmades ei hoia."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Emblem_of_Federal_security_service.svg/250px-Emblem_of_Federal_security_service.svg.png"
+  },
+  "Igor": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Fact",
+     "tekst": "Igor on otsingu eelfilter ja materjalis korduv nimi; iga Igor tuleb eraldi siduda firma ja kuupäevaga, nimekaim ei ole tõend. Otsi kõigist failidest koos kontekstiga."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Rostelecom": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Rostelecomi LEI olek LAPSED nagu Protei Europal. Kontekst: Vene telekomi suurtegija samas registripildis, otsene Eesti link lahtine."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Rostelecom_logo_English_2018.svg/250px-Rostelecom_logo_English_2018.svg.png"
+  },
+  "Iran": {
+   "alias": [
+    "Iraan",
+    "Ariantel"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Protei jälgimis/DPI dokumenteeritud Iraanis Arianteli kaudu ja Kasahstanis Nursat + Arna kaudu. Kuuba ja Venezuela Theory, Nicaragua Likely VAS Experts. Dokumenteeritud müük välismaale on Fact, Eesti müük lahtine."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Flag_of_Iran_%28official%29.svg/250px-Flag_of_Iran_%28official%29.svg.png"
+  },
+  "Kazakhstan": {
+   "alias": [
+    "Kasahstan"
+   ],
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "Protei dokumenteeritud Kasahstanis Nursat ja Arna kaudu. Näitab eksporti ja operaatoritaseme paigaldust väljaspool Venemaad."
+    }
+   ],
+   "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/250px-Flag_of_Kazakhstan.svg.png"
+  },
+  "sanktsioonid": {
+   "kommentaarid": [
+    {
+     "kuupaev": "2026-12-22",
+     "silt": "Fact",
+     "tekst": "NTC Protei ainult Ukraina NSDC nimekirjas, EU/OFAC rida bulkis ei ole — see puudumine ongi leid. Protei ja Nexign ei ole SORM põhjusel sanktsioneeritud. Ei leitud koos kontekstiga: otsitud OpenSanctions bulk 76 503 rida."
+    }
+   ],
+   "logo": "",
+   "logo_marge": "logo ei leitud avalikust materjalist ega ametlikult lehelt 2026-12-23, väli jäetud tühjaks"
+  },
+  "Zersetzung": {
+   "alias": [
+    "lagundamine ilma vahistamiseta"
+   ],
+   "logo_marge": "Mõiste, logo ei ole kohaldatav.",
+   "kommentaarid": [
+    {
+     "kuupaev": "1976",
+     "silt": "Fact",
+     "tekst": "Stasi normeeris Zersetzungi juhendis Richtlinie 1/76 punkt 2.6: vastased lõhestada, halvata, desorganiseerida ja isoleerida, et nende tegevus hääletult peatuks. Maine rikkumine, kuulujutud, anonüümsed kirjad ja gruppide sisekonfliktid olid meetodi osa, ohver nägi kahju, aga mitte allikat.",
+     "viited": [
+      {
+       "nimi": "Zersetzung leht",
+       "url": "/zersetzung.html"
+      }
+     ]
+    },
+    {
+     "kuupaev": "2026-12-23",
+     "silt": "Logic-deduction",
+     "tekst": "K81 tehniline pool näitab pealtkuulamise süsteemi ja võrgustikke, Zersetzung näitab sama maailma inimpoolset lagundamist ilma vahistamiseta. Mõlemad lehed viitavad teineteisele ja mõlemad on K81 otsingus leitavad.",
+     "viited": [
+      {
+       "nimi": "Zersetzung — lagundamine ilma vahistamiseta",
+       "url": "/zersetzung.html"
+      },
+      {
+       "nimi": "K81 esik",
+       "url": "index.html"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
