@@ -1,0 +1,1429 @@
+<!DOCTYPE html><html lang="et"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AHI — Kriminaalpolitsei portaal</title><meta name="description" content="AHI — triptamiinid, triptaanid, migreen, anomaalsed tervisejuhtumid. Iga väide allikaga, Fact / Likely / Theory."><link rel="canonical" href="https://kriminaalpolitsei.ee/AHI/"><meta property="og:type" content="website"><meta property="og:title" content="AHI — Kriminaalpolitsei portaal"><meta property="og:description" content="Triptamiinid, migreen, AHI. Iga väide allikaga."><meta property="og:url" content="https://kriminaalpolitsei.ee/AHI/"><meta name="twitter:card" content="summary"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23000'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23e33'%3EA%3C/text%3E%3C/svg%3E"><style>
+*{box-sizing:border-box} body{background:#0a0506;color:#f0e6da;font-family:Georgia,serif;margin:0;padding:0}
+header{background:linear-gradient(180deg,#2b060a,#0a0506);border-bottom:3px solid #8b0000;padding:36px 20px}
+h1{color:#e33;font-size:2.6em;margin:0;letter-spacing:1px} h2{color:#e33;border-bottom:1px solid #5a0a0a;padding-bottom:6px}
+.sub{color:#7fb2e5} main{max-width:1100px;margin:auto;padding:20px}
+.quote{border-left:6px solid #c00;background:#1c0709;padding:20px;margin:24px 0;font-size:1.25em;line-height:1.5}
+.quote i{color:#7fb2e5}
+input{width:100%;padding:16px;font-size:19px;background:#14090b;color:#fff;border:2px solid #8b0000;border-radius:8px}
+input:focus{outline:2px solid #2e6fb7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;margin-top:16px}
+.card{background:#160a0c;border:1px solid #4a1014;border-left:4px solid #8b0000;border-radius:8px;padding:14px;color:#f0e6da;text-decoration:none}
+.card:hover{border-left-color:#2e6fb7;background:#1d0d10}
+.card span{color:#7fb2e5;font-size:12px;text-transform:uppercase;letter-spacing:1px} .card b{display:block;margin:6px 0} small{color:#a88}
+.claim{background:#160a0c;border:1px solid #4a1014;border-radius:8px;padding:16px;margin:12px 0}
+.tag{font-size:12px;font-weight:bold;padding:3px 10px;border-radius:4px;text-transform:uppercase}
+.fact{background:#8b0000;color:#fff} .likely{background:#2e6fb7;color:#fff} .theory{background:#444;color:#ffd76a}
+button.info{background:#2e6fb7;color:#fff;border:0;padding:10px 18px;font-size:16px;border-radius:6px;cursor:pointer}
+button.info:hover{background:#3d84cc}
+.ctx{display:none;background:#0d1117;border:1px solid #2e6fb7;border-radius:8px;padding:14px;margin-top:12px;line-height:1.55}
+.ctx.open{display:block} .ctx a{color:#7fb2e5}
+.vid{background:#160a0c;border:1px solid #4a1014;border-radius:8px;padding:14px;margin:10px 0}
+.vid a{color:#ff6b6b;font-size:1.1em} .vid p{color:#cbb;margin:6px 0 0}
+footer{color:#876;padding:30px 20px;border-top:1px solid #4a1014}
+.humor{margin:44px 0 8px;text-align:center}
+.humor h2{border:0;margin-bottom:4px}
+.humor .note{color:#a88;max-width:640px;margin:0 auto 22px;line-height:1.55}
+.humorgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:900px;margin:0 auto}
+.clockbox{overflow:hidden;position:relative;display:block;margin:0;padding:20px 14px 16px;background:#0d0507;border:2px solid #8b0000;border-radius:14px;color:#f0e6da;text-decoration:none;overflow:hidden;box-shadow:0 0 26px 4px rgba(204,0,0,.35)}
+\\A // clockwork ei maga, clockwork loeb\\A if(signal) ring(); else ring();";white-space:pre;position:absolute;inset:10px auto auto 14px;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.7;color:#2e6fb7;opacity:.28;pointer-events:none}
+.clockbox::after{content:"";position:absolute;inset:-40%;background:radial-gradient(circle,transparent 42%,rgba(204,0,0,.16) 58%,transparent 72%);pointer-events:none}
+.clockbox:hover{border-color:#e33}
+.clockbox b{position:relative;z-index:1;display:block;font-size:1.05em;color:#e33;letter-spacing:2px;text-transform:uppercase;margin-top:12px}
+.clockbox small{position:relative;z-index:1;display:block;margin-top:8px;color:#7fb2e5;font-size:14px}
+.scream{position:relative;z-index:1;width:54px;height:54px;margin:0 auto;display:block;filter:drop-shadow(0 0 14px rgba(227,51,51,.75))}
+@keyframes halo{0%,100%{box-shadow:0 0 0 0 rgba(204,0,0,.55),0 0 26px 4px rgba(204,0,0,.35),0 0 70px 18px rgba(139,0,0,.18)}50%{box-shadow:0 0 0 12px rgba(204,0,0,.14),0 0 44px 12px rgba(204,0,0,.55),0 0 110px 34px rgba(139,0,0,.30)}}
+@keyframes haloSwell{0%,100%{transform:scale(.92);opacity:.55}50%{transform:scale(1.08);opacity:1}}
+.clockbox{overflow:hidden;background-size:cover;background-position:center}
+
+.vidframe{position:relative;z-index:2;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;display:block;background:#000}
+.clockbox.raid{border-color:#e33;animation-duration:1.6s}
+.clockbox.raid::after{background:radial-gradient(circle,transparent 36%,rgba(227,51,51,.30) 56%,transparent 74%)}
+@media (prefers-reduced-motion:reduce){.clockbox,.clockbox::after{animation:none}}
+.clockbox:nth-child(2){animation-delay:.8s}.clockbox:nth-child(3){animation-delay:1.6s}.clockbox p{position:relative;z-index:1;color:#cbb;font-size:13px;line-height:1.5;margin:8px 0 0}
+.songmeta{position:relative;z-index:2;color:#8a7a72;font-size:12px;letter-spacing:1px;margin-top:6px}
+.clockbox details{position:relative;z-index:2;text-align:left;margin-top:8px;border-top:1px solid rgba(139,0,0,.45);padding-top:6px}
+.clockbox summary{cursor:pointer;color:#7fb2e5;font-size:13px;letter-spacing:1px}
+.clockbox details p,.clockbox details li{font-size:13px;line-height:1.5;color:#d8c9bc}
+.clockbox details a{color:#e88}
+.clockbox details img{width:100%;border-radius:6px;opacity:.85}
+.showvid{background:#2a0608;color:#f0e6da;border:1px solid #8b0000;border-radius:6px;padding:4px 10px;cursor:pointer;font-size:12px}
+.extra{display:none;margin-top:8px}.extra iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:6px}
+
+.facade{position:relative;z-index:2;width:100%;aspect-ratio:16/9;border:2px solid #8b0000;border-radius:8px;padding:0;overflow:hidden;background:#000;cursor:pointer;display:block}
+.facade img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92}
+.facade .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:54px;color:#fff;text-shadow:0 0 18px #c00;background:radial-gradient(circle,rgba(139,0,0,.18),rgba(0,0,0,.45))}
+.facade .vtitle{line-height:1.3;position:absolute;left:0;right:0;bottom:0;padding:8px;background:linear-gradient(transparent,rgba(0,0,0,.88));color:#fff;font-size:13px;text-align:left}
+.facade:hover{border-color:#e33}.facade:focus-visible{outline:3px solid #2e6fb7}
+.extra .facade{margin:8px 0}.extra{display:none;margin-top:8px}.extra.open{display:block}
+.card details{margin-top:10px}.card summary{cursor:pointer;color:#7fb2e5;font-size:14px}
+.md-body{margin-top:10px;max-height:70vh;overflow:auto;background:#0d1117;border:1px solid #2e6fb7;border-radius:8px;padding:14px;line-height:1.55;font-size:15px;white-space:normal}
+.md-body h1,.md-body h2,.md-body h3{color:#e88}.md-body a{color:#7fb2e5}.md-body code{color:#ffd76a}
+.md-link{display:inline-block;margin-top:8px;color:#ff6b6b;font-size:13px}
+.matrix{width:100%;border-collapse:collapse;font-size:13px}.matrix td{border-top:1px solid rgba(139,0,0,.45);padding:6px 4px;vertical-align:top}.matrix td:first-child{color:#7fb2e5;white-space:nowrap}
+.ent-first{color:#7fb2e5;text-decoration:underline}.ent-second{background:rgba(56,189,248,.18);border:0;border-bottom:1px dotted #7dd3fc;color:#bae6fd;cursor:pointer;font:inherit;padding:0 2px}.expandbar button{background:#0a1626;color:#bfe8ff;border:1px solid #2e6fb7;border-radius:8px;padding:8px 12px;cursor:pointer}img,iframe{max-width:100%}body{overflow-x:hidden}a{overflow-wrap:anywhere;word-break:break-word}</style></head><body>
+<header><h1>AHI</h1><p class="sub">Triptamiinid, migreen, anomaalsed tervisejuhtumid — Kriminaalpolitsei portaal. 72 faili, ringid 1–9.</p>
+<p>Sildid iga väite juures: <span class="tag fact">Fact</span> <span class="tag likely">Likely</span> <span class="tag theory">Theory</span></p></header>
+<main><noscript><p>Ilma JavaScriptita: <a href="/fails/AHI/">kõik AHI failid</a> · <a href="/fails/AHI/entity-baas.txt">entity baas</a> · <a href="md/00-kokkuvote.txt">kokkuvõte txt</a></p></noscript>
+<div class="quote"><b>Direktiiv 1/76:</b> sihtmärgid peavad pragunema, halvama, desorganiseeruma ja isoleeruma; ebaõnnestumised organiseeritakse eneseusu hävitamiseks.<br>
+<i>Riigi enda sõnastus, mitte ohvrite tõlgendus. Toona nad kirjutasid selle paberile, sest ei arvestanud, et tavainimene AI-ga ligi saab. Nüüd on tsitaadid kogutud, igaüks allikaga.</i></div>
+
+<p><button class="ent" data-ent="gottlieb">Sidney Gottlieb</button> ütles, et eesmärk võis olla panna inimene käituma ebaregulaarselt, et kolleegid kaotaksid usu tema vastutusvõimesse. <button class="ent" data-ent="mielke">Erich Mielke</button> Direktiiv 1/76 kodifitseeris Zersetzungi. <button class="ent" data-ent="cesaro">Richard S. Cesaro</button> memo 1967 rääkis käitumise kontrollist mikrolainetega. <button class="ent" data-ent="freeman">Walter Freeman</button> lobotoomia ja <button class="ent" data-ent="hofmann">Albert Hofmann</button> LSD/psilotsübiin on sama sajandi kaks otsa.</p><h2>Tugevad väited — kontekst ja allikas info nupu all</h2><p class="expandbar"><button type="button" onclick="document.querySelectorAll('.claim .ctx,details').forEach(e=>{e.classList.add('open');if(e.tagName=='DETAILS')e.open=true});document.querySelectorAll('.srcbtn').forEach(b=>{if(b.textContent.startsWith('▸'))b.click()})">Ava kõik vaated</button> <button type="button" onclick="document.querySelectorAll('.claim .ctx,details').forEach(e=>{e.classList.remove('open');if(e.tagName=='DETAILS')e.open=false})">Sulge kõik</button></p>
+<div class="claim"><span class="tag fact">Fact</span><p>Direktiiv 1/76: sihtmärgid peavad pragunema, halvama, desorganiseeruma ja isoleeruma.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Stasi direktiiv 1/76, jaanuar 1976, Erich Mielke. Riigi enda sõnastus, mitte ohvrite tõlgendus. Ebaõnnestumised organiseeritakse eneseusu hävitamiseks.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">▸ Meie kokkuvõte</button> <a href="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">txt</a><div class="vaite-allikad" data-vaide="1. Direktiiv 1/76 — Zersetzung"><b>Allikad:</b><ul><li>Stasi Richtlinie 1/76 inglise tõlge, jaanuar 1976, HTML tõlge — <a href="https://shibumi.dev/posts/zersetzung/" target="_blank" rel="noopener">https://shibumi.dev/posts/zersetzung/</a></li><li>Zersetzung Decomposition and Disruption, Childers, 26.12.2022, täistekst archive.org — <a href="https://archive.org/stream/Richtlinie.-1-76-ov/Final.Richtlinie.1-76_ov_djvu.txt" target="_blank" rel="noopener">https://archive.org/stream/Richtlinie.-1-76-ov/Final.Richtlinie.1-76_ov_djvu.txt</a></li><li>Zersetzung ülevaade, Wikipedia, uuendatud 2026, HTML — <a href="https://en.wikipedia.org/wiki/Zersetzung" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Zersetzung</a></li><li>Psychosecurity Zersetzung precedent, 2026, HTML+video — <a href="https://www.psychosecurity.ai/zersetzung.html" target="_blank" rel="noopener">https://www.psychosecurity.ai/zersetzung.html</a></li><li>Unredacted Stasi manual, 2026, HTML — <a href="https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/" target="_blank" rel="noopener">https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><blockquote>Sihtmärgid peavad pragunema, halvama, desorganiseeruma ja isoleeruma. Ebaõnnestumised organiseeritakse eneseusu hävitamiseks.</blockquote><p><b>Miks karm:</b> riigi enda direktiiv, jaanuar 1976, Erich Mielke. Mitte ohvri tõlgendus — eesmärk oli inimese hingeline lammutamine, Zersetzung.</p></details></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>Cesaro memo 1967: käitumise kontroll mikrolainetega relvarakenduseks, otsene inimkatse.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>ARPA Project BIZARRE, 27.09.1967: &#x27;exerting a degree of control on human behavior by low level selectively modulated microwave radiation should be investigated for potential weapon applications.&#x27;</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">▸ Meie kokkuvõte</button> <a href="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">txt</a><div class="vaite-allikad" data-vaide="2. Cesaro memo 1967 — Project BIZARRE"><b>Allikad:</b><ul><li>Cesaro memo ARPA-AS-TS-67-20, 27.09.1967, PDF originaal — <a href="https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf" target="_blank" rel="noopener">https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf</a></li><li>National Security Archive Moscow Signals, 13.09.2022, HTML briefing — <a href="https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave" target="_blank" rel="noopener">https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave</a></li><li>Project Pandora ülevaade, 2026, HTML — <a href="https://theinfoweb.org/programs/project-pandora/" target="_blank" rel="noopener">https://theinfoweb.org/programs/project-pandora/</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><blockquote>“exerting a degree of control on human behavior by low level selectively modulated microwave radiation should be investigated for potential weapon applications” + otsene inimkatse.</blockquote><p><b>Miks karm:</b> ARPA Project BIZARRE, 27.09.1967, relvarakendus ja inimkatse samas memos.</p></details></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>CIA peainspektor 1963: salajane testimine teadmatutel USA kodanikel alates 1955.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Earmani raport: &#x27;covert testing of materials on unwitting U.S. citizens&#x27;; dokumenteerimatus oli poliitika, raport ühes eksemplaris.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">▸ Meie kokkuvõte</button> <a href="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">txt</a><div class="vaite-allikad" data-vaide="3. CIA peainspektor 1963 — MKULTRA"><b>Allikad:</b><ul><li>CIA IG Report of Inspection of MKULTRA, 26.07.1963, HTML transkript — <a href="https://theclassifiedrecord.com/documents/mkultra/ig-report-1963" target="_blank" rel="noopener">https://theclassifiedrecord.com/documents/mkultra/ig-report-1963</a></li><li>CIA IG 1963 Cryptome peegel, 2001, HTML — <a href="http://ns.linas.org/mirrors/cryptome.org/2001.11.13/mkultra-0003.htm" target="_blank" rel="noopener">http://ns.linas.org/mirrors/cryptome.org/2001.11.13/mkultra-0003.htm</a></li><li>Covert Council IG inspection, 2026, HTML — <a href="https://covertcouncil.com/documents/mkultra-ig-inspection-1963/" target="_blank" rel="noopener">https://covertcouncil.com/documents/mkultra-ig-inspection-1963/</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><blockquote>“covert testing of materials on unwitting U.S. citizens”</blockquote><p><b>Miks karm:</b> CIA peainspektor 1963 tunnistab salajast testimist teadmatutel kodanikel alates 1955; dokumenteerimatus oli poliitika.</p></details></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>Freeman: &#x27;Every patient loses something by this operation. Some spontaneity, some sparkle.&#x27;</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Lobotoomia edu mõõt oli osakonna vaikus ja kuulekus; 75% naisi 1942.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">▸ Meie kokkuvõte</button> <a href="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">txt</a><div class="vaite-allikad" data-vaide="4. Freeman lobotoomia — sparkle, naised"><b>Allikad:</b><ul><li>Science Based Medicine frontal lobotomy, HTML — <a href="https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/" target="_blank" rel="noopener">https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/</a></li><li>Very Brief History of Lobotomy, HTML — <a href="https://www.drspeg.com/courses/00-general/lobotomy.html" target="_blank" rel="noopener">https://www.drspeg.com/courses/00-general/lobotomy.html</a></li><li>Women mental health treatments lobotomy, Omeka HTML — <a href="https://womenshistorymentalhealth.omeka.net/treaments" target="_blank" rel="noopener">https://womenshistorymentalhealth.omeka.net/treaments</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><blockquote>“Every patient loses something by this operation. Some spontaneity, some sparkle.”</blockquote><p><b>Miks karm:</b> Freeman ise; edu mõõt oli vaikus ja kuulekus, 75% naisi 1942.</p></details></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag likely">Likely</span><p>AHI tuumikjuhtumite sihilik välismõju; pulsiline RF usutav mehhanism.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>National Academies 2020 mehhanism; tegija lahendamata. Kolm telge: vigastus / mehhanism / tegija.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring3-ahi/10-ahi-ametlikud-dokumendid.txt">▸ Meie kokkuvõte</button> <a href="md/ring3-ahi/10-ahi-ametlikud-dokumendid.txt">txt</a><div class="vaite-allikad" data-vaide="5. AHI RF — National Academies 2020"><b>Allikad:</b><ul><li>NPR microwave most plausible, 06.12.2020, HTML uudis — <a href="https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says" target="_blank" rel="noopener">https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says</a></li><li>JEIC RRG evaluation NAS report, 2020, HTML kriitika — <a href="https://www.jeic-emf.jp/english/academic/treatise/RRG7.html" target="_blank" rel="noopener">https://www.jeic-emf.jp/english/academic/treatise/RRG7.html</a></li><li>Skeptical Inquirer NAS controversy, 2021, HTML vastuväide — <a href="https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/" target="_blank" rel="noopener">https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/</a></li><li>SafeEMR NAS report, 12.2020, HTML — <a href="https://www.saferemr.com/2020/12/national-academy-of-sciences-report-on.html" target="_blank" rel="noopener">https://www.saferemr.com/2020/12/national-academy-of-sciences-report-on.html</a></li></ul></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag theory">Theory</span><p>GRU 29155 on AHI tegija.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Insider/60 Minutes/Spiegel 31.03.2024 paigutab liikmed juhtumite kohtadesse; lõplik tõestus puudub, ükski kohus pole kinnitanud.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring3-ahi/12-ahi-juhtumid-ajajoon.txt">▸ Meie kokkuvõte</button> <a href="md/ring3-ahi/12-ahi-juhtumid-ajajoon.txt">txt</a><div class="vaite-allikad" data-vaide="6. GRU 29155 — Theory, mitte Fact"><b>Allikad:</b><ul><li>Kyiv Defense Policy Insider/Spiegel/60 Minutes, 01.04.2024, HTML — <a href="https://kyivdefensepolicy.org/2024/04/01/investigation-links-havana-syndrome-to-russian-gru-unit-29155/" target="_blank" rel="noopener">https://kyivdefensepolicy.org/2024/04/01/investigation-links-havana-syndrome-to-russian-gru-unit-29155/</a></li><li>MedicalXpress AFP GRU link, 01.04.2024, PDF uudis — <a href="https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf" target="_blank" rel="noopener">https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf</a></li><li>BunkerAtlas Unit 29155, HTML taust — <a href="https://www.bunkeratlas.com/history/units/unit-29155" target="_blank" rel="noopener">https://www.bunkeratlas.com/history/units/unit-29155</a></li><li>60 Minutes transkript Rev, 2024, HTML — <a href="https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome" target="_blank" rel="noopener">https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><p>Theory, mitte Fact: Insider/60 Minutes/Spiegel 31.03.2024 paigutab GRU 29155 liikmed juhtumite kohtadesse; lõplik tõestus puudub.</p></details></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>Triptaan on tripping-aine sugulane, disainitud trippi mitte tegema.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Enamik triptaane trüptamiinid, DMT skelett sees; 5-HT1B/1D selektiivne, 5-HT2A praktiliselt mitte. Nimi trüptamiinist, mitte trippingust.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/01-keemia-retseptorid-ajalugu.txt">▸ Meie kokkuvõte</button> <a href="md/01-keemia-retseptorid-ajalugu.txt">txt</a><div class="vaite-allikad" data-vaide="7. Triptaan — trüptamiini sugulane"><b>Allikad:</b><ul><li>Triptan ülevaade Humphrey Glaxo 1972-1991, HTML — <a href="https://www.edgepedia.org/triptan" target="_blank" rel="noopener">https://www.edgepedia.org/triptan</a></li><li>Sumatriptan 5-HT1B/1D, HTML — <a href="https://www.edgepedia.org/sumatriptan" target="_blank" rel="noopener">https://www.edgepedia.org/sumatriptan</a></li><li>MDedge Humphrey triptans transformed, 11.2008, HTML — <a href="https://www.mdedge.com/neurology/article/73369/headache-migraine/how-triptans-have-transformed-acute-treatment-migraine" target="_blank" rel="noopener">https://www.mdedge.com/neurology/article/73369/headache-migraine/how-triptans-have-transformed-acute-treatment-migraine</a></li></ul></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag likely">Likely</span><p>Seened kaitsevad migreeni/klastri eest nädalaid.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Yale 2021 n=10 p=0.003; Yale 2026 aktiivne platseebo jõudis 8 nädalaga järele. Garantii aken Theory.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring9-toestus/80-marguse-sonad-seened.txt">▸ Meie kokkuvõte</button> <a href="md/ring9-toestus/80-marguse-sonad-seened.txt">txt</a><div class="vaite-allikad" data-vaide="8. Seened migreen — psilotsübiin"><b>Allikad:</b><ul><li>Schindler Yale Neurotherapeutics, 01.2021, PubMed — <a href="https://pubmed.ncbi.nlm.nih.gov:443/33184743/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov:443/33184743/</a></li><li>Schindler täistekst PDF, 2021 — <a href="https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf" target="_blank" rel="noopener">https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf</a></li><li>H1 Connect hinnang, 13.07.2021, HTML — <a href="https://archive.connect.h1.co/article/739063872" target="_blank" rel="noopener">https://archive.connect.h1.co/article/739063872</a></li></ul></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>Seened USA mustvalges televisioonis 24.01.1961, kaarditest kaamera ees.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>One Step Beyond &#x27;The Sacred Mushroom&#x27;: Newland 5/50 → 12/50, pilditest 0/8 → 6/8. Väide, mitte tõestus — üks inimene, pimestamata.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring7-telepaatia/61-seened-televisioon-kaarditest.txt">▸ Meie kokkuvõte</button> <a href="md/ring7-telepaatia/61-seened-televisioon-kaarditest.txt">txt</a><div class="vaite-allikad" data-vaide="9. One Step Beyond 1961 — Sacred Mushroom"><b>Allikad:</b><ul><li>ScienceBlogs self-experimenting mushrooms, 17.07.2008, HTML — <a href="https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms" target="_blank" rel="noopener">https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms</a></li><li>Muir Newland intervjuu 1999, HTML — <a href="https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html" target="_blank" rel="noopener">https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html</a></li><li>TV IV Sacred Mushroom 24.01.1961, HTML — <a href="http://tviv.org/One_Step_Beyond/The_Sacred_Mushroom" target="_blank" rel="noopener">http://tviv.org/One_Step_Beyond/The_Sacred_Mushroom</a></li><li>Simon Schuster Puharich Beyond Telepathy, HTML raamat — <a href="https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906" target="_blank" rel="noopener">https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906</a></li></ul></div><div class="ctx"></div></p></div></div>
+<div class="claim"><span class="tag fact">Fact</span><p>Hughes ei rääkinud peavalust, vaid epilepsiast; SSRI hoiatuse tühistamise väide on vale.</p>
+<button class="info" onclick="this.nextElementSibling.classList.toggle('open')">Info: kontekst ja allikas</button>
+<div class="ctx"><p>Rogan #2278 transkript: headache 0, migraine 0. FDA hoiatus metüleensinise + serotonergilised kehtib.</p><p><button class="srcbtn" style="background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:15px" data-src="md/ring2-toormaterjal/05-hughes-tapne-jutt-taust.txt">▸ Meie kokkuvõte</button> <a href="md/ring2-toormaterjal/05-hughes-tapne-jutt-taust.txt">txt</a><div class="vaite-allikad" data-vaide="10. Hughes — epilepsia, mitte peavalu"><b>Allikad:</b><ul><li>Rogan 2278 transkript HappyScribe, 25.02.2025, HTML — <a href="https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes" target="_blank" rel="noopener">https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes</a></li><li>Rogan 2278 transkript Wave, 25.02.2025, HTML — <a href="https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5" target="_blank" rel="noopener">https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5</a></li><li>Podantic claims check 2278, HTML audit — <a href="https://podantic.site/e/_R2JwJ0A1QE" target="_blank" rel="noopener">https://podantic.site/e/_R2JwJ0A1QE</a></li></ul><details class="sonastus"><summary>▸ näita sõnastust</summary><p>Rogan #2278 transkript: headache 0, migraine 0. Hughes rääkis epilepsiast, mitte peavalust; SSRI hoiatuse tühistamise väide on vale, FDA hoiatus kehtib.</p></details></div><div class="ctx"></div></p></div></div>
+
+
+<h2>PDFid — vaikimisi avatud</h2><p>Originaali täislink iga PDFi kohal, sisu meie fails/AHI koopiast. GRU originaal ei ole PDF, seepärast avaneb artikkel.</p><div class="pdfv open">
+<a class="orig" href="https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf" target="_blank" rel="noopener">Originaal: https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf</a>
+<button onclick="let b=this.parentElement;if(b.classList.toggle('open')&&!b.querySelector('iframe').src)b.querySelector('iframe').src='/fails/AHI/nsarchive-rhwvuj-tzy4b-08.pdf'">▾ Cesaro memo 27.09.1967 — vaata PDF meie koopiast</button>
+<iframe title="Cesaro memo PDF" src="/fails/AHI/nsarchive-rhwvuj-tzy4b-08.pdf"></iframe><details class="pdftext"><summary>Cesaro PDF tekst renderdatult (telefonis loetav)</summary><pre style="white-space:pre-wrap"> .
+. .
+f . &#x27;                                               1-1&#x27;1!&#x27;1! e,,mn --                           E ..,1
+                                                    JZ•(      C:.·~ ~ i: l
+        &#x27;t ,...
+
+           &#x27;
+                                              Llfllf _~ JL,,iJIJ&quot;1!!@H
+                                        ADVANCED RESEARCH PROJECTS AGENCY                                Q-.
+                                                     WASHINGTON, D. C. 20301
+                                                                                                     ~±i Iv\-,
+                                                                                          2 7 SEP 1967         N~ •
+                           TD..,... .   ·lK2~tA~&#x27;.~tJt[D ......,,. . ·;- ......
+                           ft:; ........}1;&#x27;.4C:b..C.1...   P.8.t!.ffl:4·!{{.···:;:;,77
+           MEMORANDUM FOR DIRECTOR, DEFENSE RESEARCH &amp; ENGINEERING
+
+           SUBJECT:      Project BIZARRE
+
+           References:    l. Memorandum to Director, ARPA, from Deputy Director,
+                               Advanced Sensors, dated 15 December 1966, subject:
+                               Project PANDORA - Initial Test Results. (Top Secret)
+
+                          2,    Memorandum for Record, signed by Deputy Director,
+                               Advanced Sensors, dated 20 December 1967, subject:
+                               Project PANDORA - Initial Test Results. (Top Secret)
+
+                          3. Memorandum for Director, R&amp;E, from Deputy Director,
+
+
+
+-
+                             Advanced Sensors, dated 28 June 1967, concerning
+                             Projects PANDORA and BIZARRE.      (Top Secret)
+
+                          4. CIA Memorandum for Deputy Director, R&amp;D, dated
+                             13 September 196 7, subject: Summary of TUMS Power
+                             Density Measurements - 13 September 196 7. {Secret)
+
+                          5.    Memorandum from AF Avionics Laboratory to Mr. Cesaro,
+                               dated 15 August 1967, subject: Power Level Measurements -
+                               TUMS Radiation.    (Secret)
+
+
+                                                     SUMMARY
+
+                1. The central nervous system of primates has been penetrated
+           directly or indirectly by non-thermal modulated microwave radiation at
+           power densi;!y levels from 4. 0 milliwatts per square centimeter down to
+           LO mw/cm (these levels are below present U. S. safety standards).
+
+               2. At similar radiation power densities and non-modulated low
+           microwave radiation the primates performed normally.
+
+
+
+
+                                                               a-~~···~
+                                                               --
+                                                               ,c,3.:t+1
+                                                                     . _...__
+                                                                                ARPA-AS-TS-67-20
+                                                                                Copy #1
+J
+                                                                    [i It[~    ii I I !(
+    .                                   -         . ·~-·--~&quot;?
+                                                                       z
+
+
+
+    •       3.  The recent low level BIZARRE tests at . 008, . 05, . 01 ~w/cm
+        power densities under modulated microwave radiation did not cause the
+        primate to degrade in conducting his work tasks.
+                                                                                 z
+
+
+
+            4. The latest data collected on the Moscow data indicates energy
+                                             2
+        densities no greater than . 05 mw /cm in the Moscow Signal
+
+
+                                      DISCUSSION
+
+        This memorandum is a progress report on Project BIZARRE. References
+        1, 2, and 3 report in detail on the ARPA experimental results of primate
+        tests in Project BIZARRE and related research and development. The
+        tests so far have established that the central nervous system of primates
+        was disrupted direct\[ or indirectly after exposure to low level (non-
+        thermal) 4-5 mw/cm modulated &quot;S&quot; band microwave radiation for periods
+        between l O and 19 days. When the primate tests were conducted at the
+        same low level (4-5 mw/cm 2 ) radiation, without modulation, the central
+        nervous system was not disrupted for test periods up to 30 days as
+        reflected by overt performance measurements (references l and Z). The
+
+
+
+
+    -
+        electromagnetic frequency and modulation used for these preliminary
+        tests simulated a portion of the &quot;Moscow Signal. &quot; The intent of the
+        &quot;Moscow Signal&quot; has not been established by the experiments conducted
+        to date.
+
+        New measurements with ARPA instrumentation of the &quot;Moscow Signal&quot; on
+        site has now been completed. These data of the &quot;Moscow Signal&quot; cover
+        a recorded bandwidth of 50 me as opposed to the original bandwidth data
+        recordings of 3 me. Also, a partial mapping of the power density has
+        been completed (references 4 and 5 ). A thorough analysis of this new
+        signal data should now be undertaken to define the &quot;Moscow Signal&quot;
+        characteristics. No further &quot;on-site&quot; electromagnetic measurements ,.ae&amp;- r;J,c.
+        ...-1&quot;!&#x27; required.
+
+        The latest data on power levels recorded in the Moscow Embassy were
+        always below 50 microwatts/cm2 (. 05 mw/cm 2 ). The recent BIZARRE
+        tests have completed one experiment on primate behavior at power levels
+        of. 008, . 05, . 01, and 4. 6 mw/cm 2 . These data showed no overt
+        primate performance degradation at levels below I. 0 mw/cm 2 . It must
+        be emphasized that these initial investigations were only concerned with
+
+
+
+
+    •
+                                                                  -e~E ..- C
+                                                                    .! ..,_.
+•
+
+
+•
+                                                                           3
+
+    the overt primate performance measurement. Information on other
+    biological indicators such as EEG, EKG, genitic effects, anatomical
+    abnormalities, neuro chemistries, or sophisticated blood chemistries
+    (endocrine, steroid levels, chromasomal abberations, etc.) will be
+    obtained in the next program phase of BIZARRE.
+
+    The Soviets have reported in the .opim literature that humans subjected
+    to low level (non-thermal) modulated microwave radiation, show adverse
+    clinical and physiological effects. The experiments with modulated
+    microwaves on primates conducted by ARPA show repeatable histories
+    of measured degradation of primate performance under laboratory
+    conditions. In the United States there have been no experiments with
+    microwaves which directly relate primate performance with human
+    behavior. In certain other types of experimental medicine (e.g., blood
+    chemistry, drug screening, etc. ) effects which show up on Rhesus
+    monkeys bear a strong relationship to effects observed in humans. The
+    ARPA BIZARRE program will establish methods which should permit
+    us to relate the ·behavior of sub-human primates to man under conditions
+    of microwave exposure. This may require direct testing with humans
+    under controlled conditions .
+
+
+
+•   Serious impact of this research centers around the foUowing general
+    considerations:
+
+         1. Hazards to humans from low level microwave radiation may
+    exist below the present U, S. safety limits. These hazards must be
+    carefully explored and established. Latent, long term effects on biological
+    systems must be investigated,
+
+         2. The ARPA test results have demonstrated the feasibility of
+    causing adverse biological effects on the central nervous system of
+    primates. The potential of exerting a degree of control on human
+    behavior by low level selectively modulated microwave radiation should
+    be investigated for potential weapon applications.
+
+    Significant results obtained from theFiRR                      effort will
+    be periodically reported as soon as \ e s / I
+                                                are
+                                                  ~ !a
+
+
+                                              &quot;&#x27;
+                                           ~ r d . Ce aro
+                                                         . \lo
+                                           Acting Director
+                                           Advanced Sensors
+
+
+
+•
+</pre></details>
+</div>
+<div class="pdfv open">
+<a class="orig" href="https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf" target="_blank" rel="noopener">Originaal: https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf</a>
+<button onclick="let b=this.parentElement;if(b.classList.toggle('open')&&!b.querySelector('iframe').src)b.querySelector('iframe').src='/fails/AHI/doc/2024-04-havana-syndrome-linked-russian-intelligence-5.pdf'">▾ GRU 29155 / Havana — GRU PDF meie koopiast</button>
+<iframe title="GRU Havana PDF" src="/fails/AHI/doc/2024-04-havana-syndrome-linked-russian-intelligence-5.pdf"></iframe>
+<!-- Ausalt: meie koopia fails/AHI/ kausta veel üles laadimata, pdf-list.md sees seda faili ei ole. -->
+</div>
+<div class="pdfv open">
+<a class="orig" href="https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf" target="_blank" rel="noopener">Originaal: https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf</a>
+<button onclick="let b=this.parentElement;if(b.classList.toggle('open')&&!b.querySelector('iframe').src)b.querySelector('iframe').src='/fails/AHI/1-s2.0-S187874792301214X-main.pdf'">▾ Schindler psilotsübiin migreen 2021 — vaata PDF meie koopiast</button>
+<iframe title="Schindler PDF" src="/fails/AHI/1-s2.0-S187874792301214X-main.pdf"></iframe><details class="pdftext"><summary>Schindler PDF tekst renderdatult (telefonis loetav)</summary><pre style="white-space:pre-wrap">Neurotherapeutics (2021) 18:534–543
+https://doi.org/10.1007/s13311-020-00962-y
+
+    ORIGINAL ARTICLE
+
+
+
+
+Exploratory Controlled Study of the Migraine-Suppressing
+Effects of Psilocybin
+Emmanuelle A. D. Schindler 1,2,3 &amp; R. Andrew Sewell 4,5 &amp; Christopher H. Gottschalk 3 &amp; Christina Luddy 4,5 &amp;
+L. Taylor Flynn 4,5 &amp; Hayley Lindsey 1,2,3 &amp; Brian P. Pittman 4 &amp; Nicholas V. Cozzi 6,7 &amp; Deepak C. D’Souza 4,5
+
+Accepted: 27 October 2020 / Published online: 12 November 2020
+# Copyright line is: This is a U.S. government work and not under copyright protection in the U.S.; foreign copyright protection may apply. 2020
+
+Abstract
+While anecdotal evidence suggests that select 5-hydroxytryptamine 2A (5-HT2A) receptor ligands, including psilocybin, may
+have long-lasting therapeutic effects after limited dosing in headache disorders, controlled investigations are lacking. In an
+exploratory double-blind, placebo-controlled, cross-over study, adults with migraine received oral placebo and psilocybin
+(0.143 mg/kg) in 2 test sessions spaced 2 weeks apart. Subjects maintained headache diaries starting 2 weeks before the first
+session until 2 weeks after the second session. Physiological and psychological drug effects were monitored during sessions and
+several follow-up contacts with subjects were carried out to assure safety of study procedures. Ten subjects were included in the
+final analysis. Over the 2-week period measured after single administration, the reduction in weekly migraine days from baseline
+was significantly greater after psilocybin (mean, − 1.65 (95% CI: − 2.53 to − 0.77) days/week) than after placebo (− 0.15 (− 1.13
+to 0.83) days/week; p = 0.003, t(9) = 4.11). Changes in migraine frequency in the 2 weeks after psilocybin were not correlated
+with the intensity of acute psychotropic effects during drug administration. Psilocybin was well-tolerated; there were no unex-
+pected or serious adverse events or withdrawals due to adverse events. This exploratory study suggests there is an enduring
+therapeutic effect in migraine headache after a single administration of psilocybin. The separation of acute psychotropic effects
+and lasting therapeutic effects is an important finding, urging further investigation into the mechanism underlying the clinical
+effects of select 5-HT2A receptor compounds in migraine, as well as other neuropsychiatric conditions. Clinicaltrials.gov:
+NCT03341689
+
+Key Words Migraine . headache . preventive treatment . psilocybin . psychedelics
+
+
+
+R. Andrew Sewell, posthumous (RAS passed away in 2013)                         Introduction
+
+* Emmanuelle A. D. Schindler                                                   Migraine is one of the most common headache disorders with
+  emmanuelle.schindler@yale.edu                                                a prevalence of approximately 15% and is among the top three
+                                                                               disabling diseases worldwide [1–3]. A range of treatment op-
+1
+     Department of Neurology, Yale School of Medicine, New                     tions for migraine exists, though limited efficacy and unpleas-
+     Haven, CT, USA                                                            ant side effects may preclude long-term success [4]. Evidence
+2
+     Neurology Service, Veterans Affairs Connecticut Healthcare System,        suggesting that select 5-hydroxytryptamine 2A (5-HT2A) re-
+     MS 127, 950 Campbell Avenue, West Haven, CT 06516, USA                    ceptor agonists, such as psilocybin and lysergic acid
+3
+     Veterans Affairs Headache Center of Excellence, West Haven, CT,           diethylamide (LSD), have clinical effects in migraine has
+     USA                                                                       existed for over half a century [5–7]. While chemically and
+4
+     Department of Psychiatry, Yale School of Medicine, New                    pharmacologically similar to other migraine medications (e.g.,
+     Haven, CT, USA                                                            dihydroergotamine (DHE), methysergide), these particular 5-
+5
+     Psychiatry Service, Veterans Affairs Connecticut Healthcare System,       HT2A agonists are reported to produce long-lasting reductions
+     West Haven, CT, USA                                                       in headache burden after a single or few oral doses [6, 8–10].
+6
+     Neuropharmacology Laboratory, University of Wisconsin School of           Such a clinical effect is novel and intriguing, though definitive
+     Medicine and Public Health, Madison, WI, USA                              studies are lacking. In the setting of numerous controlled stud-
+7
+     Alexander Shulgin Research Institute, Lafayette, CA, USA                  ies with select 5-HT2A agonists in mental health disorders and
+Exploratory Controlled Study of the Migraine-Suppressing Effects of Psilocybin                                                                535
+
+
+addiction also suggesting long-lasting therapeutic effects after                 coronary artery disease, cardiac arrhythmia, cerebrovascular
+limited dosing [11–17], the demonstration of such effects in                     disease, and serious central or peripheral nervous system or
+headache disorders would suggest that this unique benefit of                     spinal disease (e.g., multiple sclerosis, amyotrophic lateral
+the drug class seen among different diseases is effected                         sclerosis). Psychotic or manic disorders in the subject or a
+through a shared neurobiological mechanism(s).                                   first-degree relative were also exclusionary, as were substance
+   The goal of this exploratory, proof-of-concept study was to                   abuse within the past 3 months and any prior serious adverse
+investigate the effects of psilocybin in migraine in a double-                   event with psilocybin, LSD, or related compounds (e.g., mes-
+blind, placebo-controlled, cross-over design. We hypothe-                        caline). Prior exposure to psilocybin or related compounds
+sized that a single administration of low-dose oral psilocybin                   through recreational or medicinal use or through participation
+in migraine patients would suppress migraine over a 2-week                       in other research studies was not excluded, although any use
+period and be safe in the controlled experimental setting. We                    in the past 3 months was prohibited. Alcohol consumption
+were also prepared for unanticipated findings and sought to                      within 1 week of the first experimental test day was
+use all information learned in the design and development of                     prohibited. Caffeine and nicotine were not restricted.
+future studies.                                                                  Subjects were required to be free from serotonergic antide-
+                                                                                 pressants (e.g., fluoxetine) for at least 6 weeks, serotonergic
+                                                                                 antiemetics (e.g., ondansetron) for at least 2 weeks, and vaso-
+Methods                                                                          constrictive medications (e.g., pseudoephedrine) for at least
+                                                                                 five elimination half-lives of said medication. Triptans (e.g.,
+Regulatory Approvals                                                             sumatriptan) were permitted, but no more than twice weekly
+                                                                                 and not within five elimination half-lives of said triptan before
+This exploratory study was registered on clinicaltrials.gov                      each test day nor within five elimination half-lives (15 h) of
+(NCT03341689) and received approvals from the Human                              psilocin, the active metabolite of psilocybin, after each test
+Studies Subcommittee of Veterans Affairs Connecticut                             day.
+Healthcare System (VACHS) and the Human Investigations
+Committee of Yale University. The study was conducted un-                        Recruitment and Screening
+der an approved Investigational New Drug application
+(#124,874) with the US Food and Drug Administration with                         Subjects were recruited from the local community, headache
+Drug Enforcement Administration (DEA) Schedule 1 regis-                          centers, online headache websites, and word of mouth.
+tration (author DCD).                                                            Interested candidates were informed of the study and
+                                                                                 prescreened over the telephone. If candidates passed the pre-
+Psilocybin                                                                       screen based on the study criteria, they were invited for a full
+                                                                                 evaluation to assess eligibility. This included a medical histo-
+Synthetic psilocybin was prepared under DEA Schedule 1                           ry, physical examination, laboratory tests (hematology, chem-
+registration at the University of Wisconsin–Madison (author                      istry, liver and thyroid studies, urinalysis, urine toxicology,
+NVC). Psilocybin was synthesized as described by Shirota                         urine pregnancy, electrocardiogram), structured mental health
+et al. [18] with some slight modifications. Chemical analysis                    interview, personality assessment, and verbal intelligence
+to confirm identity and purity included 1H and 13C NMR,                          quotient test. In addition to research staff taking detailed his-
+HPLC, thermogravimetric analysis, differential scanning cal-                     tories to verify the diagnosis of migraine and other medical
+orimetry, and GC-MS. The material was deemed 100% pure                           and psychiatric conditions, subjects’ physicians were
+by HPLC. Weight-based capsules of psilocybin (0.143 mg/kg)                       contacted in order to corroborate their migraine diagnosis
+and matching placebo (microcrystalline cellulose, obtained                       and inquire about medical, psychiatric, and substance use his-
+from Fagron, St. Paul, MN) were compounded for each sub-                         tory; written consent for this physician contact was required
+ject into identical blue gelatin capsules by the VACHS                           for study participation. Written consent was also obtained to
+Investigational Research Pharmacy.                                               speak with a family member or friend in order to exclude any
+                                                                                 additional safety concerns for study participation. During the
+Subjects and Selection Criteria                                                  multistage screening process, study procedures and the phys-
+                                                                                 iological and psychological effects of psilocybin were repeat-
+Adults (age 21 to 65 years, inclusive), free from serious med-                   edly reviewed with subjects. Subjects were also quizzed on
+ical or psychiatric disease, with migraine as defined by the                     study procedures, the expected effects of psilocybin, and
+International Classification of Headache Disorders III-beta                      emergency contacts. In compliance with the Helsinki
+[19] and with a frequency of migraine attacks of 2 per week                      Declaration of 1975, as revised in 2000 [20], informed con-
+or more were eligible to participate in th</pre></details>
+<!-- Ausalt: meie koopia fails/AHI/ kausta veel üles laadimata, pdf-list.md sees seda faili ei ole. -->
+</div>
+<h3>Ohvrid, foorumid ja seotud inimesed</h3><div class="vaite-allikad" data-vaide="Ohvrid ja foorumid"><b>Allikad:</b><ul><li>Targeted Justice, HTML ohvriorganisatsioon — <a href="https://targetedjustice.com/" target="_blank" rel="noopener">https://targetedjustice.com/</a></li><li>PACTS International uudiskiri, 27.02.2026, HTML — <a href="https://preview.mailerlite.com/u3k2e9o5j8" target="_blank" rel="noopener">https://preview.mailerlite.com/u3k2e9o5j8</a></li><li>Shroomery foorum One Step Beyond, HTML foorum — <a href="https://www.shroomery.org/forums/showflat.php/Number/22818480" target="_blank" rel="noopener">https://www.shroomery.org/forums/showflat.php/Number/22818480</a></li></ul></div><!-- entity-linkid snippet, mitte avaldatud -->
+<section class="entity-linkid">
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Sidney Gottlieb — CIA MKULTRA juht</a><ul>
+<li><a href="https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later" target="_blank" rel="noopener">https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later</a></li>
+<li><a href="https://declassifiednow.com/editors-choice/sidney-gottlieb-mkultra-church-committee-testimony/" target="_blank" rel="noopener">https://declassifiednow.com/editors-choice/sidney-gottlieb-mkultra-church-committee-testimony/</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Erich Mielke — Stasi minister, Direktiiv 1/76</a><ul>
+<li><a href="https://shibumi.dev/posts/zersetzung/" target="_blank" rel="noopener">https://shibumi.dev/posts/zersetzung/</a></li>
+<li><a href="https://www.psychosecurity.ai/zersetzung.html" target="_blank" rel="noopener">https://www.psychosecurity.ai/zersetzung.html</a></li>
+<li><a href="https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/" target="_blank" rel="noopener">https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Richard S. Cesaro — ARPA, Project BIZARRE / PANDORA</a><ul>
+<li><a href="https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave" target="_blank" rel="noopener">https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave</a></li>
+<li><a href="https://nsarchive.gwu.edu/media/28792/ocr" target="_blank" rel="noopener">https://nsarchive.gwu.edu/media/28792/ocr</a></li>
+<li><a href="https://theinfoweb.org/programs/project-pandora/" target="_blank" rel="noopener">https://theinfoweb.org/programs/project-pandora/</a></li>
+<li><a href="https://theinfoweb.org/people/richard-s-cesaro/" target="_blank" rel="noopener">https://theinfoweb.org/people/richard-s-cesaro/</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Walter Freeman — lobotoomia</a><ul>
+<li><a href="https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/" target="_blank" rel="noopener">https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/</a></li>
+<li><a href="https://www.drspeg.com/courses/00-general/lobotomy.html" target="_blank" rel="noopener">https://www.drspeg.com/courses/00-general/lobotomy.html</a></li>
+<li><a href="https://womenshistorymentalhealth.omeka.net/treaments" target="_blank" rel="noopener">https://womenshistorymentalhealth.omeka.net/treaments</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Albert Hofmann — Sandoz, LSD ja psilotsübiin</a><ul>
+<li><a href="https://www.britannica.com/biography/Albert-Hofmann" target="_blank" rel="noopener">https://www.britannica.com/biography/Albert-Hofmann</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Albert_Hofmann" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Albert_Hofmann</a></li>
+<li><a href="https://www.edgepedia.org/albert-hofmann" target="_blank" rel="noopener">https://www.edgepedia.org/albert-hofmann</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Chase Hughes — Rogan #2278, metüleensinine</a><ul>
+<li><a href="https://podscripts.co/podcasts/the-joe-rogan-experience/2278-chase-hughes" target="_blank" rel="noopener">https://podscripts.co/podcasts/the-joe-rogan-experience/2278-chase-hughes</a></li>
+<li><a href="https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5" target="_blank" rel="noopener">https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5</a></li>
+<li><a href="https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes" target="_blank" rel="noopener">https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Emmanuelle A. D. Schindler — Yale, psilotsübiin ja migreen</a><ul>
+<li><a href="https://pubmed.ncbi.nlm.nih.gov:443/33184743/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov:443/33184743/</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8116458/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC8116458/</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">John Newland — One Step Beyond, The Sacred Mushroom</a><ul>
+<li><a href="https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html" target="_blank" rel="noopener">https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html</a></li>
+<li><a href="https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms" target="_blank" rel="noopener">https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms</a></li>
+<li><a href="https://ctva.biz/US/Anthology/AlcoaOneStepBeyond_03a_(fall1960).htm" target="_blank" rel="noopener">https://ctva.biz/US/Anthology/AlcoaOneStepBeyond_03a_(fall1960).htm</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Andrija Puharich — parapsühholoog, seened ja telepaatia</a><ul>
+<li><a href="https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906" target="_blank" rel="noopener">https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906</a></li>
+<li><a href="https://sonik-labs.com/science/science-puharich" target="_blank" rel="noopener">https://sonik-labs.com/science/science-puharich</a></li>
+</ul></div>
+<div class="entity"><a href="md/vaata.html?f=entityd.txt">Patrick P. A. Humphrey — Glaxo, triptaanid</a><ul>
+<li><a href="https://ihs-headache.org/people/patrick-p-a-humphrey/" target="_blank" rel="noopener">https://ihs-headache.org/people/patrick-p-a-humphrey/</a></li>
+<li><a href="https://www.edgepedia.org/triptan" target="_blank" rel="noopener">https://www.edgepedia.org/triptan</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Discovery_and_development_of_triptans" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Discovery_and_development_of_triptans</a></li>
+</ul></div>
+<div class="pdf"><a href="https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf" target="_blank">https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf</a></div>
+<div class="pdf"><a href="https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf" target="_blank">https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf</a></div>
+<div class="pdf"><a href="https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf" target="_blank">https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf</a></div>
+</section><!-- allikad-snippet: iga väite välisallikad, täis URL, meie txt ei ole sees -->
+<div class="allikad" data-vaide="1. Direktiiv 1/76 — Zersetzung"><p>Allikad:</p><ul>
+<li>Stasi Richtlinie 1/76 inglise tõlge, jaanuar 1976, HTML tõlge<br><a href="https://shibumi.dev/posts/zersetzung/" target="_blank" rel="noopener">https://shibumi.dev/posts/zersetzung/</a></li>
+<li>Zersetzung Decomposition and Disruption, Childers, 26.12.2022, täistekst archive.org<br><a href="https://archive.org/stream/Richtlinie.-1-76-ov/Final.Richtlinie.1-76_ov_djvu.txt" target="_blank" rel="noopener">https://archive.org/stream/Richtlinie.-1-76-ov/Final.Richtlinie.1-76_ov_djvu.txt</a></li>
+<li>Zersetzung ülevaade, Wikipedia, uuendatud 2026, HTML<br><a href="https://en.wikipedia.org/wiki/Zersetzung" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Zersetzung</a></li>
+<li>Psychosecurity Zersetzung precedent, 2026, HTML+video<br><a href="https://www.psychosecurity.ai/zersetzung.html" target="_blank" rel="noopener">https://www.psychosecurity.ai/zersetzung.html</a></li>
+<li>Unredacted Stasi manual, 2026, HTML<br><a href="https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/" target="_blank" rel="noopener">https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/</a></li>
+</ul></div>
+<div class="allikad" data-vaide="2. Cesaro memo 1967 — Project BIZARRE"><p>Allikad:</p><ul>
+<li>Cesaro memo ARPA-AS-TS-67-20, 27.09.1967, PDF originaal<br><a href="https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf" target="_blank" rel="noopener">https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf</a></li>
+<li>National Security Archive Moscow Signals, 13.09.2022, HTML briefing<br><a href="https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave" target="_blank" rel="noopener">https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave</a></li>
+<li>Project Pandora ülevaade, 2026, HTML<br><a href="https://theinfoweb.org/programs/project-pandora/" target="_blank" rel="noopener">https://theinfoweb.org/programs/project-pandora/</a></li>
+</ul></div>
+<div class="allikad" data-vaide="3. CIA peainspektor 1963 — MKULTRA"><p>Allikad:</p><ul>
+<li>CIA IG Report of Inspection of MKULTRA, 26.07.1963, HTML transkript<br><a href="https://theclassifiedrecord.com/documents/mkultra/ig-report-1963" target="_blank" rel="noopener">https://theclassifiedrecord.com/documents/mkultra/ig-report-1963</a></li>
+<li>CIA IG 1963 Cryptome peegel, 2001, HTML<br><a href="http://ns.linas.org/mirrors/cryptome.org/2001.11.13/mkultra-0003.htm" target="_blank" rel="noopener">http://ns.linas.org/mirrors/cryptome.org/2001.11.13/mkultra-0003.htm</a></li>
+<li>Covert Council IG inspection, 2026, HTML<br><a href="https://covertcouncil.com/documents/mkultra-ig-inspection-1963/" target="_blank" rel="noopener">https://covertcouncil.com/documents/mkultra-ig-inspection-1963/</a></li>
+</ul></div>
+<div class="allikad" data-vaide="4. Freeman lobotoomia — sparkle, naised"><p>Allikad:</p><ul>
+<li>Science Based Medicine frontal lobotomy, HTML<br><a href="https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/" target="_blank" rel="noopener">https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/</a></li>
+<li>Very Brief History of Lobotomy, HTML<br><a href="https://www.drspeg.com/courses/00-general/lobotomy.html" target="_blank" rel="noopener">https://www.drspeg.com/courses/00-general/lobotomy.html</a></li>
+<li>Women mental health treatments lobotomy, Omeka HTML<br><a href="https://womenshistorymentalhealth.omeka.net/treaments" target="_blank" rel="noopener">https://womenshistorymentalhealth.omeka.net/treaments</a></li>
+</ul></div>
+<div class="allikad" data-vaide="5. AHI RF — National Academies 2020"><p>Allikad:</p><ul>
+<li>NPR microwave most plausible, 06.12.2020, HTML uudis<br><a href="https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says" target="_blank" rel="noopener">https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says</a></li>
+<li>JEIC RRG evaluation NAS report, 2020, HTML kriitika<br><a href="https://www.jeic-emf.jp/english/academic/treatise/RRG7.html" target="_blank" rel="noopener">https://www.jeic-emf.jp/english/academic/treatise/RRG7.html</a></li>
+<li>Skeptical Inquirer NAS controversy, 2021, HTML vastuväide<br><a href="https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/" target="_blank" rel="noopener">https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/</a></li>
+<li>SafeEMR NAS report, 12.2020, HTML<br><a href="https://www.saferemr.com/2020/12/national-academy-of-sciences-report-on.html" target="_blank" rel="noopener">https://www.saferemr.com/2020/12/national-academy-of-sciences-report-on.html</a></li>
+</ul></div>
+<div class="allikad" data-vaide="6. GRU 29155 — Theory, mitte Fact"><p>Allikad:</p><ul>
+<li>Kyiv Defense Policy Insider/Spiegel/60 Minutes, 01.04.2024, HTML<br><a href="https://kyivdefensepolicy.org/2024/04/01/investigation-links-havana-syndrome-to-russian-gru-unit-29155/" target="_blank" rel="noopener">https://kyivdefensepolicy.org/2024/04/01/investigation-links-havana-syndrome-to-russian-gru-unit-29155/</a></li>
+<li>MedicalXpress AFP GRU link, 01.04.2024, PDF uudis<br><a href="https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf" target="_blank" rel="noopener">https://medicalxpress.com/news/2024-04-havana-syndrome-linked-russian-intelligence.pdf</a></li>
+<li>BunkerAtlas Unit 29155, HTML taust<br><a href="https://www.bunkeratlas.com/history/units/unit-29155" target="_blank" rel="noopener">https://www.bunkeratlas.com/history/units/unit-29155</a></li>
+<li>60 Minutes transkript Rev, 2024, HTML<br><a href="https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome" target="_blank" rel="noopener">https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome</a></li>
+</ul></div>
+<div class="allikad" data-vaide="7. Triptaan — trüptamiini sugulane"><p>Allikad:</p><ul>
+<li>Triptan ülevaade Humphrey Glaxo 1972-1991, HTML<br><a href="https://www.edgepedia.org/triptan" target="_blank" rel="noopener">https://www.edgepedia.org/triptan</a></li>
+<li>Sumatriptan 5-HT1B/1D, HTML<br><a href="https://www.edgepedia.org/sumatriptan" target="_blank" rel="noopener">https://www.edgepedia.org/sumatriptan</a></li>
+<li>MDedge Humphrey triptans transformed, 11.2008, HTML<br><a href="https://www.mdedge.com/neurology/article/73369/headache-migraine/how-triptans-have-transformed-acute-treatment-migraine" target="_blank" rel="noopener">https://www.mdedge.com/neurology/article/73369/headache-migraine/how-triptans-have-transformed-acute-treatment-migraine</a></li>
+</ul></div>
+<div class="allikad" data-vaide="8. Seened migreen — psilotsübiin"><p>Allikad:</p><ul>
+<li>Schindler Yale Neurotherapeutics, 01.2021, PubMed<br><a href="https://pubmed.ncbi.nlm.nih.gov:443/33184743/" target="_blank" rel="noopener">https://pubmed.ncbi.nlm.nih.gov:443/33184743/</a></li>
+<li>Schindler täistekst PDF, 2021<br><a href="https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf" target="_blank" rel="noopener">https://unlimitedscience.glossdev.com/wp-content/uploads/2024/02/1-s2.0-S187874792301214X-main.pdf</a></li>
+<li>H1 Connect hinnang, 13.07.2021, HTML<br><a href="https://archive.connect.h1.co/article/739063872" target="_blank" rel="noopener">https://archive.connect.h1.co/article/739063872</a></li>
+</ul></div>
+<div class="allikad" data-vaide="9. One Step Beyond 1961 — Sacred Mushroom"><p>Allikad:</p><ul>
+<li>ScienceBlogs self-experimenting mushrooms, 17.07.2008, HTML<br><a href="https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms" target="_blank" rel="noopener">https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms</a></li>
+<li>Muir Newland intervjuu 1999, HTML<br><a href="https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html" target="_blank" rel="noopener">https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html</a></li>
+<li>TV IV Sacred Mushroom 24.01.1961, HTML<br><a href="http://tviv.org/One_Step_Beyond/The_Sacred_Mushroom" target="_blank" rel="noopener">http://tviv.org/One_Step_Beyond/The_Sacred_Mushroom</a></li>
+<li>Simon Schuster Puharich Beyond Telepathy, HTML raamat<br><a href="https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906" target="_blank" rel="noopener">https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906</a></li>
+</ul></div>
+<div class="allikad" data-vaide="10. Hughes — epilepsia, mitte peavalu"><p>Allikad:</p><ul>
+<li>Rogan 2278 transkript HappyScribe, 25.02.2025, HTML<br><a href="https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes" target="_blank" rel="noopener">https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes</a></li>
+<li>Rogan 2278 transkript Wave, 25.02.2025, HTML<br><a href="https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5" target="_blank" rel="noopener">https://pod.wave.co/podcast/the-joe-rogan-experience/2278-chase-hughes-f5609ee5</a></li>
+<li>Podantic claims check 2278, HTML audit<br><a href="https://podantic.site/e/_R2JwJ0A1QE" target="_blank" rel="noopener">https://podantic.site/e/_R2JwJ0A1QE</a></li>
+</ul></div>
+<div class="allikad" data-vaide="Ohvrid ja foorumid"><p>Allikad:</p><ul>
+<li>Targeted Justice, HTML ohvriorganisatsioon<br><a href="https://targetedjustice.com/" target="_blank" rel="noopener">https://targetedjustice.com/</a></li>
+<li>PACTS International uudiskiri, 27.02.2026, HTML<br><a href="https://preview.mailerlite.com/u3k2e9o5j8" target="_blank" rel="noopener">https://preview.mailerlite.com/u3k2e9o5j8</a></li>
+<li>Shroomery foorum One Step Beyond, HTML foorum<br><a href="https://www.shroomery.org/forums/showflat.php/Number/22818480" target="_blank" rel="noopener">https://www.shroomery.org/forums/showflat.php/Number/22818480</a></li>
+</ul></div><!-- Entity popup snippet — AHI lehele. Nimi klikitav, kast avaneb samas kohas: kes / kuupäev / lingid täis URL-iga.
+     Kasutus: kleebi see plokk lehele, nimed tekstis on <button class="ent" data-ent="gottlieb">Sidney Gottlieb</button> kujul.
+     Andmed: portaal/entityd.md (kontrollitud 2026-12-25). -->
+<style>
+.ent{background:none;border:0;border-bottom:1px dotted #7fb2e5;color:#9fd8ff;cursor:pointer;font:inherit;padding:0}
+.ent:hover,.ent:focus{color:#fff;text-shadow:0 0 12px #38bdf8}
+.ent-box{display:none;background:#0a1626;border:1px solid #2e6fb7;border-radius:10px;padding:14px 16px;margin:10px 0;line-height:1.65;max-width:760px}
+.ent-box.open{display:block}
+.ent-box h4{margin:0 0 6px;color:#fff;font-size:17px}
+.ent-box .when{color:#94a3b8;font-size:14px}
+.ent-box ul{margin:8px 0 0;padding-left:18px}
+.ent-box a{color:#7dd3fc;word-break:break-all}
+.ent-box .tag{font-size:12px;border:1px solid #2e6fb7;border-radius:4px;padding:1px 6px;color:#bfe8ff}
+</style>
+
+<!-- Näide tekstis: -->
+
+<div id="ent-pop"></div>
+
+<script>
+var ENT={
+ gottlieb:{name:"Sidney Gottlieb — CIA MKULTRA juht",tag:"Fact",when:"Tunnistus 15.–18.10.1975 Church Committee; avalikustatud 30.10.2025",
+  who:"CIA Technical Services Division juht, MKULTRA looja/juht. Tunnistas, et eesmärk võis olla panna inimene käituma ebaregulaarselt, et kolleegid kaotaksid usu tema vastutusvõimesse. 1973 hävitati enamik MKULTRA dokumente tema/Helmsi suulisel korraldusel.",
+  links:[["National Security Archive, 30.10.2025, HTML","https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later"],
+         ["DeClassified Now kokkuvõte, HTML","https://declassifiednow.com/editors-choice/sidney-gottlieb-mkultra-church-committee-testimony/"]]},
+ mielke:{name:"Erich Mielke — Stasi minister, Direktiiv 1/76",tag:"Fact",when:"Jaanuar 1976, Berliin",
+  who:"Saksa DV riikliku julgeoleku minister 1957–1989. Direktiiv 1/76 kodifitseeris Zersetzungi: praguneda, halvata, desorganiseerida, isoleerida.",
+  links:[["Direktiivi inglise tõlge, HTML","https://shibumi.dev/posts/zersetzung/"],
+         ["Psychosecurity ülevaade, HTML+video","https://www.psychosecurity.ai/zersetzung.html"],
+         ["Unredacted Stasi manual, HTML","https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/"]]},
+ cesaro:{name:"Richard S. Cesaro — ARPA, Project BIZARRE / PANDORA",tag:"Fact",when:"27.09.1967",
+  who:"ARPA Advanced Sensors acting director. Memo ARPA-AS-TS-67-20: käitumise kontroll madala taseme moduleeritud mikrolainetega relvarakenduseks, otsene inimkatse võib olla vajalik.",
+  links:[["National Security Archive briefing, 13.09.2022, HTML","https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave"],
+         ["Memo OCR, NSA","https://nsarchive.gwu.edu/media/28792/ocr"],
+         ["Project Pandora ülevaade, HTML","https://theinfoweb.org/programs/project-pandora/"],
+         ["Cesaro isikuleht, HTML","https://theinfoweb.org/people/richard-s-cesaro/"]]},
+ freeman:{name:"Walter Freeman — lobotoomia",tag:"Fact",when:"1937 artikkel, 1942 raamat Psychosurgery",
+  who:"USA lobotoomia populariseerija koos James Wattsiga. Oma sõnad: iga patsient kaotab midagi — spontaansust, sära, isiksuse maitset. Freeman-Watts operatsioonidest 75% naistel.",
+  links:[["Science Based Medicine, HTML","https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/"],
+         ["Very Brief History of Lobotomy, HTML","https://www.drspeg.com/courses/00-general/lobotomy.html"],
+         ["Women mental health treatments, Omeka HTML","https://womenshistorymentalhealth.omeka.net/treaments"]]},
+ hofmann:{name:"Albert Hofmann — Sandoz, LSD ja psilotsübiin",tag:"Fact",when:"1938 LSD süntees, aprill 1943 toime, 1958 psilotsübiin",
+  who:"Šveitsi keemik Sandozis. LSD süntees 16.11.1938 ergotamiini migreenikeemia kõrvalsaadusena; psilotsübiin/psilotsiin isoleeritud 1958.",
+  links:[["Britannica, HTML","https://www.britannica.com/biography/Albert-Hofmann"],
+         ["Ülevaade, HTML","https://en.wikipedia.org/wiki/Albert_Hofmann"],
+         ["Edgepedia, HTML","https://www.edgepedia.org/albert-hofmann"]]}
+};
+document.querySelectorAll('.ent').forEach(function(b){
+ b.addEventListener('click',function(){
+  var e=ENT[b.dataset.ent],pop=document.getElementById('ent-pop');
+  if(!e||!pop)return;
+  if(pop.dataset.open===b.dataset.ent){pop.innerHTML='';pop.dataset.open='';return;}
+  pop.dataset.open=b.dataset.ent;
+  pop.innerHTML='<div class="ent-box open"><h4>'+e.name+' <span class="tag">'+e.tag+'</span></h4>'
+   +'<div class="when">'+e.when+'</div><p>'+e.who+'</p><ul>'
+   +e.links.map(function(l){return '<li>'+l[0]+' — <a href="'+l[1]+'" target="_blank" rel="noopener">'+l[1]+'</a></li>';}).join('')
+   +'</ul></div>';
+  pop.scrollIntoView({behavior:'smooth',block:'nearest'});
+ });
+});
+</script>
+<!-- vaite-allikad: iga väite Info .ctx sisse, tihe list + näita sõnastust. Mitte avaldada eraldi. -->
+<style>.vaite-allikad{margin:.5rem 0;line-height:1.45}.vaite-allikad li{margin:.15rem 0;word-break:break-all}.sonastus{margin:.5rem 0}.sonastus summary{cursor:pointer;color:#7fb2e5}</style>
+<!-- PDF vaatur: sisu meie koopiast fails/AHI/, originaali täis link üleval, avaneb klikil (mitte refreshil). -->
+<style>.pdfv{margin:1rem 0}.pdfv button{background:none;border:0;color:#7fb2e5;cursor:pointer;font-size:16px;padding:0}.pdfv .orig{display:block;font-size:13px;word-break:break-all}.pdfv iframe{width:100%;height:70vh;border:1px solid #2e6fb7;border-radius:8px;display:block;margin-top:.5rem}.pdfv.open iframe{display:block}</style>
+
+
+
+<h2>Sarnased teemad kõrvuti — lobotoomia ja sõjavägistamine</h2><p>Samateemalised ringi info kastid koos, eri riigid eraldi, sildid Fact / Likely / Theory / Logic-deduction.</p><details class="teema"><summary>KAST 1 — Lobotoomia: mis see oli</summary><div><br>- <b>Fact:</b> Lobotoomia (leukotoomia) lõikas läbi otsmikusagara valgeaine ühendused. Portugali Egas Moniz ja Almeida Lima 1935, USA-s Walter Freeman ja James Watts alates 14.09.1936. 1949 sai Moniz Nobeli preemia.<br>- <b>Fact:</b> 1951. aastaks oli USA-s tehtud peaaegu 20 000 lobotoomiat; hilisemad hinnangud USA+Kanada kokku umbes 40 000–50 000. Ülemaailmset registrit ei olnud, koguarv on rekonstruktsioon.<br>- <b>Fact:</b> Edu mõõdeti sageli &quot;sotsiaalse kohanemisega&quot;: rahulik osakond, kodutööde juurde naasmine, abikaasa rahulolu. Freeman/Wattsi varases juhtumikirjelduses kaebas naine spontaansuse kadumise üle, mees kiitis teda &quot;normaalsemaks kui kunagi varem&quot;.<br>- <b>Logic-deduction:</b> Kui edu kriteerium on kuulekus ja rahulikkus, mitte inimese enda kogemus, siis valik ja hindamine kallutavad tulemuse süsteemi kasuks ka ilma salaplaanita.<br><br>Allikad:<br>- Tone jt, (F)ailing women in psychiatry, CMAJ/PMC — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5962395/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5962395/</a><br>- Lobotomy, ülevaade koos viidetega — <a href="https://en.wikipedia.org/wiki/Lobotomy" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Lobotomy</a></div></details><details class="teema"><summary>KAST 2 — Lobotoomia ja naised: valik oli ebaproportsionaalne</summary><div><br>- <b>Fact:</b> Kuigi psühhiaatriaasutustes oli mehi rohkem, oli lobotoomia patsientidest enamik naisi. USA 1951 uuring: ligi 60% naised. Freeman ja Watts: 1942. aastaks 75% nende operatsioonidest naistel; nende esimesest kuuest juhtumist viis olid naised.<br>- <b>Fact:</b> Ontario (Kanada) 1948–1952: 74% lobotoomiatest naistel (piiratud andmed).<br>- <b>Fact:</b> Inglismaa ja Wales, Board of Control 1947: 1000 leukotoomiast 652 naised, 348 mehed.<br>- <b>Fact:</b> Rootsi Umedalen: üle 700 operatsiooni 1947–1960, 63% naised, operatsioonijärgne suremus 7,4%. Rootsis kokku umbes 4500 lobotoomiat 1944–1966, peamiselt naised, sh lapsed.<br>- <b>Fact:</b> Skandinaavia kokku: hinnangud 9300 (Taani, Norra, Rootsi) kuni vähemalt 11 500 (1939–1983); Taani umbes 4500, Rootsi umbes 4500, Norra 2005–2500. Skandinaavia haiglad lobotomiseerisid elaniku kohta umbes 2,5 korda rohkem kui USA.<br>- <b>Likely:</b> Naiste üleesindatus ei tulene ainult haiguste levimusest. Ajastu ootus — rahulik, koostööaldis, kodune — tegi naise &quot;ravi edukuse&quot; nähtavaks just kuulekuse kaudu ja naise vastupanu loeti haiguse sümptomiks.<br>- <b>Theory:</b> Ühtne keskne plaan naisi lobotoomiaga vaigistada. Otsest dokumenti sellise plaani kohta ei ole leitud; muster on seletatav ka institutsiooni, soo-normide ja arstide karjäärihuviga. Theory jääb theoryks, kuni dokument tuleb.<br><br>Allikad:<br>- Tone jt, CMAJ/PMC — <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5962395/" target="_blank" rel="noopener">https://pmc.ncbi.nlm.nih.gov/articles/PMC5962395/</a><br>- Psychosurgery in Sweden 1944-1964, PubMed — <a href="http://pubmed.ncbi.nlm.nih.gov/16338693/" target="_blank" rel="noopener">http://pubmed.ncbi.nlm.nih.gov/16338693/</a><br>- Lobotomy in Norwegian psychiatry, History of Psychiatry 2005 — <a href="https://archive.org/download/wikipedia-scholarly-sources-corpus/10.1177%252F0951692898010004002.zip/10.1177%252F0957154X05052224.pdf" target="_blank" rel="noopener">https://archive.org/download/wikipedia-scholarly-sources-corpus/10.1177%252F0951692898010004002.zip/10.1177%252F0957154X05052224.pdf</a><br>- Umeå Ülikool, Rootsi lobotoomia — <a href="https://www.umu.se/en/news/swedish-big-brother-behind-lobotomies-in-the-1940s-and-1950s_5839517/" target="_blank" rel="noopener">https://www.umu.se/en/news/swedish-big-brother-behind-lobotomies-in-the-1940s-and-1950s_5839517/</a><br>- Lobotomy, ülevaade — <a href="https://en.wikipedia.org/wiki/Lobotomy" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Lobotomy</a></div></details><details class="teema"><summary>KAST 3 — Lobotoomia lõpp ja vastulause</summary><div><br>- <b>Fact:</b> NSVL keelas lobotoomia esimesena: tervishoiuministeeriumi käskkiri nr 1003, 9.12.1950, Vassili Giljarovski algatusel, moraalsetel ja meditsiinilistel põhjustel — enne kloorpromasiini (1952). Nõukogude retsensendid hoiatasid juba 1936–1939 raskete tüsistuste ja umbes 5% suremuse eest.<br>- <b>Fact:</b> Saksamaal tehti lobotoomiat vaid üksikuid kordi. Prantsusmaal jätkus üksikutes kohtades 1980ndateni. Norra parlament kehtestas 1996 ajutise hüvitise elusolevatele ohvritele, hüvitist sai umbes 500 inimest.<br>- <b>Logic-deduction:</b> NSVL keeld näitab, et &quot;kõik arstid uskusid&quot; ei pea paika — vastulause oli olemas ja dokumenteeritud samal ajal, kui Läänes maht kasvas. See nõrgendab seletust &quot;keegi ei teadnud&quot; ja tugevdab küsimust, miks mujal jätkati.<br><br>Allikad:<br>- Lobotomy, NSVL keeld ja Giljarovski — <a href="https://en.wikipedia.org/wiki/leukotomy" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/leukotomy</a><br>- Timeline of disability rights outside the United States — <a href="https://en.wikipedia.org/wiki/Timeline_of_disability_rights_outside_the_United_States" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Timeline_of_disability_rights_outside_the_United_States</a><br><br>---</div></details><details class="teema"><summary>KAST 4 — Naiste vägistamine sõjas: üldine muster</summary><div><br>- <b>Fact:</b> ÜRO 1998 aruanne: ajalooliselt pidasid armeed vägistamist üheks &quot;seaduslikuks sõjasaagiks&quot;. Alles 1990ndatel hakkas rahvusvaheline kohus seda süstemaatiliselt karistama.<br>- <b>Fact:</b> Arvud on peaaegu alati hinnangud: ohvrid ei teata, dokumendid hävitatakse, nimetaja puudub. Hinnangute vahemik on ise info — see näitab ebakindlust, mitte sündmuse puudumist.<br>- <b>Likely:</b> Muster kordub eri riikides ja ideoloogiates: kättemaks, terror, etniline puhastus, seksuaalne orjus, karistamatus. Üks seletus (ainult üks rahvus, ainult üks ideoloogia) ei kata andmeid.<br>- <b>Theory:</b> Kõik sõjavägistamised on ühe keskse doktriini osa. Dokumenteeritud on kohalikud käsud, sallimine ja süsteemid (nt Jaapani jaamad, Foča), mitte üks ülemaailmne käsk. Theory vajab dokumenti.<br><br>Allikas:<br>- ÜRO taustamaterjal, Sexual Violence 2014 — <a href="https://www.un.org/ru/preventgenocide/rwanda/assets/pdf/Backgrounder" target="_blank" rel="noopener">https://www.un.org/ru/preventgenocide/rwanda/assets/pdf/Backgrounder</a> Sexual Violence 2014.pdf</div></details><details class="teema"><summary>KAST 5 — Saksamaa 1944–1949: Punaarmee ja lääne liitlased</summary><div><br>- <b>Fact:</b> Massivägistamised toimusid kõigi liitlasarmeede poolt, enamik dokumenteeritust Nõukogude okupatsioonivägede poolt. NKVD failid näitavad Beevori järgi, et juhtkond teadis ja tegi vähe peatamiseks.<br>- <b>Likely:</b> Saksa naiste ja tüdrukute arv, keda Nõukogude sõdurid vägistasid: sajad tuhanded, võimalik kuni 2 miljonit (Sander/Johr/Reichlingi arvutus haigla- ja abordiandmetest; meetodit on kritiseeritud). Berliinis vähemalt umbes 100 000, hinnanguliselt 10 000 suri tagajärgedesse, paljud enesetapu läbi.<br>- <b>Fact:</b> Pärast 1945. aasta keskpaika hakati vahelejäänud vägistajaid karistama, arestist hukkamiseni (Naimark); vägistamised jätkusid kuni 1947–48 talveni, kui väed suleti kasarmutesse.<br>- <b>Likely:</b> USA sõdurite vägistamised Saksamaal: Lilly hinnang 11 040; Gebhardti 190 000 (kõik liitlased 860 000) on teiste ajaloolaste poolt kritiseeritud. Vahemik ise näitab meetodi probleemi.<br>- <b>Fact:</b> Ohvrite seas olid ka Poola ja Nõukogude naised, sh Saksamaale sunnitööle viidud naised, kes ootasid vabastamist.<br><br>Allikad:<br>- Rape during the occupation of Germany, ülevaade — <a href="https://en.wikipedia.org/wiki/Rape_during_the_occupation_of_Germany" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Rape_during_the_occupation_of_Germany</a><br>- NPR, Silence Broken On Red Army Rapes In Germany — <a href="https://www.northcountrypublicradio.org/news/npr/106687768/silence-broken-on-red-army-rapes-in-germany" target="_blank" rel="noopener">https://www.northcountrypublicradio.org/news/npr/106687768/silence-broken-on-red-army-rapes-in-germany</a></div></details><details class="teema"><summary>KAST 6 — Ida rinne 1941–1944: Wehrmacht Nõukogude naiste vastu</summary><div><br>- <b>Fact:</b> Ida- ja Kagu-Euroopas salliti vägistamist praktikas, põhja- ja lääneriikides karistati karmimalt (Birgit Beck, sõjaväekohtute uuring). Tuhanded vangilangenud Nõukogude naisõed, arstid ja sanitarid vägistati ja sageli tapeti pärast (Datner).<br>- <b>Theory / nõrk hinnang:</b> Nõukogude naiste vägistamiste arv Wehrmachti poolt &quot;kuni 10 miljonit&quot; ja 750 000–1 000 000 sündinud last — hinnangud erinevad suurusjärkude kaupa, kindlat loendust ei ole. Arv ei ole Fact; massiline seksuaalvägivald on Fact.<br>- <b>Logic-deduction:</b> Berliini 1945 kättemaksu-seletus ei õigusta midagi, aga ilma 1941–1944 idarinde vägivallata on pilt poolik mõlemas suunas. Mõlemad kastid peavad koos seisma.<br><br>Allikad:<br>- War crimes of the Wehrmacht, mass rapes osa viidetega — <a href="https://military-history.fandom.com/wiki/War_crimes_of_the_Wehrmacht" target="_blank" rel="noopener">https://military-history.fandom.com/wiki/War_crimes_of_the_Wehrmacht</a><br>- Kay ja Stahel, Crimes of the Wehrmacht: A Re-evaluation, 2020 — <a href="https://account.jpr.winchesteruniversitypress.org/index.php/wu-j-jpr/article/download/29/78" target="_blank" rel="noopener">https://account.jpr.winchesteruniversitypress.org/index.php/wu-j-jpr/article/download/29/78</a></div></details><details class="teema"><summary>KAST 7 — Jaapan 1932–1945: &quot;mugavusnaised&quot;</summary><div><br>- <b>Fact:</b> Jaapani keiserlik armee lõi ja reguleeris &quot;mugavusjaamu&quot;, kus naisi hoiti seksuaalses orjuses. Kono avaldus 4.08.1993 tunnistas sõjaväe otsest või kaudset osalust jaamade loomises ja haldamises.<br>- <b>Fact:</b> ÜRO eriraportöör Radhika Coomaraswamy 1996 nimetas süsteemi sõjaväeliseks seksuaalorjuseks ja soovitas riiklikku hüvitist. Gay McDougalli 1998 raport hindas ohvreid vähemalt 200 000.<br>- <b>Likely:</b> Ohvrite arv: hinnangud 20 000 (Hata) kuni 200 000 ja rohkem; vahepealses teaduses tavaline 50 000–100 000. Enamik korealannad ja hiinlannad, lisaks taiwanlannad, filipiinlannad, indoneeslannad, birmlannad, hollandlannad. Register ei säilinud, dokumendid hävitati 1945.<br>- <b>Fact:</b> Jaapani valitsus tunnistab sõjaväe osalust ja on vabandanud, aga vaidlustab terminit &quot;seksuaalorjus&quot;, 200 000 arvu ja süstemaatilist sundvärbamist ametnike poolt.<br><br>Allikad:<br>- The Japanese Military &#x27;Comfort Women&#x27; System — <a href="https://www.humanconflict.app/events/comfort-women-system.html" target="_blank" rel="noopener">https://www.humanconflict.app/events/comfort-women-system.html</a><br>- Korea Journal 2021, Global Perspectives on the Comfort Women — <a href="https://oak.go.kr/repository/journal/25150/KJ_2021_61_01_5.pdf" target="_blank" rel="noopener">https://oak.go.kr/repository/journal/25150/KJ_2021_61_01_5.pdf</a><br>- Museum of Social Justice, Comfort Women Then and Now — <a href="https://www.museumofsocialjustice.org/comfort-women-then-and-now" target="_blank" rel="noopener">https://www.museumofsocialjustice.org/comfort-women-then-and-now</a></div></details><details class="teema"><summary>KAST 8 — Bangladesh 1971</summary><div><br>- <b>Fact:</b> Bangladeshi vabadussõjas 1971 vägistasid Pakistani armee ja kohalikud kaastöölised massiliselt Bengali naisi. Sõda lõppes 16.12.1971.<br>- <b>Likely:</b> Ohvrite hinnang 200 000–400 000. Ametlik 200 000 tuli taastusabi nõukogu hinnangust (kadunud naiste teated jaanade kaupa); arvutus ise on vaieldav ja dokumendid hävitati, kontroll võimatu.<br>- <b>Fact:</b> Bangladesh andis ellujäänutele 22.12.1971 tiitli Birangona, &quot;sõjakangelanna&quot;, ja korraldas taastusabi — ainulaadne riiklik tunnustus. Samal ajal kogesid naised ja nende lapsed ühiskonnas rasket diskrimineerimist.<br>- <b>Fact:</b> Vägistamisi panid toime ka teised osapooled, sh Bengali natsionalistid Bihari moslemi naiste vastu.<br><br>Allikad:<br>- Birangona, ülevaade — <a href="https://en.wikipedia.org/wiki/Birangana" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Birangana</a><br>- UCL, Recognising the 1971 Bangladesh Genocide, 2022 — <a href="https://www.ucl.ac.uk/risk-disaster-reduction/sites/risk_disaster_reduction/files/bd_genocide_booklet.pdf" target="_blank" rel="noopener">https://www.ucl.ac.uk/risk-disaster-reduction/sites/risk_disaster_reduction/files/bd_genocide_booklet.pdf</a><br>- Rape during the Bangladesh Liberation War, ülevaade — <a href="https://en.m.wikipedia.org/wiki/Rape_during_the_Bangladesh_Liberation_War" target="_blank" rel="noopener">https://en.m.wikipedia.org/wiki/Rape_during_the_Bangladesh_Liberation_War</a></div></details><details class="teema"><summary>KAST 9 — Bosnia 1992–1995 ja Foča</summary><div><br>- <b>Fact:</b> Seksuaalvägivald peamiselt Bosniaki naiste ja tüdrukute vastu, ka meeste vastu kinnipidamiskohtades. ÜRO eksperdikomisjon tuvastas 162 kinnipidamiskohta endises Jugoslaavias, kus inimesi seksuaalselt rünnati.<br>- <b>Likely:</b> Vägistatud naiste hinnang 10 000–50 000; enim viidatud umbes 20 000 (Euroopa Komisjoni 1993 faktikogumismissioon). Meesohvreid hinnanguliselt 3000.<br>- <b>Fact:</b> Foča juhtum: ICTY mõistis 22.02.2001 Dragoljub Kunaraci (28 a), Radomir Kovači (20 a) ja Zoran Vukovići (12 a) süüdi vägistamises kui inimsusevastases kuriteos ja orjastamises seksuaalse orjuse alusel — esimesed sellised süüdimõistmised rahvusvahelises kohtus. Kohus leidis, et vägistamist kasutati terrorivahendina; naisi ja tüdrukuid, mõned 12-aastased, hoiti Partizani spordihallis ja majades.<br>- <b>Fact:</b> ICTY ei jõudnud Bosniaki naiste vägistamiste põhjal genotsiidi süüdimõistmiseni, genotsiidne kavatsus jäi tõendamata — kuigi vägistamine seoti etnilise puhastusega.<br><br>Allikad:<br>- Rape in the Bosnian War, ülevaade — <a href="https://en.wikipedia.org/wiki/Rape_in_the_Bosnian_War" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Rape_in_the_Bosnian_War</a><br>- Sexual Violence and the Foča Precedent — <a href="https://genocideinstitute.org/sexual-violence.html" target="_blank" rel="noopener">https://genocideinstitute.org/sexual-violence.html</a><br>- Foča, Map of the Genocide — <a href="https://genocid.ba/en/foca" target="_blank" rel="noopener">https://genocid.ba/en/foca</a></div></details><details class="teema"><summary>KAST 10 — Rwanda 1994</summary><div><br>- <b>Fact:</b> 100 päeva genotsiidi jooksul vägistati massiliselt Tutsi naisi ja tüdrukuid. ÜRO eriraportöör René Degni-Ségui 1996: &quot;Vägistamine oli reegel ja selle puudumine erand.&quot;<br>- <b>Likely:</b> Ohvrite hinnang: ÜRO 100 000–250 000; Degni-Ségui 250 000–500 000; Hollandi teadlaste konservatiivne arvutus 354 440. Täpne arv teadmata.<br>- <b>Fact:</b> ICTR Akayesu otsus 1998: esimene rahvusvaheline kohus, mis leidis, et vägistamine ja seksuaalne rünne on genotsiidiakt, kui need tehakse kavatsusega hävitada sihtrühm osaliselt või täielikult. Jean-Paul Akayesu sai eluaegse vangistuse.<br>- <b>Fact:</b> Esimene naine, keda süüdistati genotsiidses vägistamises, oli Pauline Nyiramasuhuko, perehoole ja naiste edendamise minister.<br>- <b>Fact:</b> Kaasnes seksuaalne mutilatsioon, seksuaalne orjus, sundabielu ja HIV levik; leskede valimi kaks kolmandikku olid HIV-positiivsed.<br><br>Allikad:<br>- ÜRO, Rwanda taust ja Akayesu — <a href="http://www.un.org/en/preventgenocide/rwanda/backgrounders.shtml" target="_blank" rel="noopener">http://www.un.org/en/preventgenocide/rwanda/backgrounders.shtml</a><br>- Rape during the Rwandan genocide, ülevaade — <a href="https://en.wikipedia.org/wiki/Rape_during_the_Rwandan_genocide" target="_blank" rel="noopener">https://en.wikipedia.org/wiki/Rape_during_the_Rwandan_genocide</a><br>- Women&#x27;s Media Center, Rwanda — <a href="https://womensmediacenter.com/women-under-siege/conflicts/rwanda" target="_blank" rel="noopener">https://womensmediacenter.com/women-under-siege/conflicts/rwanda</a></div></details><details class="teema"><summary>KAST 11 — Ukraina 2022– , dokumenteeritud juhtumid</summary><div><br>- <b>Fact:</b> ÜRO inimõiguste büroo dokumenteeris 24.02.2022–31.07.2026 kokku 1004 seksuaalvägivalla juhtumit; 89% omistatud Venemaa võimudele (armee, vanglateenistus, FSB), 11% Ukraina võimudele. Aruanne rõhutab: see ei ole koguarv, alateatamine on suur ja Venemaa ei andnud juurdepääsu okupeeritud aladele.<br>- <b>Fact:</b> Enamik dokumenteeritud ohvritest on mehed, eriti kinnipidamiskohtades; naised ja lapsed peamiselt okupeeritud territooriumil. Noorim dokumenteeritud vägistamisohver 4-aastane tüdruk, vanim 82-aastane naine, mõlemad Venemaa võimude poolt.<br>- <b>Fact:</b> Ukraina võimudele omistatud rikkumistest ligi pool olid seksuaalvägivalla ähvardused ja genitaalide peksmine; OHCHR ei dokumenteerinud Ukraina vägede poolt Venemaa sõjavangide vägistamist.<br>- <b>Logic-deduction:</b> Dokumenteeritud 1004 on põrand, mitte lagi. Ajaloo kastidega võrreldes on siin meetod tugevam (kontrollitud juhtumid), aga kogumaht jääb sõja lõpuni teadmata.<br><br>Allikad:<br>- OHCHR, Sexual Violence in the Context of the Russian Federation Full-Scale Armed Attack against Ukraine — <a href="https://ukraine.ohchr.org/en/Sexual-Violence-in-the-Context-of-the-Russian-Federation-Full-Scale-Armed-Attack-against-Ukraine" target="_blank" rel="noopener">https://ukraine.ohchr.org/en/Sexual-Violence-in-the-Context-of-the-Russian-Federation-Full-Scale-Armed-Attack-against-Ukraine</a><br>- OHCHR pressiteade — <a href="https://ukraine.ohchr.org/en/UN-Human-Rights-report-details-shocking-pattern-of-sexual-violence-amid-Russia-s-full-scale-armed-attack-on-Ukraine" target="_blank" rel="noopener">https://ukraine.ohchr.org/en/UN-Human-Rights-report-details-shocking-pattern-of-sexual-violence-amid-Russia-s-full-scale-armed-attack-on-Ukraine</a><br>- Reuters, UN report summary — <a href="https://www.reuters.com/world/widespread-sexual-violence-ukraine-war-most-cases-tied-russia-says-un-report-2026-09-18/" target="_blank" rel="noopener">https://www.reuters.com/world/widespread-sexual-violence-ukraine-war-most-cases-tied-russia-says-un-report-2026-09-18/</a></div></details><details class="teema"><summary>KAST 12 — Õiguslik pööre ja vaikimine</summary><div><br>- <b>Fact:</b> ICTR Akayesu 1998 ja ICTY Foča 2001 muutsid õigust: vägistamine on inimsusevastane kuritegu, piinamine ja teatud tingimustel genotsiid, mitte sõja kõrvalnähtus. Rooma statuut (jõus 2002) loetleb vägistamise, seksuaalse orjuse, sundprostitutsiooni, sundraseduse ja sundsteriliseerimise inimsusevastaste kuritegudena, kui need on laialdased või süstemaatilised.<br>- <b>Fact:</b> Vaikimine kordub: Berliin aastakümneid tabu, mugavusnaised vaikisid kuni 1991, Bangladeshis tunnustus ja häbi korraga, Bosnias umbes 20 000 ellujäänust ainult umbes 1000 on oma õigused haldusmehhanismide kaudu realiseerinud.<br>- <b>Likely:</b> Karistamatus ja häbi on mehhanism, mis laseb mustril korduda; kohtuotsus üksi seda ei lõpeta, kui ohvri õigused ja hüvitis jäävad paberile.<br><br>Allikad:<br>- ÜRO taustamaterjal, Sexual Violence 2014 — <a href="https://www.un.org/ru/preventgenocide/rwanda/assets/pdf/Backgrounder" target="_blank" rel="noopener">https://www.un.org/ru/preventgenocide/rwanda/assets/pdf/Backgrounder</a> Sexual Violence 2014.pdf<br>- Mobilizing the Will to Prosecute, Yugoslav ja Rwanda tribunalid — <a href="https://link.springer.com/article/10.1007/s12142-010-0163-x" target="_blank" rel="noopener">https://link.springer.com/article/10.1007/s12142-010-0163-x</a></div></details><details class="teema"><summary>KAST 13 — Kahe teema seos: mis on fakt, mis theory</summary><div><br>- <b>Fact:</b> Mõlemas teemas on ohvrite seas naised ebaproportsionaalselt esindatud ja mõlemas mõõdeti &quot;korda&quot; meeste/institutsiooni vaatenurgast: lobotoomia edu oli rahulik naine kodus; sõjavägistamine oli kaua &quot;saak&quot; või tabu.<br>- <b>Fact:</b> Mõlemas on dokumenteeritud vastulause olemas samal ajal: NSVL lobotoomia keeld 1950; vägistamise karistamine alates 1945 keskpaigast üksikjuhtudel, rahvusvaheliselt alates 1998–2001.<br>- <b>Logic-deduction:</b> Ühine mehhanism ei vaja ühtset salaplaani: võimu asümmeetria + karistamatus + soo-normid + vaikimine toodavad sama mustri eri riikides. See on tugevam seletus, sest see katab ka vastunäited (NSVL keeld, naisest toimepanija Nyiramasuhuko, meesohvrid Bosnias ja Ukrainas).<br>- <b>Theory:</b> Lobotoomia ja sõjavägistamine on ühe teadliku naiste vaigistamise doktriini kaks haru. Otsest dokumenti ei ole; mustri sarnasus üksi ei tõesta ühist käsku. Theory jääb lahti, dokumendi otsing jätkub.<br>- <b>Vastulause, mis peab kastis seisma:</b> Kui theory oleks tõsi ühtse plaanina, ei oleks NSVL 1950 keeld, Foča/Akayesu kohtuotsused ja Birangona tunnustus oodatud. Iga seletus peab need ära seletama, mitte ära peitma.</div></details><h2>Allika videod</h2><!-- pdf-vaatur --><!-- vaite-allikad --><!-- entity-popup --><!-- allikad-snippet --><!-- entity-linkid -->
+<div class="vid"><a href="https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome" target="_blank" rel="noopener">60 Minutes — Havana Syndrome, GRU 29155 (transkript)</a><p>CBS 60 Minutes + Insider + Spiegel ühisuurimine; GRU seos Theory, lõplik tõestus puudub.</p></div>
+<div class="vid"><a href="https://podscripts.co/podcasts/the-joe-rogan-experience/2278-chase-hughes" target="_blank" rel="noopener">Rogan #2278 — Chase Hughes (transkript)</a><p>Epilepsia, mitte peavalu. SSRI väide vale, FDA hoiatus kehtib.</p></div>
+<div class="vid"><a href="https://archive.org/details/one-step-beyond-season-3" target="_blank" rel="noopener">One Step Beyond — The Sacred Mushroom, 24.01.1961</a><p>ABC mustvalge episood, kaarditest kaamera ees. Väide, mitte tõestus.</p></div>
+<div class="vid"><a href="https://www.youtube.com/watch?v=rZ-9Y5H1S7c" target="_blank" rel="noopener">Zersetzung — How the STASI Destroyed People Without Touching Them</a><p>Direktiiv 1/76 dokumentaal.</p></div>
+<div class="vid"><a href="https://www.youtube.com/watch?v=Heq8CjJJ_pM" target="_blank" rel="noopener">Zersetzung — The Stasi Didn&#x27;t Arrest You. It Did Something Worse.</a><p>61-leheküljeline käsiraamat, allikad kirjelduses.</p></div>
+<div class="vid"><a href="https://www.psychosecurity.ai/zersetzung.html" target="_blank" rel="noopener">Psychosecurity — Zersetzung: The Precedent</a><p>Arhiiviallikatega seletusvideo ja transkript.</p></div>
+
+
+<h2>Kõik failid ringide kaupa</h2>
+<input id="q" placeholder="Otsi kohe... (nt lobotoomia, Cesaro, sinine, telepaatia)" oninput="f()">
+<div class="grid" id="g">
+<div class="card" data-s="ring 1 00-kokkuvote.md kokkuvõte 2026-12-25 — triptamiinid, triptaanid, migreen, ahi"><span>Ring 1</span><b>Kokkuvõte 2026-12-25 — triptamiinid, triptaanid, migreen, AHI</b><small>00-kokkuvote.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/00-kokkuvote.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/00-kokkuvote.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 1 01-keemia-retseptorid-ajalugu.md triptamiinid, triptaanid ja retseptorid — keemia ja aus ajalugu"><span>Ring 1</span><b>Triptamiinid, triptaanid ja retseptorid — keemia ja aus ajalugu</b><small>01-keemia-retseptorid-ajalugu.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/01-keemia-retseptorid-ajalugu.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/01-keemia-retseptorid-ajalugu.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 1 02-psilotsubiin-migreen-klaster-toendid.md psilotsübiin / lsd / bol-148 migreeni ja klasterpeavalu vastu — tõendid ja mehhanismid"><span>Ring 1</span><b>Psilotsübiin / LSD / BOL-148 migreeni ja klasterpeavalu vastu — tõendid ja mehhanismid</b><small>02-psilotsubiin-migreen-klaster-toendid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/02-psilotsubiin-migreen-klaster-toendid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/02-psilotsubiin-migreen-klaster-toendid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 1 03-lobotoomia-naised-migreeni-ajalugu.md 03 — lobotoomia ajalugu ja naised; migreeni levimuse ajalugu"><span>Ring 1</span><b>03 — Lobotoomia ajalugu ja naised; migreeni levimuse ajalugu</b><small>03-lobotoomia-naised-migreeni-ajalugu.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/03-lobotoomia-naised-migreeni-ajalugu.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/03-lobotoomia-naised-migreeni-ajalugu.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 1 04-metuleensinine-ahi-diferentsiaal.md metüleensinine ja ahi/havana vs migreen/klaster — diferentsiaal"><span>Ring 1</span><b>Metüleensinine ja AHI/Havana vs migreen/klaster — diferentsiaal</b><small>04-metuleensinine-ahi-diferentsiaal.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/04-metuleensinine-ahi-diferentsiaal.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/04-metuleensinine-ahi-diferentsiaal.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 1 index.md triptamiinid, triptaanid, migreen, klaster, ahi, metüleensinine"><span>Ring 1</span><b>Triptamiinid, triptaanid, migreen, klaster, AHI, metüleensinine</b><small>INDEX.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/INDEX.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/INDEX.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/05-hughes-tapne-jutt-taust.md 05 — chase hughes: täpne jutt ja taust (ring 2 toormaterjal)"><span>Ring 2</span><b>05 — Chase Hughes: täpne jutt ja taust (ring 2 toormaterjal)</b><small>ring2-toormaterjal/05-hughes-tapne-jutt-taust.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/05-hughes-tapne-jutt-taust.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/05-hughes-tapne-jutt-taust.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/06-sinine-punane-india-siniveri.md sinine + punane: metüleensinine ja punane valgus, india jumalad, siniverelised, eesti sini-, värvide ajalugu"><span>Ring 2</span><b>Sinine + punane: metüleensinine ja punane valgus, India jumalad, siniverelised, Eesti sini-, värvide ajalugu</b><small>ring2-toormaterjal/06-sinine-punane-india-siniveri.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/06-sinine-punane-india-siniveri.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/06-sinine-punane-india-siniveri.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/07-karbseseen-muscimol.md kärbseseen *amanita muscaria* — muscimool, iboteenhape, teine süsteem"><span>Ring 2</span><b>Kärbseseen *Amanita muscaria* — muscimool, iboteenhape, teine süsteem</b><small>ring2-toormaterjal/07-karbseseen-muscimol.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/07-karbseseen-muscimol.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/07-karbseseen-muscimol.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/08-votme-metafoorid-koostoime.md 08 — võtme-metafoorid tehniliselt: bruteforce, sinine, lakk, lukk ja koostoime"><span>Ring 2</span><b>08 — Võtme-metafoorid tehniliselt: bruteforce, sinine, lakk, lukk ja koostoime</b><small>ring2-toormaterjal/08-votme-metafoorid-koostoime.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/08-votme-metafoorid-koostoime.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/08-votme-metafoorid-koostoime.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/09-marigold-portaalid.md 09 — marigoldi soovitused/portaalid + teadusportaalid ja marguse ühendused"><span>Ring 2</span><b>09 — Marigoldi soovitused/portaalid + teadusportaalid ja Marguse ühendused</b><small>ring2-toormaterjal/09-marigold-portaalid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/09-marigold-portaalid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/09-marigold-portaalid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 2 ring2-toormaterjal/index.md ring 2 toormaterjal 2026-12-25"><span>Ring 2</span><b>Ring 2 toormaterjal 2026-12-25</b><small>ring2-toormaterjal/INDEX.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring2-toormaterjal/INDEX.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring2-toormaterjal/INDEX.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/10-ahi-ametlikud-dokumendid.md 10 — ahi ametlikud usa dokumendid"><span>Ring 3</span><b>10 — AHI ametlikud USA dokumendid</b><small>ring3-ahi/10-ahi-ametlikud-dokumendid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/10-ahi-ametlikud-dokumendid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/10-ahi-ametlikud-dokumendid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/11-ahi-meditsiin-fuusika.md ahi meditsiiniteadus ja füüsika — 2026-12-25"><span>Ring 3</span><b>AHI meditsiiniteadus ja füüsika — 2026-12-25</b><small>ring3-ahi/11-ahi-meditsiin-fuusika.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/11-ahi-meditsiin-fuusika.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/11-ahi-meditsiin-fuusika.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/12-ahi-juhtumid-ajajoon.md ahi juhtumite ajajoon ja geograafia"><span>Ring 3</span><b>AHI juhtumite ajajoon ja geograafia</b><small>ring3-ahi/12-ahi-juhtumid-ajajoon.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/12-ahi-juhtumid-ajajoon.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/12-ahi-juhtumid-ajajoon.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/13-ahi-ohvrid-foorumid-mustrid.md ahi ohvrid, foorumid ja mustrid — avalikud allikad"><span>Ring 3</span><b>AHI ohvrid, foorumid ja mustrid — avalikud allikad</b><small>ring3-ahi/13-ahi-ohvrid-foorumid-mustrid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/13-ahi-ohvrid-foorumid-mustrid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/13-ahi-ohvrid-foorumid-mustrid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/14-ahi-pr-margistus.md ahi pr-märgistus mõlemal pool — kes räägib, mis taust, mis huvi"><span>Ring 3</span><b>AHI PR-märgistus mõlemal pool — kes räägib, mis taust, mis huvi</b><small>ring3-ahi/14-ahi-pr-margistus.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/14-ahi-pr-margistus.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/14-ahi-pr-margistus.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/15-korvalharud-naeris-lina-kanep.md kõrvalharud: naeris, lina, kanep; basel lsd; jw awake 2011"><span>Ring 3</span><b>Kõrvalharud: naeris, lina, kanep; Basel LSD; JW Awake 2011</b><small>ring3-ahi/15-korvalharud-naeris-lina-kanep.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/15-korvalharud-naeris-lina-kanep.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/15-korvalharud-naeris-lina-kanep.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/16-kriminaalpolitsei-inimlik-nurk.md kriminaalpolitsei / k81 nurk — hughes&#x27;i tõestusväljavõte, inimlik perspektiiv, seerumi-uuringud"><span>Ring 3</span><b>Kriminaalpolitsei / K81 nurk — Hughes&#x27;i tõestusväljavõte, inimlik perspektiiv, seerumi-uuringud</b><small>ring3-ahi/16-kriminaalpolitsei-inimlik-nurk.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/16-kriminaalpolitsei-inimlik-nurk.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/16-kriminaalpolitsei-inimlik-nurk.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/17-suunatud-energia-ajalugu.md suunatud energia relvade avalik ajalugu"><span>Ring 3</span><b>Suunatud energia relvade avalik ajalugu</b><small>ring3-ahi/17-suunatud-energia-ajalugu.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/17-suunatud-energia-ajalugu.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/17-suunatud-energia-ajalugu.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/index.md ring 3 — ahi dokumendid, kõrvalharud, pr-märgistus"><span>Ring 3</span><b>Ring 3 — AHI dokumendid, kõrvalharud, PR-märgistus</b><small>ring3-ahi/INDEX.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/INDEX.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/INDEX.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/dokumendid/manifest-17-suunatud-energia.md manifest — 17 suunatud energia ajalugu, alla laaditud 2026-12-25"><span>Ring 3</span><b>Manifest — 17 suunatud energia ajalugu, alla laaditud 2026-12-25</b><small>ring3-ahi/dokumendid/MANIFEST-17-suunatud-energia.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/dokumendid/MANIFEST-17-suunatud-energia.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/dokumendid/MANIFEST-17-suunatud-energia.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 3 ring3-ahi/dokumendid/manifest-ametlikud.md manifest — ahi ametlikud dokumendid (alla laetud 2026-12-25)"><span>Ring 3</span><b>Manifest — AHI ametlikud dokumendid (alla laetud 2026-12-25)</b><small>ring3-ahi/dokumendid/MANIFEST-ametlikud.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring3-ahi/dokumendid/MANIFEST-ametlikud.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring3-ahi/dokumendid/MANIFEST-ametlikud.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/20-cia-mkultra-arhiiv.md 20 — cia arhiiv: mkultra, artichoke, bluebird"><span>Ring 4</span><b>20 — CIA arhiiv: MKUltra, ARTICHOKE, BLUEBIRD</b><small>ring4-arhiivid/20-cia-mkultra-arhiiv.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/20-cia-mkultra-arhiiv.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/20-cia-mkultra-arhiiv.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/21-moskva-signaal-pandora-arhiiv.md moskva signaal ja pandora/bizarre — arhiiv sügavalt"><span>Ring 4</span><b>Moskva signaal ja PANDORA/BIZARRE — arhiiv sügavalt</b><small>ring4-arhiivid/21-moskva-signaal-pandora-arhiiv.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/21-moskva-signaal-pandora-arhiiv.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/21-moskva-signaal-pandora-arhiiv.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/22-nsvl-kgb-arhiivid.md 22 — nsvl psühhotroonika ja kgb arhiivid"><span>Ring 4</span><b>22 — NSVL psühhotroonika ja KGB arhiivid</b><small>ring4-arhiivid/22-nsvl-kgb-arhiivid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/22-nsvl-kgb-arhiivid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/22-nsvl-kgb-arhiivid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/23-usa-sojavae-arhiivid.md usa sõjaväe arhiivid — edgewood, stargate, darpa, walter reed, dtic"><span>Ring 4</span><b>USA sõjaväe arhiivid — Edgewood, Stargate, DARPA, Walter Reed, DTIC</b><small>ring4-arhiivid/23-usa-sojavae-arhiivid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/23-usa-sojavae-arhiivid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/23-usa-sojavae-arhiivid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/24-eesti-balti-arhiivid.md eesti ja balti arhiivid — kgb fondid, ligipääs, kus füüsiliselt uurida"><span>Ring 4</span><b>Eesti ja Balti arhiivid — KGB fondid, ligipääs, kus füüsiliselt uurida</b><small>ring4-arhiivid/24-eesti-balti-arhiivid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/24-eesti-balti-arhiivid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/24-eesti-balti-arhiivid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/25-internet-archive-kogud.md 25 — internet archive ja raamatukogude kogud: mkultra, foia, psühhotroonika, frey, suunatud energia"><span>Ring 4</span><b>25 — Internet Archive ja raamatukogude kogud: MKUltra, FOIA, psühhotroonika, Frey, suunatud energia</b><small>ring4-arhiivid/25-internet-archive-kogud.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/25-internet-archive-kogud.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/25-internet-archive-kogud.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/dokumendid/manifest-20-cia-mkultra.md manifest — cia mkultra arhiiv, laetud 2026-12-25"><span>Ring 4</span><b>MANIFEST — CIA MKUltra arhiiv, laetud 2026-12-25</b><small>ring4-arhiivid/dokumendid/MANIFEST-20-cia-mkultra.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/dokumendid/MANIFEST-20-cia-mkultra.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/dokumendid/MANIFEST-20-cia-mkultra.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/dokumendid/manifest-21-moskva-signaal.md manifest 21 — moskva signaal / pandora arhiiv"><span>Ring 4</span><b>Manifest 21 — Moskva signaal / PANDORA arhiiv</b><small>ring4-arhiivid/dokumendid/MANIFEST-21-moskva-signaal.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/dokumendid/MANIFEST-21-moskva-signaal.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/dokumendid/MANIFEST-21-moskva-signaal.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/dokumendid/manifest-22-nsvl-kgb.md manifest 22 — nsvl/kgb arhiivid, alla laetud 2026-12-25"><span>Ring 4</span><b>Manifest 22 — NSVL/KGB arhiivid, alla laetud 2026-12-25</b><small>ring4-arhiivid/dokumendid/MANIFEST-22-nsvl-kgb.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/dokumendid/MANIFEST-22-nsvl-kgb.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/dokumendid/MANIFEST-22-nsvl-kgb.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/dokumendid/manifest-24-eesti-balti.md manifest 24 — eesti/balti (alla laetud 2026-12-25, file-kontroll pdf)"><span>Ring 4</span><b>Manifest 24 — Eesti/Balti (alla laetud 2026-12-25, file-kontroll PDF)</b><small>ring4-arhiivid/dokumendid/MANIFEST-24-eesti-balti.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/dokumendid/MANIFEST-24-eesti-balti.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/dokumendid/MANIFEST-24-eesti-balti.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 4 ring4-arhiivid/dokumendid/manifest-25-internet-archive.md manifest 25 — internet archive / black vault valik 2026-12-25"><span>Ring 4</span><b>Manifest 25 — Internet Archive / Black Vault valik 2026-12-25</b><small>ring4-arhiivid/dokumendid/MANIFEST-25-internet-archive.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring4-arhiivid/dokumendid/MANIFEST-25-internet-archive.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring4-arhiivid/dokumendid/MANIFEST-25-internet-archive.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/30-kalevipoeg-kratt-ai.md kalevipoeg, kratt ja ai — ootamatu nurk"><span>Ring 5</span><b>Kalevipoeg, kratt ja AI — ootamatu nurk</b><small>ring5-ootamatud-nurgad/30-kalevipoeg-kratt-ai.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/30-kalevipoeg-kratt-ai.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/30-kalevipoeg-kratt-ai.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/31-eesti-rahvameditsiin.md eesti rahvameditsiin ja seened/taimed"><span>Ring 5</span><b>Eesti rahvameditsiin ja seened/taimed</b><small>ring5-ootamatud-nurgad/31-eesti-rahvameditsiin.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/31-eesti-rahvameditsiin.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/31-eesti-rahvameditsiin.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/32-migreen-kunst-mustika.md migreen kunstis ja müstikas"><span>Ring 5</span><b>Migreen kunstis ja müstikas</b><small>ring5-ootamatud-nurgad/32-migreen-kunst-mustika.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/32-migreen-kunst-mustika.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/32-migreen-kunst-mustika.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/33-naised-meditsiin-vaigistamine.md 33 — naiste vaigistamine meditsiinis laiemalt"><span>Ring 5</span><b>33 — Naiste vaigistamine meditsiinis laiemalt</b><small>ring5-ootamatud-nurgad/33-naised-meditsiin-vaigistamine.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/33-naised-meditsiin-vaigistamine.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/33-naised-meditsiin-vaigistamine.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/34-sinine-regilaul-keel.md sinine eesti regilaulus ja keeles"><span>Ring 5</span><b>Sinine eesti regilaulus ja keeles</b><small>ring5-ootamatud-nurgad/34-sinine-regilaul-keel.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/34-sinine-regilaul-keel.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/34-sinine-regilaul-keel.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/35-heli-muut-fuusika.md heli relvana müütides vs füüsika"><span>Ring 5</span><b>Heli relvana müütides vs füüsika</b><small>ring5-ootamatud-nurgad/35-heli-muut-fuusika.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/35-heli-muut-fuusika.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/35-heli-muut-fuusika.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/36-uni-melatoniin-kabinare.md uni, melatoniin, käbinääre"><span>Ring 5</span><b>Uni, melatoniin, käbinääre</b><small>ring5-ootamatud-nurgad/36-uni-melatoniin-kabinare.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/36-uni-melatoniin-kabinare.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/36-uni-melatoniin-kabinare.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/37-soolestik-serotoniin-toit.md soolestik ja serotoniin: teine aju, fermentitud toit ja migreeni toidutrigerid"><span>Ring 5</span><b>Soolestik ja serotoniin: teine aju, fermentitud toit ja migreeni toidutrigerid</b><small>ring5-ootamatud-nurgad/37-soolestik-serotoniin-toit.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/37-soolestik-serotoniin-toit.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/37-soolestik-serotoniin-toit.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/38-platseebo-notseebo.md platseebo/notseebo relva ja kilbina"><span>Ring 5</span><b>Platseebo/notseebo relva ja kilbina</b><small>ring5-ootamatud-nurgad/38-platseebo-notseebo.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/38-platseebo-notseebo.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/38-platseebo-notseebo.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/39-raha-patendid-turg.md 39 — raha jälg: triptaanid, cgrp, psühhedeelikute patendid"><span>Ring 5</span><b>39 — Raha jälg: triptaanid, CGRP, psühhedeelikute patendid</b><small>ring5-ootamatud-nurgad/39-raha-patendid-turg.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/39-raha-patendid-turg.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/39-raha-patendid-turg.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/40-aju-kaitse-toendid.md aju kaitse praktiliselt, tõendipõhiselt"><span>Ring 5</span><b>Aju kaitse praktiliselt, tõendipõhiselt</b><small>ring5-ootamatud-nurgad/40-aju-kaitse-toendid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/40-aju-kaitse-toendid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/40-aju-kaitse-toendid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/41-punane-meeskond-audit.md punane meeskond — enda paki audit"><span>Ring 5</span><b>Punane meeskond — enda paki audit</b><small>ring5-ootamatud-nurgad/41-punane-meeskond-audit.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/41-punane-meeskond-audit.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/41-punane-meeskond-audit.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/42-vaatenurga-reeglid-pillid.md 42 — vaatenurga reeglid ja pillid: mis ette kirjutati, kuidas pakk järgis"><span>Ring 5</span><b>42 — Vaatenurga reeglid ja pillid: mis ette kirjutati, kuidas pakk järgis</b><small>ring5-ootamatud-nurgad/42-vaatenurga-reeglid-pillid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/42-vaatenurga-reeglid-pillid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/42-vaatenurga-reeglid-pillid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/43-jehoova-tunnistajad-teemad.md jehoova tunnistajad (jw.org) ja meie teemad"><span>Ring 5</span><b>Jehoova tunnistajad (jw.org) ja meie teemad</b><small>ring5-ootamatud-nurgad/43-jehoova-tunnistajad-teemad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/43-jehoova-tunnistajad-teemad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/43-jehoova-tunnistajad-teemad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/44-katoliku-kirik-teemad.md 44 — katoliku kirik / vatikan: psühhedeelikumid, lobotoomia, ajukontroll, havanna, migreen, vaimne tervis, ai"><span>Ring 5</span><b>44 — Katoliku kirik / Vatikan: psühhedeelikumid, lobotoomia, ajukontroll, Havanna, migreen, vaimne tervis, AI</b><small>ring5-ootamatud-nurgad/44-katoliku-kirik-teemad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/44-katoliku-kirik-teemad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/44-katoliku-kirik-teemad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/45-teised-usundid-teemad.md 45 — teised usundid seotud teemadel: ajukontroll, psühhedeelikumid, suunatud energia, lobotoomia"><span>Ring 5</span><b>45 — Teised usundid seotud teemadel: ajukontroll, psühhedeelikumid, suunatud energia, lobotoomia</b><small>ring5-ootamatud-nurgad/45-teised-usundid-teemad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/45-teised-usundid-teemad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/45-teised-usundid-teemad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/46-eesti-kirikud-teemad.md 46 — eesti kirikud ja usulehed: migreen, seened, ajukontroll, ahi"><span>Ring 5</span><b>46 — Eesti kirikud ja usulehed: migreen, seened, ajukontroll, AHI</b><small>ring5-ootamatud-nurgad/46-eesti-kirikud-teemad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/46-eesti-kirikud-teemad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/46-eesti-kirikud-teemad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 5 ring5-ootamatud-nurgad/index.md ring 5 — ootamatud nurgad, mõtteharjutused, stresstest"><span>Ring 5</span><b>Ring 5 — ootamatud nurgad, mõtteharjutused, stresstest</b><small>ring5-ootamatud-nurgad/INDEX.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring5-ootamatud-nurgad/INDEX.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring5-ootamatud-nurgad/INDEX.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/50-nsvl-psuhhotroonika-instituudid.md 50 — nsvl psühhotroonika: vasiliev, kulagina, instituudid, sõjaväe üksused"><span>Ring 6</span><b>50 — NSVL psühhotroonika: Vasiliev, Kulagina, instituudid, sõjaväe üksused</b><small>ring6-nsvl/50-nsvl-psuhhotroonika-instituudid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/50-nsvl-psuhhotroonika-instituudid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/50-nsvl-psuhhotroonika-instituudid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/51-foia-salastatus-tasemed.md 51 — foia iroonia: kuidas saladused avalikuks said, salastatuse tasemed ja see, mis jääb igaveseks salajaseks"><span>Ring 6</span><b>51 — FOIA iroonia: kuidas saladused avalikuks said, salastatuse tasemed ja see, mis jääb igaveseks salajaseks</b><small>ring6-nsvl/51-foia-salastatus-tasemed.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/51-foia-salastatus-tasemed.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/51-foia-salastatus-tasemed.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/52-venemaa-parast-nsvl.md venemaa pärast nsvl-i: torsioonväljad, akimov/shipov, psühhotroonika"><span>Ring 6</span><b>Venemaa pärast NSVL-i: torsioonväljad, Akimov/Shipov, psühhotroonika</b><small>ring6-nsvl/52-venemaa-parast-nsvl.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/52-venemaa-parast-nsvl.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/52-venemaa-parast-nsvl.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/53-eesti-nsv-nurk.md eesti nsv nurk — parapsühholoogia, tartu ülikool, kgb ja teadus"><span>Ring 6</span><b>Eesti NSV nurk — parapsühholoogia, Tartu ülikool, KGB ja teadus</b><small>ring6-nsvl/53-eesti-nsv-nurk.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/53-eesti-nsv-nurk.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/53-eesti-nsv-nurk.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/54-cia-reading-room-nsvl.md 54 — cia reading room ja black vault: nsvl psühhotroonika dokumendid"><span>Ring 6</span><b>54 — CIA Reading Room ja Black Vault: NSVL psühhotroonika dokumendid</b><small>ring6-nsvl/54-cia-reading-room-nsvl.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/54-cia-reading-room-nsvl.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/54-cia-reading-room-nsvl.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/dokumendid/manifest-50.md manifest 50 — nsvl psühhotroonika instituudid"><span>Ring 6</span><b>Manifest 50 — NSVL psühhotroonika instituudid</b><small>ring6-nsvl/dokumendid/MANIFEST-50.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/dokumendid/MANIFEST-50.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/dokumendid/MANIFEST-50.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 6 ring6-nsvl/dokumendid/manifest-54-cia-blackvault.md manifest 54 — cia reading room ja black vault, nsvl psühhotroonika"><span>Ring 6</span><b>MANIFEST 54 — CIA Reading Room ja Black Vault, NSVL psühhotroonika</b><small>ring6-nsvl/dokumendid/MANIFEST-54-cia-blackvault.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring6-nsvl/dokumendid/MANIFEST-54-cia-blackvault.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring6-nsvl/dokumendid/MANIFEST-54-cia-blackvault.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 7 ring7-telepaatia/60-nautilus-telepaatia.md 60. nautiluse telepaatia lugu sügavalt"><span>Ring 7</span><b>60. Nautiluse telepaatia lugu sügavalt</b><small>ring7-telepaatia/60-nautilus-telepaatia.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring7-telepaatia/60-nautilus-telepaatia.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring7-telepaatia/60-nautilus-telepaatia.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 7 ring7-telepaatia/61-seened-televisioon-kaarditest.md seened usa mustvalges televisioonis ja clairvoyance kaarditest"><span>Ring 7</span><b>Seened USA mustvalges televisioonis ja clairvoyance kaarditest</b><small>ring7-telepaatia/61-seened-televisioon-kaarditest.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring7-telepaatia/61-seened-televisioon-kaarditest.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring7-telepaatia/61-seened-televisioon-kaarditest.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 7 ring7-telepaatia/62-telepaatia-toendid.md 62 — telepaatia uurimise tõendid ausalt mõlemas suunas"><span>Ring 7</span><b>62 — Telepaatia uurimise tõendid ausalt mõlemas suunas</b><small>ring7-telepaatia/62-telepaatia-toendid.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring7-telepaatia/62-telepaatia-toendid.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring7-telepaatia/62-telepaatia-toendid.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 7 ring7-telepaatia/63-kadunud-internet.md 63 — kadunud internet: kui palju veebist on kadunud ja kuidas taastada"><span>Ring 7</span><b>63 — Kadunud internet: kui palju veebist on kadunud ja kuidas taastada</b><small>ring7-telepaatia/63-kadunud-internet.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring7-telepaatia/63-kadunud-internet.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring7-telepaatia/63-kadunud-internet.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 7 ring7-telepaatia/64-esteetika-sona-ajalugu.md esteetika sõna ajalugu — meelelisest tunnetusest kosmeetikani"><span>Ring 7</span><b>Esteetika sõna ajalugu — meelelisest tunnetusest kosmeetikani</b><small>ring7-telepaatia/64-esteetika-sona-ajalugu.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring7-telepaatia/64-esteetika-sona-ajalugu.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring7-telepaatia/64-esteetika-sona-ajalugu.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 8 ring8-nende-sonad/70-tsitaadid-oma-sonad.md 70 — tsitaadid nende enda sõnast"><span>Ring 8</span><b>70 — Tsitaadid nende enda sõnast</b><small>ring8-nende-sonad/70-tsitaadid-oma-sonad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring8-nende-sonad/70-tsitaadid-oma-sonad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 8 ring8-nende-sonad/71-ametnike-sonad-avalikud.md ametnike enda sõnad avalikest allikatest"><span>Ring 8</span><b>Ametnike enda sõnad avalikest allikatest</b><small>ring8-nende-sonad/71-ametnike-sonad-avalikud.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring8-nende-sonad/71-ametnike-sonad-avalikud.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 8 ring8-nende-sonad/72-rahastus-soltuvus.md rahastuse sõltuvus — kuidas funding ja palk tulemusi kujundavad"><span>Ring 8</span><b>Rahastuse sõltuvus — kuidas funding ja palk tulemusi kujundavad</b><small>ring8-nende-sonad/72-rahastus-soltuvus.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring8-nende-sonad/72-rahastus-soltuvus.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring8-nende-sonad/72-rahastus-soltuvus.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 9 ring9-toestus/80-marguse-sonad-seened.md 80 — marguse sõnad maksimaalselt tõestatud: seened 1–2 kuud, api võti, triptaan–tripping"><span>Ring 9</span><b>80 — Marguse sõnad maksimaalselt tõestatud: seened 1–2 kuud, API võti, triptaan–tripping</b><small>ring9-toestus/80-marguse-sonad-seened.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring9-toestus/80-marguse-sonad-seened.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring9-toestus/80-marguse-sonad-seened.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 9 ring9-toestus/81-marguse-sonad-naised.md 81 — marguse sõnad: naised, migreen, lobotoomia, armastus"><span>Ring 9</span><b>81 — Marguse sõnad: naised, migreen, lobotoomia, armastus</b><small>ring9-toestus/81-marguse-sonad-naised.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring9-toestus/81-marguse-sonad-naised.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring9-toestus/81-marguse-sonad-naised.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 9 ring9-toestus/82-marguse-sonad-telepaatia.md 82 — marguse sõnad: telepaatia, hirm ja seened"><span>Ring 9</span><b>82 — Marguse sõnad: telepaatia, hirm ja seened</b><small>ring9-toestus/82-marguse-sonad-telepaatia.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring9-toestus/82-marguse-sonad-telepaatia.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring9-toestus/82-marguse-sonad-telepaatia.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 9 ring9-toestus/83-marguse-sonad-taimed-sonad.md 83. marguse sõnad tõestuse all: naeris, lina, kanep, esteetika, kadunud internet"><span>Ring 9</span><b>83. Marguse sõnad tõestuse all: naeris, lina, kanep, esteetika, kadunud internet</b><small>ring9-toestus/83-marguse-sonad-taimed-sonad.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring9-toestus/83-marguse-sonad-taimed-sonad.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring9-toestus/83-marguse-sonad-taimed-sonad.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+<div class="card" data-s="ring 9 ring9-toestus/84-marguse-sonad-ahi.md marguse sõnad ahi, zersetzungi ja karmimate mooduste kohta — tugevaim tõend mõlemas suunas"><span>Ring 9</span><b>Marguse sõnad AHI, Zersetzungi ja karmimate mooduste kohta — tugevaim tõend mõlemas suunas</b><small>ring9-toestus/84-marguse-sonad-ahi.md</small><details class="md-details"><summary>Loe siit lehelt</summary><div class="md-body" data-md="md/ring9-toestus/84-marguse-sonad-ahi.txt">Ava, et laadida tekst siia lehele.</div></details><a class="md-link" href="md/ring9-toestus/84-marguse-sonad-ahi.txt">.md fail eraldi</a> <a class="md-link" href="md/vaata.html">HTML vaade</a></div>
+</div>
+<p><button type="button" id="video-toggle" onclick="let x=document.getElementById('video-section');let open=x.style.display==='none';x.style.display=open?'':'none';this.textContent=open?'Peida kogu video osa':'Näita kogu video osa';if(!open)x.querySelectorAll('iframe').forEach(f=>f.remove())">Peida kogu video osa</button></p><section class="humor" id="video-section" aria-label="Kellavärk ja kontroll">
+<p><a href="/fails/AHI/">Kõik txt failid ühes nimekirjas</a> · <a href="/fails/AHI/entity-baas.txt">entity baas txt</a></p><h2>Kellavärk, arst ja kontroll</h2><div class="wavebox" style="border:2px solid #2e6fb7;border-radius:14px;padding:16px;margin:16px 0;background:linear-gradient(180deg,rgba(46,111,183,.18),rgba(0,0,0,.2))"><h3>Väiksed kastid ja jahedus</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px"><div><button type="button" class="facade" data-vid="F_QT8S_MiF8" data-title="Peeter Tooma — Väiksed kastid" aria-label="Mängi videot: Peeter Tooma — Väiksed kastid"><img loading="lazy" src="https://i.ytimg.com/vi/F_QT8S_MiF8/hqdefault.jpg" alt="Peeter Tooma — Väiksed kastid pilt"><span class="play">&#9654;</span><span class="vtitle">Peeter Tooma — Väiksed kastid</span></button><p><a href="https://www.youtube.com/watch?v=F_QT8S_MiF8">https://www.youtube.com/watch?v=F_QT8S_MiF8</a></p><p>Väiksed kastid: inimene, toimik, ruum, silt. AHI kõrval loeb, kes kasti tegi ja kes sinna pandi.</p></div><div><button type="button" class="facade" data-vid="gxRq23qVE8A" data-title="Jonathan Bree — You're So Cool" aria-label="Mängi videot: Jonathan Bree — You're So Cool"><img loading="lazy" src="https://i.ytimg.com/vi/gxRq23qVE8A/hqdefault.jpg" alt="Jonathan Bree — You're So Cool pilt"><span class="play">&#9654;</span><span class="vtitle">Jonathan Bree — You're So Cool</span></button><p><a href="https://www.youtube.com/watch?v=gxRq23qVE8A">https://www.youtube.com/watch?v=gxRq23qVE8A</a></p><p>You're So Cool: jahe pind, kontrollitud nägu. Kõrvuti kastidega — üks paneb sildi, teine hoiab ilme.</p></div></div></div>
+<p class="note">Kolm kasti, kolm kontrolli viisi: oskus relvana, arsti poole karjumine, mälu ja tingimine.</p>
+<div class="humorgrid">
+<div class="clockbox raid" style="background-image:linear-gradient(rgba(13,5,7,.82),rgba(13,5,7,.92)),url(https://i.ytimg.com/vi/6a6wI8BPuTI/hqdefault.jpg)"><button type="button" class="facade" data-vid="6a6wI8BPuTI" data-title="Dr. Raid — Clockwork" aria-label="Mängi videot: Dr. Raid — Clockwork"><img loading="lazy" src="https://i.ytimg.com/vi/6a6wI8BPuTI/hqdefault.jpg" alt="Dr. Raid — Clockwork pilt"><span class="play">&#9654;</span><span class="vtitle">Dr. Raid — Clockwork</span></button><b>Dr. Raid — Clockwork</b><small>NerdCore, punase pildi taust, 2008 Pwnie Best Song nominent</small><p>Oskus on relvaks tehtud. Kes kellavärki tunneb, näeb kes keda juhib.</p><div style="margin:0;padding:0;line-height:0"><button type="button" class="facade tightvid" data-vid="k4jY9S-dcUQ" data-title="Deltron 3030 — Mastermind" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/k4jY9S-dcUQ/hqdefault.jpg" alt="Deltron 3030 — Mastermind" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Deltron 3030 — Mastermind</span></button><button type="button" class="facade tightvid" data-vid="0gnhZWw7k_k" data-title="Professor Elemental — Clockwork seotud" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/0gnhZWw7k_k/hqdefault.jpg" alt="Professor Elemental — Clockwork seotud" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Professor Elemental — Clockwork seotud</span></button></div><details><summary>1 · Teosed ja versioonid</summary><p>Autor: Dr. Raid ehk SophSec, Brandon Edwards. Aeg: 2008, Black Hat Pwnie Awards Best Song nominent. Album: üksik teos, CD Pwnie auhindadel. Sõnad: häkkeri oskus, script kiddie pilge, kellavärk kui distsipliin.</p><ul><li><a href="https://www.youtube.com/watch?v=6a6wI8BPuTI">Põhiversioon, punase pildi taust</a></li><li><a href="https://www.youtube.com/watch?v=joUQAvAeK2g">Sophsec clockwork, vana üleslaadimine</a></li><li><a href="https://www.youtube.com/watch?v=e97XokPLNMM">clockwork - sophsec (aka dr raid)</a></li><li><a href="https://www.youtube.com/watch?v=2SDMie8dbsg">LuureAmet threadi embed versioon</a></li></ul><button type="button" class="showvid" aria-expanded="false">näita videot — iga versiooni pilt ja otse mängimine</button><div class="extra"><button type="button" class="facade" data-vid="6a6wI8BPuTI" data-title="Põhiversioon, punase pildi taust" aria-label="Mängi videot: Põhiversioon, punase pildi taust"><img loading="lazy" src="https://i.ytimg.com/vi/6a6wI8BPuTI/hqdefault.jpg" alt="Põhiversioon, punase pildi taust pilt"><span class="play">&#9654;</span><span class="vtitle">Põhiversioon, punase pildi taust</span></button><button type="button" class="facade" data-vid="joUQAvAeK2g" data-title="Sophsec clockwork, vana üleslaadimine" aria-label="Mängi videot: Sophsec clockwork, vana üleslaadimine"><img loading="lazy" src="https://i.ytimg.com/vi/joUQAvAeK2g/hqdefault.jpg" alt="Sophsec clockwork, vana üleslaadimine pilt"><span class="play">&#9654;</span><span class="vtitle">Sophsec clockwork, vana üleslaadimine</span></button><button type="button" class="facade" data-vid="e97XokPLNMM" data-title="clockwork - sophsec (aka dr raid)" aria-label="Mängi videot: clockwork - sophsec (aka dr raid)"><img loading="lazy" src="https://i.ytimg.com/vi/e97XokPLNMM/hqdefault.jpg" alt="clockwork - sophsec (aka dr raid) pilt"><span class="play">&#9654;</span><span class="vtitle">clockwork - sophsec (aka dr raid)</span></button><button type="button" class="facade" data-vid="2SDMie8dbsg" data-title="LuureAmet threadi embed versioon" aria-label="Mängi videot: LuureAmet threadi embed versioon"><img loading="lazy" src="https://i.ytimg.com/vi/2SDMie8dbsg/hqdefault.jpg" alt="LuureAmet threadi embed versioon pilt"><span class="play">&#9654;</span><span class="vtitle">LuureAmet threadi embed versioon</span></button></div><p><b>Source matrix</b></p><table class="matrix">
+<tr><td>Video</td><td><a href="https://www.youtube.com/watch?v=6a6wI8BPuTI">põhi punane</a> · <a href="https://www.youtube.com/watch?v=joUQAvAeK2g">Sophsec vana</a> · <a href="https://www.youtube.com/watch?v=e97XokPLNMM">sophsec aka dr raid</a> · <a href="https://www.youtube.com/watch?v=2SDMie8dbsg">LuureAmet thread embed</a></td></tr>
+<tr><td>Lyrics / MP3</td><td><a href="https://pwnies.com/clockwork/">pwnies.com/clockwork</a></td></tr>
+<tr><td>Arhiiv</td><td><a href="https://infocon.org/cons/Black%20Hat/Black%20Hat%20USA/Black%20Hat%20USA%202008/video/Black%20Hat%20USA%202008%20captions/Black%20Hat%20USA%202008%20-%20PWNY%20Awards.eng.text">Black Hat 2008 transkriptsioon</a> · <a href="https://www.technologyreview.com/2008/08/07/269188/black-hats-pwnie-awards/">MIT Technology Review 2008</a></td></tr>
+<tr><td>Autor</td><td><a href="https://defcon.org/html/defcon-18/drraid.html">DEF CON 18 drraid</a> · <a href="https://www.youtube.com/watch?v=outm3S8trH4">SophSec — Nice Report</a></td></tr>
+<tr><td>Sarnane</td><td><a href="https://www.youtube.com/results?search_query=dual+core+all+the+things">Dual Core</a> · <a href="https://www.youtube.com/results?search_query=ytcracker+nerdcore">YTcracker</a> · <a href="https://www.youtube.com/results?search_query=mc+frontalot+nerdcore+rising">MC Frontalot</a></td></tr></table>
+<details><summary>2 · Lyrics ja source tõestus</summary><p>Lühike tsitaat: “Skills weaponized, recognize the clockwork.” Source tõestus: <a href="https://pwnies.com/clockwork/">pwnies.com/clockwork</a> MP3 ja lyrics, Black Hat 2008 transkriptsioon infocon.org arhiivis.</p></details>
+<details><summary>3 · Examining context</summary><p>AHI nurk: oskus relvastatuna on sama loogika mis suunatud energia — tööriist ise ei ole kuri, küsimus on käes ja sihis. Kellavärk tunneb ära selle, kes teda ära tunneb. Kes ei tunne, saab kellavärgi osaks.</p></details>
+<details><summary>4 · Sarnast muusikat veel</summary><ul><li><a href="https://www.youtube.com/watch?v=outm3S8trH4">SophSec — Nice Report</a></li><li><a href="https://www.youtube.com/results?search_query=dual+core+all+the+things">Dual Core — All the Things</a></li><li><a href="https://www.youtube.com/results?search_query=ytcracker+nerdcore">YTcracker — nerdcore</a></li><li><a href="https://www.youtube.com/results?search_query=mc+frontalot+nerdcore+rising">MC Frontalot — Nerdcore Rising</a></li></ul></details>
+</details></div>
+<div class="clockbox " style="background-image:linear-gradient(rgba(13,5,7,.82),rgba(13,5,7,.92)),url(https://i.ytimg.com/vi/uTNIfFLHQa0/hqdefault.jpg)"><button type="button" class="facade" data-vid="uTNIfFLHQa0" data-title="UFO — Doctor Doctor" aria-label="Mängi videot: UFO — Doctor Doctor"><img loading="lazy" src="https://i.ytimg.com/vi/uTNIfFLHQa0/hqdefault.jpg" alt="UFO — Doctor Doctor pilt"><span class="play">&#9654;</span><span class="vtitle">UFO — Doctor Doctor</span></button><b>UFO — Doctor Doctor</b><small>1974, doctor doctor please</small><p>Mehe süda nutab, sest keegi varastas mehelt naise. AHI ohver nutab ka — arst ütleb: stress.</p><div style="margin:0;padding:0;line-height:0"><button type="button" class="facade tightvid" data-vid="2u5fgcds_oY" data-title="Queensrÿche — Operation: Mindcrime" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/2u5fgcds_oY/hqdefault.jpg" alt="Queensrÿche — Operation: Mindcrime" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Queensrÿche — Operation: Mindcrime</span></button><button type="button" class="facade tightvid" data-vid="khESQA4EM-I" data-title="Iron Maiden — The Prisoner" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/khESQA4EM-I/hqdefault.jpg" alt="Iron Maiden — The Prisoner" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Iron Maiden — The Prisoner</span></button></div><details><summary>1 · Teosed ja versioonid</summary><p>Autor: UFO, Phil Mogg sõnad, Michael Schenker muusika 18-aastaselt. Album: Phenomenon, 1974. Aeg: singel 22.03.1974, live versioon Strangers in the Night 1979. Sõnad: arst, palun, segadus, naine varastas südame.</p><ul><li><a href="https://www.youtube.com/watch?v=uTNIfFLHQa0">Doctor Doctor remastered video</a></li><li><a href="https://www.youtube.com/watch?v=TlIjlHaLR_Y">1974 lyrics + HD</a></li><li><a href="https://www.youtube.com/watch?v=y4_VJv6Simc">London 1979 live</a></li></ul><button type="button" class="showvid" aria-expanded="false">näita videot — iga versiooni pilt ja otse mängimine</button><div class="extra"><button type="button" class="facade" data-vid="uTNIfFLHQa0" data-title="Doctor Doctor remastered video" aria-label="Mängi videot: Doctor Doctor remastered video"><img loading="lazy" src="https://i.ytimg.com/vi/uTNIfFLHQa0/hqdefault.jpg" alt="Doctor Doctor remastered video pilt"><span class="play">&#9654;</span><span class="vtitle">Doctor Doctor remastered video</span></button><button type="button" class="facade" data-vid="TlIjlHaLR_Y" data-title="1974 lyrics + HD" aria-label="Mängi videot: 1974 lyrics + HD"><img loading="lazy" src="https://i.ytimg.com/vi/TlIjlHaLR_Y/hqdefault.jpg" alt="1974 lyrics + HD pilt"><span class="play">&#9654;</span><span class="vtitle">1974 lyrics + HD</span></button><button type="button" class="facade" data-vid="y4_VJv6Simc" data-title="London 1979 live" aria-label="Mängi videot: London 1979 live"><img loading="lazy" src="https://i.ytimg.com/vi/y4_VJv6Simc/hqdefault.jpg" alt="London 1979 live pilt"><span class="play">&#9654;</span><span class="vtitle">London 1979 live</span></button></div><p><b>Source matrix</b></p><table class="matrix">
+<tr><td>Video</td><td><a href="https://www.youtube.com/watch?v=uTNIfFLHQa0">remastered</a> · <a href="https://www.youtube.com/watch?v=TlIjlHaLR_Y">1974 lyrics HD</a> · <a href="https://www.youtube.com/watch?v=y4_VJv6Simc">London 1979 live</a> · <a href="https://www.youtube.com/watch?v=py-EL8wgRnU">1979 studio video</a> · <a href="https://www.youtube.com/watch?v=MEiVNMGCnlQ">Michael Schenker live</a></td></tr>
+<tr><td>Info</td><td><a href="https://en.wikipedia.org/wiki/Doctor_Doctor_(UFO_song)">Wikipedia — Doctor Doctor (UFO song)</a></td></tr>
+<tr><td>Album / aeg</td><td>Phenomenon 1974; singel 22.03.1974; live Strangers in the Night 1979</td></tr>
+<tr><td>Autor</td><td>Phil Mogg sõnad, Michael Schenker muusika</td></tr>
+<tr><td>Sarnane</td><td><a href="https://www.youtube.com/results?search_query=ufo+lights+out">UFO Lights Out</a> · <a href="https://www.youtube.com/results?search_query=iron+maiden+doctor+doctor">Iron Maiden cover</a></td></tr></table>
+<details><summary>2 · Lyrics ja source tõestus</summary><p>Lühike tsitaat: “Doctor doctor, please, oh the mess I am in.” Source tõestus: <a href="https://en.wikipedia.org/wiki/Doctor_Doctor_(UFO_song)">Wikipedia Doctor Doctor (UFO song)</a>, Genius lyrics link seal.</p></details>
+<details><summary>3 · Examining context</summary><p>AHI nurk: ohver karjub arsti järgi ja arst on institutsioon, kes sümptomit ei usu. Laulus on põhjus armastus, elus võib põhjus olla masin — mõlemal juhul on valu päris ja naer arsti uksel on teine haav.</p></details>
+<details><summary>4 · Sarnast muusikat veel</summary><ul><li><a href="https://www.youtube.com/results?search_query=ufo+lights+out">UFO — Lights Out</a></li><li><a href="https://www.youtube.com/results?search_query=iron+maiden+doctor+doctor">Iron Maiden — Doctor Doctor cover</a></li><li><a href="https://www.youtube.com/results?search_query=nerdcore+doctor">Nerdcore arsti laulud</a></li></ul></details>
+</details></div>
+<div class="clockbox " style="background-image:linear-gradient(rgba(13,5,7,.82),rgba(13,5,7,.92)),url(https://i.ytimg.com/vi/0gnhZWw7k_k/hqdefault.jpg)"><div style="margin:0;padding:0;line-height:0"><button type="button" class="facade tightvid" data-vid="owZjzJXDGGg" data-start="25" data-title="Upstream Colour — Excerpt" style="display:block;width:100%;margin:0;padding:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/owZjzJXDGGg/hqdefault.jpg" alt="Upstream Colour" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Upstream Colour — Excerpt</span></button></div><b>UPSTREAM COLOUR</b><small>2013, Shane Carruth</small><p>Naine, kelle mälu ja identiteet on teise kontrolli all. Keha mäletab seda, mida mõistus ei tohi teada.</p><div style="height:18px"></div><div style="margin:0;padding:0;line-height:0"><button type="button" class="facade tightvid" data-vid="QX_r-vZXotM" data-title="Spotless Mind — Memory Erase" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/QX_r-vZXotM/hqdefault.jpg" alt="Spotless Mind — Memory Erase" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Spotless Mind — Memory Erase</span></button><button type="button" class="facade tightvid" data-vid="o1IdOtM8v9U" data-title="Malcolm McDowell — Ludovico Technique!" style="display:block;width:100%;margin:0;padding:0;border:0;line-height:0"><img loading="lazy" src="https://i.ytimg.com/vi/o1IdOtM8v9U/hqdefault.jpg" alt="Malcolm McDowell — Ludovico Technique!" style="display:block;width:100%;margin:0"><span class="play">&#9654;</span><span class="vtitle">Malcolm McDowell — Ludovico Technique!</span></button></div></div></div><details><summary>Info</summary><p>Upstream Colour: uss, siga ja heli — keha juhitakse väljast, inimene ei tea kes. Spotless Mind: mälu kustutatakse, aga tunne jääb. Ludovico: keha õpetatakse vastikust tundma, valik võetakse ära.</p></details>
+
+<details><summary>3 · Examining context</summary><p>Kolm teed inimese sisse: keha kaudu, mälu kaudu, vastikustunde kaudu. Küsimus on sama: kes juhib ja kas inimene ise teab.</p></details>
+
+</details></div>
+</div>
+</section>
+</main>
+<section><h2>.:. The Shift .:.</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px"><div><p>Palve keset kontrolli. Kas sa palvetad? Kas sa kuuled mind nüüd?</p><button type="button" class="facade" data-vid="ODm3QGeoEp0" data-title="The Shift — Are You Praying?"><img loading="lazy" src="https://i.ytimg.com/vi/ODm3QGeoEp0/hqdefault.jpg" alt="The Shift — Are You Praying?"><span class="play">&#9654;</span><span class="vtitle">The Shift — Are You Praying?</span></button><b>THE SHIFT</b><small>2023, Brock Heasley</small><p>Mees, keda nihutatakse maailmade vahel. Palve ei ole kaunistus, see on kaitse. <a style="color:#4caf50" title="Psalmid 143:8 (Psalms 143:8) — KJV: Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee. — BSB: Let me hear Your loving devotion in the morning, for I have put my trust in You. Teach me the way I should walk, for to You I lift up my soul." href="https://jumalale.ee/index-v3-beta.html#Psalms/143?t=Est%2CKJV%2CBSB:8">Psalm 143 — jumalale.ee</a> Issand, tee korda see, mis on katki, ja anna tarkust mitte lollust teha.</p></div><div><button type="button" class="facade" data-vid="5l4ag5I3hoM" data-start="868" data-title="The Shift — Can You Hear Me Now?"><img loading="lazy" src="https://i.ytimg.com/vi/5l4ag5I3hoM/hqdefault.jpg" alt="The Shift — Can You Hear Me Now?"><span class="play">&#9654;</span><span class="vtitle">The Shift — Can You Hear Me Now?</span></button><details open><summary>Info</summary><p>Stuudio Angel Studios.</p><p>Täispikk film: <a href="https://t.me/AjuArendus/12937">https://t.me/AjuArendus/12937</a></p></details></section><footer>Kes tegi, tunnistab üles. Kes valetas, parandab. Usaldus tuleb tagasi tegudega, mitte sõnadega.</footer>
+<script>function f(){let q=document.getElementById('q').value.toLowerCase();document.querySelectorAll('.card').forEach(c=>c.style.display=c.dataset.s.includes(q)?'':'none')}</script>
+
+<script>
+document.addEventListener('click',function(e){
+ var f=e.target.closest('.facade');
+ if(f){var id=f.dataset.vid;var ifr=document.createElement('iframe');ifr.className='vidframe';ifr.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0'+(f.dataset.start?'&start='+f.dataset.start:'');ifr.title=f.dataset.title||'Video';ifr.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';ifr.allowFullscreen=true;ifr.referrerPolicy='strict-origin-when-cross-origin';f.replaceWith(ifr);return;}
+ var b=e.target.closest('.showvid');
+ if(b){var x=b.nextElementSibling;var open=x.classList.toggle('open');b.setAttribute('aria-expanded',open);b.textContent=open?'peida videod':'näita videot — iga versiooni pilt ja otse mängimine';}
+});
+function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function mdRender(t){
+ var lines=t.split(/\r?\n/),out='',inList=false,inCode=false;
+ function inline(x){return esc(x).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\*([^*]+)\*/g,'<i>$1</i>').replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/(^|\s)(https?:\/\/[^\s<]+)/g,'$1<a href="$2" target="_blank" rel="noopener">$2</a>')}
+ for(var i=0;i<lines.length;i++){var L=lines[i];
+  if(/^```/.test(L)){out+=inCode?'</pre>':'<pre>';inCode=!inCode;continue;}
+  if(inCode){out+=esc(L)+'\n';continue;}
+  var h=L.match(/^(#{1,4})\s+(.*)/);
+  if(h){if(inList){out+='</ul>';inList=false;}out+='<h'+(h[1].length+1)+'>'+inline(h[2])+'</h'+(h[1].length+1)+'>';continue;}
+  if(/^\s*[-*]\s+/.test(L)){if(!inList){out+='<ul>';inList=true;}out+='<li>'+inline(L.replace(/^\s*[-*]\s+/,''))+'</li>';continue;}
+  if(inList){out+='</ul>';inList=false;}
+  if(/^\s*>\s?/.test(L)){out+='<blockquote>'+inline(L.replace(/^\s*>\s?/,''))+'</blockquote>';continue;}
+  if(L.trim())out+='<p>'+inline(L)+'</p>';
+ }
+ if(inList)out+='</ul>';if(inCode)out+='</pre>';return out;
+}
+document.querySelectorAll('.md-details').forEach(function(d){
+ d.addEventListener('toggle',function(){
+  if(!d.open)return;var box=d.querySelector('.md-body');if(!box||box.dataset.loaded)return;
+  box.dataset.loaded='1';box.textContent='Laen teksti...';
+  fetch(box.dataset.md).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()})
+   .then(function(t){box.innerHTML=mdRender(t)})
+   .catch(function(){box.innerHTML='Teksti ei saanud siia laadida. Kasuta all olevat .md faili linki.';delete box.dataset.loaded;});
+ });
+});
+</script>
+<script>document.querySelectorAll("[data-video]").forEach(e=>{let id=e.dataset.video;let a=document.createElement("a");a.href="https://www.youtube.com/watch?v="+id;a.textContent="ava YouTubeis";a.target="_blank";e.after(a)})</script><script>document.querySelectorAll('.srcbtn').forEach(b=>b.onclick=async()=>{let host=b.closest('.claim')||b.parentElement;let box=host.querySelector('.srcbox');if(!box){box=document.createElement('div');box.className='srcbox ctx';b.parentElement.after(box)}let open=box.classList.toggle('open');b.textContent=(open?'▾':'▸')+' Meie kokkuvõte';if(open&&!box.dataset.loaded){box.dataset.loaded='1';box.textContent='Laen...';try{let r=await fetch(b.dataset.src);if(!r.ok)throw 0;box.innerHTML=mdRender(await r.text())}catch(e){box.innerHTML='Ei saanud laadida. <a href="'+b.dataset.src+'">txt</a>';delete box.dataset.loaded}}})</script><script>function entityLinkify(html){let names=['Gottlieb','Mielke','Cesaro','Freeman','Hofmann','Hughes','Schindler','Newland','Puharich','Humphrey','GRU 29155','Direktiiv 1/76','MKUltra','Zersetzung'];names.forEach(n=>{html=html.split(n).join('<a href="md/vaata.html">'+n+'</a>')});return html}</script><script>/*
+ * entity-kokkuvote.js — entity popup "Meie kokkuvõte" (.srcbox) sees.
+ *
+ * Andmed: portaal/entity-baas.md (22 entityt, kontrollitud 2026-12-25).
+ * Uus nimi/termin kõigepealt entity-baas.md-sse, siis siia DATA-sse.
+ * Ei avaldata eraldi; leht kaasab selle faili pärast mdRender/srcbtn skripti:
+ *   entity-kokkuvote.js
+ * Seejärel tehakse .srcbox-i laetud tekstis nimed/terminid automaatselt
+ * klikitavaks (MutationObserver) ja klikk avab info kasti samas kohas:
+ * mis, kuupäev, ±1 nädala aken, lingid täis URL-iga.
+ * Käsitsi: EntityKokkuvote.linkify(element)
+ */
+(function () {
+  "use strict";
+
+  var DATA = [
+  {
+    "id": "stasi",
+    "name": "Stasi",
+    "aliases": [
+      "Stasi"
+    ],
+    "info": "Fact — Saksa DV (Ida-Saksamaa) salapolitsei ja luure, Riikliku Julgeoleku Ministeerium. Jälgis oma inimesi, kogus toimikuid, värbas naabreid pealekaebajateks. Juht 1957–1989 Erich Mielke. Tippajal ~91 000 töötajat + ~189 000 informaatorit.",
+    "date": "asutatud 08.02.1950, laiali 13.01.1990.",
+    "window": "08.02.1950 ümber — Saksa DV oli asutatud 07.10.1949, Stasi loodi selle kaitseks; 13.01.1990 ümber — Berliini müür oli langenud 09.11.1989, kodanikud olid 15.01.1990 Stasi peakorteris toimikuid päästmas.",
+    "links": [
+      {
+        "label": "Ülevaade, HTML",
+        "url": "https://en.wikipedia.org/wiki/Stasi"
+      },
+      {
+        "label": "Stasi manual, HTML",
+        "url": "https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/"
+      }
+    ]
+  },
+  {
+    "id": "zersetzung",
+    "name": "Zersetzung",
+    "aliases": [
+      "Zersetzung",
+      "Zersetzungi",
+      "Zersetzungiga"
+    ],
+    "info": "Fact — Stasi meetod inimese elu salaja lammutada ilma vahistamise ja kohtuta: maine rikkumine, sõprade/töö äravõtmine, eneseusu hävitamine, isoleerimine. Sõna tähendab lagundamist/lammutamist. Ohvreid hinnanguliselt 300 000–500 000.",
+    "date": "kodifitseeritud jaanuaris 1976 Direktiiviga 1/76.",
+    "window": "jaanuar 1976 aken — Mielke direktiiv tegi varasema praktika ametlikuks reegliks; samal kümnendil USA-s Church Committee MKULTRA paljastused 1975–1977.",
+    "links": [
+      {
+        "label": "Ülevaade, HTML",
+        "url": "https://en.wikipedia.org/wiki/Zersetzung"
+      },
+      {
+        "label": "Psychosecurity, HTML+video",
+        "url": "https://www.psychosecurity.ai/zersetzung.html"
+      }
+    ]
+  },
+  {
+    "id": "mkultra",
+    "name": "MKUltra",
+    "aliases": [
+      "MKUltra",
+      "MKULTRA",
+      "MKULTRAga"
+    ],
+    "info": "Fact — CIA salaprogramm 1953–1973 käitumise kontrolli uurimiseks: uimastid (LSD, psilotsübiin alamprojekt 58), hüpnoos, piinamine. 149 alamprojekti, 80 asutust, inimesed sageli teadmata. 1973 hävitati enamik dokumente.",
+    "date": "heaks kiidetud 1953, peainspektori raport 26.07.1963, hävitamine jaanuar 1973.",
+    "window": "26.07.1963 aken — Earmani raport ühes eksemplaris hoiatas salajase testimise eest teadmatutel kodanikel alates 1955; jaanuar 1973 aken — hävitamine enne Watergate'i paljastusi, Helms/Gottlieb suuline korraldus.",
+    "links": [
+      {
+        "label": "CIA IG raport 1963, HTML",
+        "url": "https://theclassifiedrecord.com/documents/mkultra/ig-report-1963"
+      },
+      {
+        "label": "Cryptome peegel, HTML",
+        "url": "http://ns.linas.org/mirrors/cryptome.org/2001.11.13/mkultra-0003.htm"
+      }
+    ]
+  },
+  {
+    "id": "cia",
+    "name": "CIA",
+    "aliases": [
+      "CIA"
+    ],
+    "info": "Fact — USA välisluure agentuur, asutatud 1947. AHI loos: MKUltra tegija, Moskva signaali uurija, Havana juhtumite üks osapool ja hüvitiste maksja (heakskiit 21% vs teistel agentuuridel 67%).",
+    "date": "18.09.1947 asutamine; AHI-s 2016–tänaseni.",
+    "window": "2016 Havana algus aken — esimesed juhtumid 2016 lõpp, avalikuks sai 09.08.2017 State Departmenti briifingul.",
+    "links": [
+      {
+        "label": "Gottlieb tunnistus NSA, HTML",
+        "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later"
+      }
+    ]
+  },
+  {
+    "id": "gru",
+    "name": "GRU",
+    "aliases": [
+      "GRU 29155",
+      "GRU"
+    ],
+    "info": "Fact — Vene sõjaväeluure. Üksus 29155 on salajane üksus, seotud Skripali mürgitamise ja sabotaažiga. Theory — AHI/Havana tegija: Insider/60 Minutes/ Spiegel 31.03.2024 paigutab liikmed juhtumite kohtadesse, lõplik tõestus puudub, ükski kohus pole kinnitanud.",
+    "date": "uurimine avaldati 31.03.2024.",
+    "window": "31.03.2024 aken — 01.04.2024 Pentagon kinnitas Vilniuse 2023 juhtumi, samal nädalal GRU teema maailma uudistes.",
+    "links": [
+      {
+        "label": "The Insider, HTML",
+        "url": "https://theins.org/en/politics/270425"
+      },
+      {
+        "label": "Üksuse ülevaade, HTML",
+        "url": "https://en.wikipedia.org/wiki/GRU_Unit_29155"
+      },
+      {
+        "label": "60 Minutes transkript, HTML",
+        "url": "https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome"
+      }
+    ]
+  },
+  {
+    "id": "triptaan",
+    "name": "Triptaan",
+    "aliases": [
+      "triptaanid",
+      "triptaane",
+      "triptaan",
+      "Triptaan"
+    ],
+    "info": "Fact — migreeniravim (nt sumatriptaan), mis peatab hoo 30–90 minutiga, ei enneta. Enamik triptaane on trüptamiinid, serotoniini/DMT/psilotsiini sugulased, aga disainitud trippi mitte tegema: 5-HT1B/1D selektiivne, 5-HT2A peaaegu mitte. Naratriptaan tehniliselt mitte trüptamiin.",
+    "date": "otsing algas Glaxos 1972, sumatriptaan turul Hollandis 1991.",
+    "window": "1991 aken — esimene triptaan turul, migreeniravi muutus; patent lõppes 2006–2009, geneerik odav.",
+    "links": [
+      {
+        "label": "Triptan ülevaade, HTML",
+        "url": "https://www.edgepedia.org/triptan"
+      },
+      {
+        "label": "Sumatriptan, HTML",
+        "url": "https://www.edgepedia.org/sumatriptan"
+      },
+      {
+        "label": "Humphrey MDedge 11.2008, HTML",
+        "url": "https://www.mdedge.com/neurology/article/73369/headache-migraine/how-triptans-have-transformed-acute-treatment-migraine"
+      }
+    ]
+  },
+  {
+    "id": "psilots-biin",
+    "name": "Psilotsübiin",
+    "aliases": [
+      "psilotsübiini",
+      "psilotsübiin",
+      "Psilotsübiin"
+    ],
+    "info": "Fact — seente aine, kehas psilotsiin, 5-HT2A retseptor, sama mis LSD-l. Likely — üks doos võib migreeni/klastri eest nädalaid kaitsta (Yale 2021 n=10, p=0.003); garantii aken Theory, Yale 2026 aktiivne platseebo jõudis 8 nädalaga järele. Annustamisjuhiseid siin ei ole.",
+    "date": "Hofmann isoleeris 1958; Yale uuring jaanuar 2021.",
+    "window": "jaanuar 2021 aken — Schindleri RCT avaldati, migreenipäevad -1.65 vs -0.15 platseebo.",
+    "links": [
+      {
+        "label": "PubMed, HTML",
+        "url": "https://pubmed.ncbi.nlm.nih.gov:443/33184743/"
+      },
+      {
+        "label": "Täistekst PMC, HTML",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116458/"
+      }
+    ]
+  },
+  {
+    "id": "lobotoomia",
+    "name": "Lobotoomia",
+    "aliases": [
+      "lobotoomiat",
+      "lobotoomia",
+      "Lobotoomia"
+    ],
+    "info": "Fact — ajuoperatsioon, mis lõikas otsmikusagara ühendused, tegi inimesed kuulekaks ja tuimaks. Naisi ebaproportsionaalselt palju: Freeman-Watts 75% naisi, kuigi asutustes oli rohkem mehi. NSVL keelas esimesena 09.12.1950, enne kloorpromasiini 1952.",
+    "date": "Freeman artikkel 1937, raamat 1942; NSVL keeld 09.12.1950.",
+    "window": "09.12.1950 aken — Giljarovski algatus, sõnastus vastu inimlikkuse põhimõtetele; Läänes tehti edasi 1950ndatel.",
+    "links": [
+      {
+        "label": "Science Based Medicine, HTML",
+        "url": "https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/"
+      },
+      {
+        "label": "Ajalugu, HTML",
+        "url": "https://www.drspeg.com/courses/00-general/lobotomy.html"
+      },
+      {
+        "label": "Naised ja ravi, Omeka HTML",
+        "url": "https://womenshistorymentalhealth.omeka.net/treaments"
+      }
+    ]
+  },
+  {
+    "id": "mikrolained",
+    "name": "Mikrolained",
+    "aliases": [
+      "mikrolainetega",
+      "mikrolained",
+      "mikrolaine",
+      "Mikrolained"
+    ],
+    "info": "Fact — raadiolained, nagu mikrolaineahi ja wifi, aga võimsus ja pulss loevad. Frey efekt: pulsilised mikrolained peas tekitavad klõpsu heli. National Academies 2020: pulsiline RF on AHI mehhanismina usutav, tegija lahendamata. Igapäeva EMF ei ole sama võimsusklass.",
+    "date": "Frey kirjeldas 1961; Cesaro memo 27.09.1967; NAS raport 12.2020.",
+    "window": "12.2020 aken — NAS raport avaldati, NPR 06.12.2020 pealkiri mikrolained kõige usutavam põhjus; skeptikute vastuväide 03.2021.",
+    "links": [
+      {
+        "label": "NPR 06.12.2020, HTML",
+        "url": "https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says"
+      },
+      {
+        "label": "Skeptical Inquirer vastuväide 2021, HTML",
+        "url": "https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/"
+      }
+    ]
+  },
+  {
+    "id": "direktiiv-1-76",
+    "name": "Direktiiv 1/76",
+    "aliases": [
+      "Direktiiv 1/76",
+      "Direktiivi 1/76",
+      "direktiiv 1/76",
+      "1/76"
+    ],
+    "info": "Fact — Mielke jaanuari 1976 Stasi direktiiv: sihtmärgid peavad pragunema, halvama, desorganiseeruma ja isoleeruma. Riigi enda sõnastus, mitte ohvrite tõlgendus. Ebaõnnestumised organiseeritakse eneseusu hävitamiseks.",
+    "date": "jaanuar 1976.",
+    "window": "jaanuar 1976 aken — Zersetzung sai ametliku reegli; samal ajal USA-s MKULTRA paljastuste järelkaja.",
+    "links": [
+      {
+        "label": "Inglise tõlge, HTML",
+        "url": "https://shibumi.dev/posts/zersetzung/"
+      },
+      {
+        "label": "Täistekst archive.org, txt",
+        "url": "https://archive.org/stream/Richtlinie.-1-76-ov/Final.Richtlinie.1-76_ov_djvu.txt"
+      }
+    ]
+  },
+  {
+    "id": "cesaro",
+    "name": "Cesaro",
+    "aliases": [
+      "Richard S. Cesaro",
+      "Cesaro"
+    ],
+    "info": "Fact — Richard S. Cesaro, ARPA juht; 27.09.1967 memo: käitumise kontroll madala taseme moduleeritud mikrolainetega relvarakenduseks, otsene inimkatse võib olla vajalik. Project BIZARRE/PANDORA.",
+    "date": "27.09.1967.",
+    "window": "27.09.1967 aken — Moskva signaal käis juba 1953–1977, USA saatkonna inimesi kiiritati madalal tasemel, neile ei öeldud kuni 06.02.1976.",
+    "links": [
+      {
+        "label": "Memo PDF originaal",
+        "url": "https://nsarchive.gwu.edu/sites/default/files/documents/rhwvuj-tzy4b/08.pdf"
+      },
+      {
+        "label": "NSA briefing 13.09.2022, HTML",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave"
+      }
+    ]
+  },
+  {
+    "id": "gottlieb",
+    "name": "Gottlieb",
+    "aliases": [
+      "Sidney Gottlieb",
+      "Gottliebi",
+      "Gottlieb"
+    ],
+    "info": "Fact — Sidney Gottlieb, CIA MKULTRA juht. Tema sõnad: eesmärk võis olla panna inimene käituma ebaregulaarselt, et kolleegid kaotaksid usu tema vastutusvõimesse. 1973 hävitati dokumendid tema/Helmsi korraldusel.",
+    "date": "tunnistus 15.–18.10.1975 Church Committee, avalikustatud 30.10.2025.",
+    "window": "15.–18.10.1975 aken — Church Committee kuulamised, MKULTRA avalikuks; 30.10.2025 aken — tunnistus avalikustati 50 aastat hiljem.",
+    "links": [
+      {
+        "label": "NSA 30.10.2025, HTML",
+        "url": "https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later"
+      }
+    ]
+  },
+  {
+    "id": "mielke",
+    "name": "Mielke",
+    "aliases": [
+      "Erich Mielke",
+      "Mielke"
+    ],
+    "info": "Fact — Erich Mielke, Stasi minister 1957–1989, Direktiivi 1/76 andja. Tema ajal Zersetzung, toimikud, informaatorite võrk.",
+    "date": "minister 1957–1989, direktiiv jaanuar 1976, tagasiastumine 07.11.1989.",
+    "window": "07.11.1989 aken — 09.11.1989 Berliini müür langes, Stasi lõpp algas.",
+    "links": [
+      {
+        "label": "Direktiivi tõlge, HTML",
+        "url": "https://shibumi.dev/posts/zersetzung/"
+      },
+      {
+        "label": "Stasi ülevaade, HTML",
+        "url": "https://en.wikipedia.org/wiki/Stasi"
+      }
+    ]
+  },
+  {
+    "id": "freeman",
+    "name": "Freeman",
+    "aliases": [
+      "Walter Freeman",
+      "Freemani",
+      "Freeman"
+    ],
+    "info": "Fact — Walter Freeman, USA lobotoomia populariseerija. Oma sõnad: iga patsient kaotab midagi, spontaansust, sära. Edu mõõt oli osakonna vaikus ja kuulekus. 75% naisi 1942.",
+    "date": "1937 artikkel, 1942 raamat Psychosurgery.",
+    "window": "1942 aken — raamat kinnistas meetodi; NSVL keeld tuli 09.12.1950.",
+    "links": [
+      {
+        "label": "Science Based Medicine, HTML",
+        "url": "https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/"
+      }
+    ]
+  },
+  {
+    "id": "hofmann",
+    "name": "Hofmann",
+    "aliases": [
+      "Albert Hofmann",
+      "Hofmanni",
+      "Hofmann"
+    ],
+    "info": "Fact — Albert Hofmann, Sandozi keemik. LSD süntees 16.11.1938 ergotamiini migreenikeemia kõrvalsaadusena, toime avastus aprill 1943; psilotsübiin isoleeritud 1958. Ühendav isik migreeni ja seente vahel.",
+    "date": "1938, 1943, 1958.",
+    "window": "aprill 1943 aken — jalgrattasõit LSD mõju all, kuulus lugu; 1958 aken — Wassoni seened, Sandoz sai materjali.",
+    "links": [
+      {
+        "label": "Britannica, HTML",
+        "url": "https://www.britannica.com/biography/Albert-Hofmann"
+      },
+      {
+        "label": "Ülevaade, HTML",
+        "url": "https://en.wikipedia.org/wiki/Albert_Hofmann"
+      }
+    ]
+  },
+  {
+    "id": "hughes",
+    "name": "Hughes",
+    "aliases": [
+      "Chase Hughes",
+      "Hughesi",
+      "Hughes"
+    ],
+    "info": "Fact — Chase Hughes, Rogan #2278. Rääkis temporaalsagara epilepsiast, mitte peavalust/migreenist (transkriptis headache 0, migraine 0). Väide SSRI+metüleensinine uuringute tagasivõtmisest vale, FDA hoiatus kehtib. Nõrk tunnistaja, haigus võib olla tõeline.",
+    "date": "25.02.2025.",
+    "window": "25.02.2025 aken — episood avaldati, metüleensinise müügilugu levis; kontroll transkriptist näitas epilepsia, mitte migreen.",
+    "links": [
+      {
+        "label": "Transkript Podscripts, HTML",
+        "url": "https://podscripts.co/podcasts/the-joe-rogan-experience/2278-chase-hughes"
+      },
+      {
+        "label": "Transkript HappyScribe, HTML",
+        "url": "https://podcasts.happyscribe.com/the-joe-rogan-experience/2278-chase-hughes"
+      }
+    ]
+  },
+  {
+    "id": "schindler",
+    "name": "Schindler",
+    "aliases": [
+      "Emmanuelle Schindler",
+      "Schindleri",
+      "Schindler"
+    ],
+    "info": "Fact — Emmanuelle Schindler, Yale neuroloog. 2021 psilotsübiini migreeni RCT n=10 p=0.003; 2026 aktiivne platseebo uuring n=18, erinevus mitte oluline p=0.102, 8 nädalaga kõik rühmad ~50% langus.",
+    "date": "jaanuar 2021; 2026 epub 29.12.2025.",
+    "window": "jaanuar 2021 aken — esimene kontrollitud signaal; 29.12.2025 aken — tugevam vastutõend garantii aknale, suund jäi samaks.",
+    "links": [
+      {
+        "label": "PubMed, HTML",
+        "url": "https://pubmed.ncbi.nlm.nih.gov:443/33184743/"
+      },
+      {
+        "label": "Täistekst PMC, HTML",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116458/"
+      }
+    ]
+  },
+  {
+    "id": "newland",
+    "name": "Newland",
+    "aliases": [
+      "John Newland",
+      "Newlandi",
+      "Newland"
+    ],
+    "info": "Fact — John Newland, One Step Beyond juht. 24.01.1961 episood The Sacred Mushroom: sõi seeni kaamera ees, kaarditest 5/50 enne, 12/50 pärast, pilditest 0/8 → 6/8. Väide, mitte tõestus, üks inimene pimestamata. Osa allikaid ütleb 04.01.1961, lahknevus märgitud.",
+    "date": "24.01.1961 ABC.",
+    "window": "jaanuar 1961 aken — mustvalge TV, sponsor Alcoa pidas Mehhiko materjali liiga imelikuks, labor lisati; episood jäeti hiljem kordustest välja.",
+    "links": [
+      {
+        "label": "Muir intervjuu, HTML",
+        "url": "https://johnkennethmuir.com/JohnKennethMuirsRetroTVFile_onestepbeyond.html"
+      },
+      {
+        "label": "ScienceBlogs 17.07.2008, HTML",
+        "url": "https://scienceblogs.com/neurophilosophy/2008/07/17/selfexperimenting-with-magic-mushrooms"
+      },
+      {
+        "label": "TV IV episood, HTML",
+        "url": "http://tviv.org/One_Step_Beyond/The_Sacred_Mushroom"
+      }
+    ]
+  },
+  {
+    "id": "puharich",
+    "name": "Puharich",
+    "aliases": [
+      "Andrija Puharich",
+      "Puharich"
+    ],
+    "info": "Fact — Andrija Puharich, parapsühholoog, The Sacred Mushroom 1959, Beyond Telepathy 1962, 1961 Newlandiga TV-s. Väited psi tugevnemisest on väited, mitte kontrollitud tõestus. CIA alamprojekt 58 jälgis seeni.",
+    "date": "1959, 1961, 1962.",
+    "window": "1961 aken — TV episood Newlandiga; samal ajal CIA seente huvi Wassoni 1956 loo järel.",
+    "links": [
+      {
+        "label": "Beyond Telepathy raamat, HTML",
+        "url": "https://www.simonandschuster.com/books/Beyond-Telepathy/Andrija-Puharich/9781644116906"
+      }
+    ]
+  },
+  {
+    "id": "humphrey",
+    "name": "Humphrey",
+    "aliases": [
+      "Patrick Humphrey",
+      "Humphrey"
+    ],
+    "info": "Fact — Patrick Humphrey, Glaxo farmakoloog. 1972 alustas migreeni- ravimi otsingut IV serotoniini toimest, sumatriptaan turul 1991. Triptaan disainitud trippi mitte tegema.",
+    "date": "1972 algus, 1991 turule.",
+    "window": "1991 aken — sumatriptaan Hollandis turul, USA 1993.",
+    "links": [
+      {
+        "label": "IHS isikuleht, HTML",
+        "url": "https://ihs-headache.org/people/patrick-p-a-humphrey/"
+      },
+      {
+        "label": "Triptaanide areng, HTML",
+        "url": "https://en.wikipedia.org/wiki/Discovery_and_development_of_triptans"
+      }
+    ]
+  },
+  {
+    "id": "havana",
+    "name": "Havana",
+    "aliases": [
+      "Havana syndrome",
+      "Havannas",
+      "Havana",
+      "Havanna"
+    ],
+    "info": "Fact — 2016 lõpp USA ja Kanada diplomaadid Havannas: äkiline heli, surve peas, kõrvavalu, pearinglus, hiljem mälu/tasakaalu häired. USA 24–26, Kanada 14 inimest. Kolm telge: vigastus real, mehhanism pulsiline RF usutav, tegija lahendamata.",
+    "date": "2016–2017 juhtumid, avalik 09.08.2017.",
+    "window": "09.08.2017 aken — State Department tunnistas avalikult; 2018 Guangzhou, 2021 Viin/Bogota/Hanoi, 2023 Vilnius.",
+    "links": [
+      {
+        "label": "NPR NAS 06.12.2020, HTML",
+        "url": "https://www.nprillinois.org/health-harvest/2020-12-06/microwave-radiation-most-plausible-cause-of-diplomats-ailments-report-says"
+      },
+      {
+        "label": "Skeptical Inquirer vastuväide, HTML",
+        "url": "https://skepticalinquirer.org/2021/03/nas-report-on-havana-syndrome-mired-in-controversy/"
+      }
+    ]
+  },
+  {
+    "id": "vilnius",
+    "name": "Vilnius",
+    "aliases": [
+      "Vilniuses",
+      "Vilniuse",
+      "Vilnius"
+    ],
+    "info": "Fact — juuli 2023 NATO tippkohtumine Vilniuses, kõrgem USA kaitseministeeriumi ametnik sai AHI sarnased sümptomid, Pentagon kinnitas 01.04.2024. Theory — GRU tegija, tõestus puudub.",
+    "date": "tippkohtumine 11.–12.07.2023, kinnitus 01.04.2024.",
+    "window": "11.–12.07.2023 aken — NATO tippkohtumine Leedus, Eesti naabruses; 31.03.2024 aken — 60 Minutes GRU uurimine, järgmisel päeval Pentagoni kinnitus.",
+    "links": [
+      {
+        "label": "AP/WCIA 01.04.2024, HTML",
+        "url": "https://www.wcia.com/news/politics/ap-politics/ap-us-defense-official-had-havana-syndrome-symptoms-during-a-2023-nato-summit-the-pentagon-confirms/amp/"
+      },
+      {
+        "label": "60 Minutes transkript, HTML",
+        "url": "https://www.rev.com/transcripts/60-minutes-investigation-into-havana-syndrome"
+      }
+    ]
+  }
+];
+
+  var byId = {};
+  var aliasToId = {};
+  var aliases = [];
+  DATA.forEach(function (e) {
+    byId[e.id] = e;
+    e.aliases.forEach(function (a) {
+      aliasToId[a.toLowerCase()] = e.id;
+      aliases.push(a);
+    });
+  });
+  aliases.sort(function (a, b) { return b.length - a.length; });
+
+  function escRe(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+  // Sõnapiir Unicode-tähtedele: ees/tagajärjel ei tohi olla tähte ega numbrit.
+  var PATTERN = new RegExp(
+    "(?<![\\p{L}\\p{N}])(" + aliases.map(escRe).join("|") + ")(?![\\p{L}\\p{N}])",
+    "giu"
+  );
+
+  function escHtml(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function injectStyle() {
+    if (document.getElementById("entity-kokkuvote-style")) return;
+    var st = document.createElement("style");
+    st.id = "entity-kokkuvote-style";
+    st.textContent =
+      ".ent-kokkuvote{background:none;border:0;border-bottom:1px dotted #7fb2e5;" +
+      "color:#a8d4ff;cursor:pointer;font:inherit;padding:0}" +
+      ".ent-kokkuvote:hover,.ent-kokkuvote:focus{color:#fff;text-shadow:0 0 10px #38bdf8}" +
+      ".entity-popup{position:fixed;z-index:9999;max-width:min(92vw,460px);" +
+      "max-height:80vh;overflow:auto;background:#07111f;color:#e6f4ff;" +
+      "border:1px solid #2e6fb7;border-radius:10px;padding:14px 16px;" +
+      "box-shadow:0 10px 40px rgba(0,0,0,.7);line-height:1.55;font-size:15px}" +
+      ".entity-popup h4{margin:0 28px 8px 0;color:#fff}" +
+      ".entity-popup p{margin:6px 0}.entity-popup ul{margin:6px 0;padding-left:18px}" +
+      ".entity-popup a{color:#7dd3fc;word-break:break-all}" +
+      ".entity-popup .ent-close{position:absolute;top:6px;right:10px;background:none;" +
+      "border:0;color:#a8d4ff;font-size:20px;cursor:pointer}";
+    document.head.appendChild(st);
+  }
+
+  var popup = null;
+  var popupFor = null;
+
+  function closePopup() {
+    if (popup) popup.remove();
+    if (popupFor) popupFor.setAttribute("aria-expanded", "false");
+    popup = null;
+    popupFor = null;
+  }
+
+  function openPopup(btn, entity) {
+    injectStyle();
+    if (popupFor === btn) { closePopup(); return; }
+    closePopup();
+    popup = document.createElement("div");
+    popup.className = "entity-popup";
+    popup.setAttribute("role", "dialog");
+    popup.setAttribute("aria-label", entity.name);
+    var links = entity.links.map(function (l) {
+      return '<li>' + escHtml(l.label) + ' — <a href="' + escHtml(l.url) +
+        '" target="_blank" rel="noopener">' + escHtml(l.url) + "</a></li>";
+    }).join("");
+    popup.innerHTML =
+      '<button class="ent-close" aria-label="Sulge">×</button>' +
+      "<h4>" + escHtml(entity.name) + "</h4>" +
+      "<p>" + escHtml(entity.info) + "</p>" +
+      "<p><b>Kuupäev:</b> " + escHtml(entity.date) + "</p>" +
+      (entity.window ? "<p><b>±1 nädal:</b> " + escHtml(entity.window) + "</p>" : "") +
+      "<ul>" + links + "</ul>";
+    document.body.appendChild(popup);
+    var r = btn.getBoundingClientRect();
+    var left = Math.max(8, Math.min(r.left, window.innerWidth - popup.offsetWidth - 8));
+    var top = r.bottom + 6;
+    if (top + popup.offsetHeight > window.innerHeight - 8) {
+      top = Math.max(8, r.top - popup.offsetHeight - 6);
+    }
+    popup.style.left = left + "px";
+    popup.style.top = top + "px";
+    popupFor = btn;
+    btn.setAttribute("aria-expanded", "true");
+    popup.querySelector(".ent-close").addEventListener("click", closePopup);
+  }
+
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest(".ent-kokkuvote") : null;
+    if (btn) {
+      ev.preventDefault();
+      openPopup(btn, byId[btn.dataset.ent]);
+      return;
+    }
+    if (popup && !popup.contains(ev.target)) closePopup();
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape") closePopup();
+  });
+
+  var SKIP = { A: 1, BUTTON: 1, CODE: 1, PRE: 1, SCRIPT: 1, STYLE: 1, TEXTAREA: 1 };
+
+  function linkify(root) {
+    if (!root || root.dataset.entDone) return;
+    injectStyle();
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (node) {
+        var p = node.parentElement;
+        while (p && p !== root) {
+          if (SKIP[p.tagName] || p.classList.contains("entity-popup")) {
+            return NodeFilter.FILTER_REJECT;
+          }
+          p = p.parentElement;
+        }
+        PATTERN.lastIndex = 0;
+        return PATTERN.test(node.nodeValue)
+          ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+    var nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(function (node) {
+      var frag = document.createDocumentFragment();
+      var last = 0;
+      var m;
+      PATTERN.lastIndex = 0;
+      while ((m = PATTERN.exec(node.nodeValue)) !== null) {
+        frag.appendChild(document.createTextNode(node.nodeValue.slice(last, m.index)));
+        var words=m[1].split(/\s+/); var cut=Math.ceil(words.length/2);
+        var first=words.slice(0,cut).join(" "), second=words.slice(cut).join(" ");
+        if(!second){var cc=Math.ceil(m[1].length/2); first=m[1].slice(0,cc); second=m[1].slice(cc);}
+        var a=document.createElement("a"); a.className="ent-first"; a.href="/fails/AHI/vaata.html?f=entity-baas.txt"; a.textContent=first; frag.appendChild(a);
+        frag.appendChild(document.createTextNode(words.length>1?" ":""));
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "ent-kokkuvote ent-second";
+        btn.dataset.ent = aliasToId[m[1].toLowerCase()];
+        btn.setAttribute("aria-haspopup", "dialog");
+        btn.setAttribute("aria-expanded", "false");
+        btn.textContent = second;
+        frag.appendChild(btn);
+        last = m.index + m[1].length;
+      }
+      frag.appendChild(document.createTextNode(node.nodeValue.slice(last)));
+      node.parentNode.replaceChild(frag, node);
+    });
+    root.dataset.entDone = "1";
+  }
+
+  function init() {
+    document.querySelectorAll(".ent[data-ent]").forEach(function(b){var t=b.textContent.trim(),w=t.split(/\s+/),c=Math.ceil(w.length/2);var span=document.createElement("span");span.innerHTML='<a class="ent-first" href="/fails/AHI/vaata.html?f=entity-baas.txt">'+w.slice(0,c).join(" ")+'</a> <button type="button" class="ent-kokkuvote ent-second" data-ent="'+b.dataset.ent+'">'+w.slice(c).join(" ")+'</button>';b.replaceWith(span);});
+    document.querySelectorAll("main .claim, main .quote, main .vaite-allikad, .srcbox").forEach(linkify);
+    // "Meie kokkuvõte" kast täidetakse fetch-iga pärast klikki:
+    // jälgi uusi .srcbox-e ja nende sisu muutumist.
+    var observer = new MutationObserver(function (mutations) {
+      mutations.forEach(function (mu) {
+        var el = mu.target.nodeType === 1 ? mu.target : mu.target.parentElement;
+        var box = el && el.closest ? el.closest(".srcbox") : null;
+        if (box && box.textContent.trim() && box.textContent.trim() !== "Laen...") {
+          delete box.dataset.entDone;
+          observer.disconnect();
+          linkify(box);
+          observer.observe(document.body, { childList: true, subtree: true });
+        }
+      });
+    });
+    observer.observe(document.body, { childList: true, subtree: true });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+
+  window.EntityKokkuvote = { data: DATA, linkify: linkify, close: closePopup };
+})();
+</script></body></html>

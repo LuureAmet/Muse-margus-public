@@ -1,0 +1,3 @@
+Video sektsioon: staatiline punane kuma, pulseerimine eemaldatud 2026-12-25 Firefox kiiruse jaoks.
+Taastamine: .clockbox animation:halo 2.4s ease-in-out infinite; ::after animation:haloSwell 2.4s.
+Facade thumbnail, iframe klikil, üks näita/peida nupp, seotud vaikse info nupuna, kolmandas kastis filmid ääred koos.

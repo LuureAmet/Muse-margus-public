@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="et"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Piibel — luger v2 β | jumalale.ee</title><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="favicon.svg"><meta name="description" content="Piibel — luger v2 beeta, 31 tõlget koos allika- ja litsentsimärgistusega. jumalale.ee"><meta property="og:title" content="Piibel — luger v2 β — jumalale.ee"><meta property="og:description" content="Beeta-luger, 31 tõlget."><meta property="og:type" content="website">
+<style>
+*{box-sizing:border-box}body{font-family:system-ui,sans-serif;margin:0;background:#0b0c10;color:#c8d0d8;display:flex;flex-direction:column;height:100vh;overflow:hidden}
+header{position:sticky;top:0;z-index:9;flex:0 0 auto;background:#14161c;border-bottom:1px solid #2a2f3a;padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:15px;margin:0;color:#7ee8fa}
+select,input,button{background:#141822;border:1px solid #3a4152;color:#c8d0d8;border-radius:6px;padding:6px 8px;font-size:12px}
+button{cursor:pointer}button:hover{border-color:#7ee8fa}
+.layout{display:flex;flex:1 1 auto;min-height:0}
+.side{width:270px;overflow:auto;background:#10131a;border-right:1px solid #2a2f3a;padding:12px}
+.main{flex:1;overflow:auto;padding:18px}
+.side h2{font-size:11px;color:#9fd3f8;text-transform:uppercase;letter-spacing:1px;margin:14px 0 6px}
+.side label{display:block;font-size:12px;padding:3px 0;cursor:pointer}
+.modrow{display:flex;align-items:flex-start;gap:4px;justify-content:space-between}.modrow label{flex:1;min-width:0}.info{font-size:11px;flex:0 0 auto}.info summary{cursor:pointer;color:#7ee8fa;list-style:none;padding:2px 4px}.info summary::-webkit-details-marker{display:none}.info[open] summary{background:#16321f;color:#8ff0a4;border-radius:4px;box-shadow:0 0 8px #2f8f5033}.ibox{position:absolute;left:280px;max-width:420px;z-index:20;background:#122018;border:1px solid #2c6b46;border-radius:6px;padding:9px 26px 9px 9px;box-shadow:0 6px 20px #000,inset 0 0 18px #1e9c5520;line-height:1.5;font-size:11px}.ibox a{color:#8ff0a4}.iclose{position:absolute;top:4px;right:4px;background:#16321f;border:1px solid #2c6b46;color:#8ff0a4;border-radius:4px;padding:0 5px;font-size:12px;line-height:16px}
+.side label input{margin-right:6px}
+.verse{display:grid;grid-template-columns:56px repeat(var(--cols),1fr);gap:10px;border-bottom:1px solid #1f2633;padding:8px 4px;font-size:13px;line-height:1.5}
+.verse:hover{background:#141822}
+.vnum{color:#7ee8fa;font-weight:700}
+.tx{white-space:pre-wrap}
+.head{display:grid;grid-template-columns:56px repeat(var(--cols),1fr);gap:10px;position:sticky;top:0;background:#0b0c10;border-bottom:1px solid #3a4152;padding:6px 4px;color:#9fd3f8;font-size:12px;font-weight:700;z-index:2}
+.hit{border-bottom:1px solid #1f2633;padding:8px 4px;font-size:12px}
+.hit b{color:#7ee8fa}
+.hit .m{color:#6fef8a}
+.count{color:#6b7a8c;font-size:11px}
+.note{background:#141822;border:1px solid #1f2633;border-radius:6px;padding:10px;font-size:12px;color:#9ab1c4;line-height:1.6;margin-bottom:14px}
+.vlink{font-size:11px;color:#7ee8fa;text-decoration:none;border:1px solid #3a4152;border-radius:6px;padding:5px 9px;white-space:nowrap}.vlink:hover{border-color:#7ee8fa;background:#16222e}
+.tabbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.tabbtn{background:#141822;border:1px solid #3a4152;color:#c8d0d8;border-radius:6px;padding:6px 10px;font-size:12px}
+.tabbtn:hover{border-color:#7ee8fa}
+.tabbtn[aria-selected="true"]{background:#16321f;color:#8ff0a4;border-color:#2c6b46}
+</style></head><body>
+<header>
+<nav class="tabs"><a class="tab on" href="index.html">Piibel</a><a class="tab" href="QURAN.html">Koraan</a><a class="tab" href="HEBREW.html">Heebrea</a><a class="tab" href="ORIGINAL.html">Originaalid</a><a class="tab" href="TOOLS.html">Tööriistad</a><a class="tab" href="SCRIPTURES.html">Pühakirjad</a><a class="tab" href="DEVLOG.html">Dev log</a></nav>
+<h1>📖 Piibel — offline SWORD</h1><span style="font-size:10px;color:#ffb347;border:1px solid #3a2c12;border-radius:4px;padding:2px 7px" title="v2 β on arenduses - vaikimisi seda ei pakuta; võib olla puudulik">β arendus · ei ole vaikimisi</span>
+<a class="vlink" href="index.html">v1 →</a>
+<span class="vlink" style="border-color:#2c6b46;background:#16321f;color:#8ff0a4" title="See on praegu kasutatav beta">v2 β (see leht)</span><a class="vlink" href="index-v3-beta.html" title="v3 beeta - laisk laadimine, quote finder, püsilingid">v3 β →</a><span class="vlink" style="border-color:#3a4152;color:#7b8ea0" title="Viimane muudatus">v2.1 · 2026-12-15</span>
+<select id="book"></select><select id="chapter"></select>
+<input type="search" id="q" placeholder="Otsi sõna või fraasi…" style="width:240px">
+<button id="searchBtn">Otsi</button><button id="randomBtn">Päeva salm</button>
+<span class="count" id="count"></span><span class="count" id="active"></span>
+</header>
+<div class="layout">
+<div class="side">
+<div id="mods"></div>
+<div class="count" id="modinfo"></div>
+<div class="tabbar" id="tabbar"></div>
+<div class="tabcontent" id="tabcontent"></div>
+<h2>Kuidas kasutada</h2>
+<div class="count">Vali vasakult tõlked, ülal raamat/peatükk. Kõik tekstid on arvutis — interneti ja serverit ei ole vaja.</div>
+</div>
+<div class="main"><div id="view"></div></div>
+</div>
+
+<script src="data/Est.js"></script><script src="data/KJV.js"></script><script src="data/BSB.js"></script><script src="data/ASV.js"></script><script src="data/NETfree.js"></script><script src="data/YLT.js"></script><script src="data/BBE.js"></script><script src="data/Darby.js"></script><script src="data/Webster.js"></script><script src="data/KJVA.js"></script><script src="data/AKJV.js"></script><script src="data/MKJV.js"></script><script src="data/ISV.js"></script><script src="data/BWE.js"></script><script src="data/DutSVV.js"></script><script src="data/FinRK.js"></script><script src="data/RWebster.js"></script><script src="data/GerSch.js"></script>
+<script src="data/FinSTLK2017.js"></script><script src="data/FinPR.js"></script><script src="data/RusSynodal.js"></script><script src="data/GerElb1905.js"></script><script src="data/GerZurcher.js"></script><script src="data/Swe1917.js"></script><script src="data/Norsk.js"></script><script src="data/DaNT1819.js"></script><script src="data/NHEB.js"></script><script src="data/SpaRV.js"></script><script src="data/ItaRive.js"></script><script src="data/PorAlmeida1911.js"></script><script src="data/PolGdanska.js"></script>
+<script src="data/Eth.js"></script><script src="data/EstMT.js"></script>
+<script src="data/Quran.js"></script>
+<script src="data/corpus-info.js"></script>
+<script src="data/provenance.js"></script>
+<script src="data/sources.js"></script>
+<script>
+const D = window.BIBLE_DATA || {};
+const S = window.BIBLE_SOURCES || {};
+const Q = window.BIBLE_QURAN || {};
+const I = window.BIBLE_CORPUS_INFO || {};
+const NAMES={"Genesis":"1. Moosese","Exodus":"2. Moosese","Leviticus":"3. Moosese","Numbers":"4. Moosese","Deuteronomy":"5. Moosese","Joshua":"Joosua","Judges":"Kohtumõistjate","Ruth":"Rutt","I Samuel":"1. Saamueli","II Samuel":"2. Saamueli","I Kings":"1. Kuningate","II Kings":"2. Kuningate","I Chronicles":"1. Ajaraamat","II Chronicles":"2. Ajaraamat","Ezra":"Esra","Nehemiah":"Nehemja","Esther":"Ester","Job":"Iiob","Psalms":"Psalmid","Proverbs":"Õpetussõnad","Ecclesiastes":"Koguja","Song of Solomon":"Ülemlaul","Isaiah":"Jesaja","Jeremiah":"Jeremija","Lamentations":"Nutulaulud","Ezekiel":"Hesekiel","Daniel":"Taaniel","Hosea":"Hoosea","Joel":"Joel","Amos":"Aamos","Obadiah":"Obadja","Jonah":"Joona","Micah":"Miika","Nahum":"Nahum","Habakkuk":"Habakuk","Zephaniah":"Sefanja","Haggai":"Haggai","Zechariah":"Sakarja","Malachi":"Malaki","Matthew":"Matteuse","Mark":"Markuse","Luke":"Luuka","John":"Johannese","Acts":"Apostlite teod","Romans":"Roomlastele","I Corinthians":"1. Korintlastele","II Corinthians":"2. Korintlastele","Galatians":"Galaatlastele","Ephesians":"Efeslastele","Philippians":"Filiplastele","Colossians":"Koloslastele","I Thessalonians":"1. Tessalooniklastele","II Thessalonians":"2. Tessalooniklastele","I Timothy":"1. Timoteosele","II Timothy":"2. Timoteosele","Titus":"Tiitusele","Philemon":"Fileemonile","Hebrews":"Heebrealastele","James":"Jaakobuse","I Peter":"1. Peetruse","II Peter":"2. Peetruse","I John":"1. Johannese","II John":"2. Johannese","III John":"3. Johannese","Jude":"Juuda","Revelation of John":"Ilmutuseraamat","Tobit":"Toobit","Judith":"Judit","Esther (Greek)":"Ester (kreeka)","Wisdom":"Tarkuseraamat","Sirach":"Siiraki tarkus","Baruch":"Baaruk","Prayer of Azariah":"Asarja palve","Susanna":"Susanna","Bel and the Dragon":"Beli ja lohe","I Maccabees":"1. Makabite","II Maccabees":"2. Makabite","III Maccabees":"3. Makabite","Prayer of Manasses":"Manasse palve","I Esdras":"1. Esra (kreeka)","II Esdras":"2. Esra (kreeka)","Additions to Esther":"Estri lisad","Epistle of Jeremiah":"Jeremija kiri"};
+const label = b => { const n=NAMES[b]; return n ? n : b.replace(/_/g,' '); };
+const labelFull = b => NAMES[b] ? NAMES[b]+' ('+b+')' : b.replace(/_/g,' ');
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+// viide "I Kings 12:3" -> {book, chapter, verse}; vana kood lõhkus mitmesõnalised nimed
+const parseRef = r => { const m = String(r).match(/^(.*) (\d+):(\d+)$/); return m ? {book:m[1], chapter:+m[2], verse:+m[3]} : null; };
+
+const MODS = Object.keys(D).sort((a,b)=> a==='Est'?-1:b==='Est'?1:a.localeCompare(b));
+const selected = new Set(['Est','KJV','BSB']);
+const TABS = ['Tekstid','Ülevaade','Allikad','Sefaria','Quran','Võrdlus','Info'];
+const tabContent = document.getElementById('tabcontent');
+
+const tabbar = document.getElementById('tabbar');
+
+function tabPane(t){
+  let el = document.querySelector(`#tabcontent > [data-tab="${t}"]`);
+  if(!el){
+    el = document.createElement('div');
+    el.dataset.tab = t;
+    el.className = 'tabpane';
+    el.style.display = 'none';
+    tabContent.appendChild(el);
+  }
+  if(t === 'Tekstid'){
+    // Tekstide vaade: #view peab olema tühi, kuna tabContent on eraldi
+    el.innerHTML = '';
+    return el;
+  }
+  return el;
+}
+
+function showTab(t){
+  tabbar.querySelectorAll('.tabbtn').forEach(x=>x.setAttribute('aria-selected', x.dataset.tab===t?'true':'false'));
+  document.querySelectorAll('#tabcontent > .tabpane').forEach(el=>{ el.style.display = el.dataset.tab===t ? 'block' : 'none'; });
+}
+
+function renderMods(){
+  $('#mods').innerHTML = MODS.map(m => {
+    const i = S[m] || {};
+    const src = i.text_source || 'allikas SWORD-i konfis märkimata';
+    return `<div class="modrow"><label><input type="checkbox" data-m="${m}" ${selected.has(m)?'checked':''}> ${m} <span class="count" title="${Object.keys(D[m]).length} salmi, ${new Set(Object.keys(D[m]).map(k=>k.replace(/ \d+:\d+$/,''))).size} raamatut">(${new Set(Object.keys(D[m]).map(k=>k.replace(/ \d+:\d+$/,''))).size} rmt)</span></label>`+
+      `<details class="info"><summary title="Allikateave">ⓘ</summary><div class="ibox"><button class="iclose" aria-label="Sulge" onclick="this.closest('details').open=false">×</button>`+
+        `<b>${esc(m)}</b> · ${esc(i.lang||'?')} · v${esc(i.version||'?')} · ${esc(i.sword_date||'')}<br>`+
+        `<b>Kirjeldus:</b> ${esc(i.description||'—')}<br>`+
+        `<b>Allikas:</b> ${esc(src)}<br>`+
+        (i.copyright?`<b>Õigused:</b> ${esc(i.copyright)}<br>`:'')+
+        `<b>Ajalugu:</b> ${esc(i.about||'—')}<br>`+
+        `<b>Kohalik fail:</b> data/${esc(m)}.js · ${esc(String(i.local_kb||'?'))} KB<br>`+
+        `<b>Kontrollitud:</b> ${esc(i.verified||'?')}<br>`+
+        `<a href="SOURCES.md" target="_blank" rel="noopener">Täielik tabel →</a>`+
+      `</div></details></div>`;
+  }).join('');
+  document.querySelectorAll('#mods [data-m]').forEach(c=>{
+    c.onchange = ()=>{
+      if(c.checked) selected.add(c.dataset.m); else selected.delete(c.dataset.m);
+      renderTekstid();
+    };
+  });
+  $('#modinfo').textContent = MODS.length + ' moodulit installitud';
+}
+
+function chapters(){
+  const b = $('#book').value, out = new Set();
+  const collect = ks => ks.forEach(k=>{ const p=parseRef(k); if(p && p.book===b) out.add(p.chapter); });
+  collect(Object.keys(D.KJV || D.BSB || {}));
+  selected.forEach(m=>{ if(D[m]) collect(Object.keys(D[m])); });
+  const nums=[...out].sort((a,b)=>a-b);
+  const cur=$('#chapter').value;
+  $('#chapter').innerHTML = nums.map(n=>`<option value="${n}">${n}</option>`).join('');
+  if(nums.includes(Number(cur))) $('#chapter').value=cur;
+  else if(nums.includes(1)) $('#chapter').value=1;
+}
+
+function renderTekstid(){
+  chapters();
+  const b=$('#book').value, c=$('#chapter').value;
+  const mods2=[...selected].filter(m=>D[m]);
+  document.documentElement.style.setProperty('--cols', Math.max(1, mods2.length));
+  const src = D.KJV || D.BSB || {};
+  const keys=Object.keys(src);
+  const want=b+' '+c+':';
+  let refs=keys.filter(k=>k.startsWith(want));
+  if(!refs.length) refs=mods2.flatMap(m=>Object.keys(D[m]||{})).filter(k=>k.startsWith(want));
+  refs=[...new Set(refs)];
+  refs.sort((x,y)=>((parseRef(x)||{}).verse||0)-((parseRef(y)||{}).verse||0));
+  $('#count').textContent = `${label(b)} ${c} · ${refs.length} salmi · ${mods2.length} tõlget`;
+  $('#active').textContent = 'aktiivsed: ' + (mods2.length ? mods2.join(', ') : '—');
+  const missing = mods2.filter(m=>!Object.keys(D[m]).some(k=>k.startsWith(b+' ')));
+  $('#view').innerHTML =
+    `<div class="note">${esc(label(b))} ${esc(c)} — ${mods2.map(esc).join(' · ')}`+
+      (missing.length?`<br><span style="color:#ffb347">⚠ Selles tõlkes seda raamatut ei ole: <b>${missing.map(esc).join(', ')}</b> — kuvatakse „—”.</span>`:'')+
+    `</div>`+
+    `<div class="head"><div></div>${mods2.map(m=>`<div>${esc(m)}</div>`).join('')}</div>`+
+    refs.map(r=>{
+      const num=(parseRef(r)||{}).verse||r.split(':')[1];
+      return `<div class="verse"><div class="vnum">${num}</div>${mods2.map(m=>`<div class="tx">${esc(D[m][r]||'—')}</div>`).join('')}</div>`;
+    }).join('');
+}
+
+function searchAll(){
+  const q = ($('#q').value||'').trim().toLowerCase();
+  const out=[];
+  if(q.length>=2){
+    for(const m of selected){
+      if(!D[m]) continue;
+      for(const [r,t] of Object.entries(D[m])){
+        const tl=String(t).toLowerCase();
+        const i=tl.indexOf(q);
+        if(i>=0){
+          out.push({m,r,before:t.slice(Math.max(0,i-60),i),hit:t.slice(i,i+q.length),after:t.slice(i+q.length,i+q.length+140)});
+          if(out.length>=200) break;
+        }
+      }
+      if(out.length>=200) break;
+    }
+  }
+  $('#count').textContent = q.length>=2 ? `Otsing „${$('#q').value.trim()}” — ${out.length} tulemust (max 200)` : 'otsing';
+  $('#view').innerHTML = q.length>=2 ?
+    `<div class="note">Otsing: <b>${esc($('#q').value.trim())}</b></div>`+out.map(o=>
+      `<div class="hit"><b>${esc(o.m)} · ${esc(o.r)}</b> …${esc(o.before)}<span class="m">${esc(o.hit)}</span>${esc(o.after)}…</div>`).join('')
+    : `<div class="note">${$('#count').textContent}</div>`;
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  renderMods();
+  // raamatute nimekiri — v2-s seda ei olnud, seetõttu oli rippmenüü täiesti tühi
+  (function(){
+    const base=Object.keys(D.KJV||D.BSB||{});
+    const list=[...new Set(base.map(parseRef).filter(Boolean).map(p=>p.book))];
+    const seen=new Set(list);
+    Object.keys(D).forEach(m=>Object.keys(D[m]).forEach(k=>{
+      const p=parseRef(k); if(p && !seen.has(p.book)){ seen.add(p.book); list.push(p.book); }
+    }));
+    $('#book').innerHTML=list.map(b=>`<option value="${esc(b)}" title="${esc(b)}">${esc(label(b))}</option>`).join('');
+    $('#book').value='John';
+  })();
+  chapters(); renderTekstid();
+  // v2-s puudusid raamat/peatükk sündmused — rippmenüüd ei teinud midagi
+  $('#book').onchange = ()=>{ chapters(); renderTekstid(); };
+  $('#chapter').onchange = renderTekstid;
+  $('#searchBtn').onclick = searchAll;
+  $('#q').addEventListener('keydown', e=>{ if(e.key==='Enter') searchAll(); });
+  $('#randomBtn').onclick = ()=>{
+    const m=[...selected].filter(x=>D[x])[0]||'KJV';
+    const ks=Object.keys(D[m]); const r=ks[Math.floor(Math.random()*ks.length)];
+    const p=parseRef(r); if(!p) return;
+    $('#book').value=p.book; chapters(); $('#chapter').value=p.chapter; renderTekstid();
+  };
+
+  // ---- TAB: Allikad ----
+  (function(){
+    const el = tabPane('Allikad');
+    el.innerHTML = `
+      <div class="note">Allikate tabel (genereeritud: ${esc(I.generated||'—')}). Iga moodul: <b>keel</b>, <b>versioon</b>, <b>SWORD kuupäev</b>, <b>tekstiallikas</b>, <b>autoriõigus</b>, <b>salmide arv</b>, <b>kohalik fail</b>. ⓘ nupp Moodustes on sama info.</div>
+      <div style="overflow:auto">
+      <table style="width:100%;border-collapse:collapse;font-size:12px">
+        <tr><th>Moodul</th><th>Keel</th><th>Versioon</th><th>SWORD</th><th>Salm</th><th>Allikas</th><th>README</th></tr>
+        ${Object.keys(S).sort().map(m=>{
+          const i=S[m]||{};
+          return `<tr><td><code>${esc(m)}</code></td><td>${esc(i.lang||'')}</td><td>${esc(i.version||'')}</td><td>${esc(i.sword_date||'')}</td><td>${esc(String(i.verses||''))}</td><td>${esc(i.text_source||'—')}</td><td><a class="vlink" href="SOURCES.md" target="_blank" rel="noopener">tabel</a></td></tr>`;
+        }).join('')}
+      </table></div>`;
+  })();
+
+  // ---- TAB: Sefaria ----
+  (function(){
+    const el = tabPane('Sefaria');
+    el.innerHTML = `
+      <div class="note">Sefaria andmekogude olukord (genereeritud: ${esc(I.generated||'—')}). Kohalik (void-mar): Sefaria-Export ${(I.local_repos_mb||{})['Sefaria-Export']||'?'} MB. T450 (KaitseLiit, 192.168.8.130): kettaruum ${I.t450?.total_gb||'?'} GB, git-kloonid ${Object.keys(I.t450?.repos_mb||{}).length}, Sefaria ${I.t450?.sefaria?.files||'?'} faili (${I.t450?.sefaria?.mb||'?'} MB).</div>
+      <div class="note">Tööriist: <code>~/bible/jumalale_data/download-sefaria.py</code> · staatus: <code>sefaria-status.json</code> · lõppaudit: <code>LOPPAUDIT.md</code> · allikad: <a class="vlink" href="DEVLOG.html" title="Vt Dev log → allikate osa">jumalale_data/README.md</a></div>`;
+  })();
+
+  // ---- TAB: Quran ----
+  (function(){
+    const el = tabPane('Quran');
+    el.innerHTML = `
+      <div class="note">Koraan (Al-Qur'an) — kohalik andmed: <code>data/Quran.js</code> (genereeritud <code>~/bible/jumalale_data/01_raw/quran-json/data/tanzil/</code> põhjal, ${Q.text?Object.keys(Q.text).length:'?' } ayati, ${Q.meta?Q.meta.length:'?' } suurra). Keeled: arabi + vajalikud tõlked <b>puuduvad veel kohalikus</b> (transliteratsioon ja tõlkused tuleb laadida).</div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px">
+        <select id="qSurah"><option value="1">1. Al-Faatiha</option></select>
+        <input type="text" id="qVerse" placeholder="Salm (nt 1:1)" style="width:120px">
+        <button id="qGo">Mine</button>
+      </div>
+      <div id="qView" class="note">Vali suur raam.</div>`;
+    document.getElementById('qGo').onclick = ()=>{
+      const sur = parseInt(document.getElementById('qSurah').value,10);
+      const v = document.getElementById('qVerse').value.trim();
+      const key = v ? `${sur}:${v}` : null;
+      const verse = key && Q.text ? Q.text[key] : null;
+      let html = `<div class="note">Quraan, suur raam ${sur}${v?' salm '+v:''}</div>`;
+      if(verse){
+        html += `<div class="verse" style="grid-template-columns:1fr"><div class="vnum">${v}</div><div class="tx" dir="rtl" style="font-size:20px;line-height:2">${esc(verse)}</div></div>`;
+      }
+      document.getElementById('qView').innerHTML = html;
+    };
+    document.getElementById('qSurah').onchange = ()=>{
+      const sur = parseInt(document.getElementById('qSurah').value,10);
+      const first = Object.keys(Q.text||{})[0];
+      const ch = first ? first.split(':')[0] : '1';
+      document.getElementById('qVerse').value = ch===String(sur) ? '1' : '';
+      document.getElementById('qGo').onclick();
+    };
+  })();
+
+  // ---- TAB: Võrdlus ----
+  (function(){
+    const el = tabPane('Võrdlus');
+    el.innerHTML = `
+      <div class="note">Salmi võrdlus: vali kahe tõlge vahel (KJV vs KJVA default) ja raam/salm.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px">
+        <label>Tõlge A <select id="vA"><option value="KJV">KJV</option><option value="KJVA">KJVA</option><option value="BSB">BSB</option><option value="ASV">ASV</option></select></label>
+        <label>Tõlge B <select id="vB"><option value="KJVA">KJVA</option><option value="KJV">KJV</option><option value="BSB">BSB</option><option value="ASV">ASV</option></select></label>
+        <select id="vBook"></select><select id="vChapter"></select>
+        <button id="vGo">Võrdle</button>
+      </div>
+      <div id="vView" class="note">Vali raam ja salm.</div>`;
+    const vA=document.getElementById('vA'), vB=document.getElementById('vB');
+    function vBooks(){
+      const b=$('#vBook').value;
+      const out=new Set();
+      [vA.value,vB.value].forEach(m=>{ if(D[m]) Object.keys(D[m]).forEach(k=>{ const p=parseRef(k); if(p && p.book===b) out.add(p.chapter); }); });
+      const nums=[...out].sort((a,b)=>a-b);
+      const cur=$('#vChapter').value;
+      $('#vChapter').innerHTML=nums.map(n=>`<option value="${n}">${n}</option>`).join('');
+      if(nums.includes(Number(cur))) $('#vChapter').value=cur;
+      else if(nums.includes(1)) $('#vChapter').value=1;
+    }
+    $('#vBook').onchange = ()=>{ vBooks(); };
+    $('#vChapter').onchange = ()=>{
+      const b=$('#vBook').value, c=$('#vChapter').value;
+      const A=vA.value, B=vB.value;
+      const refs=Object.keys(D[A]||D.BSB||{}).filter(k=>k.startsWith(b+' '+c+':'));
+      const order=Object.fromEntries(Object.keys(D[A]||D.BSB||{}).map((k,i)=>[k,i]));
+      refs.sort((x,y)=>(order[x]||0)-(order[y]||0));
+      let html=`<div class="note">${esc(label(b))} ${c} — ${esc(A)} vs ${esc(B)}</div>`;
+      html+=`<div class="head" style="grid-template-columns:56px 1fr 1fr"><div></div><div>${esc(A)}</div><div>${esc(B)}</div></div>`;
+      for(const r of refs){
+        html+=`<div class="verse"><div class="vnum">${(parseRef(r)||{}).verse||r.split(':')[1]}</div><div class="tx">${esc(D[A][r]||'—')}</div><div class="tx">${esc(D[B][r]||'—')}</div></div>`;
+      }
+      $('#vView').innerHTML=html;
+    };
+    $('#vGo').onclick = ()=>{
+      const b=$('#vBook').value;
+      const keys=Object.keys(D[vA.value]||D.BSB||{});
+      $('#vBook').innerHTML=[...new Set(keys.map(k=>k.replace(/ \d+:\d+$/,'')))].map(b2=>`<option value="${esc(b2)}">${esc(label(b2))}</option>`).join('');
+      vBooks();
+      $('#vChapter').onchange();
+    };
+    // init
+    {
+      const keys=Object.keys(D.KJV||D.BSB||{});
+      $('#vBook').innerHTML=[...new Set(keys.map(k=>k.replace(/ \d+:\d+$/,'')))].map(b2=>`<option value="${esc(b2)}">${esc(label(b2))}</option>`).join('');
+      vBooks();
+      $('#vChapter').onchange();
+    }
+  })();
+
+  // ---- TAB: Ülevaade ----
+  (function(){
+    const el = tabPane('Ülevaade');
+    el.innerHTML = `
+      <div class="note">Ülevaade — kokkuvõte 2026-11-23 (v2 β).</div>
+      <h3 style="color:#9fd3f8">Tehtud</h3>
+      <ul>
+        <li>🎬 Mirrored video: <code>Working_as_Intended-connected-mirrors-1440p-FIXEDSYNC.mp4</code> (heli MD5 <code>60594a1a…</code>, sünkroon parandatud).</li>
+        <li>📖 Bible v2 β: <code>index-v2.html</code> + <code>data/Quran.js</code> + <code>data/corpus-info.js</code> + <code>build-corpus-info.py</code>.</li>
+        <li>🤖 AI mudelite inventuur + <code>model-status-history.md</code> (2026-11-23) uuendatud.</li>
+      </ul>
+      <h3 style="color:#9fd3f8">Ootavad / blokiiritud</h3>
+      <ul>
+        <li>Strong's / zLD konkordants — pysword ei tosta <code>zLD</code> → eraldi konkordansitöö.</li>
+        <li>VPS piibikorpus — maksmata.</li>
+        <li>Sefaria lugemisliides — luik vajalik.</li>
+        <li>Koran tõlked — puuduvad kohalikus.</li>
+        <li>Afrikaline 81-raamatu kanon (Ethiopian Orthodox Tewahedo) — eelnevalt vaid idee.</li>
+      </ul>
+      <h3 style="color:#9fd3f8">Allikad / dokumendid</h3>
+      <ul>
+        <li><a class="vlink" href="SOURCES.md" target="_blank" rel="noopener">bible/SOURCES.md</a></li>
+        <li><a class="vlink" href="DEVLOG.html">DEVLOG.html</a> — arenduslogi, materjalid, mõõdud</li>
+        <li><a class="vlink" href="SCRIPTURES.html">SCRIPTURES.html</a> — teised pühakirjad (plaan)</li>
+        <li><code>bible/README.md</code>, <code>jumalale_data/README.md</code> — kohalikud failid, ei ole avaldatud</li>
+      </ul>
+      <h3 style="color:#9fd3f8">Mudelid (kokkuvõte)</h3>
+      <div class="note">Pi: ollama(8, tekst) · nous(8, nt. nemotron tekst+image) · opencode/opencode-go(majandus+free) · openai · openrouter(372). Free pool: <code>beam-free</code>, <code>flint-40b-free</code>, <code>nemotron-3.5-super-vl-free</code>, <code>liquid/lfm-3-1.7b:free</code> working; <code>deepseek-v4.1-flash-free</code>, <code>mimo-v2.6-flash-free</code>, <code>opencode-go/deepseek-v4.1-flash</code> jäi auth/quota. Strong+vision jaoks: nemotron-3.5-super-vl / gemma4:e4b / qwen4-max:free.</div>
+      <h3 style="color:#9fd3f8">Video</h3>
+      <div class="note">Lõpetatud: <code>Working_as_Intended-connected-mirrors-1440p-FIXEDSYNC.mp4</code> · lõpu: <code>~/Videos/YT_Working_as_Intended/</code>.</div>
+      <div class="note">Täielik kokkuvõte ja ülevaade: <a class="vlink" href="OVERVIEW.html">OVERVIEW.html</a> (eraldi leht).</div>`;
+  })();
+
+  // ---- TAB: Info ----
+  (function(){
+    const el = tabPane('Info');
+    const docs=[
+      ['SOURCES.md — allikate tabel','SOURCES.md'],
+      ['DEVLOG.html — arenduslogi','DEVLOG.html'],
+      ['SCRIPTURES.html — teised pühakirjad','SCRIPTURES.html'],
+      ['OVERVIEW.html — projekti ülevaade','OVERVIEW.html'],
+    ];
+    const localDocs=[
+      'bible/README.md','jumalale_data/README.md',
+      'Documents/uuringud-ai-le/ (README, AI-TOO-PROTOKOOL, kas-jumalat-peab-kartma-voi-armastama)',
+      'ai-register/AI-STATE-OF-MIND.html','ai-register/NOW.md'
+    ];
+    el.innerHTML = `<div class="note">Avalikud dokumendid (avanevad sellest lehest):</div><ul>${docs.map(([t,p])=>`<li><a class="vlink" href="${p}">${t}</a></li>`).join('')}</ul>
+    <div class="note">Kohalikud failid (ainult void-mar arvutis, ei ole veebi avaldatud):</div><ul class="count">${localDocs.map(p=>`<li><code>~/&hellip;/${esc(p)}</code></li>`).join('')}</ul>
+    <div class="note">Kontekst: see on <b>v2 β</b> — sama stiil, samad andmed, uued tabid (Allikad, Sefaria, Quran, Võrdlus, Info) + v1 läbirides.</div>`;
+  })();
+
+  // ---- TAB: Tekstid: v1'i nuppud tabbarga ----
+  tabbar.innerHTML = TABS.map(t=>`<button class="tabbtn" data-tab="${t}">${t}</button>`).join('');
+  tabbar.addEventListener('click', e=>{
+    const b = e.target.closest('.tabbtn');
+    if(b) showTab(b.dataset.tab);
+  });
+
+  showTab('Tekstid');
+});
+</script>
+<!-- MOBIIL-MENYY-2026-12-23: peidetav Raamatud-sahtel + Nupud-kiht, mobiilis alguses peidus.
+     Marguse korraldus 2026-12-23: mobiilis vahe ruumi, raamatu menyy peita, pikkupidi "Raamatud" sakk,
+     lisaks peidetavad nupukihid nurka, alguses peidetud. Desktop (>820px) muutmata. -->
+<style>
+#bookTab,#toolsTab,#menuBackdrop,#drawerHead{display:none}
+@media (max-width:820px){
+  header{padding:8px 10px;gap:6px}
+  h1{font-size:14px}
+  header #q{flex:1 1 120px;width:auto!important;min-width:0}
+  header .mob-tool{display:none!important}
+  body.tools-open header .mob-tool{display:revert!important}
+  body.tools-open header nav.tabs.mob-tool{display:flex!important;overflow-x:auto;width:100%;margin-left:0;padding-bottom:2px}
+  body.tools-open header .vlink.mob-tool{display:inline-block!important}
+  .devfab{display:none!important}
+  body.tools-open .devfab{display:block!important;bottom:64px}
+  .layout{position:relative}
+  .side{position:fixed;top:0;left:0;bottom:0;width:min(84vw,320px);z-index:70;
+    transform:translateX(-106%);transition:transform .25s ease;
+    box-shadow:6px 0 24px #000c;padding:14px 14px 14px 48px}
+  body.menu-open .side{transform:translateX(0)}
+  #drawerHead{display:block;margin-bottom:10px}
+  #drawerHead h2{margin-top:0}
+  #drawerHead label{display:block;font-size:11px;color:#9fd3f8;text-transform:uppercase;letter-spacing:1px;margin:10px 0 4px}
+  #drawerHead select{display:block;width:100%;padding:9px 8px;font-size:14px}
+  #drawerClose{float:right;padding:6px 12px;font-size:13px}
+  #bookTab{display:block;position:fixed;left:0;top:38%;z-index:72;
+    writing-mode:vertical-rl;transform:rotate(180deg);
+    background:#16222e;border:1px solid #7ee8fa;border-left:none;border-radius:0 10px 10px 0;
+    color:#7ee8fa;font-size:14px;font-weight:700;letter-spacing:2px;padding:16px 8px;
+    box-shadow:2px 2px 12px #000a}
+  #toolsTab{display:block;position:fixed;right:12px;bottom:12px;z-index:72;
+    background:#16222e;border:1px solid #7ee8fa;border-radius:20px;color:#7ee8fa;
+    font-size:13px;font-weight:700;padding:9px 16px;box-shadow:2px 2px 12px #000a}
+  body.tools-open #toolsTab{background:#16321f;border-color:#2c6b46;color:#8ff0a4}
+  #menuBackdrop{position:fixed;inset:0;background:#000a;z-index:69}
+  body.menu-open #menuBackdrop{display:block}
+  .main{padding:12px 12px 12px 46px}
+  .verse,.head{grid-template-columns:38px 1fr;gap:8px}
+  .ibox{left:8px;right:8px;max-width:none}
+  #pbox{width:min(92vw,360px);right:8px;bottom:64px}
+}
+</style>
+<script>
+(function(){
+  var side=document.querySelector('.side'), header=document.querySelector('header');
+  if(!side||!header) return;
+  // Sahtli pea: Raamatud + sulgemisnupp + valikute koht
+  var head=document.createElement('div'); head.id='drawerHead';
+  head.innerHTML='<button id="drawerClose" type="button">Peida ✕</button><h2>Raamatud</h2><div id="drawerBooks"></div><h2>Tõlked</h2>';
+  side.insertBefore(head, side.firstChild);
+  var booksBox=head.querySelector('#drawerBooks');
+  // Sakid ja taust
+  var tab=document.createElement('button'); tab.id='bookTab'; tab.type='button';
+  tab.textContent='Raamatud'; tab.setAttribute('aria-expanded','false');
+  tab.setAttribute('aria-label','Raamatud ja tõlked — ava või peida menüü');
+  var tools=document.createElement('button'); tools.id='toolsTab'; tools.type='button';
+  tools.textContent='Nupud'; tools.setAttribute('aria-expanded','false');
+  tools.setAttribute('aria-label','Nupud — ava või peida lisamenüü');
+  var back=document.createElement('div'); back.id='menuBackdrop';
+  document.body.appendChild(back); document.body.appendChild(tab); document.body.appendChild(tools);
+  function setMenu(open){
+    document.body.classList.toggle('menu-open',open);
+    tab.setAttribute('aria-expanded',open?'true':'false');
+  }
+  tab.onclick=function(){ setMenu(!document.body.classList.contains('menu-open')); };
+  back.onclick=function(){ setMenu(false); };
+  head.querySelector('#drawerClose').onclick=function(){ setMenu(false); };
+  tools.onclick=function(){
+    var open=document.body.classList.toggle('tools-open');
+    tools.setAttribute('aria-expanded',open?'true':'false');
+  };
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ setMenu(false); document.body.classList.remove('tools-open'); }
+  });
+  // Peatüki valik sulgeb sahtli, et tekst kohe näha oleks
+  var chapter=document.getElementById('chapter');
+  if(chapter) chapter.addEventListener('change',function(){
+    if(window.matchMedia('(max-width:820px)').matches) setMenu(false);
+  });
+  // Headeri lisad Nupud-kihti (pealkiri, versioon, otsing jäävad näha)
+  var keep={q:1,searchBtn:1,canon:1,book:1,chapter:1};
+  Array.prototype.forEach.call(header.children,function(el){
+    if(el.tagName==='H1'||el.classList.contains('ver')||keep[el.id]) return;
+    el.classList.add('mob-tool');
+  });
+  // Kaanon/raamat/peatükk: mobiilis sahtlisse, desktopil tagasi headerisse
+  var movers=[['canon','Kaanon'],['book','Raamat'],['chapter','Peatükk']].map(function(pair){
+    var el=document.getElementById(pair[0]); if(!el) return null;
+    var ph=document.createComment('mob-'+pair[0]); el.parentNode.insertBefore(ph,el);
+    var lab=document.createElement('label'); lab.textContent=pair[1]; lab.setAttribute('for',pair[0]);
+    return {el:el,ph:ph,lab:lab};
+  }).filter(Boolean);
+  var mq=window.matchMedia('(max-width:820px)');
+  function place(){
+    movers.forEach(function(m){
+      if(mq.matches){ booksBox.appendChild(m.lab); booksBox.appendChild(m.el); }
+      else{ m.ph.parentNode.insertBefore(m.el,m.ph.nextSibling); if(m.lab.parentNode) m.lab.parentNode.removeChild(m.lab); }
+    });
+    if(!mq.matches){ setMenu(false); document.body.classList.remove('tools-open'); }
+  }
+  if(mq.addEventListener) mq.addEventListener('change',place); else mq.addListener(place);
+  place();
+})();
+</script>
+<!-- MOBIIL-KAART-2026-12-26: mobiilis üks tõlge korraga täislaiuses, libista vasakule/paremale
+     või nooltega järgmise tõlke kaardile; ülal riba näitab raamatut, peatükki ja tõlget.
+     Parandab 2026-12-23 mobiili-CSS vea, kus teine tõlge suruti salminumbri kitsasse veergu.
+     Marguse ekraanipildid ja korraldus 2026-12-26 18:19. Desktop muutmata. -->
+<style>
+#mobPager{display:none}
+@media (max-width:820px){
+  .head{display:none!important}
+  .verse{display:block;position:relative;padding:10px 4px 10px 40px}
+  .verse .vnum{position:absolute;left:4px;top:10px}
+  .verse .tx{display:block;font-size:15px;line-height:1.55}
+  #mobPager{display:block;position:sticky;top:0;z-index:6;background:#14161c;
+    border:1px solid #2a2f3a;border-radius:10px;padding:7px 8px;margin:0 0 10px;
+    box-shadow:0 4px 14px #0009}
+  #mobPager .row{display:flex;align-items:center;gap:8px}
+  #mobPager .row+.row{margin-top:6px}
+  #mobPager button{flex:0 0 auto;font-size:16px;line-height:1;padding:8px 13px;border-radius:8px}
+  #mobPager button:disabled{opacity:.35}
+  #mobModName{flex:1;text-align:center;font-weight:700;color:#7ee8fa;font-size:15px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #mobBookName{flex:1;text-align:center;color:#c8d0d8;font-size:13px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #mobPager .hint{text-align:center;color:#6b7a8c;font-size:10px;margin-top:5px}
+}
+</style>
+<script>
+(function(){
+  var view=document.getElementById('view');
+  if(!view) return;
+  var main=view.parentNode;
+  var pager=document.createElement('div'); pager.id='mobPager';
+  pager.innerHTML=
+    '<div class="row"><button type="button" id="mobPrev" aria-label="Eelmine tõlge">‹</button>'+
+    '<div id="mobModName">—</div>'+
+    '<button type="button" id="mobNext" aria-label="Järgmine tõlge">›</button></div>'+
+    '<div class="row"><button type="button" id="mobChapPrev" aria-label="Eelmine peatükk">‹ pt</button>'+
+    '<div id="mobBookName">—</div>'+
+    '<button type="button" id="mobChapNext" aria-label="Järgmine peatükk">pt ›</button></div>'+
+    '<div class="hint">libista tekstil vasakule / paremale — tõlge vahetub nagu kaart</div>';
+  main.insertBefore(pager, view);
+  var cur=0, names=[];
+  var mq=window.matchMedia('(max-width:820px)');
+  function collectNames(){
+    var head=view.querySelector('.head');
+    if(!head) return [];
+    return Array.prototype.slice.call(head.children,1).map(function(el){
+      var t=(el.textContent||'').trim().replace(/\s+/g,' ');
+      return t.replace(/MT\+?$/,'').trim()||t;
+    });
+  }
+  function apply(){
+    names=collectNames();
+    var verses=view.querySelectorAll('.verse');
+    var count=names.length;
+    if(!count && verses.length) count=verses[0].querySelectorAll('.tx').length;
+    if(cur>=count) cur=Math.max(0,count-1);
+    if(cur<0) cur=0;
+    verses.forEach(function(v){
+      var txs=v.querySelectorAll('.tx');
+      txs.forEach(function(tx,i){
+        tx.style.display = (!mq.matches || i===cur) ? '' : 'none';
+      });
+    });
+    var nameEl=document.getElementById('mobModName');
+    nameEl.textContent = count ? ((names[cur]||('tõlge '+(cur+1)))+'  ·  '+(cur+1)+'/'+count) : '—';
+    document.getElementById('mobPrev').disabled = cur<=0;
+    document.getElementById('mobNext').disabled = cur>=count-1;
+    var book=document.getElementById('book'), chap=document.getElementById('chapter');
+    var bt=book&&book.selectedIndex>=0?book.options[book.selectedIndex].textContent:'';
+    document.getElementById('mobBookName').textContent =
+      bt + (chap&&chap.value ? ' · peatükk '+chap.value : '');
+  }
+  function go(d){ cur+=d; apply(); }
+  document.getElementById('mobPrev').onclick=function(){ go(-1); };
+  document.getElementById('mobNext').onclick=function(){ go(1); };
+  function chapGo(d){
+    var chap=document.getElementById('chapter'); if(!chap) return;
+    var i=chap.selectedIndex+d;
+    if(i<0||i>=chap.options.length) return;
+    chap.selectedIndex=i;
+    chap.dispatchEvent(new Event('change',{bubbles:true}));
+  }
+  document.getElementById('mobChapPrev').onclick=function(){ chapGo(-1); };
+  document.getElementById('mobChapNext').onclick=function(){ chapGo(1); };
+  // Libistamine tekstil: horisontaalne liigutus vahetab tõlkekaarti
+  var sx=0, sy=0;
+  main.addEventListener('touchstart',function(e){
+    if(!mq.matches||!e.touches.length) return;
+    sx=e.touches[0].clientX; sy=e.touches[0].clientY;
+  },{passive:true});
+  main.addEventListener('touchend',function(e){
+    if(!mq.matches||!e.changedTouches.length) return;
+    var dx=e.changedTouches[0].clientX-sx, dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.6) go(dx<0?1:-1);
+  },{passive:true});
+  var obs=new MutationObserver(function(){ apply(); });
+  obs.observe(view,{childList:true});
+  if(mq.addEventListener) mq.addEventListener('change',apply); else mq.addListener(apply);
+  apply();
+})();
+</script>
+<!-- VERSIOONID-RIPPMENYY-2026-12-26: teised versioonid v3 alla rippmenüüsse.
+     Marguse korraldus 2026-12-26 18:25: "võid need v3 alla panna rippmenüüna teised versioonid nüüd".
+     Headeri versioonilingid (.vlink) kogutakse ühe "Versioonid" nupu alla; mobiilis elab see Nupud-kihis. -->
+<style>
+#verMenu{display:inline-block;position:relative}
+#verMenu summary{list-style:none;cursor:pointer;font-size:11px;color:#7ee8fa;
+  border:1px solid #3a4152;border-radius:6px;padding:5px 9px;white-space:nowrap;background:#141822}
+#verMenu summary::-webkit-details-marker{display:none}
+#verMenu summary:hover{border-color:#7ee8fa;background:#16222e}
+#verMenu .verList{position:absolute;top:calc(100% + 6px);left:0;z-index:80;min-width:190px;
+  background:#141822;border:1px solid #3a4152;border-radius:10px;padding:8px;
+  box-shadow:0 8px 26px #000a;display:flex;flex-direction:column;gap:6px}
+#verMenu .verList .vlink{display:block!important;text-align:left}
+@media (max-width:820px){
+  #verMenu .verList{position:static;box-shadow:none;margin-top:6px}
+}
+</style>
+<script>
+(function(){
+  var header=document.querySelector('header'); if(!header) return;
+  var links=Array.prototype.slice.call(header.querySelectorAll('.vlink'));
+  if(!links.length) return;
+  var det=document.createElement('details'); det.id='verMenu'; det.className='mob-tool';
+  var sum=document.createElement('summary'); sum.textContent='Versioonid ▾';
+  sum.setAttribute('aria-label','Teised versioonid — ava rippmenüü');
+  var list=document.createElement('div'); list.className='verList';
+  det.appendChild(sum); det.appendChild(list);
+  links[0].parentNode.insertBefore(det, links[0]);
+  links.forEach(function(a){ a.classList.remove('mob-tool'); list.appendChild(a); });
+  // Kõik versioonid ühes menüüs, ka need, mida selle lehe headeris ei olnud
+  var have={}; links.forEach(function(a){ if(a.getAttribute('href')) have[a.getAttribute('href')]=1; });
+  [['index.html','v3 esileht →'],['index-v1.html','v1 →'],['index-v2.html','v2 β →'],['index-v3-beta.html','v3 β arhiiv →']]
+  .forEach(function(pair){
+    if(have[pair[0]]) return;
+    var a=document.createElement('a'); a.className='vlink'; a.href=pair[0]; a.textContent=pair[1];
+    list.appendChild(a);
+  });
+  document.addEventListener('click',function(e){
+    if(det.open && !det.contains(e.target)) det.open=false;
+  });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') det.open=false; });
+})();
+</script>
+</body></html>

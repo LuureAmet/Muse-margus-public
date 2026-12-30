@@ -1,0 +1,29 @@
+<!-- Menüü snippet: tuhmid nupud, hoveril kirjeldus samale joonele, Suhtlus paremal üleval -->
+<nav class="kp-menu" aria-label="Põhinavigatsioon">
+  <a class="kp-btn kp-dot" href="/punkt.html" title=".:.">.:.</a>
+  <a class="kp-btn" href="/AHI/" data-desc="vahi-vahi...">AHI</a>
+  <a class="kp-btn" href="/zersetzung.html" data-desc="hingeline lammutamine">Zersetzung</a>
+  <a class="kp-btn" href="/K81/" data-desc="Protei ja Vene luure maailmas">K81 / SORM</a>
+  <a class="kp-btn" href="/master.html" data-desc="KGB-st edasi ja tagasi - kosmose kurjus">Dark Intelligence</a>
+  <span class="kp-desc" aria-live="polite"></span>
+  <a class="kp-btn kp-right" href="/suhtlus.php">Suhtlus</a>
+</nav>
+<style>
+  .kp-menu{display:flex;align-items:center;gap:6px;flex-wrap:wrap;background:#000;padding:10px 14px;border-bottom:1px solid #1a1a1a;font-family:Georgia,serif}
+  .kp-btn{color:#6b6b6b;text-decoration:none;padding:7px 13px;border:1px solid #222;border-radius:8px;font-size:15px;transition:color .2s,border-color .2s,box-shadow .2s}
+  .kp-btn:hover,.kp-btn:focus{color:#e8e8e8;border-color:#444;box-shadow:0 0 12px rgba(120,120,255,.18)}
+  .kp-dot{letter-spacing:2px}
+  .kp-desc{color:#8fa8c8;font-style:italic;font-size:14px;min-width:0;margin-left:8px}
+  .kp-right{margin-left:auto}
+</style>
+<script>
+  (function(){
+    var desc = document.querySelector('.kp-menu .kp-desc');
+    document.querySelectorAll('.kp-menu .kp-btn[data-desc]').forEach(function(b){
+      b.addEventListener('mouseenter', function(){ desc.textContent = b.getAttribute('data-desc'); });
+      b.addEventListener('focus', function(){ desc.textContent = b.getAttribute('data-desc'); });
+      b.addEventListener('mouseleave', function(){ desc.textContent = ''; });
+      b.addEventListener('blur', function(){ desc.textContent = ''; });
+    });
+  })();
+</script>

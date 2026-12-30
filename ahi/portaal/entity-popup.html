@@ -1,0 +1,61 @@
+<!-- Entity popup snippet — AHI lehele. Nimi klikitav, kast avaneb samas kohas: kes / kuupäev / lingid täis URL-iga.
+     Kasutus: kleebi see plokk lehele, nimed tekstis on <button class="ent" data-ent="gottlieb">Sidney Gottlieb</button> kujul.
+     Andmed: portaal/entityd.md (kontrollitud 2026-12-25). -->
+<style>
+.ent{background:none;border:0;border-bottom:1px dotted #7fb2e5;color:#9fd8ff;cursor:pointer;font:inherit;padding:0}
+.ent:hover,.ent:focus{color:#fff;text-shadow:0 0 12px #38bdf8}
+.ent-box{display:none;background:#0a1626;border:1px solid #2e6fb7;border-radius:10px;padding:14px 16px;margin:10px 0;line-height:1.65;max-width:760px}
+.ent-box.open{display:block}
+.ent-box h4{margin:0 0 6px;color:#fff;font-size:17px}
+.ent-box .when{color:#94a3b8;font-size:14px}
+.ent-box ul{margin:8px 0 0;padding-left:18px}
+.ent-box a{color:#7dd3fc;word-break:break-all}
+.ent-box .tag{font-size:12px;border:1px solid #2e6fb7;border-radius:4px;padding:1px 6px;color:#bfe8ff}
+</style>
+
+<!-- Näide tekstis: -->
+<p><button class="ent" data-ent="gottlieb">Sidney Gottlieb</button> ütles, et eesmärk võis olla panna inimene käituma ebaregulaarselt, et kolleegid kaotaksid usu tema vastutusvõimesse. <button class="ent" data-ent="mielke">Erich Mielke</button> Direktiiv 1/76 kodifitseeris Zersetzungi. <button class="ent" data-ent="cesaro">Richard S. Cesaro</button> memo 1967 rääkis käitumise kontrollist mikrolainetega. <button class="ent" data-ent="freeman">Walter Freeman</button> lobotoomia ja <button class="ent" data-ent="hofmann">Albert Hofmann</button> LSD/psilotsübiin on sama sajandi kaks otsa.</p>
+<div id="ent-pop"></div>
+
+<script>
+var ENT={
+ gottlieb:{name:"Sidney Gottlieb — CIA MKULTRA juht",tag:"Fact",when:"Tunnistus 15.–18.10.1975 Church Committee; avalikustatud 30.10.2025",
+  who:"CIA Technical Services Division juht, MKULTRA looja/juht. Tunnistas, et eesmärk võis olla panna inimene käituma ebaregulaarselt, et kolleegid kaotaksid usu tema vastutusvõimesse. 1973 hävitati enamik MKULTRA dokumente tema/Helmsi suulisel korraldusel.",
+  links:[["National Security Archive, 30.10.2025, HTML","https://nsarchive.gwu.edu/briefing-book/dnsa-intelligence/2025-10-30/top-secret-testimony-cias-mkultra-chief-50-years-later"],
+         ["DeClassified Now kokkuvõte, HTML","https://declassifiednow.com/editors-choice/sidney-gottlieb-mkultra-church-committee-testimony/"]]},
+ mielke:{name:"Erich Mielke — Stasi minister, Direktiiv 1/76",tag:"Fact",when:"Jaanuar 1976, Berliin",
+  who:"Saksa DV riikliku julgeoleku minister 1957–1989. Direktiiv 1/76 kodifitseeris Zersetzungi: praguneda, halvata, desorganiseerida, isoleerida.",
+  links:[["Direktiivi inglise tõlge, HTML","https://shibumi.dev/posts/zersetzung/"],
+         ["Psychosecurity ülevaade, HTML+video","https://www.psychosecurity.ai/zersetzung.html"],
+         ["Unredacted Stasi manual, HTML","https://www.unredacted.info/espionage/the-stasis-manual-for-controlling-east-germany/"]]},
+ cesaro:{name:"Richard S. Cesaro — ARPA, Project BIZARRE / PANDORA",tag:"Fact",when:"27.09.1967",
+  who:"ARPA Advanced Sensors acting director. Memo ARPA-AS-TS-67-20: käitumise kontroll madala taseme moduleeritud mikrolainetega relvarakenduseks, otsene inimkatse võib olla vajalik.",
+  links:[["National Security Archive briefing, 13.09.2022, HTML","https://nsarchive.gwu.edu/briefing-book/intelligence-russia-programs/2022-09-13/moscow-signals-declassified-microwave"],
+         ["Memo OCR, NSA","https://nsarchive.gwu.edu/media/28792/ocr"],
+         ["Project Pandora ülevaade, HTML","https://theinfoweb.org/programs/project-pandora/"],
+         ["Cesaro isikuleht, HTML","https://theinfoweb.org/people/richard-s-cesaro/"]]},
+ freeman:{name:"Walter Freeman — lobotoomia",tag:"Fact",when:"1937 artikkel, 1942 raamat Psychosurgery",
+  who:"USA lobotoomia populariseerija koos James Wattsiga. Oma sõnad: iga patsient kaotab midagi — spontaansust, sära, isiksuse maitset. Freeman-Watts operatsioonidest 75% naistel.",
+  links:[["Science Based Medicine, HTML","https://sciencebasedmedicine.org/frontal-lobotomy-zombies-created-by-one-of-medicines-greatest-mistakes/"],
+         ["Very Brief History of Lobotomy, HTML","https://www.drspeg.com/courses/00-general/lobotomy.html"],
+         ["Women mental health treatments, Omeka HTML","https://womenshistorymentalhealth.omeka.net/treaments"]]},
+ hofmann:{name:"Albert Hofmann — Sandoz, LSD ja psilotsübiin",tag:"Fact",when:"1938 LSD süntees, aprill 1943 toime, 1958 psilotsübiin",
+  who:"Šveitsi keemik Sandozis. LSD süntees 16.11.1938 ergotamiini migreenikeemia kõrvalsaadusena; psilotsübiin/psilotsiin isoleeritud 1958.",
+  links:[["Britannica, HTML","https://www.britannica.com/biography/Albert-Hofmann"],
+         ["Ülevaade, HTML","https://en.wikipedia.org/wiki/Albert_Hofmann"],
+         ["Edgepedia, HTML","https://www.edgepedia.org/albert-hofmann"]]}
+};
+document.querySelectorAll('.ent').forEach(function(b){
+ b.addEventListener('click',function(){
+  var e=ENT[b.dataset.ent],pop=document.getElementById('ent-pop');
+  if(!e||!pop)return;
+  if(pop.dataset.open===b.dataset.ent){pop.innerHTML='';pop.dataset.open='';return;}
+  pop.dataset.open=b.dataset.ent;
+  pop.innerHTML='<div class="ent-box open"><h4>'+e.name+' <span class="tag">'+e.tag+'</span></h4>'
+   +'<div class="when">'+e.when+'</div><p>'+e.who+'</p><ul>'
+   +e.links.map(function(l){return '<li>'+l[0]+' — <a href="'+l[1]+'" target="_blank" rel="noopener">'+l[1]+'</a></li>';}).join('')
+   +'</ul></div>';
+  pop.scrollIntoView({behavior:'smooth',block:'nearest'});
+ });
+});
+</script>
