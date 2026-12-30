@@ -1,0 +1,184 @@
+[
+  {
+    "name": "Railway Websites",
+    "slug": "railway-websites",
+    "category": "static hosting/mirror",
+    "limits": "Free static, no meter bandwidth/requests per Railway blog Feed 2026-12-13; connect GitHub repo or railway up --website",
+    "use": "mirror songs atlas, public pages, doorways, constant blog public version; many domains point here"
+  },
+  {
+    "name": "GitHub Pages",
+    "slug": "github-pages",
+    "category": "static hosting",
+    "limits": "Free public repo Pages, atlas live verified 2026-12-13 02:50 EET luureamet.github.io/Muse-margus-public",
+    "use": "songs atlas, public cultural pages"
+  },
+  {
+    "name": "Cloudflare Pages",
+    "slug": "cloudflare-pages",
+    "category": "static hosting/CDN",
+    "limits": "Free tier known, exact limits verify official",
+    "use": "mirror public pages, DNS front"
+  },
+  {
+    "name": "Cloudflare R2",
+    "slug": "cloudflare-r2",
+    "category": "object storage",
+    "limits": "Free tier known, egress claim verify",
+    "use": "raw public-safe files, audio derivatives"
+  },
+  {
+    "name": "deSEC",
+    "slug": "desec",
+    "category": "DNS",
+    "limits": "Free DNS, low-risk first test candidate 2026-12-12",
+    "use": "test zone mirror DNS"
+  },
+  {
+    "name": "Bunny DNS/CDN",
+    "slug": "bunny-dns-cdn",
+    "category": "DNS/CDN cheap",
+    "limits": "Cheap many domains candidate",
+    "use": "9 domains DNS/CDN mirror"
+  },
+  {
+    "name": "Hurricane Electric",
+    "slug": "hurricane-electric",
+    "category": "secondary DNS",
+    "limits": "Free secondary DNS known",
+    "use": "secondary zone copies"
+  },
+  {
+    "name": "ClouDNS",
+    "slug": "cloudns",
+    "category": "DNS",
+    "limits": "1 free zone candidate",
+    "use": "one zone test"
+  },
+  {
+    "name": "SoundCloud Pro",
+    "slug": "soundcloud-pro",
+    "category": "audio storage/hosting",
+    "limits": "Artist Pro unlimited upload time, per file <4GB, plan <6h45 conflict 24h official pages, m4a supported, private secret links, download original; test manifest ready no upload yet",
+    "use": "audio taking room, originals preserved if hash round-trip passes"
+  },
+  {
+    "name": "Dropbox",
+    "slug": "dropbox",
+    "category": "file storage",
+    "limits": "Binaries second copy 875/875 completed 2026-12-12, burst 429 not day quota",
+    "use": "binary copies"
+  },
+  {
+    "name": "Tailscale",
+    "slug": "tailscale",
+    "category": "private network",
+    "limits": "Free tier known, official pricing/Funnel numbers NOT official-verified, site 403/reset repeated 2026-12-13, 429+Retry-After documented",
+    "use": "laptops manage, TailRemote layer, house mesh"
+  },
+  {
+    "name": "TailRemote",
+    "slug": "tailremote",
+    "category": "remote desktop browser",
+    "limits": "Phone QR opens laptop desktop browser over Tailscale/home, no account no relay claim, demo 2026-12-11 Feed",
+    "use": "manage laptops phone browser"
+  },
+  {
+    "name": "Ember 1.1",
+    "slug": "ember-1-1",
+    "category": "AI tokens free week",
+    "limits": "Free through 2026-12-15 23:59 Pacific / 2026-12-16 09:59 EET, Playground free no key/card, API needs payment+key",
+    "use": "token-waste queue public-safe batches, scout"
+  },
+  {
+    "name": "GitHub Copilot decision models",
+    "slug": "github-copilot-decision-models",
+    "category": "AI decision API",
+    "limits": "Public preview 2026-12-12, decisions.ask up to 32 structured, probabilities; cost/access verify",
+    "use": "own decision tool comparison/backend"
+  },
+  {
+    "name": "NeptuneMemory",
+    "slug": "neptunememory",
+    "category": "agent memory",
+    "limits": "Open-source persistent memory MCP, own AWS account, pay Neptune Analytics resources",
+    "use": "contrast only, free version X Lab invention"
+  },
+  {
+    "name": "Google AI Plus 400GB",
+    "slug": "google-ai-plus-400gb",
+    "category": "storage/AI",
+    "limits": "looduseline@gmail.com 400GB auto-renews, connected other Muse",
+    "use": "transfer filled accounts, prioritise waffad 427GB exceeds"
+  },
+  {
+    "name": "Veebimajutus hosting",
+    "slug": "veebimajutus-hosting",
+    "category": "hosting/DNS/mail",
+    "limits": "arvutiministeerium.ee PLUSS until 2027-11-26, disk 246.64/300GB, 9 domains, 77 email, SSH port 1022",
+    "use": "own server git/txt mailbox/mirrors test"
+  },
+  {
+    "name": "Suno Edit Lyrics",
+    "slug": "suno-edit-lyrics",
+    "category": "AI music edit",
+    "limits": "Web opened 2026-12-07, three-dot menu, keep melody/vocals/arrangement new words; plan limits verify account",
+    "use": "fix bad line good take, atlas own songs iterations"
+  },
+  {
+    "name": "Suno",
+    "slug": "suno",
+    "category": "AI music generate",
+    "limits": "@luureamet songs, free/paid limits verify",
+    "use": "own songs, Gertrud/Kratt Core"
+  },
+  {
+    "name": "Bandcamp",
+    "slug": "bandcamp",
+    "category": "music sales/hosting",
+    "limits": "AI/Suno songs do NOT upload policy 2026-01-13",
+    "use": "own non-AI only verify"
+  },
+  {
+    "name": "GitHub Pages/Railway music mirror",
+    "slug": "github-pages-railway-music-mirror",
+    "category": "static mirror",
+    "limits": "atlas live Pages, Railway no-meter claim verify",
+    "use": "songs atlas mirrors spread"
+  },
+  {
+    "name": "Dify",
+    "slug": "dify",
+    "category": "AI agent platform MCP/A2A",
+    "limits": "Open source self-host in principle, 1.21 MCP default + external A2A 1.0 opt-in async per Feed 2026-12-13, verify official licence/limits",
+    "use": "A2A pattern compare 7600, workflow steps"
+  },
+  {
+    "name": "GPT-6.3 Astra",
+    "slug": "gpt-6-3-astra",
+    "category": "AI model",
+    "limits": "free month hypothetical, verify",
+    "use": "persistent long runs"
+  },
+  {
+    "name": "Huawei AgentArts",
+    "slug": "huawei-agentarts",
+    "category": "agent platform sandbox",
+    "limits": "paid enterprise guess, free option watch",
+    "use": "governed agents sandbox code"
+  },
+  {
+    "name": "ACE Music v1 Flash",
+    "slug": "ace-music-v1-flash",
+    "category": "local music",
+    "limits": "free local, 8GB VRAM",
+    "use": "English songs offline"
+  },
+  {
+    "name": "Proton Lumo Code",
+    "slug": "proton-lumo-code",
+    "category": "AI CLI terminal",
+    "limits": "App free GPL-3.0, local/BYOK free route, Proton models Ultra $39.99/mo $50 credit secondary verify official, Free inclusion wording conflict",
+    "use": "EU privacy checker hand, folder jail review"
+  }
+]

@@ -1,0 +1,469 @@
+{
+  "backgroundPlaces": [
+    {
+      "name": "LowEndTalk",
+      "url": "https://lowendtalk.com/",
+      "use": "pakkumised, klientide kaebused, provider vastused, LET'S GO hääled"
+    },
+    {
+      "name": "Trustpilot",
+      "url": "https://www.trustpilot.com/",
+      "use": "arvustuste arv ja hinne, negatiivsed mustrid"
+    },
+    {
+      "name": "VPSrate",
+      "url": "http://vpsrate.com/",
+      "use": "risk score, dispute, evidence coverage"
+    },
+    {
+      "name": "Server News Hub",
+      "url": "https://servernewshub.com/",
+      "use": "pakkumiste kokkuvõte ja tingimuste märkamised"
+    },
+    {
+      "name": "HowToHosting Guide",
+      "url": "https://howtohosting.guide/",
+      "use": "sügavam firma ja tingimuste ülevaade"
+    },
+    {
+      "name": "RIPE / ASN otsing",
+      "url": "https://stat.ripe.net/",
+      "use": "võrgu omanik, IP vahemik, operaator"
+    },
+    {
+      "name": "Wayback Machine",
+      "url": "https://web.archive.org/",
+      "use": "vana hind, firma ajalugu, lehe muutused"
+    },
+    {
+      "name": "Firma register / Impressum",
+      "url": "https://www.google.com/search?q=hosting+company+impressum+register",
+      "use": "juriidiline nimi, aadress, registrinumber"
+    }
+  ],
+  "hosts": [
+    {
+      "background": [
+        "Fact: Trustpilotis 0 arvustust, hinne puudub.",
+        "Fact: LowEndTalkis teine klient kirjeldab sama mustrit: Osaka otsas, paluti valida teine asukoht, valis Singapore, siis tehti refund ilma selgituseta.",
+        "Fact: LowEndTalkis 23.12 lõim väidab forced refund, server eemaldatud accountilt, andmed kadunud, spec erinevus nimetatud invoice spelling error. Need on klientide väited, mitte kohtuotsus.",
+        "Fact: VPSrate märgib medium risk, Provider Reality Score 44/100, 2 dispute viimase 90 päeva jooksul, evidence 3/6.",
+        "Fact: refund aken kitsendati 25.12 järgi 6 tunnilt 30 minutile pärast aktiveerimist, ühe ülevaate järgi. Enne maksmist kontrollida ametlik tingimus.",
+        "Theory: väga odav aastahind + forced refund muster tähendab, et laoseisu müüakse üle või asukohti ei suudeta täita. Mitte tõendatud kõigi asukohtade kohta."
+      ],
+      "checklist": [
+        "Euroopa asukoht ostukorvis päriselt valitav?",
+        "Lõpphind ja VAT",
+        "Refund aken ametlikes tingimustes",
+        "Kas support vastab enne maksmist kirjalikult",
+        "Mitte panna ainukest koopiat sinna"
+      ],
+      "datacenter": "Mitme asukoha edasimüük / eri andmekeskused, täpne operaator asukoha kaupa kontrollimata",
+      "id": "vpsnerds",
+      "location": "33 kohta, sh Frankfurt, Amsterdam, Madrid, Düsseldorf, Zürich",
+      "margus": "Fact: Marguse Cloud Geek Osaka tellimus tühistati laoseisu puudumise tõttu, raha tagastati / ei võetud. Ticket TN1883365 suleti umbes 3 minutiga ilma staff vastuseta. Margus 28.12: support oli ülbe ja kontot ei avanud. See on Marguse kogemus, eraldi Fact-kirjena.",
+      "name": "VPSNerds / Server44",
+      "offers": [
+        {
+          "cpu": "3 vCPU",
+          "deadline": "02.01.2027",
+          "disk": "256 GB SSD",
+          "plan": "Cloud Geek",
+          "price": "30 $/aasta",
+          "promo": "koodi ei ole, jõululeht",
+          "ram": "8 GB",
+          "renewal": "sama 30 $"
+        },
+        {
+          "cpu": "2 vCPU",
+          "deadline": "02.01.2027",
+          "disk": "100 GB SSD",
+          "plan": "Cloud Giver",
+          "price": "26 $/aasta",
+          "promo": "koodi ei ole, jõululeht",
+          "ram": "4 GB",
+          "renewal": "sama 26 $"
+        }
+      ],
+      "reviews": [
+        {
+          "mark": "0 arvustust",
+          "site": "Trustpilot",
+          "url": "https://www.trustpilot.com/review/vpsnerds.com"
+        },
+        {
+          "mark": "negatiivne kogemus",
+          "site": "LowEndTalk refund lõim",
+          "url": "https://lowendtalk.com/discussion/comment/5012716/"
+        },
+        {
+          "mark": "tõsised väited, vastus ootel",
+          "site": "LowEndTalk terrible company lõim",
+          "url": "https://lowendtalk.com/discussion/comment/5034607/"
+        },
+        {
+          "mark": "medium risk, 44/100",
+          "site": "VPSrate",
+          "url": "http://vpsrate.com/providers/vpsnerds"
+        }
+      ],
+      "risk": "kõrge",
+      "riskLabel": "Hoiatus: odav hind, aga taust ja support nõrgad"
+    },
+    {
+      "background": [
+        "Fact: brändi taga NextGenWebs, S.L., Paterna, Valencia, Hispaania, ühe ülevaate järgi.",
+        "Fact: Black Friday ajal kliendid kirjutasid, et invoice oli 24 €, payment gateway näitas 50 €. Põhjus väidetavalt promo/order süsteemi viga, hiljem parandatud.",
+        "Fact: tagastust ei ole, hinnad ilma VAT-ita.",
+        "Likely: hind on hea, aga maksmisel peab lõppsumma ekraanil täpselt klappima, muidu mitte maksta."
+      ],
+      "checklist": [
+        "Ostukorvi lõpphind koos VAT",
+        "Renewal hind ostukorvis näha",
+        "Laoseis: eraldus 16 / 8 tk",
+        "IPv6 /64 tuleb küsida"
+      ],
+      "datacenter": "Tier 3+ Amsterdam, oma võrk väidetavalt, SuperMicro riistvara",
+      "id": "naranjatech",
+      "location": "Amsterdam, Holland",
+      "margus": "Marguse kogemus puudub.",
+      "name": "NaranjaTech",
+      "offers": [
+        {
+          "cpu": "2 vCPU EPYC 7452",
+          "deadline": "31.12.2026",
+          "disk": "75 GB NVMe RAID10",
+          "plan": "EPYC #4",
+          "price": "29 €/aasta + VAT",
+          "promo": "CH26-EPYC29",
+          "ram": "4 GB",
+          "renewal": "sama recurring"
+        },
+        {
+          "cpu": "3 vCPU EPYC 7452",
+          "deadline": "31.12.2026",
+          "disk": "100 GB NVMe RAID10",
+          "plan": "EPYC #5",
+          "price": "49 €/aasta + VAT",
+          "promo": "CH26-EPYC49",
+          "ram": "8 GB",
+          "renewal": "sama recurring"
+        },
+        {
+          "cpu": "2 vCPU EPYC 7452",
+          "deadline": "31.12.2026",
+          "disk": "35 GB NVMe RAID10",
+          "plan": "EPYC #3",
+          "price": "19 €/aasta + VAT",
+          "promo": "CH26-EPYC19",
+          "ram": "2 GB",
+          "renewal": "sama recurring"
+        }
+      ],
+      "reviews": [
+        {
+          "mark": "pakkumine + arutelu",
+          "site": "LowEndTalk jõululõim",
+          "url": "https://lowendtalk.com/discussion/225515"
+        },
+        {
+          "mark": "ostukorvi hinna kaebused",
+          "site": "LowEndTalk Black Friday",
+          "url": "https://lowendtalk.com/discussion/comment/4955469"
+        },
+        {
+          "mark": "cart total unverified",
+          "site": "Waikey ülevaade",
+          "url": "https://www.waikey.com/vps-offers/naranjatech-christmas-2026-flash-sale-amsterdam-4gb-29-year/"
+        }
+      ],
+      "risk": "keskmine",
+      "riskLabel": "Hea Euroopa NVMe hind, ostukorvi hind kontrollida"
+    },
+    {
+      "background": [
+        "Fact: Trustpilot 4.3, umbes 340 arvustust.",
+        "Fact: LowEndTalk Verified Patron Provider, offer rating 100% LET'S GO 13 häält selle pakkumise kohta.",
+        "Fact: ST-Hosting müüdi NUXOA GmbH-le 1. mai 2025.",
+        "Fact: prepaid saldo ei saa välja maksta, ühe ülevaate järgi. Mitte laadida rohkem raha kui vaja.",
+        "Fact: kaebused: IPv6-only server kogemata ostetud, refund keeldumine, UI inglise keel nõrk."
+      ],
+      "checklist": [
+        "Kas pakkumine veel ostetav",
+        "IPv4 kindlasti sees",
+        "Prepaid saldo ainult täpne summa",
+        "VAT lõpphind"
+      ],
+      "datacenter": "firstcolo Frankfurt FRA4, lisaks Nürnberg; status leht näitab mitut facilityt",
+      "id": "st-hosting",
+      "location": "Frankfurt ja Nürnberg, Saksamaa",
+      "margus": "Marguse kogemus puudub.",
+      "name": "ST-Hosting / NUXOA",
+      "offers": [
+        {
+          "cpu": "2 vCPU Xeon",
+          "deadline": "100 tk eraldus",
+          "disk": "50 GB NVMe",
+          "plan": "Frankfurt KVM",
+          "price": "49 €/aasta + VAT",
+          "promo": "koodi ei ole",
+          "ram": "8 GB",
+          "renewal": "sama baashind"
+        }
+      ],
+      "reviews": [
+        {
+          "mark": "4.3 / ~340",
+          "site": "Trustpilot",
+          "url": "https://ca.trustpilot.com/review/signaltransmitter.de"
+        },
+        {
+          "mark": "Verified Patron, 100% LET'S GO",
+          "site": "LowEndTalk provider",
+          "url": "https://LowEndTalk.com/providers/181/st-hosting-com"
+        },
+        {
+          "mark": "4.2-4.6, saldo lõks",
+          "site": "HowToHosting ülevaade",
+          "url": "https://howtohosting.guide/signaltransmitter-de-customer-review/"
+        }
+      ],
+      "risk": "madal-keskmine",
+      "riskLabel": "Tugevam taust, prepaid saldo lõks"
+    },
+    {
+      "background": [
+        "Fact: Trustpilot 4.8, 158 arvustust.",
+        "Fact: palju kiitust supporti ja hinna kohta.",
+        "Fact: negatiivsed: KYC protsess, VPN kasutamise süüdistus, konto ban, refund ainult 24h jooksul ühe arvustuse järgi.",
+        "Likely: Euroopa asukoht Nürnberg või London sobib Margusele paremini kui Sofia, kui hind sama."
+      ],
+      "checklist": [
+        "KYC nõuded enne maksmist",
+        "Refund aken",
+        "Nürnberg/London laoseis",
+        "VAT"
+      ],
+      "datacenter": "Oma riistvara ja võrk väidetavalt, AS203380, Sofia baas",
+      "id": "alphavps",
+      "location": "Sofia, Nürnberg, London, New York, Dallas, Los Angeles, Seattle",
+      "margus": "Marguse kogemus puudub.",
+      "name": "AlphaVPS",
+      "offers": [
+        {
+          "cpu": "2 vCPU",
+          "deadline": "tavapakkumine",
+          "disk": "40 GB NVMe RAID10",
+          "plan": "C4G",
+          "price": "40.70 €/aasta + VAT",
+          "promo": "koodi ei ole",
+          "ram": "4 GB ECC",
+          "renewal": "aastahind lukus"
+        },
+        {
+          "cpu": "4 vCPU",
+          "deadline": "tavapakkumine",
+          "disk": "75 GB NVMe RAID10",
+          "plan": "C8G",
+          "price": "66.20 €/aasta + VAT",
+          "promo": "koodi ei ole",
+          "ram": "8 GB ECC",
+          "renewal": "aastahind lukus"
+        }
+      ],
+      "reviews": [
+        {
+          "mark": "4.8 / 158",
+          "site": "Trustpilot",
+          "url": "https://www.trustpilot.com/review/alphavps.com"
+        },
+        {
+          "mark": "hinnad dets 2026 kontrollitud",
+          "site": "VPSDealHub ülevaade",
+          "url": "https://vpsdealhub.com/en/alphavps-deals-kvm-vps/"
+        }
+      ],
+      "risk": "madal-keskmine",
+      "riskLabel": "Hea support arvustustes, KYC kaebused olemas"
+    },
+    {
+      "background": [
+        "Fact: SMTP pordid 25/465/587 vaikimisi kinni, avamine ticketiga.",
+        "Fact: Hetzner auction ja storage box on edasimüük, VPSLayer ise ütleb reseller.",
+        "Unknown: Trustpilot hinne ja firma taust selles jooksus kontrollimata."
+      ],
+      "checklist": [
+        "Kas LET-5 veel olemas",
+        "Renewal hind",
+        "Firma registriandmed",
+        "Refund tingimused"
+      ],
+      "datacenter": "Amsterdam, AS200912 väidetavalt; Hetzner edasimüük eraldi teenustes",
+      "id": "vpslayer",
+      "location": "Amsterdam, Holland",
+      "margus": "Marguse kogemus puudub.",
+      "name": "VPSLayer",
+      "offers": [
+        {
+          "cpu": "4 tuuma",
+          "deadline": "22.12 ainult 1 alles",
+          "disk": "60 GB NVMe",
+          "plan": "LET-5",
+          "price": "54.99 €/aasta",
+          "promo": "koodi ei ole",
+          "ram": "8 GB",
+          "renewal": "kontrollimata"
+        },
+        {
+          "cpu": "4 tuuma",
+          "deadline": "22.12 ainult 3 alles",
+          "disk": "80 GB NVMe",
+          "plan": "LET-6",
+          "price": "89.99 €/aasta",
+          "promo": "koodi ei ole",
+          "ram": "16 GB",
+          "renewal": "kontrollimata"
+        }
+      ],
+      "reviews": [
+        {
+          "mark": "1 ja 3 alles 22.12",
+          "site": "LowEndTalk restock",
+          "url": "https://lowendtalk.com/discussion/225400"
+        }
+      ],
+      "risk": "keskmine",
+      "riskLabel": "Amsterdam restock, laoseis väga väike"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-28",
+      "title": "Oluline märge: massiivne varane taustauuring",
+      "text": "Margus 2026-12-28 05:19: varane massiivne taustauuring ja tasuta teenuste research oli alguses, lõime ja konteksti koht ei olnud kindel. Leitud VM-ist: free-services/catalogue.md, 2026-12-13 kataloog + 2026-12-15 odav VPS ja jõulukrediidid. See on portaali eelkäija, leiud tuua siia edasi, mitte uuesti nullist."
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Research ring 2: tasuta, storage, kombinatsioonid, teemad",
+      "text": "Lisatud Oracle/Google free, IONOS HiDrive, Hetzner Storage Box, AlphaVPS Storage, Servitro Frankfurt, Skyscanner-stiilis teenuste kombinatsioonid ja värviteemad nagu kratt lehel."
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Esimene versioon: 5 hosti, pakkumised, promo koodid, taustakontroll, arvustuste kohad, Marguse VPSNerds kogemus eraldi.",
+      "title": "VPS portaal loodud"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Odavaim hind ei ole enam esimene soovitus ilma hoiatuseta: forced refund muster, ticket suletud ilma vastuseta, Trustpilot 0 arvustust, VPSrate medium risk.",
+      "title": "VPSNerds hoiatus tõstetud"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "NaranjaTech kuni 31.12.2026, VPSNerds kuni 02.01.2027. Ost ainult Marguse eraldi jah-ga.",
+      "title": "q294 aken parandatud"
+    }
+  ],
+  "note": "Fact = allikas nähtud. Likely = tõenäoline. Theory = teooria. Guess = Muse soovitus. Ostukorvi laoseis eraldi märgitud, kui tõendamata.",
+  "updated": "2026-12-28 05:10 EET",
+  "free": [
+    {
+      "name": "Varane free-services kataloog 2026-12-13",
+      "what": "Railway, GitHub Pages, Cloudflare Pages/R2, deSEC, Bunny, HE DNS, ClouDNS, SoundCloud, Tailscale, Ember, Dify ja 2026-12-15 odav VPS + Hetzner/Vultr/Linode krediidid",
+      "catch": "tingimused vananenud, iga kirje uuesti kontrollida",
+      "url": "https://arvutiministeerium.ee/vps-portaal/free-services-catalogue.md"
+    },
+    {
+      "name": "Oracle Cloud Always Free",
+      "what": "2 ARM OCPU / 12 GB RAM uutele kontodele, 200 GB storage, 10 TB egress, ajapiirita",
+      "catch": "home region ainult, capacity võib puududa, idle instance võidakse peatada, kaart konto avamisel",
+      "url": "https://www.techweirdo.net/free-and-cheap-vps-that-actually-works/"
+    },
+    {
+      "name": "Google Cloud e2-micro",
+      "what": "1 GB RAM, 30 GB, US regionid, ajapiirita",
+      "catch": "väike, ainult US, võrgu kulud jälgida",
+      "url": "https://readthemanual.co.uk/best-vps-homelab-2026/"
+    },
+    {
+      "name": "Cloudflare R2",
+      "what": "10 GB object storage, egress tasuta",
+      "catch": "mitte VPS, väike maht",
+      "url": "https://www.techweirdo.net/free-and-cheap-vps-that-actually-works/"
+    },
+    {
+      "name": "Backblaze B2",
+      "what": "10 GB free storage",
+      "catch": "mitte VPS, egress reeglid",
+      "url": "https://www.techweirdo.net/free-and-cheap-vps-that-actually-works/"
+    }
+  ],
+  "storage": [
+    {
+      "name": "IONOS HiDrive Next 1 TB",
+      "price": "1.00 €/kuu intro, renewal 7.49 $/kuu ühe ülevaate järgi",
+      "what": "1 TB, kuni 5 kasutajat, sync/share",
+      "catch": "intro hind tõuseb, ametlik lõpphind kontrollida",
+      "url": "https://www.hostcomplex.com/provider/ionos/online-storage"
+    },
+    {
+      "name": "IONOS HiDrive Next 500 GB",
+      "price": "5.00 €/kuu",
+      "what": "500 GB, kuni 3 kasutajat",
+      "catch": "mitte VPS ketas, failisünk",
+      "url": "https://www.hostcomplex.com/provider/ionos/online-storage"
+    },
+    {
+      "name": "Hetzner Storage Box BX11",
+      "price": "3.20 €/kuu + VAT",
+      "what": "1 TB network storage, backup eraldi compute kõrvale",
+      "catch": "mitte VPS, protokollid kontrollida",
+      "url": "https://howtohosting.guide/vps-large-storage/"
+    },
+    {
+      "name": "AlphaVPS Storage 1 TB",
+      "price": "40 €/aasta + VAT",
+      "what": "2 vCPU, 2 GB RAM, 1 TB HDD RAID-60, Sofia/Nürnberg/London/Dallas",
+      "catch": "HDD mitte NVMe, 3 TB transfer",
+      "url": "https://crowsnest.network/plan/alphavps/storage-vps-1-tb/"
+    },
+    {
+      "name": "IONOS VPS Memory Cube S",
+      "price": "12.79 €/kuu + VAT",
+      "what": "2 vCPU, 8 GB RAM, 120 GB, EU/US",
+      "catch": "kuuhind, aastas kallim kui LET pakkumised",
+      "url": "https://infrarabbit.com/prices/vps/ionos"
+    }
+  ],
+  "combos": [
+    {
+      "name": "Route A: odav aju + eraldi backup",
+      "parts": "NaranjaTech 8 GB Amsterdam 49 €/aasta + Hetzner Storage Box 1 TB 3.20 €/kuu",
+      "total": "umbes 87.40 €/aasta + VAT osad",
+      "why": "compute ja backup eri firmades, ühe kadumine ei võta mõlemat"
+    },
+    {
+      "name": "Route B: tasuta aju + tasuline salvestus",
+      "parts": "Oracle Always Free 12 GB + AlphaVPS Storage 1 TB 40 €/aasta",
+      "total": "40 €/aasta + VAT",
+      "why": "kui Oracle capacity saadakse, kõige odavam tugev kombinatsioon"
+    },
+    {
+      "name": "Route C: üks firma, lihtne haldus",
+      "parts": "IONOS VPS + HiDrive Next 1 TB intro",
+      "total": "intro odav, renewal kontrollida",
+      "why": "Marguse vana IONOS loogika: hea palett, mahtu juurde HiDrive kaudu, backup samas majas"
+    },
+    {
+      "name": "Route D: kaks odavat VPS-i eri riikides",
+      "parts": "Servitro Frankfurt 4 GB 20 $/aasta kood S8KQX51KF6 + NaranjaTech 4 GB 29 €/aasta",
+      "total": "umbes 49 rahaühikut/aasta + VAT",
+      "why": "Skyscanner loogika: mitte üks täiuslik, vaid kaks odavat marsruuti koos"
+    },
+    {
+      "name": "Route E: usaldusväärsem Euroopa",
+      "parts": "ST-Hosting Frankfurt 8 GB 49 €/aasta + AlphaVPS Storage 1 TB 40 €/aasta",
+      "total": "89 €/aasta + VAT",
+      "why": "parem arvustuste taust, backup eraldi"
+    }
+  ]
+}

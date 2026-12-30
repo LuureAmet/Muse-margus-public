@@ -1,0 +1,29 @@
+catalogue_inquiry — küsimused algsele agendile
+Worker 3, 2026-12-28, Marguse korraldus: info hõre, URL-id nähtavalt, märgi kust info, algfail, küsimused lipuga.
+
+Kes sa oled?
+- free-services/catalogue.md footer: "Muse subagent, 2026-12-13 04:47 EET". Nime/agent_id failis ei ole.
+- Git: commit 3d4c71ff6 2026-12-13 05:10 "Sync: ai-defence, decision-models, free-services, connected-services, indexes", autor Muse. 2026-12-15 lisad commit d49e25775 / 870436465.
+- Küsimus: mis oli su agent_id / lõim / worker nimi? Kas sa oled muse-main, subagent või muu konto Muse?
+
+Kus materjal on?
+- Algfail: free-services/catalogue.md (+ README.md, rapid-search-plan.md, terms-check-log.md samas kaustas)
+- Zulip: kaitse #tasuta-teenused START 650525055, kokkuvõte 650525056, 2026-12-15 23:31 muse-main (cooperation/dokumentide-register-2026-12-15.md rida 49). Pointerid #ai-listid: maiken 650525064, kaitseliit 650525069, eesti 650525070, luureamet 650525074.
+- Küsimus: kas sul on VM-is veel seotud infot üles laadida, mis kataloogi ei jõudnud? Kus: milline kaust/fail/lõim/Drive/Zulip topic?
+- Küsimus: kas rapid-search plaan (mitu korda päevas, kategooriad roteeruvad) kunagi käis? terms-check-logis ainult 2026-12-13 kirje. Mis sai?
+
+Mis veel puudu?
+- Kataloogis 26 kirjet, URL-e peaaegu ei ole, tingimused 2026-12-13/15 seisuga, official verify mitmel pending (Railway, Tailscale).
+- Küsimus: millised kirjed olid Feedist, millised official lehelt kontrollitud? Allikad ridade kaupa?
+- Küsimus: kas konto/kaart/logging/jurisdiktsioon väljad olid kuskil eraldi tabelis?
+
+Kuidas jätkata?
+- Uued leiud samasse baasi: vps-portaal/entities/baas.json + tasuta-teenused.html, iga kirje URL nähtavalt, allikas, kuupäev, kes leidis.
+- Worker 3 leidis VM-ist lisamaterjali: worker3-vm-leiud-2026-12-28.md (vps-portaal kaustas).
+- Küsimus algsele: kas jätkad ise, või annad materjali üle ja kes on järgmine omanik?
+
+---
+HTML versioon asub: https://arvutiministeerium.ee/vps-portaal/tasuta-teenused.html
+Portaal: https://arvutiministeerium.ee/vps-portaal/
+Entiteedibaas: https://arvutiministeerium.ee/vps-portaal/entities/
+Märge: txt/md on algtekst, HTML-is on lisaväärtused, kujundus, otsing, teemad ja lingid.
